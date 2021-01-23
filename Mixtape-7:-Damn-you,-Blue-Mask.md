@@ -1,11 +1,9 @@
 Title (as of 20210116): Damn You, Blue Mask
 Versions: 20191103 (New), 20200227 (Repeat), 20191105 (Archive), 20201108 (Update)
 
-Length: 01:32:44
-
 Summary: Masks, dummies, ollies and keyboards.
 
-Version 20191105 (Archive) contents:
+Version 20191105 (Archive) Length: 01:32:44, contents:
 
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
