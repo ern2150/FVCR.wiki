@@ -43,7 +43,7 @@ Version 20191105 (Archive) Length: 01:32:44, contents:
 | [Light Force Maskman credits](https://www.instagram.com/p/CKKowF_hMpZ) | ? | [Hikari Sentai Maskman theme](https://www.youtube.com/watch?v=_1x_qmxxtGw) | | 
 | [Neon glove ring pop keyboard](https://www.instagram.com/p/CKKoqRQBLMv) | [Wink - 淋しい熱帯魚](https://www.youtube.com/watch?v=qazEhYX5Qkk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=36) | [Wink - 淋しい熱帯魚](https://open.spotify.com/track/77K5zzltmaQLkiXEo5csth?si=I5LFC5rZQ0OYFf27x6wP0w) | Lonely Tropical Fish |
 | [Camo v Hotdog Ninja](https://www.instagram.com/p/CKKo5OOBbD8) | [Ninja Squad at 44:58](https://youtu.be/6gpACMv8hU4?t=2698) | ? | |
-| [Let's enjoy corn](https://www.instagram.com/p/CKKo_l9hGo4) | [Corn Chip commercial at source's 6:00](https://youtu.be/QJOhVsv6cLk?t=360) | ? | Horsies |
+| [Let's enjoy corn](https://www.instagram.com/p/CKKo_l9hGo4) | [Corn Chip commercial at source's 6:00](https://youtu.be/QJOhVsv6cLk?t=360) | [of course it’s Naoko](https://youtu.be/tH5mlCdP8TU) | Horsies |
 | [Super Inframan Sun Beam](https://www.instagram.com/p/CKKpHxthsu8) | [The SuperInframan at 39:00](https://archive.org/details/thesuperinframant00?start=2340) | ? | another bit with crab guy later |
 | [JNN brief](https://www.instagram.com/p/CKKpQ0WhlYE) | [JNN Hodo cilp](https://archive.org/details/JNN_Hodo_Tokushu_TBS_11_1_87) | ? | |
 | [Dragonball sponsor slate then commercial](https://www.instagram.com/p/CKKpcJKhFFv) | [Z Knight commercial](https://archive.org/details/JPCM90s_02_JOCX-TV_1991) | ? | same block as sniffers |
