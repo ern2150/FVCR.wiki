@@ -25,3 +25,4 @@ Version 20200423 (Archive) Length: 01:08:50, contents:
 | [LSD Thai Tate](https://www.instagram.com/p/CKccdwqhtsa/?igshid=1pfrqrnpga15m) |
 | [Atlas](https://www.instagram.com/p/CKccp84Bq6B/?igshid=1sxzd5ns4zivr) |
 | [Embassy](https://www.instagram.com/p/CKccvaGh8Iv/?igshid=1pjs2fwqiad) |
+| [Hollywood Electric](https://www.instagram.com/p/CKcc0owhJvn/?igshid=1i6wvtwzposkd) |
