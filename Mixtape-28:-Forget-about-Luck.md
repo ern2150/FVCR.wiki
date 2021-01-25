@@ -20,3 +20,4 @@ Version 20200423 (Archive) Length: 01:08:50, contents:
 | [Olympic](https://www.instagram.com/p/CKcb1XuBu6m/?igshid=3ihwo31tkxe6) |
 | [Sea serpent (Gong Shin)](https://www.instagram.com/p/CKcb89GB4dU/?igshid=1xzhj4qd2nodj) |
 | [Hang Lung wave](https://www.instagram.com/p/CKccGpLBsjg/?igshid=1t8n4vk639u6m) |
+| [George Joseph Lai Lucas](https://www.instagram.com/p/CKccNEAhrmS/?igshid=1sosetkr7eaxv) |
