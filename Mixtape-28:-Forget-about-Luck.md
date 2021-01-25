@@ -22,3 +22,4 @@ Version 20200423 (Archive) Length: 01:08:50, contents:
 | [Hang Lung wave](https://www.instagram.com/p/CKccGpLBsjg/?igshid=1t8n4vk639u6m) |
 | [George Joseph Lai Lucas](https://www.instagram.com/p/CKccNEAhrmS/?igshid=1sosetkr7eaxv) |
 | [JM Chair](https://www.instagram.com/p/CKccU6bhk5n/?igshid=e366z5odmkqt) |
+| [LSD Thai Tate](https://www.instagram.com/p/CKccdwqhtsa/?igshid=1pfrqrnpga15m) |
