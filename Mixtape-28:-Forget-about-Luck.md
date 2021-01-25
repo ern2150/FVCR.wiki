@@ -24,3 +24,4 @@ Version 20200423 (Archive) Length: 01:08:50, contents:
 | [JM Chair](https://www.instagram.com/p/CKccU6bhk5n/?igshid=e366z5odmkqt) |
 | [LSD Thai Tate](https://www.instagram.com/p/CKccdwqhtsa/?igshid=1pfrqrnpga15m) |
 | [Atlas](https://www.instagram.com/p/CKccp84Bq6B/?igshid=1sxzd5ns4zivr) |
+| [Embassy](https://www.instagram.com/p/CKccvaGh8Iv/?igshid=1pjs2fwqiad) |
