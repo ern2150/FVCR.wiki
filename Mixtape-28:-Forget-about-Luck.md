@@ -7,7 +7,7 @@ Version 20200423 (Archive) Length: 01:08:50, contents:
 
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Mary](https://www.instagram.com/p/CKcZsJ4Bbec/?igshid=1a8o6hebrko1n) |
+| [Mary Roberts, Stewardess](https://www.instagram.com/p/CKcZsJ4Bbec/?igshid=1a8o6hebrko1n) | [Toshiba Betamax Demonstration from 2:55 til 3:55](https://youtu.be/2nOnCkcYtFk?t=175) | [Pierre Porte - Lazy Game](https://www.youtube.com/watch?v=dxtrwvAYkpY&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=6) | Have her programs been properly recorded? |
 | [FOR-BIDDEN](https://www.instagram.com/p/CKcZ4CVhr6R/?igshid=vwh89jlxfuq7) | [Ocean Shores Copyright](https://youtu.be/E7R11S-LjlM?t=88) | Voiceover description | 
 | [Lawn ornaments unite!](https://www.instagram.com/p/CKcaHP4h5eL/?igshid=126ged6raiqph) |
 | [Original](https://www.instagram.com/p/CKcadHmh51-/?igshid=1mflwrolapnmu) |[Original video logo](https://youtu.be/Y4f0n_kZar4) | [Space - Just Blue](https://www.youtube.com/watch?v=kLbU6sEm9iE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=68) |  
