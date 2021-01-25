@@ -34,3 +34,4 @@ Version 20200423 (Archive) Length: 01:08:50, contents:
 | [Man in a Robot Suit?](https://www.instagram.com/p/CKcei9RBvIo/?igshid=1vszp5cyg3akl) |
 | [THEN](https://www.instagram.com/p/CKcep5vBR2X/?igshid=1v1ifmh08su17) |
 | [Let’s Find Out](https://www.instagram.com/p/CKcewh2hr7H/?igshid=sy6egagnbnz0) |
+| [EZ Movie](https://www.instagram.com/p/CKKZeSmhBZD) | [National EZ Movie til 0:30](https://www.youtube.com/watch?v=_bZYsYmowdQ) | ? | [It even plays pre-recorded tapes!](https://github.com/ern2150/FVCR/issues/6#issuecomment-758881472) |
