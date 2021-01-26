@@ -52,3 +52,4 @@ Version 20200423 (Archive) Length: 01:08:50, contents:
 | [Unlucky in Junk?](https://www.instagram.com/p/CKfdtADB59P/?igshid=eqrv04mlxi07)[Forget about Luck](https://www.instagram.com/p/CKfeFjhhsMg/?igshid=1793vwlnaqr1k) |
 | [Delicious](https://www.instagram.com/p/CKfegpZBnli/?igshid=1cvuz7s4ehmmg) [Buns](https://www.instagram.com/p/CKfeoclB_0i/?igshid=1fnnnda2vba2g) |
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) |
+| [Silhouetto](https://www.instagram.com/p/CKffnYxhJIS/?igshid=706rdss9762k) [of a man](https://www.instagram.com/p/CKff0oIhbcr/?igshid=llkdt2dmplcp), [spare him his life from this catastrophe](https://www.instagram.com/p/CKfgGqVh2uh/?igshid=buqwbqs3noze) |
