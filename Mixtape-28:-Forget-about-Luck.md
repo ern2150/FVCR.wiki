@@ -48,7 +48,7 @@ Version 20200423 (Archive) Length: 01:08:50, contents:
 | [Mickey’s Balloons](https://www.instagram.com/p/CKfbiHABWli/?igshid=1qii0udwyhsk2), [Gordon pleads w Jim](https://www.instagram.com/p/CKfbq0tBvKm/?igshid=zr7cinbksq2r) | [Ninja Strike Force from 41:29 til 43:41](https://youtu.be/4TrHv7-9whQ?t=2489) |
 | [T](https://www.instagram.com/p/CKfcKUyhM3N/?igshid=yg72l0cix6r2)[O](https://www.instagram.com/p/CKfcTRUhQNs/?igshid=cwxlja1vil1c) [P Mission](https://www.instagram.com/p/CKfc1-0BJ4Y/?igshid=1izqfc4fmsg0d) | [Top Mission til 1:46](https://youtu.be/2xacHh7r4og) |
 | [Finish him off](https://www.instagram.com/p/CKfdURmB3Kd/?igshid=n80zwiikhzh8) |
-| [Unlucky in Junk?](https://www.instagram.com/p/CKfdtADB59P/?igshid=eqrv04mlxi07)[Forget about Luck](https://www.instagram.com/p/CKfeFjhhsMg/?igshid=1793vwlnaqr1k) |
+| [Unlucky in Junk?](https://www.instagram.com/p/CKfdtADB59P/?igshid=eqrv04mlxi07)[Forget about Luck](https://www.instagram.com/p/CKfeFjhhsMg/?igshid=1793vwlnaqr1k) | [Ninja Knight Thunder Fox at 51:20](https://archive.org/details/godfreyhoninjacollectionpart5/Ninja+Knight+-+Thunder+Fox+DVD-Rip+English+by+OnkelMP.avi?start=3080) |
 | [Delicious](https://www.instagram.com/p/CKfegpZBnli/?igshid=1cvuz7s4ehmmg) [Buns](https://www.instagram.com/p/CKfeoclB_0i/?igshid=1fnnnda2vba2g) |
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) |
 | [Silhouetto](https://www.instagram.com/p/CKffnYxhJIS/?igshid=706rdss9762k) [of a man](https://www.instagram.com/p/CKff0oIhbcr/?igshid=llkdt2dmplcp), [spare him his life from this catastrophe](https://www.instagram.com/p/CKfgGqVh2uh/?igshid=buqwbqs3noze) | [Ninja Strike Force til 3:23](https://youtu.be/4TrHv7-9whQ) | 
