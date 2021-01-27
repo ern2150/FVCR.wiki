@@ -65,3 +65,4 @@ Version 20200423 (Archive) Length: 01:08:50, contents:
 | [Bun Bois Beat Butt (but flee females)](https://www.instagram.com/p/CKkJ9AKhRbv/?igshid=kmah3bmf9tgk) |
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [reacts](https://youtu.be/0wuMrjnLMdE?t=6) | ibid | Y'know from the billiards thing earlier |
 | [Stu vs Camo Redband](https://www.instagram.com/p/CKkQRpZB7gG/?igshid=130r7cllxnvqt) |
+| [Strange Realm strength](https://www.instagram.com/p/CKkQhKVhQj7/?igshid=1j831r6jekp0m) |
