@@ -54,3 +54,4 @@ Version 20200423 (Archive) Length: 01:08:50, contents:
 | [Silhouetto](https://www.instagram.com/p/CKffnYxhJIS/?igshid=706rdss9762k) [of a man](https://www.instagram.com/p/CKff0oIhbcr/?igshid=llkdt2dmplcp), [spare him his life from this catastrophe](https://www.instagram.com/p/CKfgGqVh2uh/?igshid=buqwbqs3noze) | [Ninja Strike Force til 3:23](https://youtu.be/4TrHv7-9whQ) |
 | [Canadian Gi](https://www.instagram.com/p/CKkFyb2hLHn/?igshid=1qbt6jpyswgj7) vs [Pink Ninja](https://www.instagram.com/p/CKkF8-vhW-6/?igshid=15wbvlgxa2yj) | 
 | [Yellow tracksuit vs Red Ninjas](https://www.instagram.com/p/CKkGSW5Bf4T/?igshid=1wii3spoxpa88) |
+| [Alphonse and partner in the grasslands](https://www.instagram.com/p/CKkGo1SB-jK/?igshid=1t88opne2lqw7) |
