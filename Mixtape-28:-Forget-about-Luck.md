@@ -55,3 +55,4 @@ Version 20200423 (Archive) Length: 01:08:50, contents:
 | [Canadian Gi](https://www.instagram.com/p/CKkFyb2hLHn/?igshid=1qbt6jpyswgj7) vs [Pink Ninja](https://www.instagram.com/p/CKkF8-vhW-6/?igshid=15wbvlgxa2yj) | 
 | [Yellow tracksuit vs Red Ninjas](https://www.instagram.com/p/CKkGSW5Bf4T/?igshid=1wii3spoxpa88) |
 | [Alphonse and partner in the grasslands](https://www.instagram.com/p/CKkGo1SB-jK/?igshid=1t88opne2lqw7) |
+| [Projector room review](https://www.instagram.com/p/CKKxOZzB2Ro) | ? | ? | Cut off before she speaks unlike [Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751476906) |
