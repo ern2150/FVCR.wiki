@@ -59,3 +59,4 @@ Version 20200423 (Archive) Length: 01:08:50, contents:
 | [Not Catman Grandpa](https://www.instagram.com/p/CKkHgwTBhCK/?igshid=10l2wtrvwh3f7) and [Grandson fend off Ninja](https://www.instagram.com/p/CKkHsRMhLh_/?igshid=1462z724o2obt) |
 | [Mosler vs small crowd](https://www.instagram.com/p/CKkIPs4BoWD/?igshid=1b6uqiwjie9yu) |
 | [Tiny Ninja Teleportation Trouble](https://www.instagram.com/p/CKkIXjPBdTs/?igshid=rkl7c37nxu07) |
+| [Gordon recovers Catastrophe sword](https://www.instagram.com/p/CKkIok7h87q/?igshid=msw8qj16yp0) |
