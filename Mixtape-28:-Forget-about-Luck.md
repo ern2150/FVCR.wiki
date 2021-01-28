@@ -56,7 +56,7 @@ Version 20200423 (Archive) Length: 01:08:50, contents:
 | [Yellow tracksuit vs Red Ninjas](https://www.instagram.com/p/CKkGSW5Bf4T/?igshid=1wii3spoxpa88) |
 | [Alphonse and partner in the grasslands](https://www.instagram.com/p/CKkGo1SB-jK/?igshid=1t88opne2lqw7) | [Top Mission at 34:25](https://youtu.be/2xacHh7r4og?t=2065) |
 | [Projector room review](https://www.instagram.com/p/CKKxOZzB2Ro) | ? | ? | Cut off before she speaks unlike [Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751476906) |
-| [Not Catman Grandpa](https://www.instagram.com/p/CKkHgwTBhCK/?igshid=10l2wtrvwh3f7) and [Grandson fend off Ninja](https://www.instagram.com/p/CKkHsRMhLh_/?igshid=1462z724o2obt) |
+| [Not Catman Grandpa](https://www.instagram.com/p/CKkHgwTBhCK/?igshid=10l2wtrvwh3f7) and [Grandson fend off Ninja](https://www.instagram.com/p/CKkHsRMhLh_/?igshid=1462z724o2obt) | [Thunder Ninja Kids Golden Adventure at 2:28](https://youtu.be/Z4xIVGsImNw?t=148) |
 | [Mosler vs small crowd](https://www.instagram.com/p/CKkIPs4BoWD/?igshid=1b6uqiwjie9yu) | [Thunder of Gigantic Serpent at 49:47](https://youtu.be/_gjI5SkNOB4?t=2987) |
 | [Tiny Ninja Teleportation Trouble](https://www.instagram.com/p/CKkIXjPBdTs/?igshid=rkl7c37nxu07) | [Thunder Kids 2: Wonderful Mission at 64:00](https://youtu.be/Xfy-lJ-74Ws?t=3840) |
 | [Gordon recovers Catastrophe sword](https://www.instagram.com/p/CKkIok7h87q/?igshid=msw8qj16yp0) | [Ninja Strike Force at 84:20](https://youtu.be/4TrHv7-9whQ?t=5060) |
