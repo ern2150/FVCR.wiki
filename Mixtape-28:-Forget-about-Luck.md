@@ -69,3 +69,4 @@ Version 20200423 (Archive) Length: 01:08:50, contents:
 | [Bottom Gap (Mike Abbott) storms the gate](https://www.instagram.com/p/CKkRjI9hrpp/?igshid=4xt32o28cur7) |
 | [10y l8r Gap Arrested](https://www.instagram.com/p/CKkRtWABQ0n/?igshid=1jh71fs4jurn6) but [escapes only to die downstream](https://www.instagram.com/p/CKkR775B4sJ/?igshid=1xgvik1tl8e86) |
 | [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | [NICE BOATS in Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759111613) |
+| [Yellow jacket vs Red Ninja](https://www.instagram.com/p/CKkSe2JBuSp/?igshid=26jo6nnv8cr3) |
