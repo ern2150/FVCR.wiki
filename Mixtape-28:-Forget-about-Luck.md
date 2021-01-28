@@ -64,7 +64,7 @@ Version 20200423 (Archive) Length: 01:08:50, contents:
 | [Hert plate Satanist vs Canadian Gi](https://www.instagram.com/p/CKkJTHKhqni/?igshid=i2zodzs6915v) |
 | [Bun Bois Beat Butt (but flee females)](https://www.instagram.com/p/CKkJ9AKhRbv/?igshid=kmah3bmf9tgk) | [Thunder Ninja Kids Golden Adventure at 20:24](https://youtu.be/Z4xIVGsImNw?t=1224) |
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [reacts](https://youtu.be/0wuMrjnLMdE?t=6) | ibid | Y'know from the billiards thing earlier |
-| [Stu vs Camo Redband](https://www.instagram.com/p/CKkQRpZB7gG/?igshid=130r7cllxnvqt) |
+| [Stu vs Camo Redband](https://www.instagram.com/p/CKkQRpZB7gG/?igshid=130r7cllxnvqt) | [Thundering Ninja at 69:22](https://youtu.be/9nQFjyzVWdU?t=4162) |
 | [Strange Realm strength](https://www.instagram.com/p/CKkQhKVhQj7/?igshid=1j831r6jekp0m) |
 | [Bottom Gap (Mike Abbott) storms the gate](https://www.instagram.com/p/CKkRjI9hrpp/?igshid=4xt32o28cur7) | [Rage of a Ninja at 83:55](https://archive.org/details/godfreyhoninjacollectionpart6/rage+of+the+ninja.avi?start=5035) |
 | 10y l8r [Gap Arrested](https://www.instagram.com/p/CKkRtWABQ0n/?igshid=1jh71fs4jurn6) but [escapes only to die downstream](https://www.instagram.com/p/CKkR775B4sJ/?igshid=1xgvik1tl8e86) | [Official Exterminator 4: Goddess Mission at 80:40](https://youtu.be/KXruELjgpZQ?t=4840) |
