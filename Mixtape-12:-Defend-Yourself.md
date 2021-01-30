@@ -1,5 +1,5 @@
-Title (as of 20210130): Defend Yourself
-Versions: 20191124 (New), 20191127 (Archive), 20200218 (Repeat)
+Title (as of 20210130): Defend Yourself  
+Versions: 20191124 (New), 20191127 (Archive), 20200218 (Repeat)  
 Other Broadcasts: 20200315, 20200721, 20201020, 20201210
 
 Summary: C Y N T H W A V E
