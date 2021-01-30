@@ -1,5 +1,6 @@
-Title (as of 20210124): Forget about Luck
-Versions: 2020315 (New), 20200423 (Archive), 20200621 (Repeat)
+Title (as of 20210124): Forget about Luck  
+Versions: 2020315 (New), 20200423 (Archive), 20200621 (Repeat)  
+Other Broadcasts: 20200806, 20201110
 
 Summary: THUNDER
 
