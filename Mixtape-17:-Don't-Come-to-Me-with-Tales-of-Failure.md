@@ -30,3 +30,4 @@ Version studied: 20200102 (Archive), Length: 01:21:30, contents:
 | Buncha no-good shitheads | [Golden Ninja Warrior at 72:55](https://archive.org/details/godfreyhoninjacollectionpart4/Golden.Ninja.Warrior.1986.DVDRIP.XViD%5Bdrguildo%5D-CG.avi?start=4375) |
 | Seaside Office Park Credits Junque | [Mission Thunderbolt at 2:19](https://youtu.be/sUXROY85Cqw?t=139) | [Jean-Michel Jarre - Orient Express](https://www.youtube.com/watch?v=QMV2lvwPXhs&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=7) |
 | Ain't Easy Bein' Green | [Boxer’s Omen at 12:44](https://youtu.be/XDCRBrogB2Q?t=764) | | until bat flies away |
+| [Mary Roberts, Stewardess](https://www.instagram.com/p/CKcZsJ4Bbec/?igshid=1a8o6hebrko1n) | [Toshiba Betamax Demonstration from 2:04 til 3:55](https://youtu.be/2nOnCkcYtFk?t=124) | [Pierre Porte - Lazy Game](https://www.youtube.com/watch?v=dxtrwvAYkpY&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=6) | Includes plane touchdown |
