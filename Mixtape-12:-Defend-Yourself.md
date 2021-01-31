@@ -10,3 +10,5 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 |-------------|--------------|--------------|-------|
 
 [SEIWA STEP ad](https://youtu.be/-F7empSvhWQ)
+
+[way too many REGAIN ads](https://sp.nicovideo.jp/watch/sm13215486)
