@@ -9,6 +9,8 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 
+[more KPLC ids than any living human would know about](https://youtu.be/YqM-rpJoL-0)
+
 [SEIWA STEP ad](https://youtu.be/-F7empSvhWQ)
 
 [way too many REGAIN ads](https://sp.nicovideo.jp/watch/sm13215486)
