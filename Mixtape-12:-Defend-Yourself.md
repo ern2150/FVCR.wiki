@@ -14,3 +14,5 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 [SEIWA STEP ad](https://youtu.be/-F7empSvhWQ)
 
 [way too many REGAIN ads](https://sp.nicovideo.jp/watch/sm13215486)
+
+[kids meatball and design your own sushi art ads](https://youtu.be/lKp3evnHxy4)
