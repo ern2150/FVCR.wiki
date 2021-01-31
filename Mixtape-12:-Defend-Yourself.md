@@ -8,3 +8,5 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
+
+[SEIWA STEP ad](https://youtu.be/-F7empSvhWQ)
