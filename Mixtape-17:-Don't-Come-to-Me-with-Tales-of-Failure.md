@@ -34,3 +34,4 @@ Version studied: 20200102 (Archive), Length: 01:21:30, contents:
 | Gross | [Guzoo at 30:30](https://youtu.be/Sh5nMq6qV50?t=1830) | | do not watch ick |
 | Mary's recording week | [Toshiba Betamax Demonstration from 3:55 til 4:57](https://youtu.be/2nOnCkcYtFk?t=235) | ? | music changes halfway through |
 | Bad Guy blows up on beach | [Dragon Ball Korea from 58:35 til 59:45](https://youtu.be/BTZ1DPoK_OI?t=3515) |
+| [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) | 
