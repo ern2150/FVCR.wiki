@@ -65,3 +65,4 @@ Version studied: 20200102 (Archive), Length: 01:21:30, contents:
 | [OH!](https://www.instagram.com/p/CKKp8eVhIAY) | ibid | ibid | 
 | Napoleon Ninjamite is Michael Myers in | [Ninja American Warrior til 3:40](https://youtu.be/qJw7meWUEDU) | ? |
 | Camo v Straw Men, Rando walks up | [Born a Ninja at 82:41](https://youtu.be/jeul6BeOrhc?t=4941) | ? | jug n bass? |
+| Cap Trap, Airshaft, Cap Chap | [Ninja American Warrior from 54:50](https://youtu.be/qJw7meWUEDU?t=3290) | [A-Ha - Sun Always Shines on TV](https://www.youtube.com/watch?v=a3ir9HC9vYg&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=57), [Tangerine Dream - Airshaft](https://www.youtube.com/watch?v=bSPvnJptyQU&list=PLlW6-KX5Nzeo9WnW27O1n2cQ4uHqQRkUJ&index=185) |
