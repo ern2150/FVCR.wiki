@@ -45,3 +45,4 @@ Version studied: 20200102 (Archive), Length: 01:21:30, contents:
 | Castle blows up on beach | [Dragon Ball Korea from 75:24 til 76:10](https://youtu.be/BTZ1DPoK_OI?t=4524) |
 | [OH!](https://www.instagram.com/p/CKKp8eVhIAY) | ibid | ibid | 
 | Wrestler Wallpaper Woes | [Road Warriors slo-mo growling at 1:07](https://youtu.be/esImF-bj5rs?t=67) | | 3:17-8 in top left |
+| Fishnets vs Mario unitard | [Devil Masami vs Chigusa Nagayo April 2, 1993 at 2:40](https://youtu.be/z9CcuKAhyRg?t=160) | | All Japan Women’s Pro Wrestling, lots of edits from start til 21:36 |
