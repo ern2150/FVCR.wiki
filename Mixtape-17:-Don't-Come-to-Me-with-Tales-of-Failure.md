@@ -61,3 +61,4 @@ Version studied: 20200102 (Archive), Length: 01:21:30, contents:
 | Dear in the headlights | [MUSE Hi-Vision Metamorphosis at 1:44](https://youtu.be/YW26YMe8iUQ?t=104) |
 | Herts Sai | [Ninja in the Killing Fields at 44:17](https://youtu.be/WRSCb8tn6_c?t=2657) |
 | Your Hert | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26?t=41) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
+| Junker v Robot | [Dragon Ball Korea from 84:16 til 88:50](https://youtu.be/BTZ1DPoK_OI?t=5056) |
