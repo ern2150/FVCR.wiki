@@ -39,3 +39,4 @@ Version studied: 20200102 (Archive), Length: 01:21:30, contents:
 | Mary on Speed and Horse | [Toshiba Betamax Demonstration from 5:45 til 6:25](https://youtu.be/2nOnCkcYtFk?t=345) | ? |  |
 | United Colors of Battleton | [Battle Fever J end credits](https://twitter.com/tetsuya_kuroki/status/1101148774867456000?s=21) | ? |
 | Camo vs Scooby the White | [Tough Ninja Shadow Warrior](https://youtu.be/xmwvIbQPUx4?t=5091) | ? | TITLE DROP |
+| Mary Sports | [Toshiba Betamax Demonstration from 6:25 til 8:25](https://youtu.be/2nOnCkcYtFk?t=385) | ? |  |
