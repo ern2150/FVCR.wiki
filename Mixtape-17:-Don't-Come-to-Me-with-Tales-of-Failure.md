@@ -48,3 +48,6 @@ Version studied: 20200102 (Archive), Length: 01:21:30, contents:
 | Fishnets vs Mario unitard | [Devil Masami vs Chigusa Nagayo April 2, 1993 at 2:40](https://youtu.be/z9CcuKAhyRg?t=160) | | All Japan Women’s Pro Wrestling, lots of edits from start til 21:36 |
 | Pipes | [BMX Freestyle Hot, Rad, & Trick at 21:00](https://youtu.be/bbYaWrOFyds?t=1260) | [Mark Hudson - Body Shop](https://www.youtube.com/watch?v=TyS1dCfSezc&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=244) | 
 | Mary and the Missus prepare a missive | [Toshiba Betamax Demonstration from 8:26 til 10:31](https://youtu.be/2nOnCkcYtFk?t=486) | ? |  |
+| Roof Cats | [Dark Cat OVA at 5:12](https://youtu.be/BcLI9fk4n5Q?t=312) |
+| Cat-crobatics | [The Cat 1992 aka 1000 Years Cat aka Wisely’s Old Cat at 42:50](https://www.dailymotion.com/video/xs1fzf) | ? | see next |
+| Anyone for tennis | [The Cat (see previous) at 22:55](https://www.dailymotion.com/video/xs1fzf) | ? | don't watch the rest of this movie if squeamish |
