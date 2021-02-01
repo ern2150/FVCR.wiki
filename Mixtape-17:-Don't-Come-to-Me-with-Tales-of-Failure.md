@@ -42,3 +42,4 @@ Version studied: 20200102 (Archive), Length: 01:21:30, contents:
 | Mary Sports | [Toshiba Betamax Demonstration from 6:25 til 8:25](https://youtu.be/2nOnCkcYtFk?t=385) | ? |  |
 | HI-TORQUE | [BMX Freestyle Raddest Tricks at 27:36](https://youtu.be/L9-KhUSCQQE?t=1656) | [Network Music Ensemble - Rollercoaster](https://www.youtube.com/watch?v=MNPiorkTMxA) | [Mixtape 11 notes](https://github.com/ern2150/FVCR/issues/6#issuecomment-759114739) |
 | ProPaint and ProPaint Accessories | ? | ? | Proto-photoshop demonstration video |
+| Castle blows up on beach | [Dragon Ball Korea from 75:24 til 76:10](https://youtu.be/BTZ1DPoK_OI?t=4524) |
