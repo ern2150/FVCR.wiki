@@ -36,3 +36,4 @@ Version studied: 20200102 (Archive), Length: 01:21:30, contents:
 | Bad Guy blows up on beach | [Dragon Ball Korea from 58:35 til 59:45](https://youtu.be/BTZ1DPoK_OI?t=3515) |
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) | 
 | Goblin parade until stomped | [Yokai Monsters Spook Warfare at 68:15](https://youtu.be/c50unnENBoo?t=4095) |
+| Mary on Speed and Horse | [Toshiba Betamax Demonstration from 5:45 til 6:25](https://youtu.be/2nOnCkcYtFk?t=345) | ? |  |
