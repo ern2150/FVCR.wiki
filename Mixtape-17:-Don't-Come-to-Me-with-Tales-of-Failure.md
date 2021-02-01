@@ -57,3 +57,4 @@ Version studied: 20200102 (Archive), Length: 01:21:30, contents:
 | Suitcase bombs, flaming arrows, ninja Stu | [Ninja in the Killing Fields at 30:22](https://youtu.be/WRSCb8tn6_c?t=1822) | ?,[Stop - Wake Up](https://www.youtube.com/watch?v=QuOQkvTgX1U&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=50) |
 | Mary sets it and forgets it | [Toshiba Betamax Demonstration from 10:31 til 11:22](https://youtu.be/2nOnCkcYtFk?t=631) | ? |  |
 | Shirtless Stu | [Ninja in the Killing Fields at 34:39](https://youtu.be/WRSCb8tn6_c?t=2079) | ? | YESCHIEF |
+| Sneak attack falls flat in cave | [Dragon Ball Korea from 82:05 til 84:09](https://youtu.be/BTZ1DPoK_OI?t=4905) |
