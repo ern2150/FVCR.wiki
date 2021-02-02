@@ -18,3 +18,5 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 [kids meatball and design your own sushi art ads](https://youtu.be/lKp3evnHxy4)
 
 [All-Japan highlights feat Funk](https://youtu.be/-W6-mB_sifI)
+
+[breakdown of Raiders of Galaxy](http://spectrumofmadness.blogspot.com/2012/08/raiders-of-galaxy.html?hcb=1&m=1)
