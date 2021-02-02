@@ -54,14 +54,14 @@ Version studied: 20200102 (Archive), Length: 01:21:30, contents:
 | [Low Poly Man](https://www.instagram.com/p/CKzEDk0BiXc/) | [Changeman episode 5 at 6:00](https://youtu.be/6t6YE6N5xZE?t=360) | ? | Space Beast Warrior Pickara attacks Changeman til “He’s gone?” |
 | [CAD-3D National](https://www.instagram.com/p/CKzEMpIB4IM/) | [National Panasonic Video Demonstration at 2:00](https://youtu.be/JWy5qHjSJQE?t=120) | ? | different than "THEN press the play button" |
 | [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | [NICE BOATS in Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759111613) |
-| Suitcase bombs, flaming arrows, ninja Stu | [Ninja in the Killing Fields at 30:22](https://youtu.be/WRSCb8tn6_c?t=1822) | ?,[Stop - Wake Up](https://www.youtube.com/watch?v=QuOQkvTgX1U&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=50) |
-| Mary sets it and forgets it | [Toshiba Betamax Demonstration from 10:31 til 11:22](https://youtu.be/2nOnCkcYtFk?t=631) | ? |  |
-| Shirtless Stu | [Ninja in the Killing Fields at 34:39](https://youtu.be/WRSCb8tn6_c?t=2079) | ? | YESCHIEF |
-| Sneak attack falls flat in cave | [Dragon Ball Korea from 82:05 til 84:09](https://youtu.be/BTZ1DPoK_OI?t=4905) |
-| Dear in the headlights | [MUSE Hi-Vision Metamorphosis at 1:44](https://youtu.be/YW26YMe8iUQ?t=104) |
-| Herts Sai | [Ninja in the Killing Fields at 44:17](https://youtu.be/WRSCb8tn6_c?t=2657) |
-| Your Hert | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26?t=41) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
-| Junker v Robot | [Dragon Ball Korea from 84:16 til 88:50](https://youtu.be/BTZ1DPoK_OI?t=5056) |
+| [Suitcase bombs, flaming arrows, ninja Stu](https://www.instagram.com/p/CKzEWIRBsc8/) | [Ninja in the Killing Fields at 30:22](https://youtu.be/WRSCb8tn6_c?t=1822) | ?,[Stop - Wake Up](https://www.youtube.com/watch?v=QuOQkvTgX1U&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=50) |
+| [Mary sets it and forgets it](https://www.instagram.com/p/CKzEaOWBXLb/) | [Toshiba Betamax Demonstration from 10:31 til 11:22](https://youtu.be/2nOnCkcYtFk?t=631) | ? |  |
+| [Shirtless Stu](https://www.instagram.com/p/CKzEhKmhAjk/) | [Ninja in the Killing Fields at 34:39](https://youtu.be/WRSCb8tn6_c?t=2079) | ? | YESCHIEF |
+| [Sneak attack falls flat in cave](https://www.instagram.com/p/CKzEmedBrMZ/) | [Dragon Ball Korea from 82:05 til 84:09](https://youtu.be/BTZ1DPoK_OI?t=4905) |
+| [Dear in the headlights](https://www.instagram.com/p/CKzErDUhzQU/) | [MUSE Hi-Vision Metamorphosis at 1:44](https://youtu.be/YW26YMe8iUQ?t=104) |
+| [Herts Sai](https://www.instagram.com/p/CKzEvVyBjIo/) | [Ninja in the Killing Fields at 44:17](https://youtu.be/WRSCb8tn6_c?t=2657) |
+| [Your Hert](https://www.instagram.com/p/CKzE3n9h871/) | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26?t=41) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
+| [Junker v Robot](https://www.instagram.com/p/CKzE_VyhJTH/) | [Dragon Ball Korea from 84:16 til 88:50](https://youtu.be/BTZ1DPoK_OI?t=5056) |
 | [OH!](https://www.instagram.com/p/CKKp8eVhIAY) | ibid | ibid | 
 | Napoleon Ninjamite is Michael Myers in | [Ninja American Warrior til 3:40](https://youtu.be/qJw7meWUEDU) | ? |
 | Camo v Straw Men, Rando walks up | [Born a Ninja at 82:41](https://youtu.be/jeul6BeOrhc?t=4941) | ? | jug n bass? |
