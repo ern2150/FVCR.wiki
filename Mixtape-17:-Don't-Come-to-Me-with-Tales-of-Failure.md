@@ -44,15 +44,15 @@ Version studied: 20200102 (Archive), Length: 01:21:30, contents:
 | [ProPaint and ProPaint Accessories](https://www.instagram.com/p/CKzC151hfQ_/) | ? | ? | Proto-photoshop demonstration video |
 | [Castle blows up on beach](https://www.instagram.com/p/CKzC-YgB-Ip/) | [Dragon Ball Korea from 75:24 til 76:10](https://youtu.be/BTZ1DPoK_OI?t=4524) |
 | [OH!](https://www.instagram.com/p/CKKp8eVhIAY) | ibid | ibid | 
-| Wrestler Wallpaper Woes | [Road Warriors slo-mo growling at 1:07](https://youtu.be/esImF-bj5rs?t=67) | | 3:17-8 in top left |
-| Fishnets vs Mario unitard | [Devil Masami vs Chigusa Nagayo April 2, 1993 at 2:40](https://youtu.be/z9CcuKAhyRg?t=160) | | All Japan Women’s Pro Wrestling, lots of edits from start til 21:36 |
-| Pipes | [BMX Freestyle Hot, Rad, & Trick at 21:00](https://youtu.be/bbYaWrOFyds?t=1260) | [Mark Hudson - Body Shop](https://www.youtube.com/watch?v=TyS1dCfSezc&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=244) | 
-| Mary and the Missus prepare a missive | [Toshiba Betamax Demonstration from 8:26 til 10:31](https://youtu.be/2nOnCkcYtFk?t=486) | ? |  |
-| Roof Cats | [Dark Cat OVA at 5:12](https://youtu.be/BcLI9fk4n5Q?t=312) |
-| Cat-crobatics | [The Cat 1992 aka 1000 Years Cat aka Wisely’s Old Cat at 42:50](https://www.dailymotion.com/video/xs1fzf) | ? | see next |
-| Anyone for tennis | [The Cat (see previous) at 22:55](https://www.dailymotion.com/video/xs1fzf) | ? | don't watch the rest of this movie if squeamish |
-| Low Poly Man | [Changeman episode 5 at 6:00](https://youtu.be/6t6YE6N5xZE?t=360) | ? | Space Beast Warrior Pickara attacks Changeman til “He’s gone?” |
-| CAD-3D National | [National Panasonic Video Demonstration at 2:00](https://youtu.be/JWy5qHjSJQE?t=120) | ? | different than "THEN press the play button" |
+| [Wrestler Wallpaper Woes](https://www.instagram.com/p/CKzDKHmBFNf/) | [Road Warriors slo-mo growling at 1:07](https://youtu.be/esImF-bj5rs?t=67) | | 3:17-8 in top left |
+| [Fishnets vs Mario unitard](https://www.instagram.com/p/CKzDj8QhRPa/) | [Devil Masami vs Chigusa Nagayo April 2, 1993 at 2:40](https://youtu.be/z9CcuKAhyRg?t=160) | | All Japan Women’s Pro Wrestling, lots of edits from start til 21:36 |
+| [Pipes](https://www.instagram.com/p/CKzDsJlh3jf/) | [BMX Freestyle Hot, Rad, & Trick at 21:00](https://youtu.be/bbYaWrOFyds?t=1260) | [Mark Hudson - Body Shop](https://www.youtube.com/watch?v=TyS1dCfSezc&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=244) | 
+| [Mary and the Missus prepare a missive](https://www.instagram.com/p/CKzDxAtBmNZ/) | [Toshiba Betamax Demonstration from 8:26 til 10:31](https://youtu.be/2nOnCkcYtFk?t=486) | ? |  |
+| [Roof Cats](https://www.instagram.com/p/CKzD1Hyhrbx/) | [Dark Cat OVA at 5:12](https://youtu.be/BcLI9fk4n5Q?t=312) |
+| [Cat-crobatics](https://www.instagram.com/p/CKzD8sLhQjt/) | [The Cat 1992 aka 1000 Years Cat aka Wisely’s Old Cat at 42:50](https://www.dailymotion.com/video/xs1fzf) | ? | see next |
+| [Anyone for tennis](https://www.instagram.com/p/CKzD_ltBylF/) | [The Cat (see previous) at 22:55](https://www.dailymotion.com/video/xs1fzf) | ? | don't watch the rest of this movie if squeamish |
+| [Low Poly Man](https://www.instagram.com/p/CKzEDk0BiXc/) | [Changeman episode 5 at 6:00](https://youtu.be/6t6YE6N5xZE?t=360) | ? | Space Beast Warrior Pickara attacks Changeman til “He’s gone?” |
+| [CAD-3D National](https://www.instagram.com/p/CKzEMpIB4IM/) | [National Panasonic Video Demonstration at 2:00](https://youtu.be/JWy5qHjSJQE?t=120) | ? | different than "THEN press the play button" |
 | [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | [NICE BOATS in Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759111613) |
 | Suitcase bombs, flaming arrows, ninja Stu | [Ninja in the Killing Fields at 30:22](https://youtu.be/WRSCb8tn6_c?t=1822) | ?,[Stop - Wake Up](https://www.youtube.com/watch?v=QuOQkvTgX1U&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=50) |
 | Mary sets it and forgets it | [Toshiba Betamax Demonstration from 10:31 til 11:22](https://youtu.be/2nOnCkcYtFk?t=631) | ? |  |
