@@ -16,3 +16,5 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 [way too many REGAIN ads](https://sp.nicovideo.jp/watch/sm13215486)
 
 [kids meatball and design your own sushi art ads](https://youtu.be/lKp3evnHxy4)
+
+[All-Japan highlights feat Funk](https://youtu.be/-W6-mB_sifI)
