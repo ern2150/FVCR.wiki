@@ -35,14 +35,14 @@ Version studied: 20200102 (Archive), Length: 01:21:30, contents:
 | [Mary's recording week](https://www.instagram.com/p/CKzA8Oshhx0/) | [Toshiba Betamax Demonstration from 3:55 til 4:57](https://youtu.be/2nOnCkcYtFk?t=235) | ? | music changes halfway through |
 | [Bad Guy blows up on beach](https://www.instagram.com/p/CKzBEtwBqYP/) | [Dragon Ball Korea from 58:35 til 59:45](https://youtu.be/BTZ1DPoK_OI?t=3515) |
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) | 
-| Goblin parade until stomped | [Yokai Monsters Spook Warfare at 68:15](https://youtu.be/c50unnENBoo?t=4095) |
-| Mary on Speed and Horse | [Toshiba Betamax Demonstration from 5:45 til 6:25](https://youtu.be/2nOnCkcYtFk?t=345) | ? |  |
-| United Colors of Battleton | [Battle Fever J end credits](https://twitter.com/tetsuya_kuroki/status/1101148774867456000?s=21) | ? |
-| Camo vs Scooby the White | [Tough Ninja Shadow Warrior](https://youtu.be/xmwvIbQPUx4?t=5091) | ? | TITLE DROP |
-| Mary Sports | [Toshiba Betamax Demonstration from 6:25 til 8:25](https://youtu.be/2nOnCkcYtFk?t=385) | ? |  |
-| HI-TORQUE | [BMX Freestyle Raddest Tricks at 27:36](https://youtu.be/L9-KhUSCQQE?t=1656) | [Network Music Ensemble - Rollercoaster](https://www.youtube.com/watch?v=MNPiorkTMxA) | [Mixtape 11 notes](https://github.com/ern2150/FVCR/issues/6#issuecomment-759114739) |
-| ProPaint and ProPaint Accessories | ? | ? | Proto-photoshop demonstration video |
-| Castle blows up on beach | [Dragon Ball Korea from 75:24 til 76:10](https://youtu.be/BTZ1DPoK_OI?t=4524) |
+| [Goblin parade until stomped](https://www.instagram.com/p/CKzBKxzBQTC/) | [Yokai Monsters Spook Warfare at 68:15](https://youtu.be/c50unnENBoo?t=4095) |
+| [Mary on Speed and Horse](https://www.instagram.com/p/CKzBlbABrQO/) | [Toshiba Betamax Demonstration from 5:45 til 6:25](https://youtu.be/2nOnCkcYtFk?t=345) | ? |  |
+| [United Colors of Battleton](https://www.instagram.com/p/CKzBsLHh7m-/) | [Battle Fever J end credits](https://twitter.com/tetsuya_kuroki/status/1101148774867456000?s=21) | ? |
+| [Camo vs Scooby the White](https://www.instagram.com/p/CKzBykPBqG5/) | [Tough Ninja Shadow Warrior](https://youtu.be/xmwvIbQPUx4?t=5091) | ? | TITLE DROP |
+| [Mary Sports](https://www.instagram.com/p/CKzCDByhr1V/) | [Toshiba Betamax Demonstration from 6:25 til 8:25](https://youtu.be/2nOnCkcYtFk?t=385) | ? |  |
+| [HI-TORQUE](https://www.instagram.com/p/CKzCn4uh52G/) | [BMX Freestyle Raddest Tricks at 27:36](https://youtu.be/L9-KhUSCQQE?t=1656) | [Network Music Ensemble - Rollercoaster](https://www.youtube.com/watch?v=MNPiorkTMxA) | [Mixtape 11 notes](https://github.com/ern2150/FVCR/issues/6#issuecomment-759114739) |
+| [ProPaint and ProPaint Accessories](https://www.instagram.com/p/CKzC151hfQ_/) | ? | ? | Proto-photoshop demonstration video |
+| [Castle blows up on beach](https://www.instagram.com/p/CKzC-YgB-Ip/) | [Dragon Ball Korea from 75:24 til 76:10](https://youtu.be/BTZ1DPoK_OI?t=4524) |
 | [OH!](https://www.instagram.com/p/CKKp8eVhIAY) | ibid | ibid | 
 | Wrestler Wallpaper Woes | [Road Warriors slo-mo growling at 1:07](https://youtu.be/esImF-bj5rs?t=67) | | 3:17-8 in top left |
 | Fishnets vs Mario unitard | [Devil Masami vs Chigusa Nagayo April 2, 1993 at 2:40](https://youtu.be/z9CcuKAhyRg?t=160) | | All Japan Women’s Pro Wrestling, lots of edits from start til 21:36 |
