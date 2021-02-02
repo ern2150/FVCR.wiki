@@ -26,3 +26,5 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 [Women in Prison opening](https://youtu.be/jwoCmnGkB1o)
 
 [Ninja Dragon at 43:13](https://youtu.be/BMXnPzeWYHQ?t=2593) | Paulo Tocha’s crowning glory
+
+[Ninja Checkmate](https://youtu.be/JA4DIgY3pFg)
