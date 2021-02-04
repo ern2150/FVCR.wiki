@@ -12,7 +12,7 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 [ominous KPLC signoff](https://youtu.be/UFrPUjgagEs?t=266),
 [looking for the one set to vangelis](https://youtu.be/I-0Z5D7eRh8)
 
-[SEIWA STEP ad](https://youtu.be/-F7empSvhWQ)
+[Commercial block including SEIWA, Subaru, Art Nature, Shin-Etsu](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89)
 
 [way too many REGAIN ads](https://sp.nicovideo.jp/watch/sm13215486)
 
@@ -29,3 +29,4 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 [Ninja Dragon at 43:13](https://youtu.be/BMXnPzeWYHQ?t=2593) | Paulo Tocha’s crowning glory
 
 [Ninja Checkmate](https://youtu.be/JA4DIgY3pFg)
+
