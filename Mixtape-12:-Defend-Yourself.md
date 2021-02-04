@@ -10,6 +10,7 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 |-------------|--------------|--------------|-------|
 
 [more KPLC ids than any living human would know about](https://youtu.be/YqM-rpJoL-0)
+[one of those has to be set to vangelis, cmon](https://youtu.be/I-0Z5D7eRh8)
 
 [SEIWA STEP ad](https://youtu.be/-F7empSvhWQ)
 
