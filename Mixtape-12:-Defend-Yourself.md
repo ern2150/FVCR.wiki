@@ -9,7 +9,7 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 
-[none of these are the right KPLC logo](https://youtu.be/YqM-rpJoL-0),
+[ominous KPLC signoff](https://youtu.be/UFrPUjgagEs?t=266),
 [looking for the one set to vangelis](https://youtu.be/I-0Z5D7eRh8)
 
 [SEIWA STEP ad](https://youtu.be/-F7empSvhWQ)
