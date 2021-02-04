@@ -14,7 +14,10 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 
 TBS / JORX commercial marathon from 19890123 has everything:
 * [SEIWA, Subaru, Art Nature, Shin-Etsu](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=720)
-* [Weather](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=2075)
+* [Weather and Monkey Helper](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=2075)
+* [Kids love workbooks?](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=2239)
+* 
+
 [way too many REGAIN ads](https://sp.nicovideo.jp/watch/sm13215486)
 
 [kids meatball and design your own sushi art ads](https://youtu.be/lKp3evnHxy4)
