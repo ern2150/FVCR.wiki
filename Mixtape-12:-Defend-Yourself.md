@@ -10,7 +10,7 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 |-------------|--------------|--------------|-------|
 
 [ominous KPLC signoff](https://youtu.be/UFrPUjgagEs?t=266),
-[looking for the one set to vangelis](https://youtu.be/I-0Z5D7eRh8)
+[vangelis - spiral](https://youtu.be/I-0Z5D7eRh8)
 
 TBS / JORX commercial marathon from 19890123 has everything:
 * [Golf, Fainting Couch Decorations, Regain, Yakushimaru Toshiba EMI, SEIWA, (skip), Subaru, Art Nature, Shin-Etsu, (skip), GREAT TASTE, Romance Sink, Arvina, Kids love workbooks?, S.TAC Pin-Pon](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=630)
