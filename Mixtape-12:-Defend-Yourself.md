@@ -31,4 +31,5 @@ TBS / JORX commercial marathon from 19890123 has everything:
 
 [Ninja Checkmate](https://youtu.be/JA4DIgY3pFg)
 
-[Perhaps Joseph Koo is responsible for the Golden Harvest BIM BOM](https://en.wikipedia.org/wiki/Joseph_Koo)
+Perhaps [Joseph Koo](https://en.wikipedia.org/wiki/Joseph_Koo)
+is responsible for the Golden Harvest BIM BOM (he composed many scores of movies distributed by them)
