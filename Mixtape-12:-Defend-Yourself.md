@@ -17,7 +17,7 @@ TBS / JORX commercial marathon from 19890123 has everything:
 * [Weather and Monkey Helper](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=2075)
 * [They Live, DIY Sushi Art, Meatballs](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=1439)
 
-[Hiroko Yakushimaru - Love Talk?](https://youtu.be/mqmNDvszRpc)
+[Hiroko Yakushimaru - 語りつぐ愛に (Kataritsugu Ai ni)](https://youtu.be/mqmNDvszRpc)
 
 [All-Japan highlights feat Funk](https://youtu.be/-W6-mB_sifI)
 
