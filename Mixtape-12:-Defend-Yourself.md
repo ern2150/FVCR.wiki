@@ -44,6 +44,8 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [Jerry Pastel Pony](https://www.instagram.com/p/CK9Ke8vBrQm/) | [Jerry Harris - Show You How I Care](https://youtu.be/to0rEIsKsaY?t=848) | | You Got You Got You Got What I Need cos I’m Your Teddy Bear |
 | [Gazebo Roof Ninja White v Purple Showdown](https://www.instagram.com/p/CK7mJeZBVej/) | [Ninja Showdown opener](https://youtu.be/FmKn_V25XKc) |
 | [Icing Werewolf Pottymouth](https://www.instagram.com/p/CK7mzwFh3Fa/) | Kamen Rider ep ? |
+| [Tai Chi vs Red Blur](https://www.instagram.com/p/CK7m888hAgE/) | [Diamond Ninja Force at 73:11](https://youtu.be/WUcr2l4zwSk?t=4391) | 
+| [Paul Bearer video game](https://www.instagram.com/p/CK7nMRpBdIK/) | [Wrestlemania the arcade game at 7:26](https://youtu.be/zcQF4T41Ptc?t=446) |
 
 
 Defend Yourself:
