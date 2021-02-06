@@ -53,6 +53,7 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [Sling in the Ring](https://www.instagram.com/p/CK7oCqeB692/) | [All-Japan highlights feat Funk](https://youtu.be/-W6-mB_sifI) |
 | [Quick elbow to the gut](https://www.instagram.com/p/CK7oKcQh4qq/) | [Defend Yourself at 10:55](https://www.youtube.com/watch?v=k2gyZ6ZFtuM?t=655) |
 | [Bear! Tupperwear!](https://www.instagram.com/p/CK7oiNWhzDu/) | [Undefeatable at 30:45](https://youtu.be/JCf4dDCqGPM?t=1845) |
+| [That boy needs therapy](https://www.instagram.com/p/CK7ooxphsuG/) | [Avalanches - Frontier Psychiatry](https://www.youtube.com/watch?v=qLrnkK2YEcE&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=80) | [Avalanches - Frontier Psychiatrist](https://open.spotify.com/track/0E2UdlzNQP9I70MYumYlFo) |
 
 Defend Yourself:
 * [opening til 10 master moves](https://www.youtube.com/watch?v=k2gyZ6ZFtuM)
