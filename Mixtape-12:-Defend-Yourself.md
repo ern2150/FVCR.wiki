@@ -34,6 +34,22 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [Your Hert](https://www.instagram.com/p/CKzE3n9h871/) | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26?t=41) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
 | [Gordon darts a photo](https://www.instagram.com/p/CK7eIJBhi3d/) | [Ninja Dragon at 39:18](https://youtu.be/GgGlCymWbLQ?t=2358) |
 | [Defend your briefcase with the 10 master moves](https://www.instagram.com/p/CK7eZUJB-S-/) | [Defend Yourself with Cynthia Rothrock opening](https://www.youtube.com/watch?v=k2gyZ6ZFtuM) |
+| [Nog Meer twins](https://www.instagram.com/p/CK7ehbChopi/) |
+
+Defend Yourself:
+* [opening til 10 master moves](https://www.youtube.com/watch?v=k2gyZ6ZFtuM)
+
+Diamond Ninja Force:
+* [at 34:02](https://archive.org/details/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.avi?start=2042) zoom on mansion, garphone hello out of shot
+* [at 73:11](https://youtu.be/WUcr2l4zwSk?t=4391) tai chi mime is Star-struck
+* [at 89:07](https://youtu.be/WUcr2l4zwSk?t=5347) red vs black til star in back
+
+Ninja Dragon:
+* [opening](https://youtu.be/GgGlCymWbLQ)
+* [at 39:18](https://youtu.be/GgGlCymWbLQ?t=2358) gordon darts another 
+* [at 42:12](https://youtu.be/GgGlCymWbLQ?t=2532) tasslestaff v camo gordon
+* [at 43:13](https://youtu.be/GgGlCymWbLQ?t=2593)  Paulo Tocha’s crowning glory
+* [at 48:56](https://youtu.be/GgGlCymWbLQ?t=2936) bust open the doors and start shootin
 
 Letterman/Savini:
 * [1985](https://youtu.be/d_F_m0YlxG0?t=1906)
@@ -68,19 +84,6 @@ TBS / JORX commercial marathon from 19890123 has everything:
 [Joseph Koo](https://en.wikipedia.org/wiki/Joseph_Koo)
 is responsible for the [Golden Harvest BIM BOM](https://youtu.be/r22oFniTuQ0?t=97)
 
-[Defend Yourself](https://www.youtube.com/watch?v=k2gyZ6ZFtuM)
-
-Diamond Ninja Force:
-* [at 34:02](https://archive.org/details/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.avi?start=2042) zoom on mansion, garphone hello out of shot
-* [at 73:11](https://youtu.be/WUcr2l4zwSk?t=4391) tai chi mime is Star-struck
-* [at 89:07](https://youtu.be/WUcr2l4zwSk?t=5347) red vs black til star in back
-
-Ninja Dragon:
-* [opening](https://youtu.be/GgGlCymWbLQ)
-* [at 39:18](https://youtu.be/GgGlCymWbLQ?t=2358) gordon darts another 
-* [at 42:12](https://youtu.be/GgGlCymWbLQ?t=2532) tasslestaff v camo gordon
-* [at 43:13](https://youtu.be/GgGlCymWbLQ?t=2593)  Paulo Tocha’s crowning glory
-* [at 48:56](https://youtu.be/GgGlCymWbLQ?t=2936) bust open the doors and start shootin
 
 [Raiders of Galaxy at 9:36](https://youtu.be/HYyX2WQLbHc?t=576)
 
