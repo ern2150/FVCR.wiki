@@ -63,4 +63,4 @@ Ninja Dragon:
 
 [Undefeatable at 89:54](https://youtu.be/JCf4dDCqGPM?t=5394)
 
-[Wrestlemania the arcade game](https://www.youtube.com/watch?v=zcQF4T41Ptc)
+[Wrestlemania the arcade game at 7:26](https://youtu.be/zcQF4T41Ptc?t=446)
