@@ -25,7 +25,7 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [Red Weapon Inventory](https://www.instagram.com/p/CK7VG3WhIkW/) | [Ninja Dragon opening](https://youtu.be/GgGlCymWbLQ) | 
 | [They Live](https://www.instagram.com/p/CK7VUvBB4ZN/), [DIY Sushi Art](https://www.instagram.com/p/CK7VvzYB6iE/), [Scary Lion Mascot Meatballs](https://www.instagram.com/p/CK7V5qLB-bZ/) | TBS/JORX 19890123 commercial block: [They Live promo, DIY Sushi Art, Meatballs](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=1439) |
 | [Subaru](https://www.instagram.com/p/CK7WEa2h17j/), [Hair club for Japan](https://www.instagram.com/p/CK7WMxVhufS/), [Tomato](https://www.instagram.com/p/CK7WUj7hbvr/) | TBS/JORX 19890123 commercial block: [Subaru, Art Nature, Shin-Etsu](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=750) |
-| [Golf](https://www.instagram.com/p/CK7WaeoBaGK/) | TBS/JORX 19890123 commercial block: [Golf](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=630) |
+| [Golf](https://www.instagram.com/p/CK7WaeoBaGK/), [Fainting Couch](https://www.instagram.com/p/CK7WhgGhwxd/) | TBS/JORX 19890123 commercial block: [Golf, Towa Decor](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=630) |
 
 KPLC:
 * [The Badge Means You Care](https://youtu.be/UFrPUjgagEs?t=14)
