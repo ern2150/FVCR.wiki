@@ -33,6 +33,7 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [Squib Letterman](https://www.instagram.com/p/CK7dub5BXTj/) | [Savini on Letterman 1986](https://youtu.be/d_F_m0YlxG0?t=2666) |
 | [Your Hert](https://www.instagram.com/p/CKzE3n9h871/) | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26?t=41) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
 | [Gordon darts a photo](https://www.instagram.com/p/CK7eIJBhi3d/) | [Ninja Dragon at 39:18](https://youtu.be/GgGlCymWbLQ?t=2358) |
+| [Defend your briefcase with the 10 master moves](https://www.instagram.com/p/CK7eZUJB-S-/) | [Defend Yourself with Cynthia Rothrock opening](https://www.youtube.com/watch?v=k2gyZ6ZFtuM) |
 
 Letterman/Savini:
 * [1985](https://youtu.be/d_F_m0YlxG0?t=1906)
