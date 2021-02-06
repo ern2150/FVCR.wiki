@@ -43,4 +43,6 @@ is responsible for the [Golden Harvest BIM BOM](https://youtu.be/r22oFniTuQ0?t=9
 
 [Defend Yourself](https://www.youtube.com/watch?v=k2gyZ6ZFtuM)
 
-[Diamond Ninja Force at 34:02](https://archive.org/details/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.avi?start=2042) zoom on mansion, garphone hello out of shot
+Diamond Ninja Force:
+* [at 34:02](https://archive.org/details/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.avi?start=2042) zoom on mansion, garphone hello out of shot
+* [at 73:11](https://youtu.be/WUcr2l4zwSk?t=4391) tai chi guy draws
