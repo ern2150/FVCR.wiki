@@ -55,6 +55,8 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [Bear! Tupperwear!](https://www.instagram.com/p/CK7oiNWhzDu/) | [Undefeatable at 30:45](https://youtu.be/JCf4dDCqGPM?t=1845) |
 | [That boy needs therapy](https://www.instagram.com/p/CK7ooxphsuG/) | [Avalanches - Frontier Psychiatry](https://www.youtube.com/watch?v=qLrnkK2YEcE&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=80) | [Avalanches - Frontier Psychiatrist](https://open.spotify.com/track/0E2UdlzNQP9I70MYumYlFo) |
 | [Pants Pistol](https://www.instagram.com/p/CK7pHZrhFg9/) | (same movie as Nog Meer?) |
+| [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
+| [GARPHONE HELLO](https://www.instagram.com/p/CK2MVcmBQ_v/) | [Diamond Ninja Force at 34:00](https://youtu.be/WUcr2l4zwSk?t=2040) |
 
 Defend Yourself:
 * [opening til 10 master moves](https://www.youtube.com/watch?v=k2gyZ6ZFtuM)
@@ -65,7 +67,7 @@ Undefeatable:
 * [at 89:54](https://youtu.be/JCf4dDCqGPM?t=5394) eyehooks 1-2
 
 Diamond Ninja Force:
-* [at 34:02](https://archive.org/details/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.avi?start=2042) zoom on mansion, garphone hello out of shot
+* [at 34:00](https://youtu.be/WUcr2l4zwSk?t=2040) zoom on mansion, garphone hello out of shot
 * [at 73:11](https://youtu.be/WUcr2l4zwSk?t=4391) tai chi mime is Star-struck
 * [at 89:07](https://youtu.be/WUcr2l4zwSk?t=5347) red vs black til star in back
 
