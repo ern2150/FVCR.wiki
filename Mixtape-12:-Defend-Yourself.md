@@ -36,6 +36,8 @@ TBS / JORX commercial marathon from 19890123 has everything:
 
 [Ninja in the Dragon’s Den opener](https://youtu.be/uhn7fGCwzB0)
 
+[Ninja Showdown opener](https://youtu.be/FmKn_V25XKc)
+
 [Ninja Checkmate opener](https://youtu.be/JA4DIgY3pFg)
 
 [Joseph Koo](https://en.wikipedia.org/wiki/Joseph_Koo)
