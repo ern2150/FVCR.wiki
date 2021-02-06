@@ -62,3 +62,5 @@ Ninja Dragon:
 [Silver Dragon Ninja at 80:43](https://youtu.be/44YpWb5IBeo?t=4843)
 
 [Undefeatable at 89:54](https://youtu.be/JCf4dDCqGPM?t=5394)
+
+[Wrestlemania the arcade game](https://www.youtube.com/watch?v=zcQF4T41Ptc)
