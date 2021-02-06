@@ -32,6 +32,11 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [The Badge Means You Care](https://www.instagram.com/p/CK7dhwVB6pi/) | [KPLC Police Promo](https://youtu.be/UFrPUjgagEs?t=14) |
 | [Squib Letterman](https://www.instagram.com/p/CK7dub5BXTj/) | [Savini on Letterman 1986](https://youtu.be/d_F_m0YlxG0?t=2666) |
 
+
+Letterman/Savini:
+* [1985](https://youtu.be/d_F_m0YlxG0?t=1906)
+* [1986](https://youtu.be/d_F_m0YlxG0?t=2666)
+
 KPLC:
 * [The Badge Means You Care](https://youtu.be/UFrPUjgagEs?t=14)
 * [ominous signoff](https://youtu.be/UFrPUjgagEs?t=266),
