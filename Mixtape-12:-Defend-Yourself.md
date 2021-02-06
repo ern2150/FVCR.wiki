@@ -50,3 +50,4 @@ Diamond Ninja Force:
 
 Ninja Dragon:
 * [opening](https://youtu.be/GgGlCymWbLQ)
+* [at 39:18](https://youtu.be/GgGlCymWbLQ?t=2358) gordon darts another 
