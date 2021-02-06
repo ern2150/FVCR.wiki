@@ -52,10 +52,15 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [Die? Sure I can](https://www.instagram.com/p/CK7n6Y9BKYh/) | [Diamond Ninja Force at 89:07](https://youtu.be/WUcr2l4zwSk?t=5347) |
 | [Sling in the Ring](https://www.instagram.com/p/CK7oCqeB692/) | [All-Japan highlights feat Funk](https://youtu.be/-W6-mB_sifI) |
 | [Quick elbow to the gut](https://www.instagram.com/p/CK7oKcQh4qq/) | [Defend Yourself at 10:55](https://www.youtube.com/watch?v=k2gyZ6ZFtuM?t=655) |
+| [Bear! Tupperwear!](https://www.instagram.com/p/CK7oiNWhzDu/) | [Undefeatable at 30:45](https://youtu.be/JCf4dDCqGPM?t=1845) |
 
 Defend Yourself:
 * [opening til 10 master moves](https://www.youtube.com/watch?v=k2gyZ6ZFtuM)
 * [gut check](https://www.youtube.com/watch?v=k2gyZ6ZFtuM?t=655)
+
+Undefeatable:
+* [at 30:45](https://youtu.be/JCf4dDCqGPM?t=1845) vs Bear
+* [at 89:54](https://youtu.be/JCf4dDCqGPM?t=5394) eyehooks 1-2
 
 Diamond Ninja Force:
 * [at 34:02](https://archive.org/details/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.avi?start=2042) zoom on mansion, garphone hello out of shot
@@ -105,8 +110,6 @@ is responsible for the [Golden Harvest BIM BOM](https://youtu.be/r22oFniTuQ0?t=9
 [Raiders of Galaxy at 9:36](https://youtu.be/HYyX2WQLbHc?t=576)
 
 [Silver Dragon Ninja at 80:43](https://youtu.be/44YpWb5IBeo?t=4843)
-
-[Undefeatable at 89:54](https://youtu.be/JCf4dDCqGPM?t=5394)
 
 [Wrestlemania the arcade game at 7:26](https://youtu.be/zcQF4T41Ptc?t=446)
 
