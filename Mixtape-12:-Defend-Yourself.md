@@ -32,9 +32,11 @@ TBS / JORX commercial marathon from 19890123 has everything:
 
 [Pink Lady and Jeff promo 1980 NBC](https://youtu.be/DcJGGRyeLuQ)
 
-[Women in Prison opening](https://youtu.be/jwoCmnGkB1o)
+[Women in Prison opener](https://youtu.be/jwoCmnGkB1o)
 
-[Ninja Checkmate](https://youtu.be/JA4DIgY3pFg)
+[Ninja in the Dragon’s Den opener](https://youtu.be/uhn7fGCwzB0)
+
+[Ninja Checkmate opener](https://youtu.be/JA4DIgY3pFg)
 
 [Joseph Koo](https://en.wikipedia.org/wiki/Joseph_Koo)
 is responsible for the [Golden Harvest BIM BOM](https://youtu.be/r22oFniTuQ0?t=97)
