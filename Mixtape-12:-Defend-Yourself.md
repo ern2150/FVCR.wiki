@@ -16,7 +16,13 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [George Joseph Lai Lucas](https://www.instagram.com/p/CKccNEAhrmS/?igshid=1sosetkr7eaxv) | [IFD Films and Arts logo](https://youtu.be/XZJ7GwmVTfk) | | [Star Wars song?](https://github.com/ern2150/FVCR/issues/6#issuecomment-758762250) |
 | [Karaoke Penguin!](https://www.instagram.com/p/CKzm2Y3B0vV/) | [Panasonic J27 Demonstration at 0:21](https://youtu.be/BZbwQ_XYJLk?t=21) | [C MUSIC - Hallelujah Chorus](https://cmusic.jp/sounds/AL00541011/item_detail) | https://github.com/ern2150/FVCR/issues/6#issuecomment-757382973 1. |
 | [KPLC NBC 7](https://www.instagram.com/p/CK7Twh_B3vH/) | [signoff id](https://youtu.be/UFrPUjgagEs?t=266) | [vangelis - spiral](https://youtu.be/I-0Z5D7eRh8) | How many watts oral? |
-
+| [Harry Look](https://www.instagram.com/p/CKKZUo7B6iw) | [Ninja Terminator at 73:08](https://youtu.be/wQW0_rBq5RQ?t=4388) | [Steve Hillage - Crystal City](https://www.youtube.com/watch?v=WwSfPSoubIE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=34) | [Notes from Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-758284119) 1. |
+| [Exciting Video](https://www.instagram.com/p/CKzntfAh2FH/), [Then](https://www.instagram.com/p/CKcep5vBR2X/) | [National Video Recorder demonstration til 2:06](https://youtu.be/MJAUqovXhTA) | | Then, press the play button https://github.com/ern2150/FVCR/issues/6#issuecomment-758286284 |
+| [Let’s Find Out](https://www.instagram.com/p/CKcewh2hr7H/?igshid=sy6egagnbnz0) | [Ninja Terminator at 61:47](https://www.youtube.com/watch?t=3707&v=wQW0_rBq5RQ) | [Isiao Tomita - Round Spaceship... Emitting Signal](https://www.youtube.com/watch?v=_NPMCu_5RD4&feature=youtu.be&t=50) | 
+| [EZ Movie](https://www.instagram.com/p/CKKZeSmhBZD) | [National EZ Movie til 0:30](https://www.youtube.com/watch?v=_bZYsYmowdQ) | ? | [It even plays pre-recorded tapes!](https://github.com/ern2150/FVCR/issues/6#issuecomment-758881472) |
+| [At Last](https://www.instagram.com/p/CKzostKhYpW/) | [1983 Sony Beta Hi-Fi Demonstration](https://youtu.be/Z8x88HefbMM?t=118) | | At Last... https://github.com/ern2150/FVCR/issues/6#issuecomment-758976815 |
+| [Hi Fi Video](https://www.instagram.com/p/CKzowkwBphf/) | ? | [Thus Spoke Zarathustra](https://youtu.be/WufKsOhkTL8?t=57) | https://github.com/ern2150/FVCR/issues/6#issuecomment-760495509 1. |
+| [Ninja or Dragon](https://www.instagram.com/p/CK7VG3WhIkW/) | [opening](https://youtu.be/GgGlCymWbLQ) | 
 
 KPLC:
 * [The Badge Means You Care](https://youtu.be/UFrPUjgagEs?t=14)
