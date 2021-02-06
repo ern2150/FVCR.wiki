@@ -46,10 +46,16 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [Icing Werewolf Pottymouth](https://www.instagram.com/p/CK7mzwFh3Fa/) | Kamen Rider ep ? |
 | [Tai Chi vs Red Blur](https://www.instagram.com/p/CK7m888hAgE/) | [Diamond Ninja Force at 73:11](https://youtu.be/WUcr2l4zwSk?t=4391) | 
 | [Paul Bearer video game](https://www.instagram.com/p/CK7nMRpBdIK/) | [Wrestlemania the arcade game at 7:26](https://youtu.be/zcQF4T41Ptc?t=446) |
-
+| [Pink Lady and Jeff Hot Tub](https://www.instagram.com/p/CK7nS_mBWrp/) | [Pink Lady and Jeff promo 1980 NBC](https://youtu.be/DcJGGRyeLuQ) |
+| [Hat death](https://www.instagram.com/p/CK7ncgshaQk/) | [Ninja Dragon at 48:56](https://youtu.be/GgGlCymWbLQ?t=2936) |
+| [Women in Prison](https://www.instagram.com/p/CK7nvjQhw8i/) | [Women in Prison opener](https://youtu.be/jwoCmnGkB1o) |
+| [Die? Sure I can](https://www.instagram.com/p/CK7n6Y9BKYh/) | [Diamond Ninja Force at 89:07](https://youtu.be/WUcr2l4zwSk?t=5347) |
+| [Sling in the Ring](https://www.instagram.com/p/CK7oCqeB692/) | [All-Japan highlights feat Funk](https://youtu.be/-W6-mB_sifI) |
+| [Quick elbow to the gut](https://www.instagram.com/p/CK7oKcQh4qq/) | [Defend Yourself at 10:55](https://www.youtube.com/watch?v=k2gyZ6ZFtuM?t=655) |
 
 Defend Yourself:
 * [opening til 10 master moves](https://www.youtube.com/watch?v=k2gyZ6ZFtuM)
+* [gut check](https://www.youtube.com/watch?v=k2gyZ6ZFtuM?t=655)
 
 Diamond Ninja Force:
 * [at 34:02](https://archive.org/details/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.avi?start=2042) zoom on mansion, garphone hello out of shot
