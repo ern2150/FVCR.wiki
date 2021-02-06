@@ -16,7 +16,9 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [George Joseph Lai Lucas](https://www.instagram.com/p/CKccNEAhrmS/?igshid=1sosetkr7eaxv) | [IFD Films and Arts logo](https://youtu.be/XZJ7GwmVTfk) | | [Star Wars song?](https://github.com/ern2150/FVCR/issues/6#issuecomment-758762250) |
 | [Karaoke Penguin!](https://www.instagram.com/p/CKzm2Y3B0vV/) | [Panasonic J27 Demonstration at 0:21](https://youtu.be/BZbwQ_XYJLk?t=21) | [C MUSIC - Hallelujah Chorus](https://cmusic.jp/sounds/AL00541011/item_detail) | https://github.com/ern2150/FVCR/issues/6#issuecomment-757382973 1. |
 
-[ominous KPLC signoff](https://youtu.be/UFrPUjgagEs?t=266),
+KPLC:
+* [The Badge Means You Care](https://youtu.be/UFrPUjgagEs?t=14)
+* [ominous signoff](https://youtu.be/UFrPUjgagEs?t=266),
 [vangelis - spiral](https://youtu.be/I-0Z5D7eRh8)
 
 TBS / JORX commercial marathon from 19890123 has everything:
