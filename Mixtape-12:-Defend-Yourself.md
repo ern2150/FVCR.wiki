@@ -34,8 +34,6 @@ TBS / JORX commercial marathon from 19890123 has everything:
 
 [Women in Prison opening](https://youtu.be/jwoCmnGkB1o)
 
-[Ninja Dragon at 43:13](https://youtu.be/BMXnPzeWYHQ?t=2593) | Paulo Tocha’s crowning glory
-
 [Ninja Checkmate](https://youtu.be/JA4DIgY3pFg)
 
 [Joseph Koo](https://en.wikipedia.org/wiki/Joseph_Koo)
@@ -51,3 +49,5 @@ Diamond Ninja Force:
 Ninja Dragon:
 * [opening](https://youtu.be/GgGlCymWbLQ)
 * [at 39:18](https://youtu.be/GgGlCymWbLQ?t=2358) gordon darts another 
+* [at 42:12](https://youtu.be/GgGlCymWbLQ?t=2532)
+* [at 43:13](https://youtu.be/GgGlCymWbLQ?t=2593)  Paulo Tocha’s crowning glory
