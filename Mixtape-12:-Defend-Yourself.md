@@ -47,3 +47,6 @@ Diamond Ninja Force:
 * [at 34:02](https://archive.org/details/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.avi?start=2042) zoom on mansion, garphone hello out of shot
 * [at 73:11](https://youtu.be/WUcr2l4zwSk?t=4391) tai chi mime is Star-struck
 * [at 89:07](https://youtu.be/WUcr2l4zwSk?t=5347) red vs black til star in back
+
+Ninja Dragon:
+* [opening](https://youtu.be/GgGlCymWbLQ)
