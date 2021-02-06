@@ -49,5 +49,5 @@ Diamond Ninja Force:
 Ninja Dragon:
 * [opening](https://youtu.be/GgGlCymWbLQ)
 * [at 39:18](https://youtu.be/GgGlCymWbLQ?t=2358) gordon darts another 
-* [at 42:12](https://youtu.be/GgGlCymWbLQ?t=2532)
+* [at 42:12](https://youtu.be/GgGlCymWbLQ?t=2532) tasslestaff v camo gordon
 * [at 43:13](https://youtu.be/GgGlCymWbLQ?t=2593)  Paulo Tocha’s crowning glory
