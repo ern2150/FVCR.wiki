@@ -30,7 +30,7 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [Grundig Synchro Funk](https://www.instagram.com/p/CK7ZCeOBVmC/) | [Grundig Synchro Edit Funktion](https://youtu.be/FX_VadIfkmY?t=104) |
 | [OH full](https://www.instagram.com/p/CKKnZm-hjRj) | [Billiards Commercial](https://youtu.be/0wuMrjnLMdE) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) | [notes from Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751398081) |
 | [The Badge Means You Care](https://www.instagram.com/p/CK7dhwVB6pi/) | [KPLC Police Promo](https://youtu.be/UFrPUjgagEs?t=14) |
-
+| [Squib Letterman](https://www.instagram.com/p/CK7dub5BXTj/) |
 
 KPLC:
 * [The Badge Means You Care](https://youtu.be/UFrPUjgagEs?t=14)
