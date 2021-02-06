@@ -39,6 +39,7 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [Veggie man eat weiner](https://www.instagram.com/p/CK7epYuh-yv/), [Romance sink](https://www.instagram.com/p/CK7ezmFBNOm/), [Arvina](https://www.instagram.com/p/CK7e8VJh06C/), [Kids love workbooks](https://www.instagram.com/p/CK7fIJjBCt9/), [S.TAC](https://www.instagram.com/p/CK7fQY0B1IF/) [Pin-Pon](https://www.instagram.com/p/CK7fWtDBLy_/) | TBS/JORX 19890123 commercial block: [GREAT TASTE, Braun, Arvina, Learn with Mercari, S.TAC](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=869) | | [S.Tac jingle translation](http://overthemoon.rgr.jp/miho/cm/estac04.html) |
 | [Tassle Triumph Ticks-off Toucha](https://www.instagram.com/p/CK7krLuBMhq/) | [Ninja Dragon at 42:12](https://youtu.be/GgGlCymWbLQ?t=2532) |
 | [Space Robot Bucket Robot](https://www.instagram.com/p/CK7k1tHB_7T/) | [Raiders of Galaxy at 9:36](https://youtu.be/HYyX2WQLbHc?t=576) | | [breakdown of Raiders of Galaxy](http://spectrumofmadness.blogspot.com/2012/08/raiders-of-galaxy.html) |
+| [Letterman bloodmouth coverup](https://www.instagram.com/p/CK7lB5vBTeB/) | [Savini on Letterman 1985](https://youtu.be/d_F_m0YlxG0?t=1906) |
 
 Defend Yourself:
 * [opening til 10 master moves](https://www.youtube.com/watch?v=k2gyZ6ZFtuM)
