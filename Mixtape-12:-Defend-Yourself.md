@@ -57,6 +57,7 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [Pants Pistol](https://www.instagram.com/p/CK7pHZrhFg9/) | (same movie as Nog Meer?) |
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 | [GARPHONE HELLO](https://www.instagram.com/p/CK2MVcmBQ_v/) | [Diamond Ninja Force at 34:00](https://youtu.be/WUcr2l4zwSk?t=2040) |
+| [Road Warriors 86](https://www.instagram.com/p/CK7pnMfBzof/) [All-Japan](https://www.instagram.com/p/CK7p4GbBBRq/) [Special](https://www.instagram.com/p/CK7qYzeB56O/) | [All-Japan Road Warriors Special](https://www.youtube.com/watch?v=7QxSZSc0OuI) |
 
 Defend Yourself:
 * [opening til 10 master moves](https://www.youtube.com/watch?v=k2gyZ6ZFtuM)
@@ -95,6 +96,8 @@ TBS / JORX commercial marathon from 19890123 has everything:
 [Hiroko Yakushimaru - 語りつぐ愛に (Kataritsugu Ai ni)](https://youtu.be/mqmNDvszRpc)
 
 [All-Japan highlights feat Funk](https://youtu.be/-W6-mB_sifI)
+
+[All-Japan Road Warriors Special](https://www.youtube.com/watch?v=7QxSZSc0OuI)
 
 [breakdown of Raiders of Galaxy](http://spectrumofmadness.blogspot.com/2012/08/raiders-of-galaxy.html?hcb=1&m=1)
 
