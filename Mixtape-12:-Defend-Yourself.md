@@ -68,3 +68,5 @@ Ninja Dragon:
 [Wrestlemania the arcade game at 7:26](https://youtu.be/zcQF4T41Ptc?t=446)
 
 [Jerry Harris - Show You How I Care](https://youtu.be/to0rEIsKsaY?t=848) You Got You Got... cos I’m Your Teddy Bear
+
+[Grundig Synchro Edit Funktion](https://youtu.be/FX_VadIfkmY?t=104)
