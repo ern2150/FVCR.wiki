@@ -22,7 +22,7 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [EZ Movie](https://www.instagram.com/p/CKKZeSmhBZD) | [National EZ Movie til 0:30](https://www.youtube.com/watch?v=_bZYsYmowdQ) | ? | [It even plays pre-recorded tapes!](https://github.com/ern2150/FVCR/issues/6#issuecomment-758881472) |
 | [At Last](https://www.instagram.com/p/CKzostKhYpW/) | [1983 Sony Beta Hi-Fi Demonstration](https://youtu.be/Z8x88HefbMM?t=118) | | At Last... https://github.com/ern2150/FVCR/issues/6#issuecomment-758976815 |
 | [Hi Fi Video](https://www.instagram.com/p/CKzowkwBphf/) | ? | [Thus Spoke Zarathustra](https://youtu.be/WufKsOhkTL8?t=57) | https://github.com/ern2150/FVCR/issues/6#issuecomment-760495509 1. |
-| [Ninja or Dragon](https://www.instagram.com/p/CK7VG3WhIkW/) | [opening](https://youtu.be/GgGlCymWbLQ) | 
+| [Ninja or Dragon](https://www.instagram.com/p/CK7VG3WhIkW/) | [Ninja Dragon opening](https://youtu.be/GgGlCymWbLQ) | 
 
 KPLC:
 * [The Badge Means You Care](https://youtu.be/UFrPUjgagEs?t=14)
