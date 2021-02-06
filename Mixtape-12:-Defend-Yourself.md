@@ -51,3 +51,4 @@ Ninja Dragon:
 * [at 39:18](https://youtu.be/GgGlCymWbLQ?t=2358) gordon darts another 
 * [at 42:12](https://youtu.be/GgGlCymWbLQ?t=2532) tasslestaff v camo gordon
 * [at 43:13](https://youtu.be/GgGlCymWbLQ?t=2593)  Paulo Tocha’s crowning glory
+* [at 48:56](https://youtu.be/GgGlCymWbLQ?t=2936) bust open the doors and start shootin
