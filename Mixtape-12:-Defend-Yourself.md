@@ -40,3 +40,5 @@ TBS / JORX commercial marathon from 19890123 has everything:
 
 [Joseph Koo](https://en.wikipedia.org/wiki/Joseph_Koo)
 is responsible for the [Golden Harvest BIM BOM](https://youtu.be/r22oFniTuQ0?t=97)
+
+[Defend Yourself](https://www.youtube.com/watch?v=k2gyZ6ZFtuM)
