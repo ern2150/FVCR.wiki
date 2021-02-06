@@ -59,6 +59,7 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [GARPHONE HELLO](https://www.instagram.com/p/CK2MVcmBQ_v/) | [Diamond Ninja Force at 34:00](https://youtu.be/WUcr2l4zwSk?t=2040) |
 | [Road Warriors 86](https://www.instagram.com/p/CK7pnMfBzof/) [All-Japan](https://www.instagram.com/p/CK7p4GbBBRq/) [Special](https://www.instagram.com/p/CK7qYzeB56O/) | [All-Japan Road Warriors Special](https://www.youtube.com/watch?v=7QxSZSc0OuI) |
 | [Pin-Pon](https://www.instagram.com/p/CK7fWtDBLy_/) | [S.TAC](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=973) |
+| [Get Him, Camo Gordon](https://www.instagram.com/p/CK7rAJnhSeZ/) | [Ninja Dragon at 58:03](https://youtu.be/GgGlCymWbLQ?t=3483) |
 
 Defend Yourself:
 * [opening til 10 master moves](https://www.youtube.com/watch?v=k2gyZ6ZFtuM)
@@ -79,6 +80,7 @@ Ninja Dragon:
 * [at 42:12](https://youtu.be/GgGlCymWbLQ?t=2532) tasslestaff v camo gordon
 * [at 43:13](https://youtu.be/GgGlCymWbLQ?t=2593)  Paulo Tocha’s crowning glory
 * [at 48:56](https://youtu.be/GgGlCymWbLQ?t=2936) bust open the doors and start shootin
+* [at 58:03](https://youtu.be/GgGlCymWbLQ?t=3483) it was Gordon all the time
 
 Letterman/Savini:
 * [1985](https://youtu.be/d_F_m0YlxG0?t=1906)
