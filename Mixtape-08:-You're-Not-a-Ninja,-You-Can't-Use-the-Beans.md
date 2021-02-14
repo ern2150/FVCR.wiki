@@ -20,8 +20,7 @@ Version studied: 20200531 (Archive), Length: 01:27:09, Contents:
 [SEGATA SANSHIRO](https://www.instagram.com/p/CLC4f0CBwcw/?igshid=19v3jddwbdmum) | [#20200531_08.00:03:39.867](https://youtu.be/otXeC5Fstzo) |  
 [Gorenger introduces Tsuyoshi Kaijou](https://www.instagram.com/p/CLDE9VmBGB5/?igshid=1lxtx4r390jpa) | [#20200531_08.00:04:09.600](https://archive.org/details/TVNiponGorenger01TN01EP01BDV2?start=90) |  
 [Fiyrrre yeah heheh](https://www.instagram.com/p/CLDHdEXBVxJ/?igshid=yaq1k2oemo06) | [#20200531_08.00:05:42.867](https://youtu.be/U5vzJZHc59s) | [#20200531_08.00:05:42.867](https://open.spotify.com/track/0Oi2D0vVXlCxaRhWa8AZEZ)
-[gogofive movie](https://www.instagram.com/p/CLDKH2QBLSk/?igshid=6min5bjreeud) | [#20200531_08.00:08:54.500](https://archive.org/details/01GoGoFiveTheMovie/01+-+Go+Go+Five+-+The+Movie.mp4) |  
-[gogofive movie](https://www.instagram.com/p/CLDLLh-hJ9D/?igshid=1qbolyitk576k) | [#20200531_08.00:10:23.933](https://archive.org/details/01GoGoFiveTheMovie/01+-+Go+Go+Five+-+The+Movie.mp4) |  
+[gogofive](https://www.instagram.com/p/CLDKH2QBLSk/?igshid=6min5bjreeud) [movie](https://www.instagram.com/p/CLDLLh-hJ9D/?igshid=1qbolyitk576k) | [#20200531_08.00:10:23.933](https://archive.org/details/01GoGoFiveTheMovie/01+-+Go+Go+Five+-+The+Movie.mp4) |  
 [Exploding boats](https://www.instagram.com/p/CLFrfrUBBNU/?igshid=1ejmhsr1q165a) | [#20200531_08.00:10:25.101](https://youtu.be/sbsIuwWd0O8?t=170) |  
 [Saeko Matsuda - Sakura](https://www.instagram.com/p/CLDQ2GthSDO/?igshid=1dzyxxae4tqbf) | [#20200531_08.00:15:22.967](https://youtu.be/EgZq3hArCGA) | [#20200531_08.00:15:22.967](https://youtu.be/G_opg6_TqkY)
 [Gorenger introduces sole survivor Peggy](https://www.instagram.com/p/CLIsJy7BUff/?igshid=1gc6s7g31stvb) | [#20200531_08.00:17:28.034](https://archive.org/details/TVNiponGorenger01TN01EP01BDV2?start=355) |  
