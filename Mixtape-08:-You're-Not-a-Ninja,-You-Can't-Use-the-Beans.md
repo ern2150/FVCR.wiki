@@ -16,8 +16,8 @@ Version studied: 20200531 (Archive), Length: 01:27:09, Contents:
 [train robot toy](https://www.instagram.com/p/CLCHRWzBh6D/?igshid=10fx0mmsuhx3i) | [#20200531_08.00:02:26.167](https://vimeo.com/455771737) |  
 [N64 Ogre Battle](https://www.instagram.com/p/CLCjCFiB76g/?igshid=1h5446xg8wst6) | [#20200531_08.00:02:29.167](https://youtu.be/De5vvhZDSOw) |  
 [N64 Ogre Battle](https://www.instagram.com/p/CLCfJL2B6IX/?igshid=k7a3ip15adgh) | [#20200531_08.00:02:41.667](https://youtu.be/De5vvhZDSOw) |  
-[Playstation Ape Escape Commercial OCR "monkey"](https://www.instagram.com/p/CLCk7dvBhWI/?igshid=j49dhxx94tm3) | [#20200531_08.00:02:46.133](https://m.youtube.com/watch?v=woaKjEZW62Q&feature=youtu.be) |  
-[Playstation Ape Escape Commercial https://www.sara-net.jp/?p=56463 ](https://www.instagram.com/p/CLCkyDUhQ8s/?igshid=euyj4iooka9y) | [#20200531_08.00:02:49.634](https://m.youtube.com/watch?v=woaKjEZW62Q&feature=youtu.be) |  
+[Playstation Ape Escape Commercial](https://www.instagram.com/p/CLCk7dvBhWI/?igshid=j49dhxx94tm3) | [#20200531_08.00:02:46.133](https://m.youtube.com/watch?v=woaKjEZW62Q&feature=youtu.be) | | OCR "monkey"  
+[Playstation Ape Escape Commercial](https://www.instagram.com/p/CLCkyDUhQ8s/?igshid=euyj4iooka9y) | [#20200531_08.00:02:49.634](https://m.youtube.com/watch?v=woaKjEZW62Q&feature=youtu.be) | | [more simian symbology](https://www.sara-net.jp/?p=56463)  
 [Robokon](https://www.instagram.com/p/CLCzCG3hcTb/?igshid=d7vksha29evy) | [#20200531_08.00:03:03.200](https://twitter.com/tokusatsubot_1/status/1122295008508309505?s=21) |  
 [Sentai Sausage](https://www.instagram.com/p/CLC3JsTh13H/?igshid=1ixxq3fmdvqy5) | [#20200531_08.00:03:14.800](https://youtu.be/JbYZXn-id7o) |  
 [SEGATA SANSHIRO](https://www.instagram.com/p/CLC4f0CBwcw/?igshid=19v3jddwbdmum) | [#20200531_08.00:03:39.867](https://youtu.be/otXeC5Fstzo) |  
@@ -43,8 +43,8 @@ Version studied: 20200531 (Archive), Length: 01:27:09, Contents:
 [(Seaside)](https://www.instagram.com/p/CKKnpw1h7il/?igshid=n6txjaq2fskp) | [#20200531_08.00:35:25.133]((Known)) |  
 [Dark to garage axe biker](https://www.instagram.com/p/CLFr7FChxqx/?igshid=v2qs6vo2ipyi) | [#20200531_08.00:35:56.933](https://youtu.be/sbsIuwWd0O8?t=2795) |  
 [Kamen Rider Super One Closer](https://www.instagram.com/p/CLHiJM0hD0B/?igshid=3gaur1szi8cq) | [#20200531_08.00:42:00.533](https://archive.org/details/01KamenRiderSuper104/01+-+Kamen+Rider+Super-1+04.mp4) |  
-[https://www.youtube.com/watch?v=HFD42b7gdcg&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=269](https://www.instagram.com/p/CLHiPTqh97L/?igshid=mho38harqunu) | [#20200531_08.00:42:59.367](https://youtu.be/7J7Ge73C4DE?t=1174) | [#20200531_08.00:42:59.367](https://youtu.be/oH57pBRZsaQ)
-[back to beginning of Stan v Motoshi, video source missing title card](https://www.instagram.com/p/CLHiXSbBW8O/?igshid=1rl0w7kw0j69x) | [#20200531_08.00:43:58.800](https://youtu.be/xYXD5UzqUoo) |  
+[Innocent Engineer](https://www.instagram.com/p/CLHiPTqh97L/?igshid=mho38harqunu) | [#20200531_08.00:42:59.367](https://youtu.be/7J7Ge73C4DE?t=1174) | [#20200531_08.00:42:59.367](https://youtu.be/oH57pBRZsaQ) | [other music option](https://www.youtube.com/watch?v=HFD42b7gdcg&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=269)
+[beginning of Stan v Motoshi](https://www.instagram.com/p/CLHiXSbBW8O/?igshid=1rl0w7kw0j69x) | [#20200531_08.00:43:58.800](https://youtu.be/xYXD5UzqUoo) | (ibid) | video source missing "45" title card  
 [Gorenger introduces Kenji Asuka](https://www.instagram.com/p/CLPiqyZhYMC/?igshid=1ktyqrtwkm1ls) | [#20200531_08.00:49:38.434](https://archive.org/details/TVNiponGorenger01TN01EP01BDV2?start=395) |  
 [The old sand trick](https://www.instagram.com/p/CLM91BYhkxZ/?igshid=12n2hf7i3z8r) | [#20200531_08.00:49:47.867](https://youtu.be/LuFh3cvOdgg?t=320) |  
 [Brief clip of first ep of maskman at racetrack](https://www.instagram.com/p/CLISjHFBI_5/?igshid=xe4vre9mr284) | [#20200531_08.00:50:20.034](https://youtu.be/umxH7sUitiU) |  
@@ -58,7 +58,7 @@ Version studied: 20200531 (Archive), Length: 01:27:09, Contents:
 [OH lady, brief](https://www.instagram.com/p/CKKp8eVhIAY/?igshid=1lfx9onjn5iew) | [#20200531_08.01:03:43.467]((Recurring)) |  
 [title drop seg](https://www.instagram.com/p/CLHjMGIhU_E/?igshid=x7khsv9kzi2b) | [#20200531_08.01:04:23.700](https://youtu.be/_GAJsMQ1U1U?t=5163) | [#20200531_08.01:04:23.700](https://open.spotify.com/track/6fqlQpHqhfK6uYIEczGtN9&si=3225c90e4701458e)
 [TITLE DROP](https://www.instagram.com/p/CLFsI64hHuZ/?igshid=vvaphq675f1m) | [#20200531_08.01:08:09.567](https://youtu.be/_GAJsMQ1U1U?t=5384) |  
-[neckro says Dead Can Dance - The Final Impact but i'm pretty sure it's Fatal](https://www.instagram.com/p/CLHjS0Rh-yA/?igshid=8nlutjclhdtm) | [#20200531_08.01:08:30.000](https://youtu.be/7J7Ge73C4DE?t=23) | [#20200531_08.01:08:30.000](https://www.youtube.com/watch?v=STuikZ7yg8Y&list=PLlW6-KX5Nzeo9WnW27O1n2cQ4uHqQRkUJ&index=390)
+[Ninja Master Burt Reynolds](https://www.instagram.com/p/CLHjS0Rh-yA/?igshid=8nlutjclhdtm) | [#20200531_08.01:08:30.000](https://youtu.be/7J7Ge73C4DE?t=23) | [#20200531_08.01:08:30.000](https://www.youtube.com/watch?v=STuikZ7yg8Y&list=PLlW6-KX5Nzeo9WnW27O1n2cQ4uHqQRkUJ&index=390)
 [Big muscle punch](https://www.instagram.com/p/CLJICv7hr0-/?igshid=1uj3p7no3af1m) | [#20200531_08.01:11:20.000](https://archive.org/details/KagakuSentaiDynaman01?start=829) |  
 [(dead can dance fatal at first but then threshold)](https://www.instagram.com/p/CLFsRt_BmCn/?igshid=z9qyrhr3qkns) | [#20200531_08.01:15:53.767](https://youtu.be/7J7Ge73C4DE?t=5240) | [#20200531_08.01:15:53.767](https://www.youtube.com/watch?v=Z8wMnvfVic8&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=28)
 [(Indy 500 dream again)](https://www.instagram.com/p/CKKw7sDBW8J/?igshid=1imrnhepcz8m2) | [#20200531_08.01:18:56.000]((recurring)) |  
