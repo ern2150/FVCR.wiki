@@ -33,7 +33,7 @@ Version studied: 20200531 (Archive), Length: 01:27:09, Contents:
 [tokyo dome sentai shows look bonkers](https://www.instagram.com/p/CLM9rB9he9j/?igshid=1elxm1spyp6jj) | [Tokyo Dome Sentai Show Summer Vacation 1992 ad](https://youtu.be/12Dbb90BPDs?t=18) |  
 [Mike Abbott in a Filmark instead of IFD](https://www.instagram.com/p/CLFqhQTBgP_/?igshid=g5vuy4d8gxfl) | [Death Code Ninja at 4:00](https://youtu.be/iZlbUJuSOdY?t=240) |  
 | [Projector room review](https://www.instagram.com/p/CKKxOZzB2Ro) | ? | ? | Cut off before she speaks unlike [Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751476906) |
-[tokyo dome sentai shows look bonkers](https://www.instagram.com/p/CLM9wJoB87S/?igshid=b1f6j9b17xjh) | [#20200531_08.00:26:56.733](https://youtu.be/P_if4LolQGA?t=150) |  
+[tokyo dome sentai shows look bonkers](https://www.instagram.com/p/CLM9wJoB87S/?igshid=b1f6j9b17xjh) | [Tokyo Dome Sentai Show Winter Vacation at 2:30](https://youtu.be/P_if4LolQGA?t=150) |  
 [White v black ninjas w polearms hostage rescue](https://www.instagram.com/p/CLPildXB1YI/?igshid=59tnzn84iryd) | [#20200531_08.00:27:58.301](https://youtu.be/kJlaIbhMGY8?t=2596) |  
 [Evolved Crab!](https://www.instagram.com/p/CLIvqJtBbvz/?igshid=1ovl9k1ax8u91) | [#20200531_08.00:30:13.700](https://archive.org/details/KagakuSentaiDynaman01) |  
 [(Seaside)](https://www.instagram.com/p/CKKnpw1h7il/?igshid=n6txjaq2fskp) | [#20200531_08.00:35:25.133]((Known)) |  
