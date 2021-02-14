@@ -12,12 +12,9 @@ Version studied: 20200531 (Archive), Length: 01:27:09, Contents:
 | [FOR-BIDDEN](https://www.instagram.com/p/CKcZ4CVhr6R/?igshid=vwh89jlxfuq7) | [Ocean Shores Copyright](https://youtu.be/E7R11S-LjlM?t=88) | Voiceover description | 
 | [Harry Look](https://www.instagram.com/p/CKKZUo7B6iw) | [Ninja Terminator at 73:08](https://youtu.be/wQW0_rBq5RQ?t=4388) | [Steve Hillage - Crystal City](https://www.youtube.com/watch?v=WwSfPSoubIE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=34) | [Notes from Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-758284119) 1. |
 | [EZ Movie](https://www.instagram.com/p/CKKZeSmhBZD) | [National EZ Movie til 0:30](https://www.youtube.com/watch?v=_bZYsYmowdQ) | ? | [It even plays pre-recorded tapes!](https://github.com/ern2150/FVCR/issues/6#issuecomment-758881472) |
-[train robot toy](https://www.instagram.com/p/CLCG9ZRh4rF/?igshid=hjbc2y4pazve) | [#20200531_08.00:01:58.533](https://vimeo.com/455771737) |  
-[train robot toy](https://www.instagram.com/p/CLCHRWzBh6D/?igshid=10fx0mmsuhx3i) | [#20200531_08.00:02:26.167](https://vimeo.com/455771737) |  
-[N64 Ogre Battle](https://www.instagram.com/p/CLCjCFiB76g/?igshid=1h5446xg8wst6) | [#20200531_08.00:02:29.167](https://youtu.be/De5vvhZDSOw) |  
-[N64 Ogre Battle](https://www.instagram.com/p/CLCfJL2B6IX/?igshid=k7a3ip15adgh) | [#20200531_08.00:02:41.667](https://youtu.be/De5vvhZDSOw) |  
-[Playstation Ape Escape Commercial](https://www.instagram.com/p/CLCk7dvBhWI/?igshid=j49dhxx94tm3) | [#20200531_08.00:02:46.133](https://m.youtube.com/watch?v=woaKjEZW62Q&feature=youtu.be) | | OCR "monkey"  
-[Playstation Ape Escape Commercial](https://www.instagram.com/p/CLCkyDUhQ8s/?igshid=euyj4iooka9y) | [#20200531_08.00:02:49.634](https://m.youtube.com/watch?v=woaKjEZW62Q&feature=youtu.be) | | [more simian symbology](https://www.sara-net.jp/?p=56463)  
+[train robot](https://www.instagram.com/p/CLCG9ZRh4rF/?igshid=hjbc2y4pazve) [toy](https://www.instagram.com/p/CLCHRWzBh6D/?igshid=10fx0mmsuhx3i) | [Bandai DX Chogokin Grandliner ad](https://vimeo.com/455771737) |  
+[N64](https://www.instagram.com/p/CLCjCFiB76g/?igshid=1h5446xg8wst6) [Ogre Battle](https://www.instagram.com/p/CLCfJL2B6IX/?igshid=k7a3ip15adgh) | [#20200531_08.00:02:41.667](https://youtu.be/De5vvhZDSOw) |  
+[Playstation Ape](https://www.instagram.com/p/CLCk7dvBhWI/?igshid=j49dhxx94tm3) [Escape Commercial](https://www.instagram.com/p/CLCkyDUhQ8s/?igshid=euyj4iooka9y) | [#20200531_08.00:02:49.634](https://m.youtube.com/watch?v=woaKjEZW62Q) | | OCR "monkey" [more simian symbology](https://www.sara-net.jp/?p=56463)  
 [Robokon](https://www.instagram.com/p/CLCzCG3hcTb/?igshid=d7vksha29evy) | [#20200531_08.00:03:03.200](https://twitter.com/tokusatsubot_1/status/1122295008508309505?s=21) |  
 [Sentai Sausage](https://www.instagram.com/p/CLC3JsTh13H/?igshid=1ixxq3fmdvqy5) | [#20200531_08.00:03:14.800](https://youtu.be/JbYZXn-id7o) |  
 [SEGATA SANSHIRO](https://www.instagram.com/p/CLC4f0CBwcw/?igshid=19v3jddwbdmum) | [#20200531_08.00:03:39.867](https://youtu.be/otXeC5Fstzo) |  
