@@ -58,6 +58,5 @@ Version studied: 20200531 (Archive), Length: 01:27:09, Contents:
 [Death Challenge Devil Rock](https://www.instagram.com/p/CLFsRt_BmCn/?igshid=z9qyrhr3qkns) | [Ninja Operation 3: Licensed to Terminate at 87:20](https://youtu.be/7J7Ge73C4DE?t=5240) | [Dead Can Dance - Threshold](https://www.youtube.com/watch?v=Z8wMnvfVic8&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=28)
 | [April O’Neil wins...again](https://www.instagram.com/p/CKKw7sDBW8J) | (ibid) | (ibid) | 
 [Soggy Ark Ninjas](https://www.instagram.com/p/CLFsXzaBM10/?igshid=hvtwoiahy7zt) | [Duel to the Death at 71:36](https://youtu.be/5EvNlBAaBVk?t=4296) | | features leaf-shuriken henshin  
-[Scream Brian more](https://www.instagram.com/p/CLFsnaohExM/?igshid=p1n6bktwge30) | [#20200531_08.01:22:10.133](https://youtu.be/nt9W-ZDiAw0?t=5053) |  
-[Dang ninja gophers](https://www.instagram.com/p/CLD_SA0BbVk/?igshid=1kgt8d9vmpcx2) | [#20200531_08.01:24:28.900](https://youtu.be/nt9W-ZDiAw0?t=5179) |  
-[(berl)](https://www.instagram.com/p/CKKxatiBWlr/) | [#20200531_08.01:26:52.100]((recurring)) |  
+[Scream at](https://www.instagram.com/p/CLFsnaohExM/?igshid=p1n6bktwge30) [ninja gophers](https://www.instagram.com/p/CLD_SA0BbVk/?igshid=1kgt8d9vmpcx2)  | [Ninja Condors at 84:13](https://youtu.be/nt9W-ZDiAw0?t=5053) |  
+| [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  [in all mixtapes including 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759873793) |
