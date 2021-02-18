@@ -34,7 +34,7 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [Your Hert](https://www.instagram.com/p/CKzE3n9h871/) | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26?t=41) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
 | [Gordon darts a photo](https://www.instagram.com/p/CK7eIJBhi3d/) | [Ninja Dragon at 39:18](https://youtu.be/GgGlCymWbLQ?t=2358) |
 | [Defend your briefcase with the 10 master moves](https://www.instagram.com/p/CK7eZUJB-S-/) | [Defend Yourself with Cynthia Rothrock opening](https://www.youtube.com/watch?v=k2gyZ6ZFtuM) |
-| [Nog Meer twins](https://www.instagram.com/p/CK7ehbChopi/) |
+| [Nog Meer twins](https://www.instagram.com/p/CK7ehbChopi/) | [Rivals of the Dragon II at 11:32](https://youtu.be/GhPmA6XbpsY?t=692)
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [reacts](https://youtu.be/0wuMrjnLMdE?t=6) | ibid | Y'know from the billiards thing earlier |
 | [Veggie man eat weiner](https://www.instagram.com/p/CK7epYuh-yv/), [Romance sink](https://www.instagram.com/p/CK7ezmFBNOm/), [Arvina](https://www.instagram.com/p/CK7e8VJh06C/), [Kids love workbooks](https://www.instagram.com/p/CK7fIJjBCt9/), [S.TAC](https://www.instagram.com/p/CK7fQY0B1IF/) [Pin-Pon](https://www.instagram.com/p/CK7fWtDBLy_/) | TBS/JORX 19890123 commercial block: [GREAT TASTE, Braun, Arvina, Learn with Mercari, S.TAC](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=869) | | [S.Tac jingle translation](http://overthemoon.rgr.jp/miho/cm/estac04.html) |
 | [Tassle Triumph Ticks-off Toucha](https://www.instagram.com/p/CK7krLuBMhq/) | [Ninja Dragon at 42:12](https://youtu.be/GgGlCymWbLQ?t=2532) |
@@ -54,7 +54,7 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [Quick elbow to the gut](https://www.instagram.com/p/CK7oKcQh4qq/) | [Defend Yourself at 10:55](https://www.youtube.com/watch?v=k2gyZ6ZFtuM?t=655) |
 | [Bear! Tupperwear!](https://www.instagram.com/p/CK7oiNWhzDu/) | [Undefeatable at 30:45](https://youtu.be/JCf4dDCqGPM?t=1845) |
 | [That boy needs therapy](https://www.instagram.com/p/CK7ooxphsuG/) | [Avalanches - Frontier Psychiatry](https://www.youtube.com/watch?v=qLrnkK2YEcE&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=80) | [Avalanches - Frontier Psychiatrist](https://open.spotify.com/track/0E2UdlzNQP9I70MYumYlFo) |
-| [Pants Pistol](https://www.instagram.com/p/CK7pHZrhFg9/) | (same movie as Nog Meer?) |
+| [Pants Pistol](https://www.instagram.com/p/CK7pHZrhFg9/) | [Rivals of the Dragon II at ](https://youtu.be/GhPmA6XbpsY) |
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 | [GARPHONE HELLO](https://www.instagram.com/p/CK2MVcmBQ_v/) | [Diamond Ninja Force at 34:00](https://youtu.be/WUcr2l4zwSk?t=2040) |
 | [Road Warriors 86](https://www.instagram.com/p/CK7pnMfBzof/) [All-Japan](https://www.instagram.com/p/CK7p4GbBBRq/) [Special](https://www.instagram.com/p/CK7qYzeB56O/) | [All-Japan Road Warriors Special](https://www.youtube.com/watch?v=7QxSZSc0OuI) |
