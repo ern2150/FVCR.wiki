@@ -5,3 +5,131 @@ Other Broadcasts: 20200526, 20200630, 20200816, 20201220 (weirdly more like the 
 Summary: Fakeout city
 
 Version 20200531 (Archive) Length: 01:09:40, contents:
+
+
+Screenshots | Video Source | Music Source | Notes
+-- | -- | -- | --
+[(known)](https://www.instagram.com/p/CKcZ4CVhr6R/?igshid=qlxruumkovip) | [#20200531_33.00:00:00]((known)) | [#20200531_33.00:00:00]((known)) |  
+[(known)](https://www.instagram.com/p/CKcZ4CVhr6R/?igshid=1gdvit6a26ro8) | [#20200531_33.00:01:01]((known)) | [#20200531_33.00:01:01]((known)) |  
+[(known)](https://www.instagram.com/p/CKcaHP4h5eL/?igshid=1qgxqk4fe2cc0) | [#20200531_33.00:01:23]((known)) | [#20200531_33.00:01:23]((known)) |  
+[(known)](https://www.instagram.com/p/CKcadHmh51-/?igshid=8bpc6mr0c8ip) | [#20200531_33.00:02:03]((known)) | [#20200531_33.00:02:03]((known)) |  
+[(known)](https://www.instagram.com/p/CKcat7dhMaT/?igshid=v3g9lndxysnn) | [#20200531_33.00:02:24]((known)) | [#20200531_33.00:02:24]((known)) |  
+[Floor stereo begins](https://www.instagram.com/p/CLWsfgqBUvl/?igshid=g2qtgj0bnsuu) |   |   |  
+[Kamen Rider Zo TOEI logo](https://www.instagram.com/p/CLWsl0LBerP/?igshid=1lzlp5t77mxem) | [#20200531_33.00:03:15]((see next)) |   |  
+[Kamen Rider Zo BAN DAI logo](https://www.instagram.com/p/CLWsyjehrL0/?igshid=1os6fsu37ilkp) | [#20200531_33.00:03:20]((see next)) |   |  
+[Kamen Rider Zo begins](https://www.instagram.com/p/CLWs4MyBVtQ/?igshid=1p20lm6oqpb10) | [#20200531_33.00:03:30]((see next)) |   |  
+[Kamen Rider Zo title zoom](https://www.instagram.com/p/CLWs80zh9Ce/?igshid=k97ha1jtknvh) | [#20200531_33.00:05:03](https://youtu.be/upcblw15yqc) |   |  
+[(known)](https://www.instagram.com/p/CKca-ZDhEL7/?igshid=171filns4dia) | [#20200531_33.00:05:15]((known)) | [#20200531_33.00:05:15]((known)) |  
+[(known)](https://www.instagram.com/p/CKcbR9Vhh9E/?igshid=mjdn89g2o5qd) | [#20200531_33.00:06:03]((known)) | [#20200531_33.00:06:03]((known)) |  
+[Hanuman pre-title](https://www.instagram.com/p/CLWukqchq_b/?igshid=1evu0vouku0tl) | [#20200531_33.00:06:54]((see next)) |   |  
+[Hanuman pre-title Ultra friend](https://www.instagram.com/p/CLWupsBBMu5/?igshid=1qmg8n5m4vn2) | [#20200531_33.00:08:03]((see next)) |   |  
+[Hanuman pre-title man himself](https://www.instagram.com/p/CLWuu3hBj6p/?igshid=gkv9ip50ffrl) | [#20200531_33.00:09:26](https://youtu.be/ujP7DICUu20) |   |  
+[Hanuman title](https://www.instagram.com/p/CLWu0d0BlDE/?igshid=17rxgil0ahj4f) | [#20200531_33.00:09:37]((see above)) |   |  
+[Hanuman post-title sunburst](https://www.instagram.com/p/CLWu6VwBBp-/?igshid=4c01g1862e16) | [#20200531_33.00:11:36]((see above)) |   |  
+[(known)](https://www.instagram.com/p/CKcbYxfhfNz/?igshid=1aseilck5sf3v) | [#20200531_33.00:11:46]((known)) | [#20200531_33.00:11:46]((known)) |  
+[Media Asia Group](https://www.instagram.com/p/CLWvDGkBFRB/?igshid=szpecng1k8c5) | [#20200531_33.00:12:22](https://youtu.be/p6Ol9qyDpBY) |   |  
+[Noel Tracking](https://www.instagram.com/p/CLWvIFPh28Y/?igshid=6iab9skmz40s) | [#20200531_33.00:12:25](https://youtu.be/WBSawletUGA) |   |  
+[Toei (funky) logo audio differs with every film](https://www.instagram.com/p/CLWvOvYBD5U/?igshid=deesmrtyzfqh) | [#20200531_33.00:12:57](https://youtu.be/A3D18qEvrl8) |   |  
+[(known)](https://www.instagram.com/p/CKcbfpOBvoG/?igshid=1rspz4fflidrp) | [#20200531_33.00:13:20]((known)) | [#20200531_33.00:13:20]((known)) |  
+[(known)](https://www.instagram.com/p/CKcboPMBK_p/?igshid=1x3y42sdkeq3h) | [#20200531_33.00:13:42]((known)) | [#20200531_33.00:13:42]((known)) |  
+[(known)](https://www.instagram.com/p/CKcb1XuBu6m/?igshid=zwhiaa3tw4lk) | [#20200531_33.00:13:50]((known)) | [#20200531_33.00:13:50]((known)) |  
+[(known)](https://www.instagram.com/p/CKcb89GB4dU/?igshid=w1uk2lvbsa2j) | [#20200531_33.00:13:53]((known)) | [#20200531_33.00:13:53]((known)) |  
+[(known)](https://www.instagram.com/p/CKccGpLBsjg/?igshid=34il5p8u9s5x) | [#20200531_33.00:14:20]((known)) | [#20200531_33.00:14:20]((known)) |  
+[(known)](https://www.instagram.com/p/CKccNEAhrmS/?igshid=160nwhb9b4h4y) | [#20200531_33.00:14:37]((known)) | [#20200531_33.00:14:37]((known)) |  
+[(known)](https://www.instagram.com/p/CKccU6bhk5n/?igshid=m6ggucac3f31) | [#20200531_33.00:15:02]((known)) | [#20200531_33.00:15:02]((known)) |  
+[(known)](https://www.instagram.com/p/CKccdwqhtsa/?igshid=1xbmmvky0s3ep) | [#20200531_33.00:15:31]((known)) | [#20200531_33.00:15:31]((known)) |  
+[(known)](https://www.instagram.com/p/CKccp84Bq6B/?igshid=6p78km7qsner) | [#20200531_33.00:15:50]((known)) | [#20200531_33.00:15:50]((known)) |  
+[Floor stereo resumes](https://www.instagram.com/p/CLWvcqEB0rQ/?igshid=4ufnyfzd64gf) |   |   |  
+[Floor stereo pauses](https://www.instagram.com/p/CLWviV1hVEJ/?igshid=1qnscsw9ljkq4) |   |   |  
+[Rapi Films](https://www.instagram.com/p/CLWvnc6B-J4/?igshid=16nk8gtewiun1) | [#20200531_33.00:16:40](https://youtu.be/Q0MMgzEwoKY) |   |  
+[Ultraman Zoffy begins](https://www.instagram.com/p/CLWvsN6BWLz/?igshid=11l0q5ywen4jr) | [#20200531_33.00:16:48](https://youtu.be/RXWQGctJPUM?t=23) |   |  
+[Ultraman Zoffy ends](https://www.instagram.com/p/CLWvxAoBXTU/?igshid=wlcos9me90kt) | [#20200531_33.00:18:06]((see above)) |   |  
+[TIGA](https://www.instagram.com/p/CLWv1S8BRJ8/?igshid=1qkb1xye3fop1) | [#20200531_33.00:18:17](https://youtu.be/chfwiW9JIpE) |   |  
+[AIP](https://www.instagram.com/p/CLWv5nshKFA/?igshid=1jswly61wmbyk) | [#20200531_33.00:18:25](https://youtu.be/Zk8yfcVoVGI) |   |  
+[Tv party begins](https://www.instagram.com/p/CLWv-19BWYU/?igshid=1uzyto1o9tahm) | [#20200531_33.00:18:33](https://youtu.be/a6otjCKg594) |   |  
+[Tv party ends](https://www.instagram.com/p/CLWwDk9Bemi/?igshid=eoa1tq4ospz4) | [#20200531_33.00:21:40]((see above)) |   |  
+[Goodtimes](https://www.instagram.com/p/CLWwHyvBf3U/?igshid=1kgexpbakmyx1) | [#20200531_33.00:22:06](https://youtu.be/PKZ7N3xJbvE?t=77) |   |  
+[SCF](https://www.instagram.com/p/CLWwM-Hh8fj/?igshid=1rh8qhhyecrgr) | [#20200531_33.00:22:26](https://youtu.be/jvhAUcVUNpg) |   |  
+[(known)](https://www.instagram.com/p/CKcc67BBx6U/?igshid=1e5qd0lworrcx) | [#20200531_33.00:22:35]((known)) | [#20200531_33.00:22:35]((known)) |  
+[(known)](https://www.instagram.com/p/CKcdKjkBjQ9/?igshid=1j4mhzgknjfxk) | [#20200531_33.00:22:44]((known)) | [#20200531_33.00:22:44]((known)) |  
+[(known)](https://www.instagram.com/p/CKcdQgrBN3B/?igshid=1fn9pjfj0w47i) | [#20200531_33.00:23:36]((known)) | [#20200531_33.00:23:36]((known)) |  
+[(known)](https://www.instagram.com/p/CKcdWdXBL97/?igshid=meivbwpabtn7) | [#20200531_33.00:23:56]((known)) | [#20200531_33.00:23:56]((known)) |  
+[Harry photo begins](https://www.instagram.com/p/CLWw0DdBcp5/?igshid=1w1wig24jj6bt) | [#20200531_33.00:24:01](https://youtu.be/_WN2sK0Jhz8?t=79) | [#20200531_33.00:24:01](https://www.youtube.com/watch?v=dGYz2E7kTFo&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=35) |  
+[Harry photo ends](https://www.instagram.com/p/CLWw5bwBDef/?igshid=1e10adxc0u338) | [#20200531_33.00:25:40]((see above)) |   |  
+[Tigamask begins](https://www.instagram.com/p/CLWw-COBxlq/?igshid=5d52zhfi20o0) | [#20200531_33.00:26:26](https://youtu.be/21Kjw7d8rUA) |   |  
+[Tigamask ends](https://www.instagram.com/p/CLWxCnLB_rr/?igshid=1f76cqgnbtmus) | [#20200531_33.00:26:42]((see above)) |   |  
+[YE- begins](https://www.instagram.com/p/CLWxIN-BzYa/?igshid=mbu5t1dvf7x6) | [#20200531_33.00:27:12](https://youtu.be/zgHAMyt2-pE) |   |  
+[YE- ends](https://www.instagram.com/p/CLWxM4LhOc9/?igshid=i2z8u8jnjmls) | [#20200531_33.00:27:47]((see above)) |   |  
+[(known)](https://www.instagram.com/p/CKeGNCAhLcy/?igshid=zj3i2cwc7fe5) | [#20200531_33.00:27:51]((known)) | [#20200531_33.00:27:51]((known)) |  
+[Hong Kong?](https://www.instagram.com/p/CLWxRmWhhNV/?igshid=6m0y1w92i1pi) |   |   |  
+[(known)](https://www.instagram.com/p/CKKZUo7B6iw/?igshid=19h6l6nccvda7) | [#20200531_33.00:28:01]((known)) | [#20200531_33.00:28:01]((known)) |  
+[(known)](https://www.instagram.com/p/CKcei9RBvIo/?igshid=d6swp9mljkq9) | [#20200531_33.00:29:04]((known)) | [#20200531_33.00:29:04]((known)) |  
+[(known)](https://www.instagram.com/p/CKcep5vBR2X/?igshid=1wf0m4ogvpf2o) | [#20200531_33.00:29:16]((known)) | [#20200531_33.00:29:16]((known)) |  
+[(known)](https://www.instagram.com/p/CKcewh2hr7H/?igshid=yhf054ubx4bt) | [#20200531_33.00:29:31]((known)) | [#20200531_33.00:29:31]((known)) |  
+[(known)](https://www.instagram.com/p/CKKZeSmhBZD/?igshid=39ty1typ30yq) | [#20200531_33.00:29:58]((known)) | [#20200531_33.00:29:58]((known)) |  
+[(known)](https://www.instagram.com/p/CKcfUSmB-6Z/?igshid=1cglha06mk3o7) | [#20200531_33.00:30:24]((known)) | [#20200531_33.00:30:24]((known)) |  
+[(known)](https://www.instagram.com/p/CKcfbOShgA1/?igshid=1qrjhwaylc07y) | [#20200531_33.00:30:27]((known)) | [#20200531_33.00:30:27]((known)) |  
+[(known)](https://www.instagram.com/p/CKcfmkKhU82/?igshid=st5l8f2k878c) | [#20200531_33.00:30:42]((known)) | [#20200531_33.00:30:42]((known)) |  
+[(known)](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=1jd81z0u1t5yd) | [#20200531_33.00:30:59]((known)) | [#20200531_33.00:30:59]((known)) |  
+[Hanuman resumes](https://www.instagram.com/p/CLWxY7tBWLb/?igshid=1apebf6aiv4gk) | [#20200531_33.00:32:25](https://youtu.be/ujP7DICUu20?t2308) |   |  
+[Hanuman pauses](https://www.instagram.com/p/CLWxdYIhrAF/?igshid=1nkc26jeque9x) | [#20200531_33.00:33:39]((see above)) |   |  
+[Kamen Shin Heroine Begins](https://www.instagram.com/p/CLWxhybBFUl/?igshid=uofqoznga3e1) | [#20200531_33.00:33:41](https://youtu.be/uL2XWMFUFvg?t=1826) |   |  
+[Kamen Shin Heroine pauses](https://www.instagram.com/p/CLWxl-7ByjM/?igshid=1k1eb54uw2l8) | [#20200531_33.00:34:31]((see above)) |   |  
+[(known)](https://www.instagram.com/p/CK2MpXchRKy/?igshid=177jhuqs8n6or) | [#20200531_33.00:34:35]((known)) | [#20200531_33.00:34:35]((known)) |  
+[Minutemen BBQ begins](https://www.instagram.com/p/CLWxx7yBChB/?igshid=7nymes060xl4) | [#20200531_33.00:35:07](https://youtu.be/D2BtgmawhCw) |   |  
+[Minutemen BBQ ends](https://www.instagram.com/p/CLWx3fdhLWQ/?igshid=1mfeirr7twrbt) | [#20200531_33.00:36:56]((see above)) |   |  
+[Hanuman resumes with pinball](https://www.instagram.com/p/CLWyBboBT1j/?igshid=1u1ubke4yg12r) | [#20200531_33.00:37:27](https://youtu.be/ujP7DICUu20?t=2379) |   |  
+[Hanuman pauses pinball](https://www.instagram.com/p/CLWyHsjhTYs/?igshid=rbkfd3z8hjeu) | [#20200531_33.00:40:11]((see above)) |   |  
+[ASICS tiger](https://www.instagram.com/p/CLWyM1aBY75/?igshid=1j6hq27xtsyx9) | [#20200531_33.00:40:31](https://youtu.be/xar3EDtgvG4) | [#20200531_33.00:40:31]((none)) |  
+[The Hi Fi dream begins](https://www.instagram.com/p/CLWyRz4hJDU/?igshid=18777e7b00nm) | [#20200531_33.00:40:46](https://www.youtube.com/watch?v=3MXWhdlAzIg&t=390s) | [#20200531_33.00:40:46](https://youtu.be/_yKjg9ytb4A) |  
+[The Hi Fi dream ends](https://www.instagram.com/p/CLWyWeghQ4D/?igshid=1rc7mffdp1iq7) | [#20200531_33.00:40:49]((see above)) | [#20200531_33.00:40:49]((see above)) |  
+[Floor stereo resumes with fist rooting](https://www.instagram.com/p/CLWya1ZhBmX/?igshid=199ihexm2ie4a) |   |   |  
+[Floor stereo pauses fist rooting](https://www.instagram.com/p/CLWyfTuBD7w/?igshid=zea24oj6z2cp) |   |   |  
+[Kamen J end credits](https://www.instagram.com/p/CLWyk7DB2IE/?igshid=1sqxjeu7jnfss) | [#20200531_33.00:41:38](https://youtu.be/Z2c_lSPSlPk?t=2738) |   |  
+[Kamen J end credits](https://www.instagram.com/p/CLWypMdhCOh/?igshid=a9mecr7gyyj5) | [#20200531_33.00:43:34]((see above)) |   |  
+[Cartoon tentacle face begins](https://www.instagram.com/p/CLWytWeBiF-/?igshid=xrkrz58bptt8) | [#20200531_33.00:43:38](https://youtu.be/_gvhj2pJamg) | [#20200531_33.00:43:38](https://youtu.be/XUzj6JQjK-8) |  
+[Cartoon tentacle face ends ](https://www.instagram.com/p/CLWyxppBxI7/?igshid=12sa9rxmdxh69) | [#20200531_33.00:44:04]((see above)) | [#20200531_33.00:44:04]((see above)) |  
+[TBS write in and sponsors begins](https://www.instagram.com/p/CLWy11xBV5t/?igshid=cf8y1qsipzhr) | [#20200531_33.00:44:05]((see below)) |   |  
+[TBS write in and sponsors ends](https://www.instagram.com/p/CLWy6zzhNgb/?igshid=ml0cqxej7ib3) | [#20200531_33.00:44:29](https://archive.org/details/TBSJulioIglesiasConcertJP?start=48) |   |  
+[Eye polish ad](https://www.instagram.com/p/CLWy-_4hFvc/?igshid=1c2jyjs9x6uiv) | [#20200531_33.00:44:30](https://archive.org/details/TBSJulioIglesiasConcertJP?start=129) |   |  
+[Turbo ad](https://www.instagram.com/p/CLWzDTlB_a9/?igshid=13otiujhs1y5m) | [#20200531_33.00:44:46]((skip 1, see above)) |   |  
+[Technics Julio Iglesias ad begins](https://www.instagram.com/p/CLWzHWhhIHf/?igshid=eapf2gdbk6cu) | [#20200531_33.00:44:59](https://archive.org/details/TBSJulioIglesiasConcertJP?start=537) |   |  
+[Technics ad ends](https://www.instagram.com/p/CLWzLWxhpzZ/?igshid=1cj9kjlfa4o3z) | [#20200531_33.00:46:02](https://archive.org/details/TBSJulioIglesiasConcertJP?start=2911) |   |  
+[Unknown sponsor cards ](https://www.instagram.com/p/CLWzPp5BLOz/?igshid=148x7i7eeo5sx) | [#20200531_33.00:46:05](https://archive.org/details/TBSJulioIglesiasConcertJP?start=3253) |   |  
+[Hanuman resumes with restoring statues ](https://www.instagram.com/p/CLWzTvchd5o/?igshid=1o7qadkdb73l9) | [#20200531_33.00:46:16](https://youtu.be/ujP7DICUu20?t=2554) |   |  
+[(known)](https://www.instagram.com/p/CKKnpw1h7il/?igshid=180isx81oblaa) | [#20200531_33.00:46:45]((known)) | [#20200531_33.00:46:45]((known)) |  
+[(known)](https://www.instagram.com/p/CKKnpw1h7il/?igshid=180isx81oblaa) | [#20200531_33.00:47:32]((known)) | [#20200531_33.00:47:32]((known)) |  
+[Amy Poehler Yellow Ninja begins](https://www.instagram.com/p/CLWzcNghO8_/?igshid=e12uinllwb2f) | [#20200531_33.00:47:53](https://youtu.be/MjG8GybZaaM?t=1633) |   |  
+[Amy Poehler Yellow ninja henshins into...](https://www.instagram.com/p/CLWzgaThFW9/?igshid=1hvcq6cz083p5) | [#20200531_33.00:49:46]((see above)) |   |  
+[(known)](https://www.instagram.com/p/CKKw7sDBW8J/?igshid=xvrz263tupcm) | [#20200531_33.00:49:52]((known)) | [#20200531_33.00:49:52]((known)) |  
+[Kamen Zo abduction begins](https://www.instagram.com/p/CLW9LwBBG5O/?igshid=17gd532jcpy8l) | [#20200531_33.00:50:22](https://youtu.be/upcblw15yqc?t=504) |   |  
+[Kamen Zo abduction pauses](https://www.instagram.com/p/CLW9QNqhirW/?igshid=quxdlnndvhlg) | [#20200531_33.00:52:17]((see above)) |   |  
+[Wombat begins](https://www.instagram.com/p/CLW9UMZheQZ/?igshid=1kbbs2ia461f) | [#20200531_33.00:52:46](https://archive.org/details/Wombat_Promo_BTQ-7_January_1985_3) |   |  
+[Harry Bungler](https://www.instagram.com/p/CLaZwjxBiJU/?igshid=16qzm3y4kvleq) | [#20200531_33.00:53:02]((see above)) |   |  
+[Wombat ends](https://www.instagram.com/p/CLW9Y4KhWyI/?igshid=wiujtuqfd9h) | [#20200531_33.00:53:06]((see above)) |   |  
+[Vader vs Inoki http://murasakilg.blog64.fc2.com/blog-entry-1129.html](https://www.instagram.com/p/CLW9c12hrBY/?igshid=ptb8idz4e0i) |   |   |  
+[Vader vs Inoki ends](https://www.instagram.com/p/CLW9hjIhYCU/?igshid=kp3memcfbpd8) |   |   |  
+[Elegance begins](https://www.instagram.com/p/CLW9lqPh-GD/?igshid=1gf5znkh14man) | [#20200531_33.00:53:54](https://youtu.be/DGKu6HaXRNM?t=213) |   |  
+[Elegance ends](https://www.instagram.com/p/CLW9pxahrBj/?igshid=1qhvrt5s4nugk) | [#20200531_33.00:55:16]((see above)) |   |  
+[Kamen Zo abduction resumes](https://www.instagram.com/p/CLW9t0chMCX/?igshid=frk6g5lnb9iu) | [#20200531_33.00:55:35](https://youtu.be/upcblw15yqc?t=664) |   |  
+[Kamen Zo abduction ends ](https://www.instagram.com/p/CLW9yW_B1cG/?igshid=efwspr2fv1pj) | [#20200531_33.00:56:43]((see above)) |   |  
+[Champ](https://www.instagram.com/p/CLW92a6hdDZ/?igshid=17i5031l6jg5a) | [#20200531_33.00:57:14](https://archive.org/details/JPCM_43_1982) |   |  
+[Kamen Shin Highway wire dash begins](https://www.instagram.com/p/CLW98awhnTE/?igshid=1c2v2dfythcvf) | [#20200531_33.00:57:19](https://youtu.be/uL2XWMFUFvg?t=4146) |   |  
+[Kamen Shin Highway wire escape ends](https://www.instagram.com/p/CLW-GznB6lc/?igshid=1q2qqwd8cwr0q) | [#20200531_33.00:57:39]((see above)) |   |  
+[(known)](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=1vxqx5rwc0ynf) | [#20200531_33.00:57:43]((known)) | [#20200531_33.00:57:43]((known)) |  
+[Emergency Tone](https://www.instagram.com/p/CLW-L1yh25F/?igshid=4tm3ydpyfqw1) | [#20200531_33.00:58:36](https://youtu.be/-pY-pK0Uyac) |   |  
+[Minutemen bombing begins](https://www.instagram.com/p/CLW-Qjth3Z6/?igshid=13b73lazgogry) | [#20200531_33.00:59:18](https://youtu.be/UDr25zjd4yM) |   |  
+[Minutemen bombing ends](https://www.instagram.com/p/CLW-UvQBj3S/?igshid=1vrwl6bm0obx2) | [#20200531_33.01:00:42]((see above)) |   |  
+[Donkey Kong strat begins with Intellicopter](https://www.instagram.com/p/CLW-ZbPhm4I/?igshid=1p3fckp1nwods) | [#20200531_33.01:00:51](https://youtu.be/JoUH3apz5RE?t=4936) |   |  
+[Donkey Kong strat ends in agOny](https://www.instagram.com/p/CLW-eJxBUaJ/?igshid=s87c8g12dhvw) | [#20200531_33.01:04:13]((see above)) |   |  
+[(known)](https://www.instagram.com/p/CKKp8eVhIAY/?igshid=8sqhlkh3g9aa) | [#20200531_33.01:04:19]((known)) | [#20200531_33.01:04:19]((known)) |  
+[Ninja Kill titles](https://www.instagram.com/p/CLW-84Khro2/?igshid=vyhs2l8ynmvq) | [#20200531_33.01:04:20](https://youtu.be/_WN2sK0Jhz8) |   |  
+[Hanuman resumes for the children](https://www.instagram.com/p/CLW_BY1hERq/?igshid=befeix7cw0p) | [#20200531_33.01:05:33](https://youtu.be/ujP7DICUu20?t=1729) |   |  
+[Hanuman ends for the children](https://www.instagram.com/p/CLW_FRVhbDv/?igshid=1kne2eqn9t24i) | [#20200531_33.01:06:44]((see above)) |   |  
+[(known)](https://www.instagram.com/p/CKKxatiBWlr/?igshid=15fkx45o5sytd) | [#20200531_33.01:06:53]((known)) | [#20200531_33.01:06:53]((known)) |  
+[(known)](https://www.instagram.com/p/CKKxatiBWlr/?igshid=15fkx45o5sytd) | [#20200531_33.01:06:59]((known)) | [#20200531_33.01:06:59]((known)) |  
+[Gordon Pink begins](https://www.instagram.com/p/CLW_LXUhcji/?igshid=1s8jo1lb4ukcq) | [#20200531_33.01:07:02](https://youtu.be/_WN2sK0Jhz8?t=5087) |   |  
+[Gordon cymbalism](https://www.instagram.com/p/CLW_P6NBWJ9/?igshid=19qffa67d30ad) | [#20200531_33.01:08:23]((see above)) |   |  
+[Gordon wins](https://www.instagram.com/p/CLW_WTVhkGj/?igshid=19aixf9zalwgs) | [#20200531_33.01:09:02]((see above)) |   |  
+[(known)](https://www.instagram.com/p/CKKxatiBWlr/?igshid=15fkx45o5sytd) | [#20200531_33.01:09:18]((known)) | [#20200531_33.01:09:18]((known)) |  
+
