@@ -1,0 +1,10 @@
+Title (as of 20210221): ...and I'll Revenge Their Deaths  
+Versions: 20191208 (New), 20191210 (Archive), 20200324 (Repeat), 20200915 (Update)  
+Other Broadcasts: 2020428, 20200707
+
+Summary: it means omerta, it means rewengae
+
+Version 20191210 (Archive) Length: 01:24:35, contents:
+
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
