@@ -8,6 +8,6 @@ Version 20191210 (Archive) Length: 01:24:35, contents:
 
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| 2:19 | https://youtu.be/ZK_KPKHtbXg 
-| 7:05 | https://youtu.be/JoUH3apz5RE?t=20 
-| 9:22 | https://youtu.be/xDPILzRXARQ?t=654
+| 2:01 | https://youtu.be/ZK_KPKHtbXg | | 2:21
+| 7:05 | https://youtu.be/JoUH3apz5RE?t=20 | | 9:20
+| 9:22 | https://youtu.be/xDPILzRXARQ?t=654 | | 10:42
