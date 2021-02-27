@@ -62,3 +62,5 @@ rel time | segment tag
 01:23:51.067 | BERL
 
 (Dr Slump Ad Block) MILO Tennis: https://youtu.be/YRISdlDSRB0?t=2155
+
+(Dr Slump Ad Block) Aquafresh: weird how close this is to the ad while still being not quite it - https://www.youtube.com/watch?app=desktop&v=--YsLiYDFfo
