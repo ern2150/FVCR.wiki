@@ -65,4 +65,5 @@ rel time | segment tag
 
 (Dr Slump Ad Block) Aquafresh: weird how close this is to the ad while still being not quite it - https://www.youtube.com/watch?app=desktop&v=--YsLiYDFfo
 
-(Dr Slump Ad Block) Spanish dub of ep 211 (which contains the preview for ep 212)
+(Dr Slump Ad Block) ep 211 (which contains the preview for ep 212)
+https://archive.org/details/vintage-anime-original-broadcasts/%5BNantoRaws+-+Dougo13+Beta+HiFi+rip%5D+Dr.+Slump+%26+Arale-chan+211+(original+Japanese+broadcast)+%5B76CEE020%5D.mp4
