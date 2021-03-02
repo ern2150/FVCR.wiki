@@ -10,6 +10,7 @@ Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
 [JACK READY](https://www.instagram.com/p/CL6u-JKhTtm/?igshid=mhha9nhz7l4g) | []() |   | 00:00:00.000
 [JACK READY](https://www.instagram.com/p/CL6wVkrhJ81/?igshid=1742hz0d9lmsm) | []() |   | 00:00:14
+[MARY](https://www.instagram.com/p/CKcZsJ4Bbec/?igshid=1gfic9ue3yepc) | []() |   | 00:00:17.866
 [FOR-BIDDEN](https://www.instagram.com/p/CKcZ4CVhr6R/?igshid=uilgi6h4hzjt) | []() |   | 00:01:17.933
 [LAWN ORNAMENTS UNITE](https://www.instagram.com/p/CKcaHP4h5eL/?igshid=idri2gzb0hrn) | []() |   | 00:01:52.299
 [ORIGINAL](https://www.instagram.com/p/CKcadHmh51-/?igshid=ly6cibw358mr) | []() |   | 00:02:17.267
