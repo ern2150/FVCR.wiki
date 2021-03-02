@@ -8,8 +8,7 @@ Version 20210105 (Archive) Length: 00:57:33, contents:
 
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[JACK READY](https://www.instagram.com/p/CL6u-JKhTtm/?igshid=mhha9nhz7l4g) | []() |   | 00:00:00.000
-[JACK READY](https://www.instagram.com/p/CL6wVkrhJ81/?igshid=1742hz0d9lmsm) | []() |   | 00:00:14
+[JACK](https://www.instagram.com/p/CL6u-JKhTtm/?igshid=mhha9nhz7l4g) [READY](https://www.instagram.com/p/CL6wVkrhJ81/?igshid=1742hz0d9lmsm) | []() |   | 00:00:00.000
 [MARY](https://www.instagram.com/p/CKcZsJ4Bbec/?igshid=1gfic9ue3yepc) | []() |   | 00:00:17.866
 [FOR-BIDDEN](https://www.instagram.com/p/CKcZ4CVhr6R/?igshid=uilgi6h4hzjt) | []() |   | 00:01:17.933
 [LAWN ORNAMENTS UNITE](https://www.instagram.com/p/CKcaHP4h5eL/?igshid=idri2gzb0hrn) | []() |   | 00:01:52.299
@@ -51,12 +50,9 @@ Screenshots | Video Source | Music Source | Notes
 [AB COLLECTION](https://www.instagram.com/p/CKcdKjkBjQ9/?igshid=jj4drza5eq80) | []() |   | 00:29:32.899
 [TWE](https://www.instagram.com/p/CKcdQgrBN3B/?igshid=1q3a31qpz4u9e) | []() |   | 00:30:23.066
 [The Gaman](https://www.instagram.com/p/CL7VoZ6hqdH/?igshid=1ln7f5a0uw72h) | []() |   | 00:30:27.066
-[Commercials 1](https://www.instagram.com/p/CL7V4nQBTki/?igshid=lyu7r5k1lylv) | [Monkey Walkman]() |   | 00:32:53.267
+[Commercials 1: Monkey Walkman](https://www.instagram.com/p/CL7V4nQBTki/?igshid=lyu7r5k1lylv) | []() |   | 00:32:53.267
 [OH](https://www.instagram.com/p/CKKp8eVhIAY/?igshid=tzxyk9fuui9f) | []() |   | 00:33:04
-[Commercials 2](https://www.instagram.com/p/CL7V95NBKAo/?igshid=o3g9nl6p24dt) | [Toyota]() |   | 00:33:05.366
-[](https://www.instagram.com/p/CL7WE_tBKY7/?igshid=1uc63mwhjvpok) | [Satellite Dish]() |   | 00:33:19.633
-[](https://www.instagram.com/p/CL7WOApBZsR/?igshid=4adyhqe16uzf) | [Slate]() |   | 00:33:49.533
-[](https://www.instagram.com/p/CL7WV8lh6wK/?igshid=vt87w0vojatu) | [Cruise]() |   | 00:33:54.499
+[Commercials 2: Toyota](https://www.instagram.com/p/CL7V95NBKAo/?igshid=o3g9nl6p24dt), [Satellite Dish](https://www.instagram.com/p/CL7WE_tBKY7/?igshid=1uc63mwhjvpok), [Weather Slate](https://www.instagram.com/p/CL7WOApBZsR/?igshid=4adyhqe16uzf), [Cruise](https://www.instagram.com/p/CL7WV8lh6wK/?igshid=vt87w0vojatu) | []() |   | 00:33:05.366
 [SEASIDE](https://www.instagram.com/p/CKKnpw1h7il/?igshid=1unyjyc0ry1lw) | []() |   | 00:34:47.000
 [Nature Confrontation](https://www.instagram.com/p/CL7XCc_B3ab/?igshid=18j4bjjxn6156) | []() |   | 00:36:04.899
 [CHAMP](https://www.instagram.com/p/CLW92a6hdDZ/?igshid=tjude4nm20vt) | []() |   | 00:39:45.200
