@@ -8,73 +8,85 @@ Version 20210105 (Archive) Length: 00:57:33, contents:
 
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[JACK](https://www.instagram.com/p/CL6u-JKhTtm/?igshid=mhha9nhz7l4g) [READY](https://www.instagram.com/p/CL6wVkrhJ81/?igshid=1742hz0d9lmsm) | []() |   | 00:00:00.000
-[MARY](https://www.instagram.com/p/CKcZsJ4Bbec/?igshid=1gfic9ue3yepc) | []() |   | 00:00:17.866
-[FOR-BIDDEN](https://www.instagram.com/p/CKcZ4CVhr6R/?igshid=uilgi6h4hzjt) | []() |   | 00:01:17.933
-[LAWN ORNAMENTS UNITE](https://www.instagram.com/p/CKcaHP4h5eL/?igshid=idri2gzb0hrn) | []() |   | 00:01:52.299
-[ORIGINAL](https://www.instagram.com/p/CKcadHmh51-/?igshid=ly6cibw358mr) | []() |   | 00:02:17.267
-[Meaningful Zooms](https://www.instagram.com/p/CL6zBgJBpTo/?igshid=1tsgseo1ljxuf) | []() |   | 00:02:45.866
-[VIDEWO](https://www.instagram.com/p/CKcat7dhMaT/?igshid=ansn128cvrpp) | []() |   | 00:02:56.533
-[Boots](https://www.instagram.com/p/CL7H4SdB-re/?igshid=16r224cosktwa) | []() |   | 00:03:18.600
-[ZODIAC](https://www.instagram.com/p/CKca-ZDhEL7/?igshid=1xodc8x6zkllh) | []() |   | 00:03:41.000
-[Gordon v Blue Suit](https://www.instagram.com/p/CL7IQ_OBVRz/?igshid=upxte7qh4au8) | []() |   | 00:04:24.800
-[SAMWON](https://www.instagram.com/p/CKcbR9Vhh9E/?igshid=1t0ie5r08o7e2) | []() |   | 00:04:52.933
-[Kamen Rider? Credits](https://www.instagram.com/p/CL7IpTFht6P/?igshid=ebg15xujf3qd) | []() |   | 00:05:14.600
-[Time Gauntlet](https://www.instagram.com/p/CL7I0ZXhu1t/?igshid=1n8rkl0j043kb) | []() |   | 00:06:02.600
-[PRESENTEERT](https://www.instagram.com/p/CKcbYxfhfNz/?igshid=zekt9xnxizy6) | []() |   | 00:06:21.633
-[Voltes V](https://www.instagram.com/p/CL7JQfxhhRE/?igshid=19m9ajqgyadto) | []() |   | 00:06:42.099
-[Cops Kill Time](https://www.instagram.com/p/CL7JZHwB2UJ/?igshid=14x0zk2o5tbh6) | []() |   | 00:08:02.566
-[GOLDEN HARVEST](https://www.instagram.com/p/CKcbfpOBvoG/?igshid=ny3nukybmssf) | []() |   | 00:08:35.366
-[Nature Practice](https://www.instagram.com/p/CL7J4P4Bk9r/?igshid=8kfxg06gen6b) | []() |   | 00:09:00.633
-[BHANU](https://www.instagram.com/p/CKcboPMBK_p/?igshid=nnl3raq53b04) | []() |   | 00:09:11.667
-[Nature Full](https://www.instagram.com/p/CL7KLRCBeRw/?igshid=u8y7xyiemv1v) | []() |   | 00:09:48.800
-[OLYMPIC](https://www.instagram.com/p/CKcb1XuBu6m/?igshid=fw6tne8rairn) | []() |   | 00:12:51.966
-[Cemetery Hostage Corridor](https://www.instagram.com/p/CL7KzQPhM1I/?igshid=1qvgn36tnns4o) | []() |   | 00:13:02.099
-[Shadow Car Assassin](https://www.instagram.com/p/CL7K9laBVtY/?igshid=18i6unkrt3m9b) | []() |   | 00:16:53.699
-[MY HERT](https://www.instagram.com/p/CKzE3n9h871/?igshid=125553syt87ox) | []() |   | 00:17:37.800
-[Wat doe jij hier](https://www.instagram.com/p/CL7SEXSh0j0/?igshid=94k9mn3m50yb) | []() |   | 00:19:00.800
-[GONG SHIN](https://www.instagram.com/p/CKcb89GB4dU/?igshid=1wbmtedbncwto) | []() |   | 00:19:19.433
-[Ultra-Mad at Baltan](https://www.instagram.com/p/CL7SSRNhEcx/?igshid=f9o60g4ofq7h) | []() |   | 00:19:23.899
-[Ninja Silent Assassin Credits](https://www.instagram.com/p/CL7S4IcB6_Q/?igshid=62foghzm0a5r) | []() |   | 00:20:53.733
-[HANG LUNG WAVE](https://www.instagram.com/p/CKccGpLBsjg/?igshid=eht87oyktf0v) | []() |   | 00:22:42.499
-[Bus Window Stunt](https://www.instagram.com/p/CL7TVCqBelp/?igshid=1tdhqiglkd0xh) | []() |   | 00:23:10.000
-[IFD STAR WARS](https://www.instagram.com/p/CKccNEAhrmS/?igshid=12ug2ratz3ek6) | []() |   | 00:24:30.666
-[Ninja Kyle MacLachlan](https://www.instagram.com/p/CL7TjPPBvYF/?igshid=28rvk2nbgbry) | []() |   | 00:24:48.266
-[CHAIYO](https://www.instagram.com/p/CKccdwqhtsa/?igshid=1aiyqowq5j21p) | []() |   | 00:26:04.366
-[Title Drop](https://www.instagram.com/p/CL7Usi6h3i8/?igshid=16tq3wokofan0) | []() |   | 00:26:28.533
-[ATLAS](https://www.instagram.com/p/CKccp84Bq6B/?igshid=k80a7pyv0x49) | []() |   | 00:27:16.433
-[Golgom plot](https://www.instagram.com/p/CL7U1uEhdpg/?igshid=kkkiexdsxwd) | []() |   | 00:27:34.166
-[R Harrison Jr vs Alphonse](https://www.instagram.com/p/CL7U8o1hN8X/?igshid=rgzc9z1kj422) | []() |   | 00:27:49.533
-[FUN](https://www.instagram.com/p/CL7VFBXh0BY/?igshid=1qp734rgy847c) | []() |   | 00:28:20.266
-[Spider Melancholy Machine](https://www.instagram.com/p/CL7VLnvBAY9/?igshid=1rdpdpbwo0n9t) | []() |   | 00:28:39.133
-[AB COLLECTION](https://www.instagram.com/p/CKcdKjkBjQ9/?igshid=jj4drza5eq80) | []() |   | 00:29:32.899
-[TWE](https://www.instagram.com/p/CKcdQgrBN3B/?igshid=1q3a31qpz4u9e) | []() |   | 00:30:23.066
-[The Gaman](https://www.instagram.com/p/CL7VoZ6hqdH/?igshid=1ln7f5a0uw72h) | []() |   | 00:30:27.066
-[Commercials 1: Monkey Walkman](https://www.instagram.com/p/CL7V4nQBTki/?igshid=lyu7r5k1lylv) | []() |   | 00:32:53.267
-[OH](https://www.instagram.com/p/CKKp8eVhIAY/?igshid=tzxyk9fuui9f) | []() |   | 00:33:04
-[Commercials 2: Toyota](https://www.instagram.com/p/CL7V95NBKAo/?igshid=o3g9nl6p24dt), [Satellite Dish](https://www.instagram.com/p/CL7WE_tBKY7/?igshid=1uc63mwhjvpok), [Weather Slate](https://www.instagram.com/p/CL7WOApBZsR/?igshid=4adyhqe16uzf), [Cruise](https://www.instagram.com/p/CL7WV8lh6wK/?igshid=vt87w0vojatu) | []() |   | 00:33:05.366
-[SEASIDE](https://www.instagram.com/p/CKKnpw1h7il/?igshid=1unyjyc0ry1lw) | []() |   | 00:34:47.000
-[Nature Confrontation](https://www.instagram.com/p/CL7XCc_B3ab/?igshid=18j4bjjxn6156) | []() |   | 00:36:04.899
-[CHAMP](https://www.instagram.com/p/CLW92a6hdDZ/?igshid=tjude4nm20vt) | []() |   | 00:39:45.200
-[Dining Room Fight 1](https://www.instagram.com/p/CL7Xo4ihN-R/?igshid=upcdgs7aeupw) | []() |   | 00:40:00.166
-[GOODTIMES](https://www.instagram.com/p/CLWwHyvBf3U/?igshid=17rs7bno549wa) | []() |   | 00:42:24.200
-[Dining Room Fight 2](https://www.instagram.com/p/CL7X5HNBMNj/?igshid=kfod0b859klf) | []() |   | 00:42:54.299
-[EMOTION](https://www.instagram.com/p/CKcdWdXBL97/?igshid=1dgpeuc9pmpqp) | []() |   | 00:44:20.099
-[Providus](https://www.instagram.com/p/CL7Yao8hkGx/?igshid=1a5v1kr9ad738) | []() |   | 00:44:39.966
-[YE-](https://www.instagram.com/p/CLWxIN-BzYa/?igshid=1fiquje6ykx5u) | []() |   | 00:46:15.366
-[Cuffed Fancy Dress "Ninja"](https://www.instagram.com/p/CL7bjFgBALE/?igshid=s8i08aqtmacy) | []() |   | 00:46:53.699
-[2 YR L8R HK](https://www.instagram.com/p/CKeGNCAhLcy/?igshid=1ot8ltp324yzh) | []() |   | 00:47:32.699
-[HONG KONG?](https://www.instagram.com/p/CLWxRmWhhNV/?igshid=1is7cjlebljj4) | []() |   | 00:47:35.133
-[HARRY LOOK](https://www.instagram.com/p/CKKZUo7B6iw/?igshid=1b85tx387r9p0) | []() |   | 00:47:41.233
-[THEN](https://www.instagram.com/p/CKcep5vBR2X/?igshid=dk13qwgxkyyl) | []() |   | 00:48:44.733
-[LET'S FIND OUT](https://www.instagram.com/p/CKcewh2hr7H/?igshid=1faf9re3vs177) | []() |   | 00:48:59.200
-[EZ MOVIE](https://www.instagram.com/p/CKKZeSmhBZD/?igshid=1db2qfv7pct5z) | []() |   | 00:49:25.866
-[FROM NATION-AL.](https://www.instagram.com/p/CKcfUSmB-6Z/?igshid=zrfltyx6lebi) | []() |   | 00:49:52.533
-[SCAM LORD](https://www.instagram.com/p/CKcfbOShgA1/?igshid=bdu56nqxz3dk) | []() |   | 00:49:54.699
-[Voltes V Formation](https://www.instagram.com/p/CL7cZKWBDcn/?igshid=17fx0m23f63k0) | []() |   | 00:50:07.800
-[CHIKARA](https://www.instagram.com/p/CKcfmkKhU82/?igshid=19fw33s7mr34f) | []() |   | 00:52:02.233
-[NINJA HILL](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=1fzt1ppliokgl) | []() |   | 00:52:35.200
-[LATE STEVE](https://www.instagram.com/p/CKfZ2--hl9B/?igshid=133o80u5nsgqx) | []() |   | 00:53:38.666
-[Yeoh Ribbons](https://www.instagram.com/p/CL7dGITBaZY/?igshid=1qohkb1r7wjc2) | []() |   | 00:54:00.433
-[BERL](https://www.instagram.com/p/CKKxatiBWlr/?igshid=cy6806nypjz8) | []() |   | 00:56:45.499
+[JACK READY](https://www.instagram.com/p/CL6u-JKhTtm/?igshid=mhha9nhz7l4g) | [(recurring)]() |   | 00:00:00.000
+[JACK READY](https://www.instagram.com/p/CL6wVkrhJ81/?igshid=1742hz0d9lmsm) | []() |   | 00:00:14
+[MARY](https://www.instagram.com/p/CKcZsJ4Bbec/?igshid=1gfic9ue3yepc) | [(known)]() |   | 00:00:17.866
+[FOR-BIDDEN](https://www.instagram.com/p/CKcZ4CVhr6R/?igshid=uilgi6h4hzjt) | [(known)]() |   | 00:01:17.933
+[LAWN ORNAMENTS UNITE](https://www.instagram.com/p/CKcaHP4h5eL/?igshid=idri2gzb0hrn) | [(known)]() |   | 00:01:52.299
+[ORIGINAL](https://www.instagram.com/p/CKcadHmh51-/?igshid=ly6cibw358mr) | [(known)]() |   | 00:02:17.267
+[Meaningful Zooms](https://www.instagram.com/p/CL6zBgJBpTo/?igshid=1tsgseo1ljxuf) | [Ninja Warriors from Beyond at 78:03](https://youtu.be/teJ48iWUO48?t=4683) |   | 00:02:45.866
+[VIDEWO](https://www.instagram.com/p/CKcat7dhMaT/?igshid=ansn128cvrpp) | [(known)]() |   | 00:02:56.533
+[Boots](https://www.instagram.com/p/CL7H4SdB-re/?igshid=16r224cosktwa) | [Ninja: Silent Assassin at 71:40](https://youtu.be/JNgfixFG6zY?t=4300) |   | 00:03:18.600
+[ZODIAC](https://www.instagram.com/p/CKca-ZDhEL7/?igshid=1xodc8x6zkllh) | [(known)]() |   | 00:03:41.000
+[Gordon v Blue Suit](https://www.instagram.com/p/CL7IQ_OBVRz/?igshid=upxte7qh4au8) | [Ninja: Silent Assassin at 73:27](https://youtu.be/JNgfixFG6zY?t=4407) |   | 00:04:24.800
+[SAMWON](https://www.instagram.com/p/CKcbR9Vhh9E/?igshid=1t0ie5r08o7e2) | [(known)]() |   | 00:04:52.933
+[Kamen Amazon End Credits](https://www.instagram.com/p/CL7IpTFht6P/?igshid=ebg15xujf3qd) | [Kamen Amazon End Credits](https://youtu.be/lUIq-FIQ0oA?t=1411) |   | 00:05:14.600
+[Kamen Amazon End Credits]() | [Kamen Rider Amazon Theme](https://youtu.be/wYHDAf6xidA) |   | 00:05:57.600
+[Time Gauntlet](https://www.instagram.com/p/CL7I0ZXhu1t/?igshid=1n8rkl0j043kb) | [TimeRangers Episode 2 after opening credits](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) |   | 00:06:02.600
+[PRESENTEERT](https://www.instagram.com/p/CKcbYxfhfNz/?igshid=zekt9xnxizy6) | [(known)]() |   | 00:06:21.633
+[Voltes V](https://www.instagram.com/p/CL7JQfxhhRE/?igshid=19m9ajqgyadto) | [Voltes V intro](https://www.youtube.com/watch?v=1d13yuELnx8) |   | 00:06:42.099
+[Voltes V]() | [Voltes V Theme](https://youtu.be/AL7ZEw-LKMI) |   | 00:08:01.800
+[Cops Kill Time](https://www.instagram.com/p/CL7JZHwB2UJ/?igshid=14x0zk2o5tbh6) | [Timeranger episode 2 at ?](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) |   | 00:08:02.566
+[GOLDEN HARVEST](https://www.instagram.com/p/CKcbfpOBvoG/?igshid=ny3nukybmssf) | [(known)]() |   | 00:08:35.366
+[Nature Practice](https://www.instagram.com/p/CL7J4P4Bk9r/?igshid=8kfxg06gen6b) | [Super Power at 43:46](https://youtu.be/zxqrSmkKkUk?t=2626) |   | 00:09:00.633
+[BHANU](https://www.instagram.com/p/CKcboPMBK_p/?igshid=nnl3raq53b04) | [(known)]() |   | 00:09:11.667
+[Nature Full](https://www.instagram.com/p/CL7KLRCBeRw/?igshid=u8y7xyiemv1v) | [Super Power at 43:46](https://youtu.be/zxqrSmkKkUk?t=2626) |   | 00:09:48.800
+[Nature Full]() | [Ten Commandments Theme](https://youtu.be/1lPCFW-LNMQ) |   | 00:12:51.033
+[OLYMPIC](https://www.instagram.com/p/CKcb1XuBu6m/?igshid=fw6tne8rairn) | [(known)]() |   | 00:12:51.966
+[Cemetery Hostage Corridor](https://www.instagram.com/p/CL7KzQPhM1I/?igshid=1qvgn36tnns4o) | [Ninja Warriors from Beyond at 25:15](https://youtu.be/teJ48iWUO48?t=1515) |   | 00:13:02.099
+[Cemetery Hostage Corridor]() | [Tangerine Dream - Horizon](https://youtu.be/I5x7wK7GDUs?t=910) |   | 00:16:48.933
+[Shadow Car Assassin](https://www.instagram.com/p/CL7K9laBVtY/?igshid=18i6unkrt3m9b) | [Unknown IFD?](?) |   | 00:16:53.699
+[MY HERT](https://www.instagram.com/p/CKzE3n9h871/?igshid=125553syt87ox) | [(known)]() |   | 00:17:37.800
+[Wat doe jij hier](https://www.instagram.com/p/CL7SEXSh0j0/?igshid=94k9mn3m50yb) | [Ninja Warriors from Beyond at 35:41](https://youtu.be/teJ48iWUO48?t=2141) |   | 00:19:00.800
+[GONG SHIN](https://www.instagram.com/p/CKcb89GB4dU/?igshid=1wbmtedbncwto) | [(known)]() |   | 00:19:19.433
+[Ultra-Mad at Baltan](https://www.instagram.com/p/CL7SSRNhEcx/?igshid=f9o60g4ofq7h) | [Ultraman 80 Ep 45 at 0:40](https://youtu.be/m2Tbbpnd08s?t=40) |   | 00:19:23.899
+[Ninja Silent Assassin Credits](https://www.instagram.com/p/CL7S4IcB6_Q/?igshid=62foghzm0a5r) | [Ninja: Silent Assassin til 1:46](https://www.youtube.com/watch?v=JNgfixFG6zY) |   | 00:20:53.733
+[Ninja Silent Assassin Credits]() | [Jan Hammer - Miami Vice Theme](https://www.youtube.com/watch?v=PZIA5GJ26IE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=38) |   | 00:22:34.566
+[HANG LUNG WAVE](https://www.instagram.com/p/CKccGpLBsjg/?igshid=eht87oyktf0v) | [(known)]() |   | 00:22:42.499
+[Bus Window Stunt](https://www.instagram.com/p/CL7TVCqBelp/?igshid=1tdhqiglkd0xh) | [Ninja: Silent Assassin at 63:08](https://youtu.be/JNgfixFG6zY?t=3788) |   | 00:23:10.000
+[Bus Window Stunt]() | [Genesis - Tonight Tonight Tonight](https://www.youtube.com/watch?v=dGYz2E7kTFo&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=35) |   | 00:23:55.066
+[IFD STAR WARS](https://www.instagram.com/p/CKccNEAhrmS/?igshid=12ug2ratz3ek6) | [(known)]() |   | 00:24:30.666
+[Ninja Teleports Clothes](https://www.instagram.com/p/CL7TjPPBvYF/?igshid=28rvk2nbgbry) | [Ninja Warriors from Beyond at 29:03 (featuring Danny Raisebeck)](https://youtu.be/teJ48iWUO48?t=1743) |   | 00:24:48.266
+[CHAIYO](https://www.instagram.com/p/CKccdwqhtsa/?igshid=1aiyqowq5j21p) | [(known)]() |   | 00:26:04.366
+[Title Drop](https://www.instagram.com/p/CL7Usi6h3i8/?igshid=16tq3wokofan0) | [Timeranger ep 2 at ?](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) |   | 00:26:28.533
+[ATLAS](https://www.instagram.com/p/CKccp84Bq6B/?igshid=k80a7pyv0x49) | [(known)]() |   | 00:27:16.433
+[Golgom plot](https://www.instagram.com/p/CL7U1uEhdpg/?igshid=kkkiexdsxwd) | [Kamen Rider Black ep 39 at 7:07](https://archive.org/details/699FPJPSIVW6PFIIQUUAD?start=427) |   | 00:27:34.166
+[R Harrison Jr vs Alphonse](https://www.instagram.com/p/CL7U8o1hN8X/?igshid=rgzc9z1kj422) | [Ninja: Silent Assassin at 72:08](https://youtu.be/JNgfixFG6zY?t=4328) |   | 00:27:49.533
+[FUN](https://www.instagram.com/p/CL7VFBXh0BY/?igshid=1qp734rgy847c) | [(recurring)]() |   | 00:28:20.266
+[Spider Melancholy Machine](https://www.instagram.com/p/CL7VLnvBAY9/?igshid=1rdpdpbwo0n9t) | [Spider-Man Japan End Credits](https://youtu.be/15MsMjKn_hI) |   | 00:28:39.133
+[AB COLLECTION](https://www.instagram.com/p/CKcdKjkBjQ9/?igshid=jj4drza5eq80) | [(known)]() |   | 00:29:32.899
+[TWE](https://www.instagram.com/p/CKcdQgrBN3B/?igshid=1q3a31qpz4u9e) | [(known)]() |   | 00:30:23.066
+[The Gaman](https://www.instagram.com/p/CL7VoZ6hqdH/?igshid=1ln7f5a0uw72h) | [60 Minutes: The Gaman](https://www.youtube.com/watch?v=CXetSUG3KfI) |   | 00:30:27.066
+[Commercials 1](https://www.instagram.com/p/CL7V4nQBTki/?igshid=lyu7r5k1lylv) | [Monkey Walkman ad](https://youtu.be/VX9chxWn6cU) |   | 00:32:53.267
+[OH](https://www.instagram.com/p/CKKp8eVhIAY/?igshid=tzxyk9fuui9f) | [(recurring)]() |   | 00:33:04
+[Commercials 2](https://www.instagram.com/p/CL7V95NBKAo/?igshid=o3g9nl6p24dt) | [JOTX Commercial block Toyota](https://archive.org/details/JPCM_52_1988?start=345) |   | 00:33:05.366
+[CM Toyota]() | [Tomoyo Harada](https://youtu.be/fvD5yRWau14) |   | 00:33:06.099
+[CM Satellite Dish](https://www.instagram.com/p/CL7WE_tBKY7/?igshid=1uc63mwhjvpok) | [JOTX Commercial block Satellite, Weather Slate, Cruise](https://archive.org/details/JPCM_51_1988?start=907) |   | 00:33:19.633
+[CM Slate](https://www.instagram.com/p/CL7WOApBZsR/?igshid=4adyhqe16uzf) | [Slate]() |   | 00:33:49.533
+[CM Cruise](https://www.instagram.com/p/CL7WV8lh6wK/?igshid=vt87w0vojatu) | [Cruise]() |   | 00:33:54.499
+[SEASIDE](https://www.instagram.com/p/CKKnpw1h7il/?igshid=1unyjyc0ry1lw) | [(known)]() |   | 00:34:47.000
+[Nature Confrontation](https://www.instagram.com/p/CL7XCc_B3ab/?igshid=18j4bjjxn6156) | [Super Power at 32:05](https://youtu.be/zxqrSmkKkUk?t=1925) |   | 00:36:04.899
+[CHAMP](https://www.instagram.com/p/CLW92a6hdDZ/?igshid=tjude4nm20vt) | [(known)]() |   | 00:39:45.200
+[Dining Room Fight 1](https://www.instagram.com/p/CL7Xo4ihN-R/?igshid=upcdgs7aeupw) | [Ninja The Protector at 75:57](https://youtu.be/YT2yIPj0jhs?t=4557) |   | 00:40:00.166
+[GOODTIMES](https://www.instagram.com/p/CLWwHyvBf3U/?igshid=17rs7bno549wa) | [(known)]() |   | 00:42:24.200
+[Dining Room Fight 2](https://www.instagram.com/p/CL7X5HNBMNj/?igshid=kfod0b859klf) | [Ninja The Protector at 78:20](https://youtu.be/YT2yIPj0jhs?t=4700) |   | 00:42:54.299
+[Dining Room Fight 2]() | [Herbie Hancock - Death Wish Soundtrack at ?](https://youtu.be/918PitSYsOI?t=462) |   | 00:44:19.533
+[EMOTION](https://www.instagram.com/p/CKcdWdXBL97/?igshid=1dgpeuc9pmpqp) | [(known)]() |   | 00:44:20.099
+[Providus](https://www.instagram.com/p/CL7Yao8hkGx/?igshid=1a5v1kr9ad738) | [TimeRangers Episode 2 at ?](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) |   | 00:44:39.966
+[YE-](https://www.instagram.com/p/CLWxIN-BzYa/?igshid=1fiquje6ykx5u) | [Ninja Kids (and the Samurai Sword) at ?](https://www.youtube.com/watch?v=wbWXIPadaY0) |   | 00:46:15.366
+[Cuffed Fancy Dress "Ninja"](https://www.instagram.com/p/CL7bjFgBALE/?igshid=s8i08aqtmacy) | [Ninja The Protector at 46:59](https://youtu.be/YT2yIPj0jhs?t=2819) |   | 00:46:53.699
+[2 YR L8R HK](https://www.instagram.com/p/CKeGNCAhLcy/?igshid=1ot8ltp324yzh) | [(recurring)]() |   | 00:47:32.699
+[HONG KONG?](https://www.instagram.com/p/CLWxRmWhhNV/?igshid=1is7cjlebljj4) | [(recurring)]() |   | 00:47:35.133
+[HARRY LOOK](https://www.instagram.com/p/CKKZUo7B6iw/?igshid=1b85tx387r9p0) | [(known)]() |   | 00:47:41.233
+[THEN](https://www.instagram.com/p/CKcep5vBR2X/?igshid=dk13qwgxkyyl) | [(known)]() |   | 00:48:44.733
+[LET'S FIND OUT](https://www.instagram.com/p/CKcewh2hr7H/?igshid=1faf9re3vs177) | [(known)]() |   | 00:48:59.200
+[EZ MOVIE](https://www.instagram.com/p/CKKZeSmhBZD/?igshid=1db2qfv7pct5z) | [(known)]() |   | 00:49:25.866
+[FROM NATION-AL.](https://www.instagram.com/p/CKcfUSmB-6Z/?igshid=zrfltyx6lebi) | [(known)]() |   | 00:49:52.533
+[SCAM LORD](https://www.instagram.com/p/CKcfbOShgA1/?igshid=bdu56nqxz3dk) | [(known)]() |   | 00:49:54.699
+[Voltes V Formation](https://www.instagram.com/p/CL7cZKWBDcn/?igshid=17fx0m23f63k0) | [Voltes V Episode 1 at +2:01](https://youtu.be/qvjf4ejEVg0?t=121) |   | 00:50:07.800
+[CHIKARA](https://www.instagram.com/p/CKcfmkKhU82/?igshid=19fw33s7mr34f) | [(known)]() |   | 00:52:02.233
+[NINJA HILL](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=1fzt1ppliokgl) | [(known)]() |   | 00:52:35.200
+[LATE STEVE](https://www.instagram.com/p/CKfZ2--hl9B/?igshid=133o80u5nsgqx) | [(known)]() |   | 00:53:38.666
+[Yeoh Ribbons](https://www.instagram.com/p/CL7dGITBaZY/?igshid=1qohkb1r7wjc2) | [(Comet) Butterfly and Sword at 73:18](https://youtu.be/Vqd5jqBe8tA?t=4398) |   | 00:54:00.433
+[BERL](https://www.instagram.com/p/CKKxatiBWlr/?igshid=cy6806nypjz8) | [(known)]() |   | 00:56:45.499
 
