@@ -26,22 +26,18 @@ Screenshots | Video Source | Music Source | Notes
 [Cops Kill Time](https://www.instagram.com/p/CL7JZHwB2UJ/?igshid=14x0zk2o5tbh6) | [Timeranger episode 2 at ?](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) |   | 00:08:02.566
 [GOLDEN HARVEST](https://www.instagram.com/p/CKcbfpOBvoG/?igshid=16a1nxsn55ip0) | [Golden Harvest video logo](https://youtu.be/r22oFniTuQ0?t=97) | Joseph Koo - Golden Harvest | 00:08:35.366
 [Nature Practice](https://www.instagram.com/p/CL7J4P4Bk9r/?igshid=8kfxg06gen6b) | [Super Power at 43:46](https://youtu.be/zxqrSmkKkUk?t=2626) |   | 00:09:00.633
-[BHANU](https://www.instagram.com/p/CKcboPMBK_p/?igshid=nnl3raq53b04) | [(known)]() |   | 00:09:11.667
-[Nature Full](https://www.instagram.com/p/CL7KLRCBeRw/?igshid=u8y7xyiemv1v) | [Super Power at 43:46](https://youtu.be/zxqrSmkKkUk?t=2626) |   | 00:09:48.800
-[Nature Full]() | [Ten Commandments Theme](https://youtu.be/1lPCFW-LNMQ) |   | 00:12:51.033
-[OLYMPIC](https://www.instagram.com/p/CKcb1XuBu6m/?igshid=fw6tne8rairn) | [(known)]() |   | 00:12:51.966
-[Cemetery Hostage Corridor](https://www.instagram.com/p/CL7KzQPhM1I/?igshid=1qvgn36tnns4o) | [Ninja Warriors from Beyond at 25:15](https://youtu.be/teJ48iWUO48?t=1515) |   | 00:13:02.099
-[Cemetery Hostage Corridor]() | [Tangerine Dream - Horizon](https://youtu.be/I5x7wK7GDUs?t=910) |   | 00:16:48.933
+[Bhanu](https://www.instagram.com/p/CKcboPMBK_p/?igshid=1zlz5018opdn) | [Bhanu Art Creations video logo](https://youtu.be/MWB2s8nqkDs) |   | 00:09:11.667
+[Nature Full](https://www.instagram.com/p/CL7KLRCBeRw/?igshid=u8y7xyiemv1v) | [Super Power at 43:46](https://youtu.be/zxqrSmkKkUk?t=2626) | [Ten Commandments Theme](https://youtu.be/1lPCFW-LNMQ) | 00:09:48.800
+[Olympic](https://www.instagram.com/p/CKcb1XuBu6m/?igshid=3ihwo31tkxe6) | [Olympic video logo](https://youtu.be/fKASB65a1As) | [Jean-Michel Jarre - Orient Express](https://www.youtube.com/watch?v=urwcXKY91y0&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=61) | 00:12:51.966
+[Cemetery Hostage Corridor](https://www.instagram.com/p/CL7KzQPhM1I/?igshid=1qvgn36tnns4o) | [Ninja Warriors from Beyond at 25:15](https://youtu.be/teJ48iWUO48?t=1515) | [Tangerine Dream - Horizon](https://youtu.be/I5x7wK7GDUs?t=910) | 00:13:02.099
 [Shadow Car Assassin](https://www.instagram.com/p/CL7K9laBVtY/?igshid=18i6unkrt3m9b) | [Unknown IFD?](?) |   | 00:16:53.699
-[MY HERT](https://www.instagram.com/p/CKzE3n9h871/?igshid=125553syt87ox) | [(known)]() |   | 00:17:37.800
+[Your Hert](https://www.instagram.com/p/CKzE3n9h871/) | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26?t=41) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | 00:17:37.800
 [Wat doe jij hier](https://www.instagram.com/p/CL7SEXSh0j0/?igshid=94k9mn3m50yb) | [Ninja Warriors from Beyond at 35:41](https://youtu.be/teJ48iWUO48?t=2141) |   | 00:19:00.800
-[GONG SHIN](https://www.instagram.com/p/CKcb89GB4dU/?igshid=1wbmtedbncwto) | [(known)]() |   | 00:19:19.433
+[GONG SHIN](https://www.instagram.com/p/CKcb89GB4dU/?igshid=1wbmtedbncwto) | [Ocean Shores video logo serpent](https://youtu.be/ETMZBuCew0o?t=16) |   | 00:19:19.433
 [Ultra-Mad at Baltan](https://www.instagram.com/p/CL7SSRNhEcx/?igshid=f9o60g4ofq7h) | [Ultraman 80 Ep 45 at 0:40](https://youtu.be/m2Tbbpnd08s?t=40) |   | 00:19:23.899
-[Ninja Silent Assassin Credits](https://www.instagram.com/p/CL7S4IcB6_Q/?igshid=62foghzm0a5r) | [Ninja: Silent Assassin til 1:46](https://www.youtube.com/watch?v=JNgfixFG6zY) |   | 00:20:53.733
-[Ninja Silent Assassin Credits]() | [Jan Hammer - Miami Vice Theme](https://www.youtube.com/watch?v=PZIA5GJ26IE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=38) |   | 00:22:34.566
-[HANG LUNG WAVE](https://www.instagram.com/p/CKccGpLBsjg/?igshid=eht87oyktf0v) | [(known)]() |   | 00:22:42.499
-[Bus Window Stunt](https://www.instagram.com/p/CL7TVCqBelp/?igshid=1tdhqiglkd0xh) | [Ninja: Silent Assassin at 63:08](https://youtu.be/JNgfixFG6zY?t=3788) |   | 00:23:10.000
-[Bus Window Stunt]() | [Genesis - Tonight Tonight Tonight](https://www.youtube.com/watch?v=dGYz2E7kTFo&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=35) |   | 00:23:55.066
+[Ninja Silent Assassin Credits](https://www.instagram.com/p/CL7S4IcB6_Q/?igshid=62foghzm0a5r) | [Ninja: Silent Assassin til 1:46](https://www.youtube.com/watch?v=JNgfixFG6zY) | [Jan Hammer - Miami Vice Theme](https://www.youtube.com/watch?v=PZIA5GJ26IE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=38) | 00:20:53.733
+[Hang Lung wave](https://www.instagram.com/p/CKccGpLBsjg/?igshid=1t8n4vk639u6m) |[Ocean Shores video logo wave](https://youtu.be/2jueU05oleU) |   | 00:22:42.499
+[Bus Window Stunt](https://www.instagram.com/p/CL7TVCqBelp/?igshid=1tdhqiglkd0xh) | [Ninja: Silent Assassin at 63:08](https://youtu.be/JNgfixFG6zY?t=3788) | [Genesis - Tonight Tonight Tonight](https://www.youtube.com/watch?v=dGYz2E7kTFo&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=35) | 00:23:10.000
 [IFD STAR WARS](https://www.instagram.com/p/CKccNEAhrmS/?igshid=12ug2ratz3ek6) | [(known)]() |   | 00:24:30.666
 [Ninja Teleports Clothes](https://www.instagram.com/p/CL7TjPPBvYF/?igshid=28rvk2nbgbry) | [Ninja Warriors from Beyond at 29:03 (featuring Danny Raisebeck)](https://youtu.be/teJ48iWUO48?t=1743) |   | 00:24:48.266
 [CHAIYO](https://www.instagram.com/p/CKccdwqhtsa/?igshid=1aiyqowq5j21p) | [(known)]() |   | 00:26:04.366
