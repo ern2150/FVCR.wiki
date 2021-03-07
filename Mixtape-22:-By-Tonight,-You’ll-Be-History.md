@@ -6,3 +6,6 @@ Easy:
 
 Medium:  
 Used tilde-A and keyword VHS: [VISÃO VIDEO apresenta](https://youtu.be/we3K4KtmQzw)
+
+Hard:  
+Filmark movie with lots of Anglo names in credits over military action.  No entry in Codex.
