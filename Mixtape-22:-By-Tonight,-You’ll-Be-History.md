@@ -37,4 +37,4 @@ Super Platoon Cast: https://m.imdb.com/title/tt2496166/fullcredits/cast?ref_=m_t
 
 [Super Platoon opening](https://youtu.be/qET370uwI3M)
 
-- Balcony/roof with scaffolding where man in black t-shirt is tied up, large white sub-title "HONG KONG".  Torturer (who is wearing one of the IFD Jackets of Invincibility) speaks the TITLE DROP.  Maybe given that significance someone ID'd the movie in my chat notes, which are organized by broadcast -- time to update the wiki header.
+- Balcony/roof with scaffolding where man in black t-shirt is tied up, large white sub-title "HONG KONG".  Torturer (who is wearing one of the IFD Jackets of Invincibility) speaks the TITLE DROP.  Maybe given that significance someone ID'd the movie in my chat notes, which are organized by broadcast -- time to update the wiki header.  Woman higher on roof shoots torturer and then man in black's bonds, freeing him.  He joins her and wants her to leave with him, but she tells "Hank" to just go.
