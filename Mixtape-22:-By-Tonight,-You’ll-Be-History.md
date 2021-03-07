@@ -9,3 +9,17 @@ Used tilde-A and keyword VHS: [VISÃO VIDEO apresenta](https://youtu.be/we3K4Ktm
 
 Hard:  
 Filmark movie with lots of Anglo names in credits over military action.  No entry in Codex.
+Credits:
+Name | Role
+-|-
+Christ Hanna | film (director?)
+Barry Hyman | starring
+Kevin Brooks | starring
+Rachel Sheen | starring
+Albert Wilton | starring
+David Arch | with (actor)
+William Quaid | with
+Joe Fields | with
+Sally Short | with
+Stuart Lyne | and (actor)
+
