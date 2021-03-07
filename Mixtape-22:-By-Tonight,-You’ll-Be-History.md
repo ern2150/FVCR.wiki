@@ -29,4 +29,4 @@ Super Platoon Cast: https://m.imdb.com/title/tt2496166/fullcredits/cast?ref_=m_t
 
 [Super Platoon opening](https://youtu.be/qET370uwI3M)
 
-- Balcony/roof with scaffolding where man in black t-shirt is tied up, large white sub-title "HONG KONG".
+- Balcony/roof with scaffolding where man in black t-shirt is tied up, large white sub-title "HONG KONG".  Torturer (who is wearing one of the IFD Jackets of Invincibility) speaks the TITLE DROP.
