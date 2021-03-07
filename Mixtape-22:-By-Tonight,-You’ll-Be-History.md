@@ -24,3 +24,5 @@ Sally Short | with
 Stuart Lyne | and (actor) | https://m.imdb.com/name/nm8215025/ only credit: Super Platoon
 
 Super Platoon Cast: https://m.imdb.com/title/tt2496166/fullcredits/cast?ref_=m_tt_cl_sc
+
+[Super Platoon opening](https://youtu.be/qET370uwI3M)
