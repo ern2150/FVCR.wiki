@@ -38,11 +38,11 @@ Screenshots | Video Source | Music Source | Notes
 [Ninja Silent Assassin Credits](https://www.instagram.com/p/CL7S4IcB6_Q/?igshid=62foghzm0a5r) | [Ninja: Silent Assassin til 1:46](https://www.youtube.com/watch?v=JNgfixFG6zY) | [Jan Hammer - Miami Vice Theme](https://www.youtube.com/watch?v=PZIA5GJ26IE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=38) | 00:20:53.733
 [Hang Lung wave](https://www.instagram.com/p/CKccGpLBsjg/?igshid=1t8n4vk639u6m) |[Ocean Shores video logo wave](https://youtu.be/2jueU05oleU) |   | 00:22:42.499
 [Bus Window Stunt](https://www.instagram.com/p/CL7TVCqBelp/?igshid=1tdhqiglkd0xh) | [Ninja: Silent Assassin at 63:08](https://youtu.be/JNgfixFG6zY?t=3788) | [Genesis - Tonight Tonight Tonight](https://www.youtube.com/watch?v=dGYz2E7kTFo&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=35) | 00:23:10.000
-[IFD STAR WARS](https://www.instagram.com/p/CKccNEAhrmS/?igshid=12ug2ratz3ek6) | [(known)]() |   | 00:24:30.666
+[George Joseph Lai Lucas](https://www.instagram.com/p/CKccNEAhrmS/?igshid=1sosetkr7eaxv) | [IFD Films and Arts logo](https://youtu.be/XZJ7GwmVTfk) |   | 00:24:30.666
 [Ninja Teleports Clothes](https://www.instagram.com/p/CL7TjPPBvYF/?igshid=28rvk2nbgbry) | [Ninja Warriors from Beyond at 29:03 (featuring Danny Raisebeck)](https://youtu.be/teJ48iWUO48?t=1743) |   | 00:24:48.266
-[CHAIYO](https://www.instagram.com/p/CKccdwqhtsa/?igshid=1aiyqowq5j21p) | [(known)]() |   | 00:26:04.366
+[LSD Thai](https://www.instagram.com/p/CKccdwqhtsa/?igshid=1pfrqrnpga15m) | [Chaiyo video logo](https://www.youtube.com/watch?v=YSEqk5rEVkY) |   | 00:26:04.366
 [Title Drop](https://www.instagram.com/p/CL7Usi6h3i8/?igshid=16tq3wokofan0) | [Timeranger ep 2 at ?](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) |   | 00:26:28.533
-[ATLAS](https://www.instagram.com/p/CKccp84Bq6B/?igshid=k80a7pyv0x49) | [(known)]() |   | 00:27:16.433
+[Atlas](https://www.instagram.com/p/CKccp84Bq6B/?igshid=1sxzd5ns4zivr) | [atlas video logo](https://youtu.be/XXBxgg9C0AA) | [Space...Face?](https://youtu.be/S_btO0kAs8I?t=98) | 00:27:16.433
 [Golgom plot](https://www.instagram.com/p/CL7U1uEhdpg/?igshid=kkkiexdsxwd) | [Kamen Rider Black ep 39 at 7:07](https://archive.org/details/699FPJPSIVW6PFIIQUUAD?start=427) |   | 00:27:34.166
 [R Harrison Jr vs Alphonse](https://www.instagram.com/p/CL7U8o1hN8X/?igshid=rgzc9z1kj422) | [Ninja: Silent Assassin at 72:08](https://youtu.be/JNgfixFG6zY?t=4328) |   | 00:27:49.533
 [FUN](https://www.instagram.com/p/CL7VFBXh0BY/?igshid=1qp734rgy847c) | [(recurring)]() |   | 00:28:20.266
