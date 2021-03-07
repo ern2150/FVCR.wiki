@@ -14,19 +14,17 @@ Screenshots | Video Source | Music Source | Notes
 [Lawn ornaments unite!](https://www.instagram.com/p/CKcaHP4h5eL/?igshid=126ged6raiqph) | [Madballs Gross Jokes](https://www.youtube.com/watch?v=RSX88VHDCs0) | Voiceover reading | 00:01:52.299
 [Original](https://www.instagram.com/p/CKcadHmh51-/?igshid=1mflwrolapnmu) |[Original video logo](https://youtu.be/Y4f0n_kZar4) | [Space - Just Blue](https://www.youtube.com/watch?v=kLbU6sEm9iE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=68) | 00:02:17.267
 [Meaningful Zooms](https://www.instagram.com/p/CL6zBgJBpTo/?igshid=1tsgseo1ljxuf) | [Ninja Warriors from Beyond at 78:03](https://youtu.be/teJ48iWUO48?t=4683) |   | 00:02:45.866
-[VIDEWO](https://www.instagram.com/p/CKcat7dhMaT/?igshid=ansn128cvrpp) | [(known)]() |   | 00:02:56.533
+[VIDEWO](https://www.instagram.com/p/CKcat7dhMaT/?igshid=1iz8s2dzgwbgw) | [MegaKidsTV episode 19900805 at 4:13](https://youtu.be/1sySLj8MTg8?t=253) | [LINDBERG - Rush Life](https://open.spotify.com/track/2Dn1N4ZXHjrH5mVOS5EHCS?si=LfiNkhuuR7W3g4ndA6Lx5A) | 00:02:56.533
 [Boots](https://www.instagram.com/p/CL7H4SdB-re/?igshid=16r224cosktwa) | [Ninja: Silent Assassin at 71:40](https://youtu.be/JNgfixFG6zY?t=4300) |   | 00:03:18.600
-[ZODIAC](https://www.instagram.com/p/CKca-ZDhEL7/?igshid=1xodc8x6zkllh) | [(known)]() |   | 00:03:41.000
+[ZODIAC](https://www.instagram.com/p/CKca-ZDhEL7/?igshid=1gfzbk6bx2xuz) | [Zodiac video logo](https://youtu.be/r3TTGFfBV2E) | [War of the Worlds Musical - Eve of the War](https://www.youtube.com/watch?v=WsPoCMDEWeE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=70) | 00:03:41.000
 [Gordon v Blue Suit](https://www.instagram.com/p/CL7IQ_OBVRz/?igshid=upxte7qh4au8) | [Ninja: Silent Assassin at 73:27](https://youtu.be/JNgfixFG6zY?t=4407) |   | 00:04:24.800
-[SAMWON](https://www.instagram.com/p/CKcbR9Vhh9E/?igshid=1t0ie5r08o7e2) | [(known)]() |   | 00:04:52.933
-[Kamen Amazon End Credits](https://www.instagram.com/p/CL7IpTFht6P/?igshid=ebg15xujf3qd) | [Kamen Amazon End Credits](https://youtu.be/lUIq-FIQ0oA?t=1411) |   | 00:05:14.600
-[Kamen Amazon End Credits]() | [Kamen Rider Amazon Theme](https://youtu.be/wYHDAf6xidA) |   | 00:05:57.600
+[SAMWON](https://www.instagram.com/p/CKcbR9Vhh9E/?igshid=1t0ie5r08o7e2) | [Samwon video logo](https://youtu.be/nXDboCSSQes?t=52) |   | 00:04:52.933
+[Kamen Amazon End Credits](https://www.instagram.com/p/CL7IpTFht6P/?igshid=ebg15xujf3qd) | [Kamen Amazon End Credits](https://youtu.be/lUIq-FIQ0oA?t=1411) | [Kamen Rider Amazon Theme](https://youtu.be/wYHDAf6xidA) | 00:05:14.600
 [Time Gauntlet](https://www.instagram.com/p/CL7I0ZXhu1t/?igshid=1n8rkl0j043kb) | [TimeRangers Episode 2 after opening credits](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) |   | 00:06:02.600
-[PRESENTEERT](https://www.instagram.com/p/CKcbYxfhfNz/?igshid=zekt9xnxizy6) | [(known)]() |   | 00:06:21.633
-[Voltes V](https://www.instagram.com/p/CL7JQfxhhRE/?igshid=19m9ajqgyadto) | [Voltes V intro](https://www.youtube.com/watch?v=1d13yuELnx8) |   | 00:06:42.099
-[Voltes V]() | [Voltes V Theme](https://youtu.be/AL7ZEw-LKMI) |   | 00:08:01.800
+[PRESENTEERT](https://www.instagram.com/p/CKcbYxfhfNz/?igshid=apz90e198emj) | [ARPA video logo](https://youtu.be/o4bV5mC1QTU) | [Network Music Ensemble - Determination](https://www.youtube.com/watch?v=OfBR2Z3cggk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=5) | 00:06:21.633
+[Voltes V](https://www.instagram.com/p/CL7JQfxhhRE/?igshid=19m9ajqgyadto) | [Voltes V intro](https://www.youtube.com/watch?v=1d13yuELnx8) | [Voltes V Theme](https://youtu.be/AL7ZEw-LKMI) | 00:06:42.099
 [Cops Kill Time](https://www.instagram.com/p/CL7JZHwB2UJ/?igshid=14x0zk2o5tbh6) | [Timeranger episode 2 at ?](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) |   | 00:08:02.566
-[GOLDEN HARVEST](https://www.instagram.com/p/CKcbfpOBvoG/?igshid=ny3nukybmssf) | [(known)]() |   | 00:08:35.366
+[GOLDEN HARVEST](https://www.instagram.com/p/CKcbfpOBvoG/?igshid=16a1nxsn55ip0) | [Golden Harvest video logo](https://youtu.be/r22oFniTuQ0?t=97) | Joseph Koo - Golden Harvest | 00:08:35.366
 [Nature Practice](https://www.instagram.com/p/CL7J4P4Bk9r/?igshid=8kfxg06gen6b) | [Super Power at 43:46](https://youtu.be/zxqrSmkKkUk?t=2626) |   | 00:09:00.633
 [BHANU](https://www.instagram.com/p/CKcboPMBK_p/?igshid=nnl3raq53b04) | [(known)]() |   | 00:09:11.667
 [Nature Full](https://www.instagram.com/p/CL7KLRCBeRw/?igshid=u8y7xyiemv1v) | [Super Power at 43:46](https://youtu.be/zxqrSmkKkUk?t=2626) |   | 00:09:48.800
