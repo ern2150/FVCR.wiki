@@ -14,12 +14,14 @@ Easy:
 - scrubbed Super Platoon to appropriate moment after credits [Super Platoon at 11:02](https://youtu.be/qET370uwI3M?t=662)
 - recognized 3D model of VHS tape from Mixtape 17, scrubbed National demo to appropriate moment near end [National demonstration at 6:29](https://youtu.be/JWy5qHjSJQE?t=389)
 - recognized Ninja USA costar (temporarily forgot “HEY...good lookin swords” guy is in this _and_ Protector) so scrubbed from beginning [Ninja in the USA at 16:23](https://youtu.be/sbsIuwWd0O8?t=983)
-- glasses smokes outside gate then gets forced sideways splits [Golden Ninja Warrior at 68:41](https://youtu.be/NY05mY0Bxz4?t=4121)
 - EMERGENCY rainbow background chorus 2 [Bachelor Life at +1:31](https://youtu.be/to0rEIsKsaY?t=396)
 
 Medium:  
 - Used tilde-A and keyword VHS: [VISÃO VIDEO apresenta](https://youtu.be/we3K4KtmQzw)  
 - King of Snake scene where adult is juggling Mosler's young friend at the bottom of the stairs.  Movie is in the Codex, but on Archive dot org, so it's not easy to "scrub" through on mobile.  The clip is near the end since Mosler is about to be killed, so a [thumbnail](https://archive.org/download/KingOfSnake/KingOfSnake.thumbs/) at [4,950 seconds](https://archive.org/download/KingOfSnake/KingOfSnake.thumbs/King%20of%20Snake_004950.jpg) seems similar, and the skip-back button works well with patience.  Timecode is 1:22:43, and converting that to seconds is `82*60+43=80*60+2*60+43=4800+120+43=4963`.  [King of Snake at 82:43](https://archive.org/details/KingOfSnake?start=4963).
+- glasses smokes then storms gate [Golden Ninja Warrior at 68:41](https://youtu.be/NY05mY0Bxz4?t=4121)
+- jump forward to more in-gate fighting [Golden Ninja Warrior at 70:28](https://youtu.be/NY05mY0Bxz4?t=4228)
+- jump forward to tongue defense which leads to forced sideways splits [Golden Ninja Warrior at 71:00](https://youtu.be/NY05mY0Bxz4?t=4260)
 - Cyber Ninja scene inside white stone death zone. Another Archive dot org only source, and no thumbnails. I could download the DVD ISO and look at the chapters but I’ll just scrub instead. [Cyber Ninja at 37:29](https://archive.org/details/CYBERNINJA_201812/CYBER+NINJA.ISO?start=2249)
 
 Hard:  
