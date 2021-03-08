@@ -19,6 +19,7 @@ Easy:
 Medium:  
 - Used tilde-A and keyword VHS: [VISÃO VIDEO apresenta](https://youtu.be/we3K4KtmQzw)  
 - King of Snake scene where adult is juggling Mosler's young friend at the bottom of the stairs.  Movie is in the Codex, but on Archive dot org, so it's not easy to "scrub" through on mobile.  The clip is near the end since Mosler is about to be killed, so a [thumbnail](https://archive.org/download/KingOfSnake/KingOfSnake.thumbs/) at [4,950 seconds](https://archive.org/download/KingOfSnake/KingOfSnake.thumbs/King%20of%20Snake_004950.jpg) seems similar, and the skip-back button works well with patience.  Timecode is 1:22:43, and converting that to seconds is `82*60+43=80*60+2*60+43=4800+120+43=4963`.  [King of Snake at 82:43](https://archive.org/details/KingOfSnake?start=4963).
+- instead of always switching back and forth between scenes and sources, this mixtape decides sometimes to stay inside a source but jump over scenes, sometimes even within the same chapter of the movie.  Witness several of the Glasses Guy (but not the "no-good shitheads" moment) scenes from Golden Ninja Warrior strung together:
 - glasses smokes then storms gate [Golden Ninja Warrior at 68:41](https://youtu.be/NY05mY0Bxz4?t=4121)
 - jump forward to more in-gate fighting [Golden Ninja Warrior at 70:28](https://youtu.be/NY05mY0Bxz4?t=4228)
 - jump forward to tongue defense which leads to forced sideways splits [Golden Ninja Warrior at 71:00](https://youtu.be/NY05mY0Bxz4?t=4260)
