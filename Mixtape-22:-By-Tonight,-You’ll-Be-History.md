@@ -10,7 +10,7 @@ Research notes
 ----
 Easy:  
 - [Astral Video Logo](https://www.youtube.com/watch?v=o-Rix9qK2Qs)  
-- [DOMOVIDEO warning and logo](https://youtu.be/xexqAX2ZSEc), medium? difficulty to look at the comments which identify the copyright music as [Isao Tomita - Allegro Marcato](https://youtu.be/ahpVVwF9QC8?t=15)
+- [DOMOVIDEO warning and logo](https://youtu.be/xexqAX2ZSEc), medium? difficulty to look at the comments which identify the copyright music as [Isao Tomita - Allegro Marcato](https://youtu.be/ahpVVwF9QC8?t=15) as well as [Isao Tomita - Close Encounters at 0:45](https://youtu.be/JMhnLWthfDY?t=45)
 - scrubbed Super Platoon to appropriate moment after credits [Super Platoon at 11:02](https://youtu.be/qET370uwI3M?t=662)
 - recognized 3D model of VHS tape from Mixtape 17, scrubbed National demo to appropriate moment near end [National demonstration at 6:29](https://youtu.be/JWy5qHjSJQE?t=389)
 - Ninja USA is in the Codex and I recognized the costar (temporarily forgot “HEY...good lookin swords” guy is in this _and_ Protector) so scrubbed from beginning [Ninja in the USA at 16:23](https://youtu.be/sbsIuwWd0O8?t=983)
