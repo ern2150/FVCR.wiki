@@ -12,6 +12,7 @@ Easy:
 - [Astral Video Logo](https://www.youtube.com/watch?v=o-Rix9qK2Qs)  
 - [DOMOVIDEO warning and logo](https://youtu.be/xexqAX2ZSEc)
 - scrubbed Super Platoon to appropriate moment after credits [Super Platoon at 11:02](https://youtu.be/qET370uwI3M?t=662)
+- recognized 3D model of VHS tape from Mixtape 17, scrubbed National demo to appropriate moment near end [National demonstration at 6:29](https://youtu.be/JWy5qHjSJQE?t=389)
 
 Medium:  
 - Used tilde-A and keyword VHS: [VISÃO VIDEO apresenta](https://youtu.be/we3K4KtmQzw)  
