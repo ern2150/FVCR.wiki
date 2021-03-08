@@ -20,7 +20,7 @@ Easy:
 Medium:  
 - Used tilde-A and keyword VHS: [VISÃO VIDEO apresenta](https://youtu.be/we3K4KtmQzw)  
 - King of Snake scene where adult is juggling Mosler's young friend at the bottom of the stairs.  Movie is in the Codex, but on Archive dot org, so it's not easy to "scrub" through on mobile.  The clip is near the end since Mosler is about to be killed, so a [thumbnail](https://archive.org/download/KingOfSnake/KingOfSnake.thumbs/) at [4,950 seconds](https://archive.org/download/KingOfSnake/KingOfSnake.thumbs/King%20of%20Snake_004950.jpg) seems similar, and the skip-back button works well with patience.  Timecode is 1:22:43, and converting that to seconds is `82*60+43=80*60+2*60+43=4800+120+43=4963`.  [King of Snake at 82:43](https://archive.org/details/KingOfSnake?start=4963).
-- most edits switch between sources, except this mix decides to switch _inside_ the same movie. Luckily other mixtapes already had some of these moments...
+- Cyber Ninja scene inside white stone death zone. Another Archive dot org only source, and no thumbnails. I could download the DVD ISO and look at the chapters but I’ll just scrub instead.
 
 Hard:  
 - Filmark movie with lots of Anglo names in credits over military action.  No entry in Codex.  
