@@ -17,6 +17,7 @@ Easy:
 - Ninja the Protector is in the Codex and is fairly easy to recognize because it has "old" Richard Harrison.  The "fashion show" scene transitions to Gordon getting some money.  [Ninja the Protector at 10:31](https://youtu.be/EEhsUOTodYg?t=631)
 - I could classify this as "Medium" difficulty because it requires actually listening, ha, when the clip says "This wraps up _what's great for handycam camcorders 98_", and the first result is [Sony 1998 Handycam Camcoder demo tape at 8:55](https://youtu.be/JDy4p57nUGk?t=535).
 - Ninja USA ringside [Ninja in the USA at 55:50](https://youtu.be/sbsIuwWd0O8?t=3350)
+- King Dark's Wreath Minion hates dogs in [Hanuman and the 5 Kamen Riders at 9:34](https://youtu.be/yOSSptr3MZo?t=574).
 
 Medium:  
 - Used tilde-A and keyword VHS: [VISÃO VIDEO apresenta](https://youtu.be/we3K4KtmQzw)  
