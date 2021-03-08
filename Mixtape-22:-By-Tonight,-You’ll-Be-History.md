@@ -15,6 +15,7 @@ Easy:
 - recognized 3D model of VHS tape from Mixtape 17, scrubbed National demo to appropriate moment near end [National demonstration at 6:29](https://youtu.be/JWy5qHjSJQE?t=389)
 - recognized Ninja USA costar (temporarily forgot “HEY...good lookin swords” guy is in this _and_ Protector) so scrubbed from beginning [Ninja in the USA at 16:23](https://youtu.be/sbsIuwWd0O8?t=983)
 - EMERGENCY rainbow background chorus 2 [Bachelor Life at +1:31](https://youtu.be/to0rEIsKsaY?t=396)
+- Ninja the Protector is in the Codex and is fairly easy to recognize because it has "old" Richard Harrison.  The "fashion show" scene transitions to Gordon getting some money.  [Ninja the Protector at 10:31](https://youtu.be/EEhsUOTodYg?t=631)
 
 Medium:  
 - Used tilde-A and keyword VHS: [VISÃO VIDEO apresenta](https://youtu.be/we3K4KtmQzw)  
