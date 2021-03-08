@@ -26,7 +26,7 @@ Medium:
 - jump forward to more in-gate fighting [Golden Ninja Warrior at 70:28](https://youtu.be/NY05mY0Bxz4?t=4228)
 - jump forward to tongue defense which leads to forced sideways splits [Golden Ninja Warrior at 71:00](https://youtu.be/NY05mY0Bxz4?t=4260)
 - Cyber Ninja scene inside white stone death zone. Another Archive dot org only source, and no thumbnails. I could download the DVD ISO and look at the chapters but I’ll just scrub instead. [Cyber Ninja at 37:29](https://archive.org/details/CYBERNINJA_201812/CYBER+NINJA.ISO?start=2249)
-- Stuart Smith as Victor asks his friend Roger (and his wife) if he can stay with them for a couple of months.  IMDb with those character names leads to The Ultimate Ninja.  It's listed in the Codex, but the Archive dot org copy doesn't have good navigable thumbnails.  Scrubbing through leads to [The Ultimate Ninja at 11:10](https://archive.org/details/ULTIMATENINJAPAL43?start=670).  This also reveals that the Bruce Baron segment follows it in the source movie as well as the mixtape.
+- Stuart Smith as Victor asks his friend Roger (and his wife) if he can stay with them for a couple of months.  IMDb with those character names leads to The Ultimate Ninja.  It's listed in the Codex, but the Archive dot org copy doesn't have good navigable thumbnails.  Scrubbing through leads to [The Ultimate Ninja at 11:10](https://archive.org/details/ULTIMATENINJAPAL43?start=670).  This also reveals that the Bruce Baron "shit!" follows it in the source movie as well as the mixtape.
 
 Hard:  
 - Filmark movie with lots of Anglo names in credits over military action.  No entry in Codex.  
