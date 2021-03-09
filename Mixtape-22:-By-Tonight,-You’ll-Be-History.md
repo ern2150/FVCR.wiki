@@ -22,6 +22,7 @@ Easy:
 - Mom nearly burns down the house in [Haunted House Elf at 38:19](https://youtu.be/O0A-U404Gng?t=2299)
 - Cheetah woman is back down to size in [Legend of the Fist of the North Star at 23:49](https://youtu.be/Z4CcFJ40d8I?t=1429)
 - Bat-tracking in [Hanuman and the 5 Kamen Riders at 42:37](https://youtu.be/yOSSptr3MZo?t=2557)
+- Rogue’s gallery in [Hanuman and the 5 Kamen Riders at 45:34](https://youtu.be/yOSSptr3MZo?t=2734)
 
 Medium:  
 - Used tilde-A and keyword VHS: [VISÃO VIDEO apresenta](https://youtu.be/we3K4KtmQzw)  
