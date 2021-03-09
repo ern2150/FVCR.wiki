@@ -21,6 +21,7 @@ Easy:
 - Three friends walk into a freeze frame in [The Fairy and the Devil at 87:32](https://youtu.be/6Ea7VAw5Cr0?t=5252)
 - Mom nearly burns down the house in [Haunted House Elf at 38:19](https://youtu.be/O0A-U404Gng?t=2299)
 - Cheetah woman is back down to size in [Legend of the Fist of the North Star at 23:49](https://youtu.be/Z4CcFJ40d8I?t=1429)
+- Kamen Rider pulls up on Rogue’s Gallery in [Hanuman and the 5 Kamen Riders at 42:37](https://youtu.be/yOSSptr3MZo?t=2557)
 
 Medium:  
 - Used tilde-A and keyword VHS: [VISÃO VIDEO apresenta](https://youtu.be/we3K4KtmQzw)  
