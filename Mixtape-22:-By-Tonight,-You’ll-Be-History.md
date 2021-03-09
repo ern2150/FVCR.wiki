@@ -4,7 +4,11 @@ Other Broadcasts: 20200220, 20200517, 20200609, 20201013, 20210105
 
 Summary: The Cuts Are Coming from Inside the Film!
 
-Version 20200531 (Archive) Length: 01:24:42
+Version 20200531 (Archive) Length: 01:24:42, contents:
+
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+
 
 Research notes  
 ----
