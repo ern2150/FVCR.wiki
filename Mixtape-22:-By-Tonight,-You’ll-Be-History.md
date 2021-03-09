@@ -25,6 +25,7 @@ Easy:
 - Rogue’s gallery in [Hanuman and the 5 Kamen Riders at 45:34](https://youtu.be/yOSSptr3MZo?t=2734)
 - Boy digs up baby ginseng monstrosity in [Three Headed Monster at 2:08](https://youtu.be/Z9mhIyV3JQE?t=128)
 - Monks? hunt ginseng in [Three Headed Monster at 6:50](https://youtu.be/Z9mhIyV3JQE?t=410)
+- A bridge too far in [Ninja in the USA at 68:48](https://youtu.be/sbsIuwWd0O8?t=4127)
 
 Medium:  
 - Used tilde-A and keyword VHS: [VISÃO VIDEO apresenta](https://youtu.be/we3K4KtmQzw)  
