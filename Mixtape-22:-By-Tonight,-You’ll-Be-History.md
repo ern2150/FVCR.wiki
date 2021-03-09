@@ -26,6 +26,7 @@ Easy:
 - Boy digs up baby ginseng monstrosity in [Three Headed Monster at 2:08](https://youtu.be/Z9mhIyV3JQE?t=128)
 - Monks? hunt ginseng in [Three Headed Monster at 6:50](https://youtu.be/Z9mhIyV3JQE?t=410)
 - A bridge too far in [Ninja in the USA at 68:48](https://youtu.be/sbsIuwWd0O8?t=4127)
+- Assault on the compound roof in [Ninja in the USA at 77:17](https://youtu.be/sbsIuwWd0O8?t=4637)
 
 Medium:  
 - Used tilde-A and keyword VHS: [VISÃO VIDEO apresenta](https://youtu.be/we3K4KtmQzw)  
