@@ -49,7 +49,8 @@ Nerd [storms gate](https://www.instagram.com/p/CMOprAaBy6S/), [kicks butt](https
 [Mom distracted while Jiangshi exorcizes](https://www.instagram.com/p/CMQSaGJhdpm/) | [Haunted House Elf at 38:19](https://youtu.be/O0A-U404Gng?t=2299) |
 [Cheetah lady flees while Go-Kart boy leads baddies to spiky death](https://www.instagram.com/p/CMQTLHbhrnk/) | [Legend of the Fist of the North Star at 23:49](https://youtu.be/Z4CcFJ40d8I?t=1429)
 | [HI-TORQUE](https://www.instagram.com/p/CKzCn4uh52G/) | [BMX Freestyle Raddest Tricks at 27:36](https://youtu.be/L9-KhUSCQQE?t=1656) | [Network Music Ensemble - Rollercoaster](https://www.youtube.com/watch?v=MNPiorkTMxA) | [Mixtape 11 notes](https://github.com/ern2150/FVCR/issues/6#issuecomment-759114739) |
-
+[Eagle abduction and bat-tracking](https://www.instagram.com/p/CMQb0scBWZe/?igshid=8507uvwmc681) | [Hanuman and the 5 Kamen Riders at 42:37](https://youtu.be/yOSSptr3MZo?t=2557) |
+| [ZOO](https://www.instagram.com/p/CKKvchKBvf3) | [Ninja Strike Force at 40:06](https://youtu.be/4TrHv7-9whQ?t=2406) | [Public Passion - Flash in the Night](https://www.youtube.com/watch?v=hpXAdbb3JFc&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=248) | Palate cleanser |
 
 
 Research notes  
