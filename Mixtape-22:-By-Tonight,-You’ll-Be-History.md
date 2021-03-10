@@ -37,6 +37,8 @@ Screenshot | Video Source | Music Source(s) | Notes
 [Paraglide into another dimension](https://www.instagram.com/p/CMOnIC3Bkfw/) | [National demonstration at 6:29](https://youtu.be/JWy5qHjSJQE?t=389) | 
 [Undercover interrupts Mustache's meeting](https://www.instagram.com/p/CMOno-SB9IJ/) | [Ninja in the USA at 16:23](https://youtu.be/sbsIuwWd0O8?t=983) | 
 Nerd [storms gate](https://www.instagram.com/p/CMOprAaBy6S/), [kicks butt](https://www.instagram.com/p/CMOp-rkBXi_/), [splits](https://www.instagram.com/p/CMOqQh5B4X6/) | [Golden Ninja Warrior at 68:41](https://youtu.be/NY05mY0Bxz4?t=4121), [70:28](https://youtu.be/NY05mY0Bxz4?t=4228), [71:00](https://youtu.be/NY05mY0Bxz4?t=4260) |
+| [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
+
 
 Research notes  
 ----
