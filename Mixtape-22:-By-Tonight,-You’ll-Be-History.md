@@ -32,6 +32,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 | [Ninja Hill](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=xvot8t4p17kw), [Please Rise](https://www.instagram.com/p/CKcgifdB-L_/?igshid=1psryebf4tl5i) | [Ninja Kill at 83:56](https://youtu.be/_WN2sK0Jhz8?t=5036) | [Windham Hill Artists - Epilogue and Hymn](https://www.youtube.com/watch?v=mOa6Xl4Ep4I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=31) |
 [Credit](https://www.instagram.com/p/CMNs37GhQ8M/) where it's [due](https://www.instagram.com/p/CMNtId9B1e6/) | [Super Platoon opening](https://youtu.be/qET370uwI3M) | 
 [Hide, Mosler](https://www.instagram.com/p/CMOk-Z4hrgv/) | [King of Snake at 82:43](https://archive.org/details/KingOfSnake?start=4963) |
+[HONG KONG rooftop torture](https://www.instagram.com/p/CMOlqInhHlv/) | [American Commando 2 Hunting Express at 13:37](https://youtu.be/V5RplmKJmLE?t=817) |
 
 Research notes  
 ----
