@@ -35,6 +35,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 [HONG KONG rooftop torture](https://www.instagram.com/p/CMOlqInhHlv/) | [American Commando 2 Hunting Express at 13:37](https://youtu.be/V5RplmKJmLE?t=817) |
 [Steve Brule's giant tool](https://www.instagram.com/p/CMOmbFDBvVu/) | [Super Platoon at 11:02](https://youtu.be/qET370uwI3M?t=662) |
 [Paraglide into another dimension](https://www.instagram.com/p/CMOnIC3Bkfw/) | [National demonstration at 6:29](https://youtu.be/JWy5qHjSJQE?t=389) | 
+[Undercover interrupts Mustache's meeting](https://www.instagram.com/p/CMOno-SB9IJ/) | [Ninja in the USA at 16:23](https://youtu.be/sbsIuwWd0O8?t=983) | 
 
 Research notes  
 ----
