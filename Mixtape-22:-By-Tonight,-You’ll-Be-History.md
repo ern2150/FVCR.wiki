@@ -51,6 +51,11 @@ Nerd [storms gate](https://www.instagram.com/p/CMOprAaBy6S/), [kicks butt](https
 | [HI-TORQUE](https://www.instagram.com/p/CKzCn4uh52G/) | [BMX Freestyle Raddest Tricks at 27:36](https://youtu.be/L9-KhUSCQQE?t=1656) | [Network Music Ensemble - Rollercoaster](https://www.youtube.com/watch?v=MNPiorkTMxA) | [Mixtape 11 notes](https://github.com/ern2150/FVCR/issues/6#issuecomment-759114739) |
 [Eagle abduction and bat-tracking](https://www.instagram.com/p/CMQb0scBWZe/?igshid=8507uvwmc681) | [Hanuman and the 5 Kamen Riders at 42:37](https://youtu.be/yOSSptr3MZo?t=2557) |
 | [ZOO](https://www.instagram.com/p/CKKvchKBvf3) | [Ninja Strike Force at 40:06](https://youtu.be/4TrHv7-9whQ?t=2406) | [Public Passion - Flash in the Night](https://www.youtube.com/watch?v=hpXAdbb3JFc&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=248) | Palate cleanser |
+[Kamen Riders vs](https://www.instagram.com/p/CMR53heBEqd/) [Rogue's Gallery](https://www.instagram.com/p/CMR5cL_Bu-4/), [Guess who wins](https://www.instagram.com/p/CMR6PxJhUiK/) | [Hanuman and the 5 Kamen Riders at 45:34](https://youtu.be/yOSSptr3MZo?t=2734) |
+[Boy seeks ginseng, gets hurt](https://www.instagram.com/p/CMR7ko9BDg4/) | [Three Headed Monster at 2:08](https://youtu.be/Z9mhIyV3JQE?t=128) |
+| [doot doot 22 bamboo](https://www.instagram.com/p/CKKqJMGhVfc) | [Science Show ep 22](https://archive.org/details/ScienceShow22) | ? | we sourced the bamboo! |
+[Monks hunt ginseng](https://www.instagram.com/p/CMR77YJhhoX/) | [Three Headed Monster at 6:50](https://youtu.be/Z9mhIyV3JQE?t=410) |
+| [OH lady again](https://www.instagram.com/p/CKKp8eVhIAY) | (ibid) | (ibid) |
 
 
 Research notes  
