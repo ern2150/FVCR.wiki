@@ -56,6 +56,11 @@ Nerd [storms gate](https://www.instagram.com/p/CMOprAaBy6S/), [kicks butt](https
 | [doot doot 22 bamboo](https://www.instagram.com/p/CKKqJMGhVfc) | [Science Show ep 22](https://archive.org/details/ScienceShow22) | ? | we sourced the bamboo! |
 [Monks hunt ginseng](https://www.instagram.com/p/CMR77YJhhoX/) | [Three Headed Monster at 6:50](https://youtu.be/Z9mhIyV3JQE?t=410) |
 | [OH lady again](https://www.instagram.com/p/CKKp8eVhIAY) | (ibid) | (ibid) |
+[A bridge too far](https://www.instagram.com/p/CMSWrqeB0lV/) for [Gucci Ninja vs redband](https://www.instagram.com/p/CMSXAjfBGAB/) outdoors, then [indoors](https://www.instagram.com/p/CMSXQj7hgK6/) | [Ninja in the USA at 68:48](https://youtu.be/sbsIuwWd0O8?t=4127) |
+| [EMERGENCY again](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | (ibid) | (ibid) | Chorus |
+[Chasing, waterfalls](https://www.instagram.com/p/CMSX-cTBtso/) | [Ninja in the USA at 77:17](https://youtu.be/sbsIuwWd0O8?t=4637) |
+[What's a Ninja?](https://www.instagram.com/p/CMSYlZTBNTG/) | [Ninja the Protector at 14:06](https://youtu.be/EEhsUOTodYg?t=846) | | I'll tell ya later
+| [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  [in all mixtapes including 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759873793) |
 
 
 Research notes  
