@@ -1,6 +1,7 @@
 Title (as of 20210313): Mind Games  
 Versions: 20200510 (New), 20200616 (Archive), 20200702 (Updated)  
-Other Broadcasts: 
+Other Broadcasts: 20200512, 20200531, 20200730, 20200908, 20201027, 20201222, 20210218
+
 
 Summary: 
 
