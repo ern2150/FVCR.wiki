@@ -16,4 +16,5 @@ Easy:
 
 Medium:
 
-Hard:
+Hard: "Japan Jeep Travel Show" has been a slow burn in a few tapes in the 30s.  OCR doesn't do the best job translating stylized logos, and image recognition for some reason wasn't directly linking me to this (at 12:18): 
+https://archive.org/details/JPCM_52_1988?start=738
