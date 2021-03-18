@@ -24,6 +24,7 @@ Easy:
 
 Medium:  
  - "Arale Slump Wrestler Lariato" should have been easy, since it already featured in [Mixtape 14](https://github.com/ern2150/FVCR/wiki/Mixtape-14:-...and-I'll-Revenge-Their-Deaths).  Again, seek-ability (and patience) is key.  [Dr Slump Arale-Chan episode 211 at 24:19](archive.org/details/vintage-anime-original-broadcasts/%5BNantoRaws+-+Dougo13+Beta+HiFi+rip%5D+Dr.+Slump+%26+Arale-chan+211+(original+Japanese+broadcast)+%5B76CEE020%5D.mp4?start=1459), as well as the intro at the beginning of that same url.
+ - “American Wrestling Stars in Japan” https://youtu.be/-HHR5e1s9_o (had to ocr and trim off nonsense)
 
 Hard: 
  - "Japan Jeep Travel Show" has been a slow burn in a few tapes in the 30s.  OCR doesn't do the best job translating stylized logos, and image recognition for some reason wasn't directly linking me to this (at 12:18):  
