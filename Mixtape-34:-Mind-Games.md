@@ -19,6 +19,16 @@ Screenshot | Video Source | Music Source(s) | Notes
 [Wrestler Antenna Broken](https://www.instagram.com/p/CMc3bhShVg5/) | [Dr Slump Arale-Chan episode 211 at 24:19](archive.org/details/vintage-anime-original-broadcasts/%5BNantoRaws+-+Dougo13+Beta+HiFi+rip%5D+Dr.+Slump+%26+Arale-chan+211+(original+Japanese+broadcast)+%5B76CEE020%5D.mp4?start=1459), [intro](archive.org/details/vintage-anime-original-broadcasts/%5BNantoRaws+-+Dougo13+Beta+HiFi+rip%5D+Dr.+Slump+%26+Arale-chan+211+(original+Japanese+broadcast)+%5B76CEE020%5D.mp4) |
 | [Purple Q?6? (Samwon)](https://www.instagram.com/p/CKcbR9Vhh9E/?igshid=12mjhwpbo9h9n) | [Samwon video logo](https://youtu.be/nXDboCSSQes?t=52) | | [Mixtape 17 notes](https://github.com/ern2150/FVCR/issues/5#issuecomment-753680937) |
 [Spectrum Wrestling](https://www.instagram.com/p/CMc3mR6ByJd/) |
+| [PRESENTEERT](https://www.instagram.com/p/CKcbYxfhfNz/?igshid=apz90e198emj) | [ARPA video logo](https://youtu.be/o4bV5mC1QTU) | [Network Music Ensemble - Determination](https://www.youtube.com/watch?v=OfBR2Z3cggk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=5) |
+| [Media Asia](https://www.instagram.com/p/CLWvDGkBFRB/?igshid=szpecng1k8c5) | [Media Asia Group video logo](https://youtu.be/p6Ol9qyDpBY) | 
+| [Noel tracking](https://www.instagram.com/p/CLWvIFPh28Y/?igshid=6iab9skmz40s) | [Just for Kids intro](https://youtu.be/WBSawletUGA) | 
+| [Funky Toei](https://www.instagram.com/p/CLWvOvYBD5U/?igshid=deesmrtyzfqh) | [Doberman Cop 1977 til 0:17](https://youtu.be/A3D18qEvrl8) | 
+| [GOLDEN HARVEST](https://www.instagram.com/p/CKcbfpOBvoG/?igshid=16a1nxsn55ip0) | [Golden Harvest video logo](https://youtu.be/r22oFniTuQ0?t=97) | Joseph Koo - Golden Harvest | Artist: [Joseph Koo](https://en.wikipedia.org/wiki/Joseph_Koo) |
+| [Bhanu](https://www.instagram.com/p/CKcboPMBK_p/?igshid=1zlz5018opdn) | [Bhanu Art Creations video logo](https://youtu.be/MWB2s8nqkDs) |
+| [Olympic](https://www.instagram.com/p/CKcb1XuBu6m/?igshid=3ihwo31tkxe6) | [Olympic video logo](https://youtu.be/fKASB65a1As) | [Jean-Michel Jarre - Orient Express](https://www.youtube.com/watch?v=urwcXKY91y0&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=61) |
+| [Hi I'm Gong Shin](https://www.instagram.com/p/CKcb89GB4dU/?igshid=w1uk2lvbsa2j) | [Ocean Shores video logo serpent at 0:16](https://youtu.be/ETMZBuCew0o?t=16) |
+| [Ocean Shores Wave](https://www.instagram.com/p/CKccGpLBsjg/?igshid=34il5p8u9s5x) | [Ocean Shores video logo wave](https://youtu.be/2jueU05oleU) |
+| [George Joseph Lai Lucas](https://www.instagram.com/p/CKccNEAhrmS/?igshid=1sosetkr7eaxv) | [IFD Films and Arts logo](https://youtu.be/XZJ7GwmVTfk) | | [Star Wars song?](https://github.com/ern2150/FVCR/issues/6#issuecomment-758762250) |
 
 
 Research notes  
