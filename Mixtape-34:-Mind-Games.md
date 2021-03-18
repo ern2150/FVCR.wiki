@@ -38,6 +38,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 [wc I cw](https://www.instagram.com/p/CMc4BoAhih9/) | [International World Class Championship Wrestling logo](https://youtu.be/5OE1sGbXyA4)
 [Worldwide Hair](https://www.instagram.com/p/CMc4Kk9h2xO/) | [(Food) Quiz Chikyu Marukajiri intro](https://archive.org/details/FoodQuiz_11_88) | ? |
 | [TIGA](https://www.instagram.com/p/CLWv1S8BRJ8/) | [TIGA video logo](https://youtu.be/chfwiW9JIpE) |
+| [AIP](https://www.instagram.com/p/CLWv5nshKFA/?igshid=1jswly61wmbyk) | [AIP video logo](https://youtu.be/Zk8yfcVoVGI) |
 
 
 
