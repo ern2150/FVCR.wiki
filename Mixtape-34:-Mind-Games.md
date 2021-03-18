@@ -35,6 +35,11 @@ Screenshot | Video Source | Music Source(s) | Notes
 | [Atlas](https://www.instagram.com/p/CKccp84Bq6B/?igshid=1sxzd5ns4zivr) | [atlas video logo](https://youtu.be/XXBxgg9C0AA) | [Space...Face?](https://youtu.be/S_btO0kAs8I?t=98) | Dr. Who Howlaround |
 [Bug Eyed Rider](https://www.instagram.com/p/CMc37P6hA6W/) | [Kamen Rider Amazon Opener (ep 2+) at 0:15](https://youtu.be/JmnWxJgPibc?t=15) | [Kamen Rider Amazon Theme](https://youtu.be/wYHDAf6xidA)
 | [Rapi Films](https://www.instagram.com/p/CLWvnc6B-J4/) | [Rapi Films logo](https://youtu.be/Q0MMgzEwoKY) |
+[wc I cw](https://www.instagram.com/p/CMc4BoAhih9/) | [International World Class Championship Wrestling logo](https://youtu.be/5OE1sGbXyA4)
+[Worldwide Hair](https://www.instagram.com/p/CMc4Kk9h2xO/) | [(Food) Quiz Chikyu Marukajiri intro](https://archive.org/details/FoodQuiz_11_88) | ? |
+| [TIGA](https://www.instagram.com/p/CLWv1S8BRJ8/) | [TIGA video logo](https://youtu.be/chfwiW9JIpE) |
+
+
 
 Research notes  
 ----
