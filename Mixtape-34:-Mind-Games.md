@@ -56,7 +56,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 | [FROM NATional.](https://www.instagram.com/p/CKcfUSmB-6Z/?igshid=h5p2hcvtd5m3) | [National VCRs Peter Allen commercial at 0:25](https://archive.org/details/National_VCRs_1983?start=25) | | Jingle goes down in notes instead of usual up |
 | [Scamlord Sylver](https://www.instagram.com/p/CKcfbOShgA1/?igshid=1wzp1xt2eld84) | [Marshall Sylver's Self Hypnosis at 0:20](https://youtu.be/SGdpvqLNYfI?t=20) | 
 | [Chikara](https://www.instagram.com/p/CKcfmkKhU82/?igshid=1aoyhra95v6i4) | [Orochi the Eight Headed Dragon at 71:55](https://archive.org/details/orochitheeightheadeddragon1994japaneseversion?start=4315) |
-
+[Helluva tattoo parlor](https://www.instagram.com/p/CMdAWadBOoo/?igshid=5tgbd4mew8q3) | [Boxer’s Omen at 36:27](https://youtu.be/XDCRBrogB2Q?t=2186) 
 
 Research notes  
 ----
