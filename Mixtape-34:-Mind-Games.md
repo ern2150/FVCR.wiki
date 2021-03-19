@@ -60,4 +60,5 @@ https://youtu.be/cYxLf6pW734
 The show is called "Good Trip / Dream Mood" depending on its incarnation, according to [one wiki](https://ja.wikipedia.org/wiki/いい旅・夢気分#いい旅・夢気分).
  - Hunting for the appropriate episode of Mid-Atlantic Championship Wrestling, finding lots of fun false positives:  
 https://youtu.be/H1NxmczTnmo?t=2817  
-https://youtu.be/EaeVr6_-cCE?t=2869
+https://youtu.be/EaeVr6_-cCE?t=2869  
+https://youtu.be/Pixqx0xhXZs?t=2738  
