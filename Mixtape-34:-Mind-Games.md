@@ -39,7 +39,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 [Worldwide Hair](https://www.instagram.com/p/CMc4Kk9h2xO/) | [(Food) Quiz Chikyu Marukajiri intro](https://archive.org/details/FoodQuiz_11_88) | ? |
 | [TIGA](https://www.instagram.com/p/CLWv1S8BRJ8/) | [TIGA video logo](https://youtu.be/chfwiW9JIpE) |
 | [AIP](https://www.instagram.com/p/CLWv5nshKFA/?igshid=1jswly61wmbyk) | [AIP video logo](https://youtu.be/Zk8yfcVoVGI) |
-
+[Damn you Blue Animask](https://www.instagram.com/p/CMc4VkEhIMa/) | Highlights of Road Warriors from an unknown source?
 
 
 Research notes  
