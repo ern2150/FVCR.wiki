@@ -76,7 +76,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 [oxford assassins](https://www.instagram.com/p/CMdMT_MhdWX/) | [Ninja, Force of Assassins at 0:10](https://youtu.be/LuFh3cvOdgg?t=10)
 [big wrestlers in Japan](https://www.instagram.com/p/CMdMdd1Bjcx/) | [1985 Super Power Wars promo](https://youtu.be/-HHR5e1s9_o) | [Meco - Star Wars Disco](https://www.youtube.com/watch?v=a3w6j-jOOXU&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=56)
 [Jeep sponsored by Mama Cats](https://www.instagram.com/p/CMdMklchziL/) | Japan Good Trip ep ?
-
+[Hillbilly challenges Master Gordon](https://www.instagram.com/p/CMdMuFwhngY/) | [Ninja Operation 6 Champion on Fire at 42:57](https://youtu.be/crKne1uUO_I?t=2577)
 
 
 
