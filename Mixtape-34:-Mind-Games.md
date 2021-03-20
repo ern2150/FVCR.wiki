@@ -78,7 +78,8 @@ Screenshot | Video Source | Music Source(s) | Notes
 [Jeep sponsored by Mama Cats](https://www.instagram.com/p/CMdMklchziL/) | Japan Good Trip ep ?
 [Hillbilly challenges Master Gordon](https://www.instagram.com/p/CMdMuFwhngY/) | [Ninja Operation 6 Champion on Fire at 42:57](https://youtu.be/crKne1uUO_I?t=2577)
 [Yamato, KURE, et catera](https://www.instagram.com/p/CMdMz_8ho6l/) | [JOTX airing of Good Trip ep ? at +12:18](https://archive.org/details/JPCM_52_1988?start=738)
-[Toyota rental](https://www.instagram.com/p/CMdOaRzBcNY/) | (follows from previous source)
+[Toyota rental, Pepsi](https://www.instagram.com/p/CMdOaRzBcNY/) | (follows from previous source, skips one commercial to bepis) | | You are da fish!
+[Wrestlers post-game, freeze frame, who’s to blame?](https://www.instagram.com/p/CMdOieBBuoa/) | Mid-Atlantic Championship Wrestling ep ? | (ibid)
 
 
 
