@@ -81,7 +81,8 @@ Screenshot | Video Source | Music Source(s) | Notes
 [Toyota rental, Pepsi](https://www.instagram.com/p/CMdOaRzBcNY/) | (follows from previous source, skips one commercial to bepis) | | You are da fish!
 [Wrestlers post-game, freeze frame, who’s to blame?](https://www.instagram.com/p/CMdOieBBuoa/) | Mid-Atlantic Championship Wrestling ep ? | (ibid)
 [only a ninja can arrest another](https://www.instagram.com/p/CMdOthQBFm2/) | [Ninja the Protector at 22:24](https://youtu.be/EEhsUOTodYg?t=1344)
-
+[Meiji Slate](https://www.instagram.com/p/CMdO0cxhi8x/) | ?
+[Amazon prices](https://www.instagram.com/p/CMdPCNahsUy/) | [Kamen Rider Amazon ep ? at ?]()
 
 
 
