@@ -59,7 +59,11 @@ Screenshot | Video Source | Music Source(s) | Notes
 [Helluva tattoo parlor](https://www.instagram.com/p/CMdAWadBOoo/?igshid=5tgbd4mew8q3) | [Boxer’s Omen at 36:27](https://youtu.be/XDCRBrogB2Q?t=2186) 
 | [Ninja Hill](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=xvot8t4p17kw), [Please Rise](https://www.instagram.com/p/CKcgifdB-L_/?igshid=1psryebf4tl5i) | [Ninja Kill at 83:56](https://youtu.be/_WN2sK0Jhz8?t=5036) | [Windham Hill Artists - Epilogue and Hymn](https://www.youtube.com/watch?v=mOa6Xl4Ep4I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=31) | 
 | [10 YEARS LATER, STEVE](https://www.instagram.com/p/CKfZ2--hl9B/?igshid=asubmfkt6tvk) |
-[Kamen Rider sinks](https://www.instagram.com/p/CMdAeC0B4rK/) | [Kamen Rider ep 81 after intro](https://play.zype.com/jL-yuAdeQgO6ZkH8Nr0gu8M54b6AA7YYjfjZS3ytZdbbLgndchILbDxJT2zilzCp/player/5e732c70d157bc0001d1a175?video_id=5e732c70d157bc0001d1a175)
+[Kamen Rider sinks](https://www.instagram.com/p/CMdAeC0B4rK/) | [Kamen Rider ep 81 after intro](https://shoutfactorytv.com/kamen-rider/kamen-rider-s1-e81-kamen-rider-dies-twice/5e732c70d157bc0001d1a175)
+| [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) |
+[Kamen Rider condolences](https://www.instagram.com/p/CMdAlFyh9lw/) | [Kamen Rider ep 81 at 2:09](https://shoutfactorytv.com/kamen-rider/kamen-rider-s1-e81-kamen-rider-dies-twice/5e732c70d157bc0001d1a175)
+
+
 
 Research notes  
 ----
