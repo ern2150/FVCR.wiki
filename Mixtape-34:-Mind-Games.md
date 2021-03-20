@@ -80,7 +80,8 @@ Screenshot | Video Source | Music Source(s) | Notes
 [Yamato, KURE, et catera](https://www.instagram.com/p/CMdMz_8ho6l/) | [JOTX airing of Good Trip ep ? at +12:18](https://archive.org/details/JPCM_52_1988?start=738)
 [Toyota rental, Pepsi](https://www.instagram.com/p/CMdOaRzBcNY/) | (follows from previous source, skips one commercial to bepis) | | You are da fish!
 [Wrestlers post-game, freeze frame, who’s to blame?](https://www.instagram.com/p/CMdOieBBuoa/) | Mid-Atlantic Championship Wrestling ep ? | (ibid)
-[only a ninja can arrest another](https://www.instagram.com/p/CMdOthQBFm2/) | [Ninja the Protector at 20:07](https://youtu.be/EEhsUOTodYg?t=1207)
+[only a ninja can arrest another](https://www.instagram.com/p/CMdOthQBFm2/) | [Ninja the Protector at 22:24](https://youtu.be/EEhsUOTodYg?t=1344)
+
 
 
 
