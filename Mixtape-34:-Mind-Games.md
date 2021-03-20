@@ -70,7 +70,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 [Glamorous Street Water](https://www.instagram.com/p/CMdBG7uBmWi/) | ??
 [QJIN Rentals](https://www.instagram.com/p/CMdBLjchTpE/) | ??
 [Say it ain’t so](https://www.instagram.com/p/CMdBR7fB8WG/) | wres?
-
+[Chivalry ain’t dead](https://www.instagram.com/p/CMdBX92B1EE/) | [Golden Ninja Warrior at 31:11](https://youtu.be/NY05mY0Bxz4?t=1871)
 
 
 
