@@ -83,7 +83,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 [only a ninja can arrest another](https://www.instagram.com/p/CMdOthQBFm2/) | [Ninja the Protector at 22:24](https://youtu.be/EEhsUOTodYg?t=1344)
 [Meiji Slate](https://www.instagram.com/p/CMdO0cxhi8x/) | ?
 [Amazon prices](https://www.instagram.com/p/CMdPCNahsUy/) | [Kamen Rider Amazon ep ? at ?]()
-
+| [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 
 
 
