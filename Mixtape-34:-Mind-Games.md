@@ -86,7 +86,10 @@ Screenshot | Video Source | Music Source(s) | Notes
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 [White Killer(s)](https://www.instagram.com/p/CMdPTF8B4kb/) | [Shadow Ninja at 84:35](https://youtu.be/5WZbabatWtI?t=5075)
 | [CHAMP](https://www.instagram.com/p/CLW92a6hdDZ/?igshid=m9jxjs0vuj80) | [ASACO](https://archive.org/details/JPCM_43_1982) |
-
+[Ninja Drugs](https://www.instagram.com/p/CMdQ6_KB6I8/) | [Ninja’s Extreme Weapons at 85:09](https://youtu.be/bAQCL3QRfcM?t=5108)
+| [PROJECTOR DISCUSSION TOMATO TOWER](https://www.instagram.com/p/CKKxOZzB2Ro/) | ?
+[Extreme Drugs](https://www.instagram.com/p/CMdRI1sBXBX/) | (follows from previous scene’s source)
+| [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  [in all mixtapes including 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759873793) |
 
 
 Research notes  
