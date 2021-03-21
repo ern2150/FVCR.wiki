@@ -69,7 +69,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 [Green pages flying off the shelves](https://www.instagram.com/p/CMdBBachuMx/) | ??
 [Glamorous Street Water](https://www.instagram.com/p/CMdBG7uBmWi/) | ??
 [QJIN Rentals](https://www.instagram.com/p/CMdBLjchTpE/) | ??
-[Say it ain’t so](https://www.instagram.com/p/CMdBR7fB8WG/) | wres?
+[Say it ain’t so](https://www.instagram.com/p/CMdBR7fB8WG/) | [ECWeezer](https://youtu.be/7Worj_jgjDA)
 [Chivalry ain’t dead](https://www.instagram.com/p/CMdBX92B1EE/) | [Golden Ninja Warrior at 31:11](https://youtu.be/NY05mY0Bxz4?t=1871)
 | [Your Hert](https://www.instagram.com/p/CKzE3n9h871/) | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26?t=41) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
 [Yuko Mob](https://www.instagram.com/p/CMdBtjghaQE/), [Golgom plot](https://www.instagram.com/p/CL7U1uEhdpg/?igshid=kkkiexdsxwd) | [Kamen Rider Black ep 39 at 4:44](https://archive.org/details/699FPJPSIVW6PFIIQUUAD?start=284)
