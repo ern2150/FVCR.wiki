@@ -13,4 +13,4 @@ Version 20200804 (Archive) Length: 00:57:15, contents:
 
 [Kiseki Films, KSS Films](https://youtu.be/Usl8Gzhxqis)
 
-[Monster Trucks in Action at 26:48](archive.org/details/MonsterTrucksInAction?start=1608) (Thanks, FlemishDog!)
+[Monster Trucks in Action at 26:48](archive.org/details/MonsterTrucksInAction?start=1608) (Thanks, FlemishDog!) [Bigfoot in Action (alt title) at 25:22](https://youtu.be/XJ87MnsP5bY?t=1522) (Has music ID)
