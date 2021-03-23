@@ -12,3 +12,5 @@ Version 20200804 (Archive) Length: 00:57:15, contents:
 [Musicians and the Atari ST](https://youtu.be/3jsU_C8eraE)
 
 [Kiseki Films, KSS Films](https://youtu.be/Usl8Gzhxqis)
+
+[Monster Trucks in Action at 26:48](archive.org/details/MonsterTrucksInAction?start=1608) (Thanks, FlemishDog!)
