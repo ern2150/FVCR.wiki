@@ -74,7 +74,7 @@ Screenshots | Video Source | Music Source | Notes
 [roadside assassin](https://www.instagram.com/p/CMxo3nfhZUG/) |
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
 [shadowy title](https://www.instagram.com/p/CMxpBlYhGvr/) | [Shadow Ninja intro](https://www.youtube.com/watch?v=5WZbabatWtI)
-[massage boss](https://www.instagram.com/p/CMxpJB2hfBK/) | 
+[massage boss](https://www.instagram.com/p/CMxpJB2hfBK/) | [Ninja's Extreme Weapons at 47:01](https://youtu.be/-s-9PsXwsaI?t=2821)
 [some musicians, an atari st](https://www.instagram.com/p/CMxpNLYBDAH/) | [Musicians and the Atari ST at 5:09](https://youtu.be/3jsU_C8eraE?t=309)
 [brickin 4 Gordon](https://www.instagram.com/p/CMxpT0TB_SU/) | [Ninja the Protector at 31:11](https://youtu.be/EEhsUOTodYg?t=1871)
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) |
