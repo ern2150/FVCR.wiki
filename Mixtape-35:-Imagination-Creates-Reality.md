@@ -33,7 +33,7 @@ Screenshots | Video Source | Music Source | Notes
 | [LSD Thai](https://www.instagram.com/p/CKccdwqhtsa/?igshid=1pfrqrnpga15m) | [Chaiyo video logo](https://www.youtube.com/watch?v=YSEqk5rEVkY) | | TaTe |
 [JOCX Midnight](https://www.instagram.com/p/CMxQX4_hNas/) | [Stray Sheep 3](https://youtu.be/D_c903fbjZU)
 [AJWPW](https://www.instagram.com/p/CMxQfLYBCJe/) | [All Japan Women’s 1994 10 31](https://youtu.be/6pH03IT-c3c)
-[Scratchin](https://www.instagram.com/p/CMxQ6XwhTdX/) |
+[Scratchin](https://www.instagram.com/p/CMxQ6XwhTdX/) | [Malcom McLaren - Duck Rock](https://youtu.be/0k1HCsQW028?t=13)
 [Atari Musicians](https://www.instagram.com/p/CMxR4zgBTim/) | [Musicians and the Atari ST](https://youtu.be/3jsU_C8eraE)
 | [Atlas](https://www.instagram.com/p/CKccp84Bq6B/?igshid=1sxzd5ns4zivr) | [atlas video logo](https://youtu.be/XXBxgg9C0AA) | [Space...Face?](https://youtu.be/S_btO0kAs8I?t=98) | Dr. Who Howlaround |
 [Kiseki](https://www.instagram.com/p/CMxSeUdBIzb/) [KiSSy](https://www.instagram.com/p/CMxSiM_BBd7/) | [Kiseki Films, KSS Films](https://youtu.be/Usl8Gzhxqis)
