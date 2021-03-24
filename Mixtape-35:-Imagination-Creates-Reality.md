@@ -65,6 +65,21 @@ Screenshots | Video Source | Music Source | Notes
 | [Ninja Hill](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=xvot8t4p17kw), [Please Rise](https://www.instagram.com/p/CKcgifdB-L_/?igshid=1psryebf4tl5i) | [Ninja Kill at 83:56](https://youtu.be/_WN2sK0Jhz8?t=5036) | [Windham Hill Artists - Epilogue and Hymn](https://www.youtube.com/watch?v=mOa6Xl4Ep4I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=31) |
 | [10 YEARS LATER, STEVE](https://www.instagram.com/p/CKfZ2--hl9B/?igshid=asubmfkt6tvk) | [(recurring)]() |
 [cars n hair](https://www.instagram.com/p/CMxnMuAhzZr/) | [Gone in 60 Seconds garage scene](https://youtu.be/rkurZWm52Uc) | [Phil Kachaturian - Lois Lane Blues](https://youtu.be/wFF1xBweMno)
+| [Your Hert](https://www.instagram.com/p/CKzE3n9h871/) | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26?t=41) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
+[Baron faceoff](https://www.instagram.com/p/CMxnmhAB62A/) |
+[NIGEL MANSELL](https://www.instagram.com/p/CMxn0HjB_5M/) |
+[catch the wave](https://www.instagram.com/p/CMxoPzAhpJJ/) |
+[lewd clay travel](https://www.instagram.com/p/CMxopE8hWyv/) | 
+| [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) |
+[roadside assassin](https://www.instagram.com/p/CMxo3nfhZUG/) |
+| [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
+[shadowy title](https://www.instagram.com/p/CMxpBlYhGvr/) | 
+[massage boss](https://www.instagram.com/p/CMxpJB2hfBK/) | 
+[some musicians, an atari st](https://www.instagram.com/p/CMxpNLYBDAH/) | 
+[brickin 4 Gordon](https://www.instagram.com/p/CMxpT0TB_SU/) |
+| [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) |
+[ninja muppet blowgun at Gordon](https://www.instagram.com/p/CMxpgrZBydJ/) | [Ninja the Protector at 32:38](https://youtu.be/EEhsUOTodYg?t=1958)
+| [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  [in all mixtapes including 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759873793) |
 
 
 
