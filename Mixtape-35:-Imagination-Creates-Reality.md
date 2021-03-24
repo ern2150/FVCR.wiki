@@ -17,7 +17,7 @@ Screenshots | Video Source | Music Source | Notes
 | [ZODIAC](https://www.instagram.com/p/CKca-ZDhEL7/?igshid=1gfzbk6bx2xuz) | [Zodiac video logo](https://youtu.be/r3TTGFfBV2E) | [War of the Worlds Musical - Eve of the War](https://www.youtube.com/watch?v=WsPoCMDEWeE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=70) | ME TO NOMO | 
 [Jack, thou Art Wise](https://www.instagram.com/p/CMw4DfOhqeh/) | | [David Sancious - Suite Cassandra](https://youtu.be/uQfuUag74g8)
 | [Purple Q?6? (Samwon)](https://www.instagram.com/p/CKcbR9Vhh9E/?igshid=12mjhwpbo9h9n) | [Samwon video logo](https://youtu.be/nXDboCSSQes?t=52) | | [Mixtape 17 notes](https://github.com/ern2150/FVCR/issues/5#issuecomment-753680937) |
-[It's a series of Tubes](https://www.instagram.com/p/CMw41vuhBgh/) | [Tubes - Completion Backwards Principle (missing "think about me" part)](https://youtu.be/IBIVYII45Ng)
+[It's a series of Tubes](https://www.instagram.com/p/CMw41vuhBgh/) | [Tubes - Completion Backwards Principle](https://youtu.be/Rbrprqzz0IU)
 | [PRESENTEERT](https://www.instagram.com/p/CKcbYxfhfNz/?igshid=apz90e198emj) | [ARPA video logo](https://youtu.be/o4bV5mC1QTU) | [Network Music Ensemble - Determination](https://www.youtube.com/watch?v=OfBR2Z3cggk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=5) |
 | [Media Asia](https://www.instagram.com/p/CLWvDGkBFRB/?igshid=szpecng1k8c5) | [Media Asia Group video logo](https://youtu.be/p6Ol9qyDpBY) | 
 | [Noel tracking](https://www.instagram.com/p/CLWvIFPh28Y/?igshid=6iab9skmz40s) | [Just for Kids intro](https://youtu.be/WBSawletUGA) | 
