@@ -47,7 +47,7 @@ Screenshots | Video Source | Music Source | Notes
 | [A B Collection](https://www.instagram.com/p/CKcdKjkBjQ9/?igshid=lu3zaobhz3hb) | [A B Collection copyright and video logo](https://youtu.be/TVZ3yECTwT0) | [Buckaroo Banzai end titles](https://www.youtube.com/watch?v=8MqJ3iGBdOo&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=10) |
 | [TWE](https://www.instagram.com/p/CKcdQgrBN3B/?igshid=1dphrpkusk240) | [TransWorldEntertainment video logo](https://youtu.be/v2VXgdAvVi4) |
 | [EMOTION](https://www.instagram.com/p/CKcdWdXBL97/?igshid=6z6ev9pm0byo) | [Emotion video logo](https://www.youtube.com/watch?v=CqasQ2W-0Iw) |
-[Don't beat yourself up Laurie](https://www.instagram.com/p/CMxgwbKBoUm/) |
+[Don't beat yourself up Laurie](https://www.instagram.com/p/CMxgwbKBoUm/) | [Laurie Anderson Collected Music Videos at 0:36](https://archive.org/details/laurieandersoncollectedvideosvhsrip?start=36)
 [Ephemeral Thames](https://www.instagram.com/p/CMxg2CbhfMX/) | [Thames Video Collection logo at 0:15](https://youtu.be/oKzcBgJ1qEg?t=14)
 [rainbow](https://www.instagram.com/p/CMxg92lBmgQ/) | [Thames Rainbow intro 1973](https://youtu.be/j6KxYyJPees)
 | [YE-](https://www.instagram.com/p/CLWxIN-BzYa/?igshid=1fiquje6ykx5u) | [Ninja Kids (and the Samurai Sword)](https://www.youtube.com/watch?v=wbWXIPadaY0) |  
