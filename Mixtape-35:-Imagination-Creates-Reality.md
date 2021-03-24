@@ -75,7 +75,7 @@ Screenshots | Video Source | Music Source | Notes
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
 [shadowy title](https://www.instagram.com/p/CMxpBlYhGvr/) | 
 [massage boss](https://www.instagram.com/p/CMxpJB2hfBK/) | 
-[some musicians, an atari st](https://www.instagram.com/p/CMxpNLYBDAH/) | 
+[some musicians, an atari st](https://www.instagram.com/p/CMxpNLYBDAH/) | [Musicians and the Atari ST at 5:09](https://youtu.be/3jsU_C8eraE?t=309)
 [brickin 4 Gordon](https://www.instagram.com/p/CMxpT0TB_SU/) |
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) |
 [ninja muppet blowgun at Gordon](https://www.instagram.com/p/CMxpgrZBydJ/) | [Ninja the Protector at 32:38](https://youtu.be/EEhsUOTodYg?t=1958)
