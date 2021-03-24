@@ -66,7 +66,7 @@ Screenshots | Video Source | Music Source | Notes
 | [10 YEARS LATER, STEVE](https://www.instagram.com/p/CKfZ2--hl9B/?igshid=asubmfkt6tvk) | [(recurring)]() |
 [cars n hair](https://www.instagram.com/p/CMxnMuAhzZr/) | [Gone in 60 Seconds garage scene](https://youtu.be/rkurZWm52Uc) | [Phil Kachaturian - Lois Lane Blues](https://youtu.be/wFF1xBweMno)
 | [Your Hert](https://www.instagram.com/p/CKzE3n9h871/) | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26?t=41) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
-[Baron faceoff](https://www.instagram.com/p/CMxnmhAB62A/) |
+[Baron faceoff](https://www.instagram.com/p/CMxnmhAB62A/) | [Ninja Champion at 81:28](https://youtu.be/BeA8taFIA6I?t=4888)
 [NIGEL MANSELL](https://www.instagram.com/p/CMxn0HjB_5M/) |
 [catch the big egg wave](https://www.instagram.com/p/CMxoPzAhpJJ/) | [All Japan Women’s 1994 10 31 at 41:03](https://youtu.be/6pH03IT-c3c?t=2463) 
 [lewd clay travel](https://www.instagram.com/p/CMxopE8hWyv/) | 
