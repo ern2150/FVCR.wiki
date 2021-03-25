@@ -69,7 +69,7 @@ Screenshots | Video Source | Music Source | Notes
 [Baron faceoff](https://www.instagram.com/p/CMxnmhAB62A/) | [Ninja Champion at 81:28](https://youtu.be/BeA8taFIA6I?t=4888)
 [NIGEL MANSELL](https://www.instagram.com/p/CMxn0HjB_5M/) |
 [catch the big egg wave](https://www.instagram.com/p/CMxoPzAhpJJ/) | [All Japan Women’s 1994 10 31 at 41:03](https://youtu.be/6pH03IT-c3c?t=2463) 
-[lewd clay travel](https://www.instagram.com/p/CMxopE8hWyv/) | 
+[lewd clay travel](https://www.instagram.com/p/CMxopE8hWyv/) | | | not exactly [34](https://github.com/ern2150/FVCR/wiki/Mixtape-34:-Mind-Games#research-notes)’s find
 | [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) |
 [roadside assassin](https://www.instagram.com/p/CMxo3nfhZUG/) |
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
