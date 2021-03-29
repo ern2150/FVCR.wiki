@@ -4,7 +4,7 @@ Other Broadcasts: 20200616, 20200719, 20200827, 20201112, 20210107
 
 It appears (according to the Codex) the Archive version is missing a Green Ranger Katas and a Chinese Ghost Story commercial compared to the usual broadcast edition.
 
-Summary: Think about T
+Summary: First Jack Ready
 
 Version 20200804 (Archive) Length: 00:57:15, contents:
 
