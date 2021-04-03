@@ -43,7 +43,7 @@ Screenshots | Video Source | Music Source | Notes
 [protracted spin...sit](https://www.instagram.com/p/CNLLSDohN_K/), [beard v brian](https://www.instagram.com/p/CNLLiSZBWxy/), [bike and/or die](https://www.instagram.com/p/CNLLuFWBLGE), [lady saves brian from pottymouth](https://www.instagram.com/p/CNLL-xlBnzW/), [die fluffy](https://www.instagram.com/p/CNLMIo5h5Or/) | Fatal Glory at ? | | all the same damn movie
 | [YOUR HERT](https://www.instagram.com/p/CKzE3n9h871/) | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26?t=41) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
 [godzilla report sponsored by SEIYU](https://www.instagram.com/p/CNLMiwihDv3/) | Godzilla Ad Block |
-[purple v gordon place bets](https://www.instagram.com/p/CNLM0heBeom/) | ? Royal Warriors at ? |
+[purple v gordon place bets](https://www.instagram.com/p/CNLM0heBeom/) | [Royal Warriors at 53:45](https://youtu.be/QJAoIskM0RY?t=3225) |
 | [(22)](https://www.instagram.com/p/CKKqJMGhVfc) | [Science Show ep 22](https://archive.org/details/ScienceShow22) | ? | we sourced the bamboo! |
 [bamboo report continues briefly](https://www.instagram.com/p/CNLNbsHhpAF/) | continues from previous |
 [purples plan map](https://www.instagram.com/p/CNLN9JbhEUu/) | [Royal Warriors at 24:17](https://youtu.be/QJAoIskM0RY?t=1457) |  
