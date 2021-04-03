@@ -46,6 +46,14 @@ Screenshots | Video Source | Music Source | Notes
 [purple v gordon place bets](https://www.instagram.com/p/CNLM0heBeom/) | ? Royal Warriors at ? |
 | [(22)](https://www.instagram.com/p/CKKqJMGhVfc) | [Science Show ep 22](https://archive.org/details/ScienceShow22) | ? | we sourced the bamboo! |
 [bamboo report continues briefly](https://www.instagram.com/p/CNLNbsHhpAF/) | continues from previous |
+[purples plan map](https://www.instagram.com/p/CNLN9JbhEUu/) | ? Royal Warriors at ? |
+[godzilla game](https://www.instagram.com/p/CNLONMwBz8D/), [JOMO](https://www.instagram.com/p/CNLOUJNBfd1/), [merch](https://www.instagram.com/p/CNLOomqBeGm/) | Godzilla Ad Block contd | 
+[puffah](https://www.instagram.com/p/CNLOzpOBGyA) | Wombat ep ? 
+[camo v abbott place bets](https://www.instagram.com/p/CNLPQ3ZBkl2/) | ? Royal Warriors at ? |
+[five star squad](https://www.instagram.com/p/CNLPk4IBerO/) | Dairanger closing credits ? | 
+[puppets love guitar](https://www.instagram.com/p/CNLVhWmBUhZ/) | Tony's appearance on Music Show ? | Tony McAlpine - Tears of the Sahara 
+[abbott v gordon](https://www.instagram.com/p/CNLV9KnhdUQ/), [axe v chain](https://www.instagram.com/p/CNLWq-5BnfB/), [bomb backfires](https://www.instagram.com/p/CNLW58lBnfI/) | ? Royal Warriors at ? |
+| [April O’Neil wins](https://www.instagram.com/p/CKKw7sDBW8J) | https://archive.org/details/JOKRTVSignOff19880539 | [David Sanborn - The Dream](https://open.spotify.com/track/2mJ7KstZWE9LBtJwB4CLNT?si=PacsM9BITZS578_kdVXwdg) | Indy 500 [also in Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751827257) |
 
 
 
