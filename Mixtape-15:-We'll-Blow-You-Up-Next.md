@@ -54,6 +54,10 @@ Screenshots | Video Source | Music Source | Notes
 [puppets love guitar](https://www.instagram.com/p/CNLVhWmBUhZ/) | Tony's appearance on Music Show ? | Tony McAlpine - Tears of the Sahara 
 [abbott v gordon](https://www.instagram.com/p/CNLV9KnhdUQ/), [axe v chain](https://www.instagram.com/p/CNLWq-5BnfB/), [bomb backfires](https://www.instagram.com/p/CNLW58lBnfI/) | ? Royal Warriors at ? |
 | [April O’Neil wins](https://www.instagram.com/p/CKKw7sDBW8J) | https://archive.org/details/JOKRTVSignOff19880539 | [David Sanborn - The Dream](https://open.spotify.com/track/2mJ7KstZWE9LBtJwB4CLNT?si=PacsM9BITZS578_kdVXwdg) | Indy 500 [also in Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751827257) |
+[mis-led by seller](https://www.instagram.com/p/CNLXiG4BkDG/), [missled by buyer](https://www.instagram.com/p/CNLXzCUh6HE/) | Fatal Glory at ? 
+[low-poly bazooka'd](https://www.instagram.com/p/CNLYGbxh5q4/), [slashed](https://www.instagram.com/p/CNLYXD7BIVJ/) | Changeman ep 45? | 
+[CATMAN grenaded?](https://www.instagram.com/p/CNLYmoyh_3j/), [ALLEY-OOP](https://www.instagram.com/p/CNLY-RBh8Mj/), [CATMAN grenades back](https://www.instagram.com/p/CNLZJReBPGT/) | CATMAN in Boxer's Blow at ? |
+| [Projector room review](https://www.instagram.com/p/CKKxOZzB2Ro) | ? | ? | Cut off before she speaks unlike [Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751476906) |
 
 
 
