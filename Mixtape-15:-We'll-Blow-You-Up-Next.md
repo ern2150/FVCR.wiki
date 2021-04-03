@@ -24,7 +24,7 @@ Screenshots | Video Source | Music Source | Notes
 [Gardening Kills](https://www.instagram.com/p/CNK07PhhpbZ/) | ? Tim from The Office (UK) movie ? | | same guy as Ivan the Terrible Accent from ?
 | [VIDEWO](https://www.instagram.com/p/CKcat7dhMaT/?igshid=1iz8s2dzgwbgw) | [MegaKidsTV episode 19900805 at 4:13](https://youtu.be/1sySLj8MTg8?t=253) | [LINDBERG - Rush Life](https://open.spotify.com/track/2Dn1N4ZXHjrH5mVOS5EHCS?si=LfiNkhuuR7W3g4ndA6Lx5A) | 
 [...extended videwo to 8:35!](https://www.instagram.com/p/CNK1SAGBL-l/) | (continues from normal videwo clip) |
-[ninjas arrive at shipping](https://www.instagram.com/p/CNK1ofPhoaY/) | [Bionic Ninja at]( |
+[ninjas arrive at shipping](https://www.instagram.com/p/CNK1ofPhoaY/) | [Bionic Ninja at 81:30](https://youtu.be/-xatX3MsHAY?t=4890) |
 [karaoke 8:30-1](https://www.instagram.com/p/CNK1zbrB6g8/) | MegaKidsTV ep ? | | she might be singing the Sweet Pea / Follow You song
 [shipping hide and seek](https://www.instagram.com/p/CNK2CFZhL0l/) | ? shipping ninjas contd ? | 
 [road warriors 3:56](https://www.instagram.com/p/CNK2crohsHC/) | ? road warriors on AJPW? | 
