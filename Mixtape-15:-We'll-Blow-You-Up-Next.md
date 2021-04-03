@@ -52,7 +52,7 @@ Screenshots | Video Source | Music Source | Notes
 [camo v abbott place bets](https://www.instagram.com/p/CNLPQ3ZBkl2/) | [Royal Warriors at 62:25](https://youtu.be/QJAoIskM0RY?t=3745) |
 [five star squad](https://www.instagram.com/p/CNLPk4IBerO/) | Dairanger closing credits ? | 
 [puppets love guitar](https://www.instagram.com/p/CNLVhWmBUhZ/) | Tony's appearance on Music Show ? | Tony McAlpine - Tears of the Sahara 
-[abbott v gordon](https://www.instagram.com/p/CNLV9KnhdUQ/), [axe v chain](https://www.instagram.com/p/CNLWq-5BnfB/), [bomb backfires](https://www.instagram.com/p/CNLW58lBnfI/) | ? Royal Warriors at ? |
+[abbott v gordon](https://www.instagram.com/p/CNLV9KnhdUQ/), [axe v chain](https://www.instagram.com/p/CNLWq-5BnfB/), [bomb backfires](https://www.instagram.com/p/CNLW58lBnfI/) | [Royal Warriors at 86:03](https://youtu.be/QJAoIskM0RY?t=5163) |
 | [April O’Neil wins](https://www.instagram.com/p/CKKw7sDBW8J) | [JOKR-TV Sign-off with 1988 Indy 500 Footage](https://archive.org/details/JOKRTVSignOff19880539) | [David Sanborn - The Dream](https://open.spotify.com/track/2mJ7KstZWE9LBtJwB4CLNT?si=PacsM9BITZS578_kdVXwdg) | Indy 500 [also in Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751827257) |
 [mis-led by seller](https://www.instagram.com/p/CNLXiG4BkDG/), [missled by buyer](https://www.instagram.com/p/CNLXzCUh6HE/) | Fatal Glory at ? 
 [low-poly bazooka'd](https://www.instagram.com/p/CNLYGbxh5q4/), [slashed](https://www.instagram.com/p/CNLYXD7BIVJ/) | Changeman ep 45? | 
