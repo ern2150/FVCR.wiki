@@ -46,7 +46,7 @@ Screenshots | Video Source | Music Source | Notes
 [purple v gordon place bets](https://www.instagram.com/p/CNLM0heBeom/) | ? Royal Warriors at ? |
 | [(22)](https://www.instagram.com/p/CKKqJMGhVfc) | [Science Show ep 22](https://archive.org/details/ScienceShow22) | ? | we sourced the bamboo! |
 [bamboo report continues briefly](https://www.instagram.com/p/CNLNbsHhpAF/) | continues from previous |
-[purples plan map](https://www.instagram.com/p/CNLN9JbhEUu/) | ? Royal Warriors at ? |
+[purples plan map](https://www.instagram.com/p/CNLN9JbhEUu/) | [Royal Warriors at 24:17](https://youtu.be/QJAoIskM0RY?t=1457) |  
 [godzilla game](https://www.instagram.com/p/CNLONMwBz8D/), [JOMO](https://www.instagram.com/p/CNLOUJNBfd1/), [merch](https://www.instagram.com/p/CNLOomqBeGm/) | Godzilla Ad Block contd | 
 [puffah](https://www.instagram.com/p/CNLOzpOBGyA) | Wombat ep ? 
 [camo v abbott place bets](https://www.instagram.com/p/CNLPQ3ZBkl2/) | ? Royal Warriors at ? |
