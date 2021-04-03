@@ -24,7 +24,7 @@ Screenshots | Video Source | Music Source | Notes
 [Gardening Kills](https://www.instagram.com/p/CNK07PhhpbZ/) | ? Tim from The Office (UK) movie ? | | same guy as Ivan the Terrible Accent from ?
 | [VIDEWO](https://www.instagram.com/p/CKcat7dhMaT/?igshid=1iz8s2dzgwbgw) | [MegaKidsTV episode 19900805 at 4:13](https://youtu.be/1sySLj8MTg8?t=253) | [LINDBERG - Rush Life](https://open.spotify.com/track/2Dn1N4ZXHjrH5mVOS5EHCS?si=LfiNkhuuR7W3g4ndA6Lx5A) | 
 [...extended videwo to 8:35!](https://www.instagram.com/p/CNK1SAGBL-l/) | (continues from normal videwo clip) |
-[ninjas arrive at shipping](https://www.instagram.com/p/CNK1ofPhoaY/) | ? shipping ninjas ? |
+[ninjas arrive at shipping](https://www.instagram.com/p/CNK1ofPhoaY/) | [Bionic Ninja at]( |
 [karaoke 8:30-1](https://www.instagram.com/p/CNK1zbrB6g8/) | MegaKidsTV ep ? | | she might be singing the Sweet Pea / Follow You song
 [shipping hide and seek](https://www.instagram.com/p/CNK2CFZhL0l/) | ? shipping ninjas contd ? | 
 [road warriors 3:56](https://www.instagram.com/p/CNK2crohsHC/) | ? road warriors on AJPW? | 
@@ -36,7 +36,7 @@ Screenshots | Video Source | Music Source | Notes
 [fuck you brian](https://www.instagram.com/p/CNK8wplhRnB/) | Fatal Glory at ? |
 [dating style 8:31-4](https://www.instagram.com/p/CNK9Jf8BmOP/) | MegaKidsTV ep ? | | assuming same ep as karaoke
 [sega 8:35](https://www.instagram.com/p/CNK9U3JhyA0/) | MegaKidsTV ep ? | | assuming same ep as previous
-[everyone starts fighting.](https://www.instagram.com/p/CNK9rsnBqDO/) | ? | Re-Flex - Keep in Touch ? |
+[everyone starts fighting.](https://www.instagram.com/p/CNK9rsnBqDO/) | [Bionic Ninja at 65:10](https://youtu.be/-xatX3MsHAY?t=3910) | Re-Flex - Keep in Touch ? |
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 [brian chekov's gun](https://www.instagram.com/p/CNK-mQshI7X/) | Fatal Glory at ? |
 [sprites invade 8:52-3](https://www.instagram.com/p/CNK-5kChbXl/) [music by 8:53-4](https://www.instagram.com/p/CNK_DuaB83q/) | MegaKidsTV ep ? | SST Band - ? | 
