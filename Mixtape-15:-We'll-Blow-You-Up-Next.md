@@ -26,7 +26,7 @@ Screenshots | Video Source | Music Source | Notes
 [...extended videwo to 8:35!](https://www.instagram.com/p/CNK1SAGBL-l/) | (continues from normal videwo clip) |
 [ninjas arrive at shipping](https://www.instagram.com/p/CNK1ofPhoaY/) | [Bionic Ninja at 81:30](https://youtu.be/-xatX3MsHAY?t=4890) |
 [karaoke 8:30-1](https://www.instagram.com/p/CNK1zbrB6g8/) | MegaKidsTV ep ? | | she might be singing the Sweet Pea / Follow You song
-[shipping hide and seek](https://www.instagram.com/p/CNK2CFZhL0l/) | ? shipping ninjas contd ? | 
+[shipping hide and seek](https://www.instagram.com/p/CNK2CFZhL0l/) | [Bionic Ninja at 83:38](https://youtu.be/-xatX3MsHAY?t=5018)| 
 [road warriors 3:56](https://www.instagram.com/p/CNK2crohsHC/) | ? road warriors on AJPW? | 
 [BMX above and beyond](https://www.instagram.com/p/CNK67mXhAwB/) | Hot Rad Trick | | starting with "free-style, free-style"
 | [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | [NICE BOATS in Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759111613) |
