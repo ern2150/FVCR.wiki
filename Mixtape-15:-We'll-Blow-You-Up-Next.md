@@ -34,7 +34,7 @@ Screenshots | Video Source | Music Source | Notes
 |[INTERRUPTING CROC](https://www.instagram.com/p/CL0XyljBGap/) | [Crocodile Fury at 6:53](https://youtu.be/z8U2VB5sX_U?t=413) | | |
 [OP BMX](https://www.instagram.com/p/CNK8GcnBAGD/) | Hot Rad Trick contd | |
 [fuck you brian](https://www.instagram.com/p/CNK8wplhRnB/) | Fatal Glory at ? |
-[dating style 8:31-4](https://www.instagram.com/p/CNK9Jf8BmOP/) | MegaKidsTV ep ? | | assuming same ep as karaoke
+[dating style 8:31-4](https://www.instagram.com/p/CNK9Jf8BmOP/) | [MegaKidsTV ep 19900415 at 1:15](https://youtu.be/UbGXUP15Q-I?t=75) | 
 [sega 8:35](https://www.instagram.com/p/CNK9U3JhyA0/) | MegaKidsTV ep ? | | assuming same ep as previous
 [everyone starts fighting.](https://www.instagram.com/p/CNK9rsnBqDO/) | [Bionic Ninja at 65:10](https://youtu.be/-xatX3MsHAY?t=3910) | Re-Flex - Keep in Touch ? |
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
