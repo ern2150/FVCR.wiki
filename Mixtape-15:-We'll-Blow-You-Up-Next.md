@@ -28,7 +28,7 @@ Screenshots | Video Source | Music Source | Notes
 [karaoke 8:30-1](https://www.instagram.com/p/CNK1zbrB6g8/) | [MegaKidsTV ep 19900415 at 0:09](https://youtu.be/UbGXUP15Q-I?t=9) | [Seiko Matsuda - Angel’s Wink](https://youtu.be/izVEEL9Oxus) | 
 [shipping hide and seek](https://www.instagram.com/p/CNK2CFZhL0l/) | [Bionic Ninja at 83:38](https://youtu.be/-xatX3MsHAY?t=5018)| 
 [road warriors 3:56](https://www.instagram.com/p/CNK2crohsHC/) | ? road warriors on AJPW? | 
-[BMX above and beyond](https://www.instagram.com/p/CNK67mXhAwB/) | Hot Rad Trick | | starting with "free-style, free-style"
+[BMX above and beyond](https://www.instagram.com/p/CNK67mXhAwB/) | [BMX Hot Rad Trick at 9:04](https://youtu.be/bbYaWrOFyds?t=544) | | starting with "free-style, free-style"
 | [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | [NICE BOATS in Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759111613) |
 [bikes go splash](https://www.instagram.com/p/CNK7S8KhQAe/) | Hot Rad Trick contd | |
 |[INTERRUPTING CROC](https://www.instagram.com/p/CL0XyljBGap/) | [Crocodile Fury at 6:53](https://youtu.be/z8U2VB5sX_U?t=413) | | |
