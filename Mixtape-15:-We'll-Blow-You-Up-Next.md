@@ -25,7 +25,7 @@ Screenshots | Video Source | Music Source | Notes
 | [VIDEWO](https://www.instagram.com/p/CKcat7dhMaT/?igshid=1iz8s2dzgwbgw) | [MegaKidsTV episode 19900805 at 4:13](https://youtu.be/1sySLj8MTg8?t=253) | [LINDBERG - Rush Life](https://open.spotify.com/track/2Dn1N4ZXHjrH5mVOS5EHCS?si=LfiNkhuuR7W3g4ndA6Lx5A) | 
 [...extended videwo to 8:35!](https://www.instagram.com/p/CNK1SAGBL-l/) | (continues from normal videwo clip) |
 [ninjas arrive at shipping](https://www.instagram.com/p/CNK1ofPhoaY/) | [Bionic Ninja at 81:30](https://youtu.be/-xatX3MsHAY?t=4890) |
-[karaoke 8:30-1](https://www.instagram.com/p/CNK1zbrB6g8/) | MegaKidsTV ep ? | ? Angel’s Wink | 
+[karaoke 8:30-1](https://www.instagram.com/p/CNK1zbrB6g8/) | [MegaKidsTV ep 19900415 at 0:09](https://youtu.be/UbGXUP15Q-I?t=9) | [Seiko Matsuda - Angel’s Wink](https://youtu.be/izVEEL9Oxus) | 
 [shipping hide and seek](https://www.instagram.com/p/CNK2CFZhL0l/) | [Bionic Ninja at 83:38](https://youtu.be/-xatX3MsHAY?t=5018)| 
 [road warriors 3:56](https://www.instagram.com/p/CNK2crohsHC/) | ? road warriors on AJPW? | 
 [BMX above and beyond](https://www.instagram.com/p/CNK67mXhAwB/) | Hot Rad Trick | | starting with "free-style, free-style"
