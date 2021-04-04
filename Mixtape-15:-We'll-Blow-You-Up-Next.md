@@ -50,7 +50,7 @@ Screenshots | Video Source | Music Source | Notes
 [godzilla game](https://www.instagram.com/p/CNLONMwBz8D/), [JOMO](https://www.instagram.com/p/CNLOUJNBfd1/), [merch](https://www.instagram.com/p/CNLOomqBeGm/) | [Godzilla Ad Block at +0:58](https://youtu.be/H_q6TzBCtdA?t=58) | 
 [puffah](https://www.instagram.com/p/CNLOzpOBGyA) | [Agro’s Asthma Camp at 1:24](https://youtu.be/xsCZxXEswRU?t=84)
 [camo v abbott place bets](https://www.instagram.com/p/CNLPQ3ZBkl2/) | [Royal Warriors at 62:25](https://youtu.be/QJAoIskM0RY?t=3745) |
-[five star squad](https://www.instagram.com/p/CNLPk4IBerO/) | [Dairanger theme]() | 
+[five star squad](https://www.instagram.com/p/CNLPk4IBerO/) | [Dairanger theme for ep 23](https://archive.org/details/01KamenRider28/04+-+Dairanger+23.mp4) | 
 [puppets love guitar](https://www.instagram.com/p/CNLVhWmBUhZ/) | [Tony's appearance on Pure Rock](https://www.youtube.com/watch?v=o77irg095bA) | Tony McAlpine - Tears of the Sahara 
 [abbott v gordon](https://www.instagram.com/p/CNLV9KnhdUQ/), [axe v chain](https://www.instagram.com/p/CNLWq-5BnfB/), [bomb backfires](https://www.instagram.com/p/CNLW58lBnfI/) | [Royal Warriors at 86:03](https://youtu.be/QJAoIskM0RY?t=5163) |
 | [April O’Neil wins](https://www.instagram.com/p/CKKw7sDBW8J) | [JOKR-TV Sign-off with 1988 Indy 500 Footage](https://archive.org/details/JOKRTVSignOff19880539) | [David Sanborn - The Dream](https://open.spotify.com/track/2mJ7KstZWE9LBtJwB4CLNT?si=PacsM9BITZS578_kdVXwdg) | Indy 500 [also in Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751827257) |
