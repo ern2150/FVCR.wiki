@@ -8,6 +8,43 @@ Length: 01:40:00, contents:
 
 | Timecode | Video Source | Music Source | Notes |
 |----------|--------------|--------------|-------|
+0:56.0 | Daicon IV | (same as video) | ELO - Album opener, Twilight
+5:07.0 | GoLion Opener | (same as video) |  
+6:21.0 | AND NOW NINJA Pwrfkrce | Alan Parsons Project - Sirius, original audio, Mammagamma |  
+8:32.0 | ULTRAMAN ZOFFY lsd opener | Hudson People - Trip to Your Mind |  
+13:37.0 | Barrel and Snorkel Strats | Heatwave - Lay It on Me | from Forced Stereo Volume One
+16:07.0 | Hot Yachts Cold Water | Air Suspension Club - Seaside in the Twilight | also from FS1
+17:09.0 | IFD vs chickens | Xabungle end credits, original audio for shots and end music |  
+20:35.0 | Fender bender turns into suitcase brawl then boat brawl | Delegation - Darlin (I Think About You) |  
+28:26.0 | Little Red Cynthia Hood vs Pit Fighter | Edwards Generation - That's How Much I Love Her |  
+31:59.0 | Legend of the Fist of the North Star compilation | Tom Cat - Tough Boy |  
+35:41.0 | Naoko Kawai - Control | (same as video) |  
+38:07.0 | Vaporwave Beach | AHero - Slow Summer | from Forced Stereo Deluxe
+42:18.0 | Yattodetaman Opener | (same as video) |  
+43:35.0 | Ultraman 80 Opener | (same as video) |  
+44:59.0 | Anime Tokyo Explosion Plastic Little | Caribou - Odessa |  
+47:26.0 | Thunder of Gigantic Serpent Opener | Azul y Negra - Isadora |  
+48:54.0 | Hot Yachts Cold Water | Jan Akkerman - She's So Divine |  
+50:05.0 | Saint Seiya Opener | (same as video) |  
+51:28.0 | FMW Opener | FMV Closing music |  
+52:13.0 | Ninja Condors fight scene that never ENDs | Vanilla - The People |  
+55:08.0 | Roberta Cop - I Love Maria | MSTRKRFT - WORK ON YOU |  
+59:02.0 | Moped guy gets chain-dragged downstairs | Moving Units - Between Us and Them |  
+60:49.0 | Colorbars Beach Bodies | Wavelord - Snow in Miami | also from FSD
+63:35.0 | Drifting Women | Rainbo - Integra Type | FSD
+65:39.0 | Zodiac and Jason the Terrible WRES promo | (same as video) | FS1
+67:12.5 | SoundMarket - Earthshine | (same as video) | FS1
+70:23.5 | Good lookin swords, Gordon Cycle Battle, "I am the champion of the ninjas" | Original audio, BIll Conti - Runaway, Dandy Cologne | FS1
+74:47.0 | Kill for Love trailer hates these cans | Le Matos - Rage of Honor |  
+79:41.5 | Zoofunkel Strike Force | Simon & Garfunkel - At the Zoo | Premiere
+81:05.5 | Future Cops Jazzy Jeff | Capcom Sound Team - Jazzy NYC '99 | Premiere
+83:41.0 | 2yl8r Hong Kong? | (same as video) | from many mixtapes
+83:51.0 | Island Rydeen | Senor Coconut - Rydeen | Premiere
+87:09.0 | Character Profiles: Hanuman | Rainbow TV Show Full Theme | Premiere
+90:08.0 | Gary Numaninja, THEN, Hurry Open, Dancing Inside, BInSON | (same as video) | from mixtapes old and new
+91:12.5 | Mugen Marvels | Marvel vs Capcom 2 - River Stage | Premiere
+96:17.5 | THEN [VHS Instructional tape], Strong Men VCRs, Alpha Digital, Lookie, Canyon TV, Disinterested Dancers, YMO Rydeen, Purple Timeclock Top right 2:59 | Doktor Plekter - Kavo |  
+
 
 
 Over-explanation of the evolution of Forced Stereo: The mixtapes themselves edit together clips from various sources, 99% of the time retaining their original audio.  
