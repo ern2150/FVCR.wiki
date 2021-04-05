@@ -2,6 +2,13 @@ First Broadcast: 20210401
 
 Summary: _100_ minutes of music videos FVCR had made.   
 The first 90ish minutes were ones that had been broadcast before as part of the stream's Opening (often referred to as "the Intro(s)", but not to be confused with the introductory parts of a mixtape itself).  
+Most take a video source (like the trailer for an IFD movie or the intro theme of an anime) and mix it with a song that wasn't there originally, but still "matches" -- shots will change or actors will move, seemingly on the beat.  Some video sources already have perfect audio (Daicon IV's ELO's Twilight et al), but most are a mix.
+
+Length: 01:40:00, contents:
+
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+
 
 Over-explanation of the evolution of Forced Stereo: The mixtapes themselves edit together clips from various sources, 99% of the time retaining their original audio.  
 The 2019 and early 2020 stream Openers, by contrast, were largely focused on running a cool music playlist (by MF Doom and YMO, for example) while unrelated cool video (Ultraman) played, usually with some indication that you were waiting for the stream to start, or waiting to vote on a set of mixtapes to replay.  
