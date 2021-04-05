@@ -11,7 +11,7 @@ Length: 01:40:00, contents:
 0:56.0 | [Daicon IV](https://www.youtube.com/watch?v=-840keiiFDE&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=333&t=90) | (same as video) | ELO - Album opener, Twilight
 5:07.0 | [GoLion Opener](https://www.youtube.com/watch?v=Mq9yiKvo7ls&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=50) | (same as video) |  
 6:21.0 | [AND NOW NINJA Pwrfkrce](https://youtu.be/7UcFdGuU1eI) | [Alan Parsons Project - Sirius](https://open.spotify.com/track/2xJx8pSq5spfqpOA7yf8f6?si=89dea88d346a49ea), original audio, [Mammagamma](https://www.youtube.com/watch?v=N47SWUcYhQU&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=61) |  
-8:32.0 | ULTRAMAN ZOFFY lsd opener and sea monster footage | [Hudson People - Trip to Your Mind](https://www.youtube.com/watch?v=13e-w0PfBak&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=355) |  
+8:32.0 | [ULTRAMAN ZOFFY lsd opener](https://youtu.be/AAY-G_7bNLY) and sea monster/baltan footage | [Hudson People - Trip to Your Mind](https://www.youtube.com/watch?v=13e-w0PfBak&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=355) |  
 13:37.0 | Barrel and Snorkel Strats | Heatwave - Lay It on Me | from Forced Stereo Volume One
 16:07.0 | Hot Yachts Cold Water | Air Suspension Club - Seaside in the Twilight | also from FS1
 17:09.0 | IFD vs chickens | Xabungle end credits, original audio for shots and end music |  
