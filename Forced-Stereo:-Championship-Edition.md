@@ -15,7 +15,7 @@ Length: 01:40:00, contents:
 13:37.0 | Barrel and Snorkel Strats | [Heatwave - Lay It on Me](https://www.youtube.com/watch?v=vETgfX8nnnc&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=356) | from Forced Stereo Volume One
 16:07.0 | [Hot Yachts Cold Water](https://youtu.be/7dBg1ZHdGeA) | [Air Suspension Club - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | also from FS1
 17:09.0 | [IFD vs chickens (Majestic Thunderbolt end)](https://youtu.be/iz4W_7Ih6FI?t=5032) | [Xabungle end credits](https://www.youtube.com/watch?v=TFtxRRi3ewI&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=98), original audio for shots and end music |  
-20:35.0 | Fender bender turns into suitcase brawl then boat brawl | Delegation - Darlin (I Think About You) |  
+20:35.0 | Fender bender turns into suitcase brawl then boat brawl | [Delegation - Darlin (I Think About You)](https://www.youtube.com/watch?v=TLChM4nQpJI&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=357) |  
 28:26.0 | Little Red Cynthia Hood vs Pit Fighter | Edwards Generation - That's How Much I Love Her |  
 31:59.0 | Legend of the Fist of the North Star compilation | Tom Cat - Tough Boy |  
 35:41.0 | Naoko Kawai - Control | (same as video) |  
