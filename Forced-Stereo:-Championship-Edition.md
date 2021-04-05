@@ -27,14 +27,14 @@ Length: 01:40:00, contents:
 48:54.0 | Hot Yachts Cold Water | [Jan Akkerman - She's So Divine](https://www.youtube.com/watch?v=XLPxo7bvfVk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=319) |  
 50:05.0 | [Saint Seiya Opener](https://youtu.be/Bu533OKYHyc) | (same as video) |  
 51:28.0 | FMW Opener | FMV Closing music |  
-52:13.0 | Ninja Condors fight scene that never ENDs | Vanilla - The People |  
-55:08.0 | Roberta Cop - I Love Maria | MSTRKRFT - WORK ON YOU |  
-59:02.0 | Moped guy gets chain-dragged downstairs | Moving Units - Between Us and Them |  
+52:13.0 | [Ninja Condors fight scene](https://youtu.be/nt9W-ZDiAw0?t=5053) that never ENDs | Vanilla - The People |  
+55:08.0 | Roberta Cop - [I Love Maria](https://www.youtube.com/watch?v=FQx5qUhlEAM) | [MSTRKRFT - WORK ON YOU](https://www.youtube.com/watch?v=EVAe5F0vto4&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=353) |  
+59:02.0 | Moped guy gets chain-dragged downstairs | [Moving Units - Between Us and Them](https://www.youtube.com/watch?v=1QkNaIy0Yl0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=359) |  
 60:49.0 | Colorbars Beach Bodies | [Wavelord - Snow in Miami](https://firstclasscollective.bandcamp.com/track/snow-in-miami) | also from FSD
 63:35.0 | Drifting Women | [Rainbo - Integra Type](https://firstclasscollective.bandcamp.com/track/integra-type) | FSD
-65:39.0 | Zodiac and Jason the Terrible WRES promo | (same as video) | FS1
+65:39.0 | [Zodiac and Jason the Terrible](https://youtu.be/L3Ej5srh_5k) | (same as video) | FS1
 67:12.5 | [SoundMarket - Earthshine](https://youtu.be/HEWsXpPwVf4) | (same as video) | FS1
-70:23.5 | Good lookin swords, Gordon Cycle Battle, "I am the champion of the ninjas" | Original audio, BIll Conti - Runaway, Dandy Cologne | FS1
+70:23.5 | Good lookin swords, Gordon Cycle Battle, "I am the champion of the ninjas" [(Ninja the Protector)](https://www.youtube.com/watch?v=EEhsUOTodYg) | Original audio, [Bill Conti - Runaway](https://www.youtube.com/watch?v=ax5scn5KhOY&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=27), [Dandy Cologne](https://www.youtube.com/watch?v=vxfY0AlgM5U&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=325) | FS1
 74:47.0 | Kill for Love trailer hates these cans | Le Matos - Rage of Honor |  
 79:41.5 | Zoofunkel Strike Force | Simon & Garfunkel - At the Zoo | Premiere
 81:05.5 | Future Cops Jazzy Jeff | Capcom Sound Team - Jazzy NYC '99 | Premiere
