@@ -12,9 +12,9 @@ Length: 01:40:00, contents:
 5:07.0 | [GoLion Opener](https://www.youtube.com/watch?v=Mq9yiKvo7ls&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=50) | (same as video) |  
 6:21.0 | [AND NOW NINJA Pwrfkrce](https://youtu.be/7UcFdGuU1eI) | [Alan Parsons Project - Sirius](https://open.spotify.com/track/2xJx8pSq5spfqpOA7yf8f6?si=89dea88d346a49ea), original audio, [Mammagamma](https://www.youtube.com/watch?v=N47SWUcYhQU&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=61) |  
 8:32.0 | [ULTRAMAN ZOFFY lsd opener](https://youtu.be/AAY-G_7bNLY) and sea monster/baltan footage | [Hudson People - Trip to Your Mind](https://www.youtube.com/watch?v=13e-w0PfBak&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=355) |  
-13:37.0 | Barrel and Snorkel Strats | Heatwave - Lay It on Me | from Forced Stereo Volume One
-16:07.0 | Hot Yachts Cold Water | Air Suspension Club - Seaside in the Twilight | also from FS1
-17:09.0 | IFD vs chickens | Xabungle end credits, original audio for shots and end music |  
+13:37.0 | Barrel and Snorkel Strats | [Heatwave - Lay It on Me](https://www.youtube.com/watch?v=vETgfX8nnnc&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=356) | from Forced Stereo Volume One
+16:07.0 | [Hot Yachts Cold Water](https://youtu.be/7dBg1ZHdGeA) | [Air Suspension Club - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | also from FS1
+17:09.0 | [IFD vs chickens (Majestic Thunderbolt end)](https://youtu.be/iz4W_7Ih6FI?t=5032) | [Xabungle end credits](https://www.youtube.com/watch?v=TFtxRRi3ewI&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=98), original audio for shots and end music |  
 20:35.0 | Fender bender turns into suitcase brawl then boat brawl | Delegation - Darlin (I Think About You) |  
 28:26.0 | Little Red Cynthia Hood vs Pit Fighter | Edwards Generation - That's How Much I Love Her |  
 31:59.0 | Legend of the Fist of the North Star compilation | Tom Cat - Tough Boy |  
