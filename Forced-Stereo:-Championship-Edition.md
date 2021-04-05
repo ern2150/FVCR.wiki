@@ -20,9 +20,9 @@ Length: 01:40:00, contents:
 31:59.0 | [Legend of the Fist of the North Star](https://www.youtube.com/watch?v=fVy92jfoIHE) compilation | [Tom Cat - Tough Boy 90s](https://www.youtube.com/watch?v=Mdju-W_ZAnw&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=39) |  
 35:41.0 | [Naoko Kawai - Control](https://www.youtube.com/watch?v=rvCPnMwGeOg&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=125) | (same as video) |  
 38:07.0 | Vaporwave Beach (School War “You Need a Hero”) | [AHero - Slow Summer](https://firstclasscollective.bandcamp.com/track/slow-summer) | from Forced Stereo Deluxe
-42:18.0 | Yattodetaman Opener | (same as video) |  
-43:35.0 | Ultraman 80 Opener | (same as video) |  
-44:59.0 | Anime Tokyo Explosion Plastic Little | Caribou - Odessa |  
+42:18.0 | [Yattodetaman Opener](https://youtu.be/IR-1SX7vh7c) | (same as video) |  
+43:35.0 | [Ultraman 80 Opener](https://www.youtube.com/watch?v=vU9fifO-jQg&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=30) | (same as video) |  
+44:59.0 | Anime Tokyo Explosion Plastic Little | [Caribou - Odessa](https://youtu.be/Yq_tDOFU5tY) |  
 47:26.0 | Thunder of Gigantic Serpent Opener | Azul y Negra - Isadora |  
 48:54.0 | Hot Yachts Cold Water | Jan Akkerman - She's So Divine |  
 50:05.0 | Saint Seiya Opener | (same as video) |  
