@@ -19,7 +19,7 @@ Length: 01:40:00, contents:
 28:26.0 | Little Red Cynthia Hood vs Pit Fighter | [Edwards Generation - That's How Much I Love Her](https://www.youtube.com/watch?v=YIXkCSfha3I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=364) |  
 31:59.0 | [Legend of the Fist of the North Star](https://www.youtube.com/watch?v=fVy92jfoIHE) compilation | [Tom Cat - Tough Boy 90s](https://www.youtube.com/watch?v=Mdju-W_ZAnw&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=39) |  
 35:41.0 | [Naoko Kawai - Control](https://www.youtube.com/watch?v=rvCPnMwGeOg&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=125) | (same as video) |  
-38:07.0 | Vaporwave Beach (School War “You Need a Hero” | AHero - Slow Summer | from Forced Stereo Deluxe
+38:07.0 | Vaporwave Beach (School War “You Need a Hero”) | [AHero - Slow Summer](https://firstclasscollective.bandcamp.com/track/slow-summer) | from Forced Stereo Deluxe
 42:18.0 | Yattodetaman Opener | (same as video) |  
 43:35.0 | Ultraman 80 Opener | (same as video) |  
 44:59.0 | Anime Tokyo Explosion Plastic Little | Caribou - Odessa |  
@@ -30,10 +30,10 @@ Length: 01:40:00, contents:
 52:13.0 | Ninja Condors fight scene that never ENDs | Vanilla - The People |  
 55:08.0 | Roberta Cop - I Love Maria | MSTRKRFT - WORK ON YOU |  
 59:02.0 | Moped guy gets chain-dragged downstairs | Moving Units - Between Us and Them |  
-60:49.0 | Colorbars Beach Bodies | Wavelord - Snow in Miami | also from FSD
-63:35.0 | Drifting Women | Rainbo - Integra Type | FSD
+60:49.0 | Colorbars Beach Bodies | [Wavelord - Snow in Miami](https://firstclasscollective.bandcamp.com/track/snow-in-miami) | also from FSD
+63:35.0 | Drifting Women | [Rainbo - Integra Type](https://firstclasscollective.bandcamp.com/track/integra-type) | FSD
 65:39.0 | Zodiac and Jason the Terrible WRES promo | (same as video) | FS1
-67:12.5 | SoundMarket - Earthshine | (same as video) | FS1
+67:12.5 | [SoundMarket - Earthshine](https://youtu.be/HEWsXpPwVf4) | (same as video) | FS1
 70:23.5 | Good lookin swords, Gordon Cycle Battle, "I am the champion of the ninjas" | Original audio, BIll Conti - Runaway, Dandy Cologne | FS1
 74:47.0 | Kill for Love trailer hates these cans | Le Matos - Rage of Honor |  
 79:41.5 | Zoofunkel Strike Force | Simon & Garfunkel - At the Zoo | Premiere
