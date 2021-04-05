@@ -6,8 +6,8 @@ Most take a video source (like the trailer for an IFD movie or the intro theme o
 
 Length: 01:40:00, contents:
 
-| Screenshots | Video Source | Music Source | Notes |
-|-------------|--------------|--------------|-------|
+| Timecode | Video Source | Music Source | Notes |
+|----------|--------------|--------------|-------|
 
 
 Over-explanation of the evolution of Forced Stereo: The mixtapes themselves edit together clips from various sources, 99% of the time retaining their original audio.  
