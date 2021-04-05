@@ -23,9 +23,9 @@ Length: 01:40:00, contents:
 42:18.0 | [Yattodetaman Opener](https://youtu.be/IR-1SX7vh7c) | (same as video) |  
 43:35.0 | [Ultraman 80 Opener](https://www.youtube.com/watch?v=vU9fifO-jQg&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=30) | (same as video) |  
 44:59.0 | Anime Tokyo Explosion Plastic Little | [Caribou - Odessa](https://youtu.be/Yq_tDOFU5tY) |  
-47:26.0 | Thunder of Gigantic Serpent Opener | Azul y Negra - Isadora |  
-48:54.0 | Hot Yachts Cold Water | Jan Akkerman - She's So Divine |  
-50:05.0 | Saint Seiya Opener | (same as video) |  
+47:26.0 | [Thunder of Gigantic Serpent Opener](https://youtu.be/_gjI5SkNOB4) | [Azul y Negra - Isadora](https://www.youtube.com/watch?v=BLSMJnrXKDQ&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=246) |  
+48:54.0 | Hot Yachts Cold Water | [Jan Akkerman - She's So Divine](https://www.youtube.com/watch?v=XLPxo7bvfVk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=319) |  
+50:05.0 | [Saint Seiya Opener](https://youtu.be/Bu533OKYHyc) | (same as video) |  
 51:28.0 | FMW Opener | FMV Closing music |  
 52:13.0 | Ninja Condors fight scene that never ENDs | Vanilla - The People |  
 55:08.0 | Roberta Cop - I Love Maria | MSTRKRFT - WORK ON YOU |  
