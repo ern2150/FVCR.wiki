@@ -35,8 +35,8 @@ Length: 01:40:00, contents:
 65:39.0 | [Zodiac and Jason the Terrible](https://youtu.be/L3Ej5srh_5k) | (same as video) | FS1
 67:12.5 | [SoundMarket - Earthshine](https://youtu.be/HEWsXpPwVf4) | (same as video) | FS1
 70:23.5 | Good lookin swords, Gordon Cycle Battle, "I am the champion of the ninjas" [(Ninja the Protector)](https://www.youtube.com/watch?v=EEhsUOTodYg) | Original audio, [Bill Conti - Runaway](https://www.youtube.com/watch?v=ax5scn5KhOY&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=27), [Dandy Cologne](https://www.youtube.com/watch?v=vxfY0AlgM5U&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=325) | FS1
-74:47.0 | Kill for Love trailer hates these cans | Le Matos - Rage of Honor |  
-79:41.5 | Zoofunkel Strike Force | Simon & Garfunkel - At the Zoo | Premiere
+74:47.0 | [Kill for Love (and others) trailer](https://youtu.be/-XZiUVw29_E) hates these cans | [Le Matos - Rage of Honor](https://youtu.be/9Raqzffr1RA) |  
+79:41.5 | [Zoofunkel Strike Force](https://youtu.be/4TrHv7-9whQ?t=2406) | [Simon & Garfunkel - At the Zoo](https://youtu.be/6xKLBne1CoI) | Premiere
 81:05.5 | Future Cops Jazzy Jeff | Capcom Sound Team - Jazzy NYC '99 | Premiere
 83:41.0 | 2yl8r Hong Kong? | (same as video) | from many mixtapes
 83:51.0 | Island Rydeen | Senor Coconut - Rydeen | Premiere
