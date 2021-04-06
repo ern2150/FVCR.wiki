@@ -41,3 +41,10 @@ Pearl Flashbacks | [Wolf Devil Woman at 49:20](https://youtu.be/-e8RWvA3nAI?t=29
 Kirby v Yellow Jackets | [Zombie v Ninja ~ 25:16](https://youtu.be/R-z5JCB7GZg?t=1516) 
 Red Hanuman treehugger | [Noble War at 33:18](https://youtu.be/c3FGihdx1-U?t=1998)
 
+Research
+--------
+
+_Tiger Fighting_
+ - Codex has "Tiger Fighting / Magnum Killer" 
+ - Mixtape titles it "Tiger Fighting", starring SOMBAT METHANEE, which may be:
+ - [Golden Showdown](https://youtu.be/Ty-ndocsC_4)
