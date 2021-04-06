@@ -38,3 +38,6 @@ Ribbon Slap Queen | ?? | "Why are you so violent?"
 Exposition Gazebo | [Zombie v Ninja ~ 20:17](https://youtu.be/R-z5JCB7GZg?t=1217) | "The Dragon's Fire Burns Hot" | This movie has many titles
 Pearl Flashbacks | [Wolf Devil Woman at 49:20](https://youtu.be/-e8RWvA3nAI?t=2960) | "Rudee..." "Oh!" | Many AKAs for this movie
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
+Kirby v Yellow Jackets | [Zombie v Ninja ~ 25:16](https://youtu.be/R-z5JCB7GZg?t=1516) 
+Red Hanuman treehugger | [Noble War at 33:18](https://youtu.be/c3FGihdx1-U?t=1998)
+
