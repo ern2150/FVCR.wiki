@@ -1,7 +1,7 @@
 First Broadcast: 20210401
 
-Summary: _100_ minutes of music videos FVCR had made.   
-The first 90ish minutes were ones that had been broadcast before as part of the stream's Opening (often referred to as "the Intro(s)", but not to be confused with the introductory parts of a mixtape itself).  
+Summary: _99_ minutes of music videos and interstitials.   
+The first 80ish minutes were ones that had been broadcast before as part of the stream's Opening (often referred to as "the Intro(s)", but not to be confused with the introductory parts of a mixtape itself).  
 Most take a video source (like the trailer for an IFD movie or the intro theme of an anime) and mix it with a song that wasn't there originally, but still "matches" -- shots will change or actors will move, seemingly on the beat.  Some video sources already have perfect audio (Daicon IV's ELO's Twilight et al), but most are a mix.
 
 Length: 01:40:00, contents:
