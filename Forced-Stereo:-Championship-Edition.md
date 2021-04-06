@@ -27,7 +27,7 @@ Length: 01:40:00, contents:
 48:54.0 | Hot Yachts Cold Water | [Jan Akkerman - She's So Divine](https://www.youtube.com/watch?v=XLPxo7bvfVk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=319) |  
 50:05.0 | [Saint Seiya Opener](https://youtu.be/Bu533OKYHyc) | (same as video) |  
 51:28.0 | FMW Opener | FMV Closing music |  
-52:13.0 | [Ninja Condors fight scene](https://youtu.be/nt9W-ZDiAw0?t=5053) that never ENDs | Vanilla - The People |  
+52:13.0 | [Ninja Condors fight scene](https://youtu.be/nt9W-ZDiAw0?t=5053) that never ENDs | [Vanilla - The People](https://youtu.be/j_K9d5VdrYw) |  
 55:08.0 | Roberta Cop - [I Love Maria](https://www.youtube.com/watch?v=FQx5qUhlEAM) | [MSTRKRFT - WORK ON YOU](https://www.youtube.com/watch?v=EVAe5F0vto4&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=353) |  
 59:02.0 | Moped guy gets chain-dragged downstairs | [Moving Units - Between Us and Them](https://www.youtube.com/watch?v=1QkNaIy0Yl0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=359) |  
 60:49.0 | Colorbars Beach Bodies | [Wavelord - Snow in Miami](https://firstclasscollective.bandcamp.com/track/snow-in-miami) | also from FSD
