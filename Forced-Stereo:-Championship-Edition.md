@@ -37,12 +37,12 @@ Length: 01:40:00, contents:
 70:23.5 | Good lookin swords, Gordon Cycle Battle, "I am the champion of the ninjas" [(Ninja the Protector)](https://www.youtube.com/watch?v=EEhsUOTodYg) | Original audio, [Bill Conti - Runaway](https://www.youtube.com/watch?v=ax5scn5KhOY&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=27), [Dandy Cologne](https://www.youtube.com/watch?v=vxfY0AlgM5U&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=325) | FS1
 74:47.0 | [Kill for Love (and others) trailer](https://youtu.be/-XZiUVw29_E) hates these cans | [Le Matos - Rage of Honor](https://youtu.be/9Raqzffr1RA) |  
 79:41.5 | [Zoofunkel Strike Force](https://youtu.be/4TrHv7-9whQ?t=2406) | [Simon & Garfunkel - At the Zoo](https://youtu.be/6xKLBne1CoI) | Premiere
-81:05.5 | Future Cops Jazzy Jeff | Capcom Sound Team - Jazzy NYC '99 | Premiere
+81:05.5 | [Future Cops Jazzy Jeff](https://youtu.be/9F6000SeXKo) | [Capcom Sound Team - Jazzy NYC '99](https://www.youtube.com/watch?v=f8f0yxg9CuM) | Premiere
 83:41.0 | 2yl8r Hong Kong? | (same as video) | from many mixtapes
 83:51.0 | Island Rydeen | Senor Coconut - Rydeen | Premiere
 87:09.0 | Character Profiles: Hanuman | Rainbow TV Show Full Theme | Premiere
 90:08.0 | Gary Numaninja, THEN, Hurry Open, Dancing Inside, BInSON | (same as video) | from mixtapes old and new
-91:12.5 | Mugen Marvels | Marvel vs Capcom 2 - River Stage | Premiere
+91:12.5 | [Mugen Marvels](https://youtu.be/zPR_BWS-7Cw) | [Marvel vs Capcom 2 - River Stage](https://youtu.be/HczHuO_ch-s) | Premiere
 96:17.5 | THEN [VHS Instructional tape], Strong Men VCRs, Alpha Digital, Lookie, Canyon TV, Disinterested Dancers, YMO Rydeen, Purple Timeclock Top right 2:59 | Doktor Plekter - Kavo |  
 
 
