@@ -52,4 +52,4 @@ _Tiger Fighting_
  - Codex has "Tiger Fighting / Magnum Killers" 
  - Mixtape titles it "Tiger Fighting", starring SOMBAT METHANEE, which may be:
    - [Magnum Killers (1977)](https://www.imdb.com/title/tt0198695/releaseinfo)
-   - [Tiger Fightin / พยัคฆ์พันลาย (1973)](https://www.thaiworldview.com/tv/thaihk3.htm)
+   - [Tiger Fightin](https://www.thaiworldview.com/tv/thaihk3.htm) / [พยัคฆ์พันลาย (1973)](https://www.thaiworldview.com/tv/movie.php?choix=Crime&page=2&nb1=1&nb2=16)
