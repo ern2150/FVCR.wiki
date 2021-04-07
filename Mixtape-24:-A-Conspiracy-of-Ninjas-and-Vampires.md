@@ -47,6 +47,10 @@ Exposition Shadow Shelter | [Zombie v Ninja ~ 31:44](https://youtu.be/R-z5JCB7GZ
 | [Longer Seaside Intro](https://www.instagram.com/p/CKKnpw1h7il/?igshid=15twgjjfxqvfw) | [JOAX Signoff at 9:16](https://archive.org/details/JOAX-TV_SignOff_1982?start=556) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | Cuts off before sails |
 Beach Jiangshi Attack | [Vampire Raiders v Ninja Queen at 25:05](https://youtu.be/6k2RuOPeqoA?t=1505) |
 | [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | [NICE BOATS in Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759111613) |
+Columns Fountain Meeting | [Vampire Raiders v Ninja Queen at 29:46](https://youtu.be/6k2RuOPeqoA?t=1786) | "I have confidence. I can destroy them all." |
+cs_scientist | [Thunder of Gigantic Serpent at 11:42](https://youtu.be/_gjI5SkNOB4?t=702) | "Dr. T!"
+| [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
+
 
 
 Research
