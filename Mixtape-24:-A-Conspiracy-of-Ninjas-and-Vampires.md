@@ -40,6 +40,10 @@ Pearl Flashbacks | [Wolf Devil Woman at 49:20](https://youtu.be/-e8RWvA3nAI?t=29
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
 Kirby v Yellow Jackets | [Zombie v Ninja ~ 25:16](https://youtu.be/R-z5JCB7GZg?t=1516) 
 Red Hanuman treehugger | [Noble War at 33:18](https://youtu.be/c3FGihdx1-U?t=1998)
+Sleepy Jeepy Tiger | Tiger Fighting / Golden Showdown at ? | [Hawkwind - Master of the Universe](https://youtu.be/rFKhj5UUfJs)
+Gambling Burn | ?? | "I'm a praFASHional"
+| [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
+
 
 Research
 --------
