@@ -44,7 +44,7 @@ Sleepy Jeepy Tiger, Gambling Fights | [Tiger Fighting opening](https://youtu.be/
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 Purple v Black & Yellow | [Vampire Raiders v Ninja Queen at 52:49](https://youtu.be/6k2RuOPeqoA?t=3169) | | None of these movies have just one name 
 Exposition Shadow Shelter | [Zombie v Ninja ~ 31:44](https://youtu.be/R-z5JCB7GZg?t=1904) | "I can TASTE the power" | 
-| [LONGER SEASIDE TWILIGHT](https://www.instagram.com/p/CKKnpw1h7il/?igshid=15twgjjfxqvfw) | [JOAX Signoff at 9:16](https://archive.org/details/JOAX-TV_SignOff_1982?start=556) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | [NICE BOATS in Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759111613) |
+| [Longer Seaside Intro](https://www.instagram.com/p/CKKnpw1h7il/?igshid=15twgjjfxqvfw) | [JOAX Signoff at 9:16](https://archive.org/details/JOAX-TV_SignOff_1982?start=556) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | Cuts off before sails |
 
 Research
 --------
