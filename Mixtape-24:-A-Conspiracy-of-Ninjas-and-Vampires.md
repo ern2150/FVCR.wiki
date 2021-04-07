@@ -53,7 +53,13 @@ cs_scientist | [Thunder of Gigantic Serpent at 11:42](https://youtu.be/_gjI5SkNO
 one ringy dingy | [Vampire Raiders v Ninja Queen at 33:07](https://youtu.be/6k2RuOPeqoA?t=1987) | TITLE DROP and "Mr. Ho!"
 random punching near office breakables, letter reading, lakeside kill | [Tiger Fighting ~ 15:20](https://youtu.be/SE3uBNZmm9c?t=920) | "TOOSMALL", "herezhurmuny"
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
-
+Exposition practice | [Zombie v Ninja ~ 51:54](https://youtu.be/R-z5JCB7GZg?t=3114) | "A piece of the action" | 
+Roller ... skiing?, grass ... fishing?, ball ... and seek? | [Thunder of Gigantic Serpent at 22:50](https://youtu.be/_gjI5SkNOB4?t=1370) | "They're sore losers", "Do you like fish"
+slap queen v snake | ?? | "bite its neck"
+mosler sneak | [Thunder of Gigantic Serpent at 25:43](https://youtu.be/_gjI5SkNOB4?t=1543) | "don't be like that now"
+push car go boom, lady ninja intervenes | [Vampire Raiders v Ninja Queen at 42:07](https://youtu.be/6k2RuOPeqoA?t=2527) | "We'll see what happens"
+kirby ambush | [Zombie v Ninja ~ 60:14](https://youtu.be/R-z5JCB7GZg?t=3614) | "You're pretty confident yourself" | 
+nightclub, kirby meeting | [Thunder of Gigantic Serpent at 27:19](https://youtu.be/_gjI5SkNOB4?t=1639) | "That snake must be connected to the formula somehow" | Kirby skidood from the other movie!
 
 
 
