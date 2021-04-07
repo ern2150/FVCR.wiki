@@ -49,6 +49,9 @@ Research
 --------
 
 _Tiger Fighting_
- - Codex has "Tiger Fighting / Magnum Killer" 
+ - Codex has "Tiger Fighting / Magnum Killers" 
  - Mixtape titles it "Tiger Fighting", starring SOMBAT METHANEE, which may be:
- - [Golden Showdown](https://youtu.be/Ty-ndocsC_4)
+   - [Golden Showdown](https://youtu.be/Ty-ndocsC_4)
+   - [Châat gleua (1976)](https://www.imdb.com/title/tt4511712/releaseinfo)
+   - [Dirty Heroes](https://www.thaiworldview.com/tv/thaihk3.htm)
+   - [Magnum Killers (1977)](https://www.imdb.com/title/tt0198695/releaseinfo)
