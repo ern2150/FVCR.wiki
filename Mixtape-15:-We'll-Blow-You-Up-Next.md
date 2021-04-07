@@ -21,7 +21,7 @@ Screenshots | Video Source | Music Source | Notes
 | [Let’s Find Out](https://www.instagram.com/p/CKcewh2hr7H/?igshid=sy6egagnbnz0) | [Ninja Terminator at 61:47](https://www.youtube.com/watch?t=3707&v=wQW0_rBq5RQ) | [Isiao Tomita - Round Spaceship... Emitting Signal](https://www.youtube.com/watch?v=_NPMCu_5RD4&feature=youtu.be&t=50) | 
 | [EZ Movie](https://www.instagram.com/p/CKKZeSmhBZD) | [National EZ Movie til 0:30](https://www.youtube.com/watch?v=_bZYsYmowdQ) | ? | [It even plays pre-recorded tapes!](https://github.com/ern2150/FVCR/issues/6#issuecomment-758881472) |
 | [Ninja Hill](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=xvot8t4p17kw), [Please Rise](https://www.instagram.com/p/CKcgifdB-L_/?igshid=1psryebf4tl5i) | [Ninja Kill at 83:56](https://youtu.be/_WN2sK0Jhz8?t=5036) | [Windham Hill Artists - Epilogue and Hymn](https://www.youtube.com/watch?v=mOa6Xl4Ep4I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=31) |
-[Gardening Kills](https://www.instagram.com/p/CNK07PhhpbZ/) | ? Tim from The Office (UK) movie ? | | same guy as Ivan the Terrible Accent from ?
+[Gardening Kills](https://www.instagram.com/p/CNK07PhhpbZ/) | [Hard Justice at 45:31](https://youtu.be/yk7lE2HPA9A?t=2731) | | same guy as Ivan the Terrible Accent from ?
 | [VIDEWO](https://www.instagram.com/p/CKcat7dhMaT/?igshid=1iz8s2dzgwbgw) | [MegaKidsTV episode 19900805 at 4:13](https://youtu.be/1sySLj8MTg8?t=253) | [LINDBERG - Rush Life](https://open.spotify.com/track/2Dn1N4ZXHjrH5mVOS5EHCS?si=LfiNkhuuR7W3g4ndA6Lx5A) | 
 [...extended videwo to 8:35!](https://www.instagram.com/p/CNK1SAGBL-l/) | (continues from normal videwo clip) |
 [ninjas arrive at shipping](https://www.instagram.com/p/CNK1ofPhoaY/) | [Bionic Ninja at 81:30](https://youtu.be/-xatX3MsHAY?t=4890) |
@@ -58,7 +58,7 @@ Screenshots | Video Source | Music Source | Notes
 [low-poly bazooka'd](https://www.instagram.com/p/CNLYGbxh5q4/), [slashed](https://www.instagram.com/p/CNLYXD7BIVJ/) | [Changeman ep 5 at 12:00](https://archive.org/details/01KamenRiderStronger31/02+-+Changeman+05.mp4?start=720) | 
 [CATMAN grenaded?](https://www.instagram.com/p/CNLYmoyh_3j/), [ALLEY-OOP](https://www.instagram.com/p/CNLY-RBh8Mj/), [CATMAN grenades back](https://www.instagram.com/p/CNLZJReBPGT/) | [CATMAN in Boxer's Blow at 85:00](https://youtu.be/DcRJ8hxTnDE?t=5100) |
 | [Projector room review](https://www.instagram.com/p/CKKxOZzB2Ro) | ? | ? | Cut off before she speaks unlike [Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751476906) |
-[bikes v barrel](https://www.instagram.com/p/CNLZfXshdW6/), [bikes v snorkel](https://www.instagram.com/p/CNLZtDrhQLC/) | ? Tim from The Office (UK) movie at ?
+[bikes v barrel](https://www.instagram.com/p/CNLZfXshdW6/), [bikes v snorkel](https://www.instagram.com/p/CNLZtDrhQLC/) |[Hard Justice at 8:57](https://youtu.be/yk7lE2HPA9A?t=537)
 [umbrella of regret](https://www.instagram.com/p/CNLZ7JAhjUh/) | [ad for TV drama?](https://archive.org/details/jpcm37_87?start=952) | | love the "Let's" slate at the end
 [shipping ninjas face off](https://www.instagram.com/p/CNLaQdChBhP/) | [Bionic Ninja at 86:00](https://youtu.be/-xatX3MsHAY?t=5160)  
 [sega kids 8:57](https://www.instagram.com/p/CNLaW2YhQS2/) | [MegaKidsTV ep 19940415 at 27:15](https://youtu.be/UbGXUP15Q-I?t=1635) |
