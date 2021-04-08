@@ -79,3 +79,6 @@ _Tiger Fighting_
    - [Magnum Killers (1977)](https://www.imdb.com/title/tt0198695/releaseinfo)
    - [Tiger Fightin](https://www.thaiworldview.com/tv/thaihk3.htm) / [พยัคฆ์พันลาย (1973)](https://www.thaiworldview.com/tv/movie.php?choix=Crime&page=2&nb1=1&nb2=16)
    - [พยัคฆ์พันลาย (2516)](https://youtu.be/SE3uBNZmm9c)
+
+_Battle Wizard_
+  - Hat tip to Fl3tch a Sk3tch and DPalmz for recognizing this movie and providing the vimeo link, respectively
