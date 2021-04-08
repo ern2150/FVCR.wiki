@@ -81,4 +81,4 @@ _Tiger Fighting_
    - [พยัคฆ์พันลาย (2516)](https://youtu.be/SE3uBNZmm9c)
 
 _Battle Wizard_
-  - Hat tip to Fl3tch a Sk3tch and DPalmz for recognizing this movie and providing the vimeo link, respectively
+  - Hat tip to Fl3tch a Sk3tch and DPalmz for recognizing this movie and providing the [vimeo link](vimeo.com/314919481#t=26m37s), respectively.  It's cool that vimeo also has timecode linking.
