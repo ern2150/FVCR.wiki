@@ -2,7 +2,7 @@ Title (as of 20210404): A Conspiracy of Ninjas and Vampires
 Versions: 20200216 (New), 20200308 (Archive), 20200218 (Repeat)  
 Other Broadcasts: 20200312, 20200430, 20200614, 20200823, 20201004, 20210107
 
-Summary: 
+Summary: AKAs all over the place
 
 Version 20200308 (Archive) Length: 01:19:27, contents:
 
@@ -60,7 +60,8 @@ mosler sneak | [Thunder of Gigantic Serpent at 25:43](https://youtu.be/_gjI5SkNO
 push car go boom, lady ninja intervenes | [Vampire Raiders v Ninja Queen at 42:07](https://youtu.be/6k2RuOPeqoA?t=2527) | "We'll see what happens"
 kirby ambush | [Zombie v Ninja ~ 60:14](https://youtu.be/R-z5JCB7GZg?t=3614) | "You're pretty confident yourself" | 
 nightclub, kirby meeting | [Thunder of Gigantic Serpent at 27:19](https://youtu.be/_gjI5SkNOB4?t=1639) | "That snake must be connected to the formula somehow" | Kirby skidood from the other movie!
-
+painful piano, but cows are dull to music, don't forget your wife | [Haunted House Elf at 75:22](https://youtu.be/O0A-U404Gng?t=5122) |
+| [YOUR HERT](https://www.instagram.com/p/CKzE3n9h871/) | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26?t=41) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
 
 
 Research
