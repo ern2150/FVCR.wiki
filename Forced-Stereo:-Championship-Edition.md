@@ -38,7 +38,7 @@ Length: 01:40:00, contents:
 74:47.0 | [Kill for Love (and others) trailer](https://youtu.be/-XZiUVw29_E) hates these cans | [Le Matos - Rage of Honor](https://youtu.be/9Raqzffr1RA) |  
 79:41.5 | [Zoofunkel Strike Force](https://youtu.be/4TrHv7-9whQ?t=2406) | [Simon & Garfunkel - At the Zoo](https://youtu.be/6xKLBne1CoI) | Premiere
 81:05.5 | [Future Cops Jazzy Jeff](https://youtu.be/9F6000SeXKo) | [Capcom Sound Team - Jazzy NYC '99](https://www.youtube.com/watch?v=f8f0yxg9CuM) | Premiere
-83:41.0 | 2yl8r Hong Kong? | (same as video) | from many mixtapes
+83:41.0 | 2yl8r [Hong Kong?](https://youtu.be/2pJteYIJi5g?t=3303) | (same as video) | from many mixtapes
 83:51.0 | [Island Rydeen](https://www.youtube.com/watch?v=wJZYFUFMNOU&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=1) | [Senor Coconut - Rydeen](https://youtu.be/W8uOezuEweA?t=47) | Premiere
 87:09.0 | Character Profiles: Hanuman | [Rainbow TV Show Full Theme](https://youtu.be/15_q-UxEI7I) | Premiere
 90:08.0 | [Gary Numaninja](https://youtu.be/wQW0_rBq5RQ?t=4441), [THEN](https://youtu.be/MJAUqovXhTA?t=126), Hurry Open, [Dancing Inside](https://youtu.be/oYHryZObkbk?t=2606) | (same as video) | from mixtapes old and new
