@@ -34,3 +34,6 @@ Fright Wig v Dragon v Monkey | [Fairy and the Devil at 0:08](https://youtu.be/6E
 Agitated Dragon Disaster | [Fairy and the Devil at 15:56](https://youtu.be/6Ea7VAw5Cr0?t=956)
 Come fly with me | [Legend of the Fist of the North Star at 11:00](https://youtu.be/Z4CcFJ40d8I?t=660)
 | [Your Hert](https://www.instagram.com/p/CKzE3n9h871/) | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26?t=41) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
+Always a bridesmaim | [Legend of the Fist of the North Star at 12:16](https://youtu.be/Z4CcFJ40d8I?t=738)
+| [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
+
