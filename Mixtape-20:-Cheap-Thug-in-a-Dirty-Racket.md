@@ -38,4 +38,12 @@ Always a bridesmaim | [Legend of the Fist of the North Star at 12:16](https://yo
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 shaolin soccer prequel | ??
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
+J&J what the hey | [Haunted House Elf credits](https://youtu.be/O0A-U404Gng)
+epaulettes and knives | [Iron Angels 3 at 27:45](https://youtu.be/-7h-BmZhCsg?t=1665)
+invader Zim insults | ??
+giantess vs good catch | [Legend of the Fist of the North Star at 21:05](https://youtu.be/Z4CcFJ40d8I?t=1265)
+diamonds and ski masks, kirby sticks around | [Challenge of the Ninja opening](https://youtu.be/jV8Qq_NlpXg), [1:43](https://youtu.be/jV8Qq_NlpXg?t=103)
+hanuman v sun | [Noble War at 68:00](https://youtu.be/c3FGihdx1-U?t=4080)
+earring revenge | [Revenge of the Lady Fighter opening](https://youtu.be/nx2X6nD6WrE)
+
 
