@@ -50,4 +50,4 @@ say hello to my little friend | [Legend of the Fist of the North Star 40:24](htt
 space gravity robots | [Space Thunder Kids at 40:57](https://youtu.be/nW7rsQbxujc?t=2457)
 jetpacks and mini-tanks | [Cobra Thunderbolt at 80:20](https://youtu.be/Oc5ipVlJrfk?t=4820) | "select ten volunteers... it's Michael Jam"
 dual jetpacks | [Iron Angels 3 at 77:59](https://youtu.be/-7h-BmZhCsg?t=4679)
-Venom Rangers credits | [Venom Rangers ep 3 at 1:47](https://youtu.be/2c6YzK4RP6o?t=107)
+Venom Rangers credits | [Venom Rangers ep 3 at 1:47](https://youtu.be/2c6YzK4RP6o?t=107) | “yongsa” | Taiwan “太空战士”, Korea “태양용사”
