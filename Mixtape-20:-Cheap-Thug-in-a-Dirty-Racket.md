@@ -51,3 +51,4 @@ space gravity robots | [Space Thunder Kids at 40:57](https://youtu.be/nW7rsQbxuj
 jetpacks and mini-tanks | [Cobra Thunderbolt at 80:20](https://youtu.be/Oc5ipVlJrfk?t=4820) | "select ten volunteers... it's Michael Jam"
 dual jetpacks | [Iron Angels 3 at 77:59](https://youtu.be/-7h-BmZhCsg?t=4679)
 Venom Rangers credits | [Venom Rangers ep 3 at 1:47](https://youtu.be/2c6YzK4RP6o?t=107) | “yongsa” | Taiwan “太空战士”, Korea “태양용사”
+hanumen assemble | [Hanuman and the 5 Kamen Riders at 73:04](https://youtu.be/yOSSptr3MZo?t=4384)
