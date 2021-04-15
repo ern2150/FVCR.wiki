@@ -55,3 +55,4 @@ hanu-men assemble for hanu-hugs | [Hanuman and the 5 Kamen Riders at 73:04](http
 | [Projector room review](https://www.instagram.com/p/CKKxOZzB2Ro) | ? | ? | Cut off before she speaks unlike [Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751476906) |
 hector and the kick loop | [Enter the Victory at 82:10](https://archive.org/details/night-of-the-ninja.-1988.-drz?start=4930)
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
+yellow gordon gets his man | [Power of Ninjitsu at 1:44](https://youtu.be/EJfAcG_n0oI?t=104)
