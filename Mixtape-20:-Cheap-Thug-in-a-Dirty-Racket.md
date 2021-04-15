@@ -53,4 +53,5 @@ dual jetpacks | [Iron Angels 3 at 77:59](https://youtu.be/-7h-BmZhCsg?t=4679)
 Venom Rangers credits | [Venom Rangers ep 3 at 1:47](https://youtu.be/2c6YzK4RP6o?t=107) | “yongsa” | Taiwan “太空战士”, Korea “태양용사”
 hanu-men assemble for hanu-hugs | [Hanuman and the 5 Kamen Riders at 73:04](https://youtu.be/yOSSptr3MZo?t=4384)
 | [Projector room review](https://www.instagram.com/p/CKKxOZzB2Ro) | ? | ? | Cut off before she speaks unlike [Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751476906) |
-stop hectoring me | [Enter the Victory at 82:10](https://archive.org/details/night-of-the-ninja.-1988.-drz?start=4930)
+hector and the kick loop | [Enter the Victory at 82:10](https://archive.org/details/night-of-the-ninja.-1988.-drz?start=4930)
+| [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
