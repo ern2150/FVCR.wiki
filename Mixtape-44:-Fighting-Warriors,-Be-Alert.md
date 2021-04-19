@@ -14,7 +14,6 @@ Screenshots | Video Source | Music Source | Notes
 | [Lawn ornaments unite!](https://www.instagram.com/p/CKcaHP4h5eL/?igshid=126ged6raiqph) | [Madballs Gross Jokes](https://www.youtube.com/watch?v=RSX88VHDCs0) | Voiceover reading |
 | [Original](https://www.instagram.com/p/CKcadHmh51-/?igshid=1mflwrolapnmu) |[Original video logo](https://youtu.be/Y4f0n_kZar4) | [Space - Just Blue](https://www.youtube.com/watch?v=kLbU6sEm9iE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=68) |
 | [VIDEWO](https://www.instagram.com/p/CKcat7dhMaT/?igshid=1iz8s2dzgwbgw) | [MegaKidsTV episode 19900805 at 4:13](https://youtu.be/1sySLj8MTg8?t=253) | [LINDBERG - Rush Life](https://open.spotify.com/track/2Dn1N4ZXHjrH5mVOS5EHCS?si=LfiNkhuuR7W3g4ndA6Lx5A) |
-Sesame Street Goons | ??
-
+Sesame Street Goons | [Skinny Tiger, Fatty Dragon at 10:59](https://youtu.be/-MZPUTyqJ-Y?t=659)
 
 
