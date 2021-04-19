@@ -39,7 +39,7 @@ Always a bridesmaim | [Legend of the Fist of the North Star at 12:16](https://yo
 shaolin soccer prequel | ?? | | from 19:00 to 23:00
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
 J&J what the hey | [Haunted House Elf credits](https://youtu.be/O0A-U404Gng)
-epaulettes and knives | [Iron Angels 3 at 27:45](https://youtu.be/-7h-BmZhCsg?t=1665)
+epaulettes and knives | [Iron Angels 3 at 27:45](https://youtu.be/vR1xZXVSWR0?t=1665)
 invader Zim insults | [Zhan Shen at 43:26](https://youtu.be/-6JYU8KDPCo?t=2606)
 giantess vs good catch | [Legend of the Fist of the North Star at 21:05](https://youtu.be/Z4CcFJ40d8I?t=1265)
 diamonds and ski masks, kirby sticks around | [Challenge of the Ninja opening](https://youtu.be/jV8Qq_NlpXg), [1:43](https://youtu.be/jV8Qq_NlpXg?t=103)
@@ -49,7 +49,7 @@ non-headband ninjas | [Instant Rage at 22:32](https://youtu.be/VZLU_c5DLrQ?t=135
 say hello to my little friend | [Legend of the Fist of the North Star 40:24](https://youtu.be/Z4CcFJ40d8I?t=2424)
 space gravity robots | [Space Thunder Kids at 40:57](https://youtu.be/nW7rsQbxujc?t=2457)
 jetpacks and mini-tanks | [Cobra Thunderbolt at 80:20](https://youtu.be/Oc5ipVlJrfk?t=4820) | "select ten volunteers... it's Michael Jam"
-dual jetpacks | [Iron Angels 3 at 77:59](https://youtu.be/-7h-BmZhCsg?t=4679)
+dual jetpacks | [Iron Angels 3 at 77:59](https://youtu.be/vR1xZXVSWR0?t=4679)
 Venom Rangers credits | [Venom Rangers ep 3 at 1:47](https://youtu.be/2c6YzK4RP6o?t=107) | “yongsa” | Taiwan “太空战士”, Korea “태양용사”
 hanu-men assemble for hanu-hugs | [Hanuman and the 5 Kamen Riders at 73:04](https://youtu.be/yOSSptr3MZo?t=4384)
 | [Projector room review](https://www.instagram.com/p/CKKxOZzB2Ro) | ? | ? | Cut off before she speaks unlike [Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751476906) |
