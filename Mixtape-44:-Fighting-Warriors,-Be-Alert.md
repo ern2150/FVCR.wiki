@@ -24,6 +24,10 @@ Always Good | [Always Good Film logo](https://youtu.be/bTTDqX1FxxM) | [Kiss - Fa
 Broad Strokes | [Three Swordsmen Credits](https://www.youtube.com/watch?v=Txw_22dxc70)
 Great Balls o Fire | [Saga of the Pheonix opening](https://www.youtube.com/watch?v=nDPOYV-wSII)
 | [PRESENTEERT](https://www.instagram.com/p/CKcbYxfhfNz/?igshid=apz90e198emj) | [ARPA video logo](https://youtu.be/o4bV5mC1QTU) | [Network Music Ensemble - Determination](https://www.youtube.com/watch?v=OfBR2Z3cggk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=5) |
+Stormy Skies | [Saga of the Phoenix at 3:56](https://youtu.be/nDPOYV-wSII?t=236)
+Super Class | [Super Class Production logo](https://www.youtube.com/watch?v=FPFLLOZZg1I)
+Beam me up | [Saga of the Phoenix at 7:36](https://youtu.be/nDPOYV-wSII?t=456)
+| [GOLDEN HARVEST](https://www.instagram.com/p/CKcbfpOBvoG/?igshid=16a1nxsn55ip0) | [Golden Harvest video logo](https://youtu.be/r22oFniTuQ0?t=97) | Joseph Koo - Golden Harvest |
 
 
 Dead Links
