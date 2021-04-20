@@ -28,7 +28,7 @@ Stormy Skies | [Saga of the Phoenix at 3:56](https://youtu.be/nDPOYV-wSII?t=236)
 Super Class | [Super Class Production logo](https://www.youtube.com/watch?v=FPFLLOZZg1I)
 Beam me up | [Saga of the Phoenix at 7:36](https://youtu.be/nDPOYV-wSII?t=456)
 | [GOLDEN HARVEST](https://www.instagram.com/p/CKcbfpOBvoG/?igshid=16a1nxsn55ip0) | [Golden Harvest video logo](https://youtu.be/r22oFniTuQ0?t=97) | Joseph Koo - Golden Harvest |
-
+Big Fan | [China Dragon 1995 at 14:06](https://youtu.be/OtGvBcuRUa4?t=846) | | [中國龍](http://hkmdb.org/db/movies/view.mhtml?id=7969&display_set=eng)
 
 Dead Links
 ----------
