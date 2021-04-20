@@ -34,6 +34,8 @@ Painful Disco | [Angry Ranger ~10:15](https://ok.ru/video/1768313653895)
 | [GOODTIMES](https://www.instagram.com/p/CLWwHyvBf3U/?igshid=17rs7bno549wa) | [(known)](https://youtu.be/PKZ7N3xJbvE?t=77) |
 Palatial Pipe | [China Dragon 1995 at 27:56](https://youtu.be/OtGvBcuRUa4?t=1676)
 | [GONG SHIN](https://www.instagram.com/p/CKcb89GB4dU/?igshid=1wbmtedbncwto) | [Ocean Shores video logo serpent](https://youtu.be/ETMZBuCew0o?t=16) |
+Mermaid v Headscratcher | [Heavenly Legend 1999 at 28:37](https://youtu.be/DoYn-1ABSaM?t=1717)
+| [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) |
 
 Dead Links
 ----------
