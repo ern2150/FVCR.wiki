@@ -30,6 +30,10 @@ Beam me up | [Saga of the Phoenix at 7:36](https://youtu.be/nDPOYV-wSII?t=456)
 | [GOLDEN HARVEST](https://www.instagram.com/p/CKcbfpOBvoG/?igshid=16a1nxsn55ip0) | [Golden Harvest video logo](https://youtu.be/r22oFniTuQ0?t=97) | Joseph Koo - Golden Harvest |
 Big Fan | [China Dragon 1995 at 14:06](https://youtu.be/OtGvBcuRUa4?t=846) | | [中國龍](http://hkmdb.org/db/movies/view.mhtml?id=7969&display_set=eng)
 | [Olympic](https://www.instagram.com/p/CKcb1XuBu6m/?igshid=3ihwo31tkxe6) | [Olympic video logo](https://youtu.be/fKASB65a1As) | [Jean-Michel Jarre - Orient Express](https://www.youtube.com/watch?v=urwcXKY91y0&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=61) |
+Painful Disco | [Angry Ranger ~10:15](https://ok.ru/video/1768313653895)
+| [GOODTIMES](https://www.instagram.com/p/CLWwHyvBf3U/?igshid=17rs7bno549wa) | [(known)](https://youtu.be/PKZ7N3xJbvE?t=77) |
+Palatial Pipe | [China Dragon 1995 at 27:56](https://youtu.be/OtGvBcuRUa4?t=1676)
+| [GONG SHIN](https://www.instagram.com/p/CKcb89GB4dU/?igshid=1wbmtedbncwto) | [Ocean Shores video logo serpent](https://youtu.be/ETMZBuCew0o?t=16) |
 
 Dead Links
 ----------
