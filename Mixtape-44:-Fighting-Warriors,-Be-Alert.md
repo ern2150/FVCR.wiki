@@ -68,6 +68,9 @@ inflate for battle | [Heavenly Legend 1999 at 72:18](https://youtu.be/DoYn-1ABSa
 | [Ninja Hill](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=xvot8t4p17kw), [Please Rise](https://www.instagram.com/p/CKcgifdB-L_/?igshid=1psryebf4tl5i) | [Ninja Kill at 83:56](https://youtu.be/_WN2sK0Jhz8?t=5036) | [Windham Hill Artists - Epilogue and Hymn](https://www.youtube.com/watch?v=mOa6Xl4Ep4I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=31) |
 Ninja PTSD | [Ninja Showdown at 40:18](https://youtu.be/FmKn_V25XKc?t=2418)
 Pears, Chumpon, Tang | [Cobra v Ninja at 0:10](https://youtu.be/5hZN2x8xV-c?t=10)
+[LATE STEVE](https://www.instagram.com/p/CKfZ2--hl9B/?igshid=133o80u5nsgqx) | [Ninja Commandments at 45:47](https://youtu.be/gaT6a9p5eFk?t=2747)
+
+
 
 
 
