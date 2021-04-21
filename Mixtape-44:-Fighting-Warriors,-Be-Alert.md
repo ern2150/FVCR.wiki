@@ -66,6 +66,7 @@ I'll just hide in this haunted museum | Unforgettable Fantasy at ??
 inflate for battle | [Heavenly Legend 1999 at 72:18](https://youtu.be/DoYn-1ABSaM?t=4338)
 | [Chikara](https://www.instagram.com/p/CKcfmkKhU82/?igshid=1aoyhra95v6i4) | [Orochi the Eight Headed Dragon at 71:55](https://archive.org/details/orochitheeightheadeddragon1994japaneseversion?start=4315) |
 | [Ninja Hill](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=xvot8t4p17kw), [Please Rise](https://www.instagram.com/p/CKcgifdB-L_/?igshid=1psryebf4tl5i) | [Ninja Kill at 83:56](https://youtu.be/_WN2sK0Jhz8?t=5036) | [Windham Hill Artists - Epilogue and Hymn](https://www.youtube.com/watch?v=mOa6Xl4Ep4I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=31) |
+Ninja PTSD | [Ninja Showdown at 40:18](https://youtu.be/FmKn_V25XKc?t=2418)
 
 
 
