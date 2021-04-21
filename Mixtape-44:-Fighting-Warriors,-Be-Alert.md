@@ -69,6 +69,9 @@ inflate for battle | [Heavenly Legend 1999 at 72:18](https://youtu.be/DoYn-1ABSa
 Ninja PTSD | [Ninja Showdown at 40:18](https://youtu.be/FmKn_V25XKc?t=2418)
 Pears, Chumpon, Tang | [Cobra v Ninja at 0:10](https://youtu.be/5hZN2x8xV-c?t=10)
 [LATE STEVE](https://www.instagram.com/p/CKfZ2--hl9B/?igshid=133o80u5nsgqx) | [Ninja Commandments at 45:47](https://youtu.be/gaT6a9p5eFk?t=2747)
+inflated sense of self | [Heavenly Legend 1999 at 72:59](https://youtu.be/DoYn-1ABSaM?t=4379)
+| [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  [in all mixtapes including 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759873793) |
+
 
 
 
