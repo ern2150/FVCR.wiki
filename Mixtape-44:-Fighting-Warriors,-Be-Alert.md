@@ -37,6 +37,8 @@ Palatial Pipe | [China Dragon 1995 at 27:56](https://youtu.be/OtGvBcuRUa4?t=1676
 Mermaid v Headscratcher | [Heavenly Legend 1999 at 28:37](https://youtu.be/DoYn-1ABSaM?t=1717)
 | [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) |
 Grando Fair | [JONH January 1985 Commercials ~3:32](https://archive.org/details/jpcm_69_TNN_85?start=212)
+Come fly with me | [Heavenly Legend 1999 at 49:06](https://youtu.be/DoYn-1ABSaM?t=2946)
+| [Hang Lung wave](https://www.instagram.com/p/CKccGpLBsjg/?igshid=1t8n4vk639u6m) |[Ocean Shores video logo wave](https://youtu.be/2jueU05oleU) |
 
 Dead Links
 ----------
