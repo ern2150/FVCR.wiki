@@ -22,7 +22,7 @@ Cupid or Killer | ?? Unforgettable Fantasy ??
 Angry Title | [Angry Ranger Credits](https://ok.ru/video/1768313653895)
 Always Good | [Always Good Film logo](https://youtu.be/bTTDqX1FxxM) | [Kiss - Fanfare](https://www.youtube.com/watch?v=CLghcXJWSGw&t=45s)
 Broad Strokes | [Three Swordsmen Credits](https://www.youtube.com/watch?v=Txw_22dxc70)
-Great Balls o Fire | [Saga of the Pheonix opening](https://www.youtube.com/watch?v=nDPOYV-wSII)
+Great Balls o Fire | [Saga of the Phoenix opening](https://www.youtube.com/watch?v=nDPOYV-wSII)
 | [PRESENTEERT](https://www.instagram.com/p/CKcbYxfhfNz/?igshid=apz90e198emj) | [ARPA video logo](https://youtu.be/o4bV5mC1QTU) | [Network Music Ensemble - Determination](https://www.youtube.com/watch?v=OfBR2Z3cggk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=5) |
 Stormy Skies | [Saga of the Phoenix at 3:56](https://youtu.be/nDPOYV-wSII?t=236)
 Super Class | [Super Class Production logo](https://www.youtube.com/watch?v=FPFLLOZZg1I)
@@ -36,6 +36,7 @@ Palatial Pipe | [China Dragon 1995 at 27:56](https://youtu.be/OtGvBcuRUa4?t=1676
 | [GONG SHIN](https://www.instagram.com/p/CKcb89GB4dU/?igshid=1wbmtedbncwto) | [Ocean Shores video logo serpent](https://youtu.be/ETMZBuCew0o?t=16) |
 Mermaid v Headscratcher | [Heavenly Legend 1999 at 28:37](https://youtu.be/DoYn-1ABSaM?t=1717)
 | [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) |
+Grando Fair | [JONH January 1985 Commercials ~3:32](https://archive.org/details/jpcm_69_TNN_85?start=212)
 
 Dead Links
 ----------
