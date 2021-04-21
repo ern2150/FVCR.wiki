@@ -39,6 +39,7 @@ Mermaid v Headscratcher | [Heavenly Legend 1999 at 28:37](https://youtu.be/DoYn-
 Grando Fair | [JONH January 1985 Commercials ~3:32](https://archive.org/details/jpcm_69_TNN_85?start=212)
 Come fly with me | [Heavenly Legend 1999 at 49:06](https://youtu.be/DoYn-1ABSaM?t=2946)
 | [Hang Lung wave](https://www.instagram.com/p/CKccGpLBsjg/?igshid=1t8n4vk639u6m) |[Ocean Shores video logo wave](https://youtu.be/2jueU05oleU) |
+Green swirly becomes Sand Sinkhole | [Saga of the Phoenix at 26:19](https://youtu.be/nDPOYV-wSII?t=1579)
 
 Dead Links
 ----------
