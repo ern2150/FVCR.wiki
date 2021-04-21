@@ -49,10 +49,9 @@ Thaw Genie with Hert | [Saga of the Phoenix at 39:38](https://youtu.be/nDPOYV-wS
 and I'll form the ... head | [Saga of the Phoenix at 79:44](https://youtu.be/nDPOYV-wSII?t=4784) | | sub-TITLE DROP
 look back on this movie you didn't watch | [The Contract at 94:10](https://www.dailymotion.com/video/x3ar4dl?start=5650) | [End theme to The Contract](https://www.youtube.com/watch?v=hx2DFce8orA) | "See you again soon"
 | [A B Collection](https://www.instagram.com/p/CKcdKjkBjQ9/?igshid=lu3zaobhz3hb) | [A B Collection copyright and video logo](https://youtu.be/TVZ3yECTwT0) | [Buckaroo Banzai end titles](https://www.youtube.com/watch?v=8MqJ3iGBdOo&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=10) |
+| [TWE](https://www.instagram.com/p/CKcdQgrBN3B/?igshid=1dphrpkusk240) | [TransWorldEntertainment video logo](https://youtu.be/v2VXgdAvVi4) |
+| [EMOTION](https://www.instagram.com/p/CKcdWdXBL97/?igshid=6z6ev9pm0byo) | [Emotion video logo](https://www.youtube.com/watch?v=CqasQ2W-0Iw) |
+exploding Rubik's cube | [Viz Video logo](https://youtu.be/fNfwaga0vWw)
 
 
 
-
-Dead Links
-----------
-[Unforgettable Fantasy](https://www.youtube.com/watch?v=UhkRCcbN00M)
