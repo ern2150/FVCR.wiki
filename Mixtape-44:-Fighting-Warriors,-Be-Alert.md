@@ -44,6 +44,8 @@ Green swirly becomes Sand Sinkhole | [Saga of the Phoenix at 26:19](https://yout
 Follow Genie into Hell, freeze over | [Saga of the Phoenix at 28:04](https://youtu.be/nDPOYV-wSII?t=1684)
 | [Bhanu](https://www.instagram.com/p/CKcboPMBK_p/?igshid=1zlz5018opdn) | [Bhanu Art Creations video logo](https://youtu.be/MWB2s8nqkDs) |
 Sammo Freeze | [Skinny Tiger Fatty Dragon at 99:13](https://youtu.be/-MZPUTyqJ-Y?t=5953)
+Thaw Genie with Hert | [Saga of the Phoenix at 39:38](https://youtu.be/nDPOYV-wSII?t=2378)
+| [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
 
 Dead Links
 ----------
