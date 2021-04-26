@@ -39,3 +39,5 @@ Bruce the Red witnesses his master's death | [The Ultimate Ninja at 0:52](https:
 Hey what's that behind you | [Ninja Demon's Massacre at 37:16](https://youtu.be/BsXrzeYJlic?t=2236) | "I like to listen... to the NEWS"
 Machine gun bum | [Maximum Force at 00:15](https://youtu.be/dVGpseShI_U?t=15) | “hey buddy”
 Pray to snake for skeleton power | [Haunted House Elf at 69:15](https://youtu.be/O0A-U404Gng?t=4155) | “I want to eat their meat... and use their bones”
+Red target practice | [Fatal Command opening](https://youtu.be/5BqfqczQ8Vc) | “seemple”
+
