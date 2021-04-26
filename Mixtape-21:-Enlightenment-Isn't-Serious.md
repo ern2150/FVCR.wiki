@@ -21,7 +21,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 | [GOLDEN HARVEST](https://www.instagram.com/p/CKcbfpOBvoG/?igshid=16a1nxsn55ip0) | [Golden Harvest video logo](https://youtu.be/r22oFniTuQ0?t=97) | Joseph Koo - Golden Harvest | Artist: [Joseph Koo](https://en.wikipedia.org/wiki/Joseph_Koo) |
 | [Bhanu](https://www.instagram.com/p/CKcboPMBK_p/?igshid=1zlz5018opdn) | [Bhanu Art Creations video logo](https://youtu.be/MWB2s8nqkDs) |
 | [Olympic](https://www.instagram.com/p/CKcb1XuBu6m/?igshid=3ihwo31tkxe6) | [Olympic video logo](https://youtu.be/fKASB65a1As) | [Jean-Michel Jarre - Orient Express](https://www.youtube.com/watch?v=urwcXKY91y0&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=61) |
-Kodak scatter | ?
+Kodak scatter | [Kodak Video logo](https://youtu.be/v3L_D0l-o3s)
 [Domo allegro](https://www.instagram.com/p/CMNfSkzhT3-/?igshid=v4c6xqr0lq6x) | [DOMOVIDEO warning and logo](https://youtu.be/xexqAX2ZSEc) | [Isao Tomita - Allegro Marcato](https://youtu.be/ahpVVwF9QC8?t=15), [Isao Tomita - Close Encounters at 0:45](https://youtu.be/JMhnLWthfDY?t=45) |
 | [Atlas](https://www.instagram.com/p/CKccp84Bq6B/?igshid=1sxzd5ns4zivr) | [atlas video logo](https://youtu.be/XXBxgg9C0AA) | [Space...Face?](https://youtu.be/S_btO0kAs8I?t=98) | Dr. Who Howlaround |
 | [Owwoooooo](https://www.instagram.com/p/CKcc67BBx6U/?igshid=dh8nx2kbi2i9) | [Caution video logo](https://www.youtube.com/watch?v=5jIHPATiziY) |
