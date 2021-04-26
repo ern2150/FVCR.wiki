@@ -37,4 +37,5 @@ Kodak scatter | [Kodak Video logo](https://youtu.be/v3L_D0l-o3s)
 Rings training | [Super Power credits](https://youtu.be/zxqrSmkKkUk)
 Bruce the Red witnesses his master's death | [The Ultimate Ninja at 0:52](https://youtu.be/B3QnctevLPk?t=52) | "Be a good ninja"
 Hey what's that behind you | [Ninja Demon's Massacre at 37:16](https://youtu.be/BsXrzeYJlic?t=2236) | "I like to listen... to the NEWS"
-Machine gun bum | [Maximum Force at 00:15](https://youtu.be/dVGpseShI_U?t=15)
+Machine gun bum | [Maximum Force at 00:15](https://youtu.be/dVGpseShI_U?t=15) | “hey buddy”
+Pray to snake for skeleton power | [Haunted House Elf at 69:15](https://youtu.be/O0A-U404Gng?t=4155) | “I want to eat their meat... and use their bones”
