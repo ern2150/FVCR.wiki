@@ -53,3 +53,4 @@ Stuart v Bulldog, wall shooter, run over | [Ninja Demon's Massacre at 81:07](htt
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
 Hanging Ninja, Conehead Wizard | [Wolf Devil Woman (Wolfen Ninja) at 45:24](https://youtu.be/-e8RWvA3nAI?t=2724)
 Trigger Boss | [Yes I Can! An Asthma ... Program at 9:29](https://youtu.be/YSwdKsGYUlw?t=569)
+Frame Explodes, Stu escapes | [Thundering Ninja at 46:18](https://youtu.be/9nQFjyzVWdU?t=2778)
