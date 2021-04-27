@@ -55,3 +55,4 @@ Hanging Ninja, Conehead Wizard | [Wolf Devil Woman (Wolfen Ninja) at 45:24](http
 Trigger Boss | [Yes I Can! An Asthma ... Program at 9:29](https://youtu.be/YSwdKsGYUlw?t=569)
 Frame Explodes, Stu escapes | [Thundering Ninja at 46:18](https://youtu.be/9nQFjyzVWdU?t=2778)
 Gordon hike turns deadly | [Ninja Showdown at 27:52](https://youtu.be/FmKn_V25XKc?t=1672)
+Magic Chainsaw | [Haunted House Elf at 71:49](https://youtu.be/O0A-U404Gng?t=4309)
