@@ -54,3 +54,4 @@ Stuart v Bulldog, wall shooter, run over | [Ninja Demon's Massacre at 81:07](htt
 Hanging Ninja, Conehead Wizard | [Wolf Devil Woman (Wolfen Ninja) at 45:24](https://youtu.be/-e8RWvA3nAI?t=2724)
 Trigger Boss | [Yes I Can! An Asthma ... Program at 9:29](https://youtu.be/YSwdKsGYUlw?t=569)
 Frame Explodes, Stu escapes | [Thundering Ninja at 46:18](https://youtu.be/9nQFjyzVWdU?t=2778)
+Gordon hike turns deadly | [Ninja Showdown at 27:52](https://youtu.be/FmKn_V25XKc?t=1672)
