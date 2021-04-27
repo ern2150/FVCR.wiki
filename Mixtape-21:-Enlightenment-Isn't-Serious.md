@@ -46,3 +46,4 @@ Hanuman goes to warp | [Hanuman and the 5 Kamen Riders at 75:33](https://youtu.b
 Failed Car transaction becomes motorcycle stunt show then knife fight | [Ninja Phantom Heroes at 57:37](https://youtu.be/6pD_UqU4FaI?t=3457)
 Seaside in the Twilight continues | (ibid)
 Blonde Stu v Beach Ninjas | [Ninja Demon’s Massacre at 37:49](https://youtu.be/BsXrzeYJlic?t=2269)
+Cyberjackin | [Virtual Assassin at 23:03](https://youtu.be/XHWxHg1rqSY?t=1383)
