@@ -42,5 +42,6 @@ Pray to snake for skeleton power | [Haunted House Elf at 69:15](https://youtu.be
 Red target practice | [Fatal Command opening](https://youtu.be/5BqfqczQ8Vc) | “seemple”
 Trippy poses | [Yoga Moves with Alan Finger at 00:56](https://youtu.be/mZOJ2SMPovk?t=56) | | TITLE DROP
 Hanuman goes to warp | [Hanuman and the 5 Kamen Riders at 75:33](https://youtu.be/yOSSptr3MZo?t=4533)
-| [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | [NICE BOATS in Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759111613) |
-Car deal goes bad | [Ninja Phantom Heroes at 57:37](https://youtu.be/6pD_UqU4FaI?t=3457)
+| [Sails, Surfers, Sunset INTERRUPTED](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | [NICE BOATS in Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759111613) |
+Failed Car transaction becomes motorcycle stunt show then knife fight | [Ninja Phantom Heroes at 57:37](https://youtu.be/6pD_UqU4FaI?t=3457)
+Seaside in the Twilight continues | (ibid)
