@@ -56,3 +56,6 @@ Trigger Boss | [Yes I Can! An Asthma ... Program at 9:29](https://youtu.be/YSwdK
 Frame Explodes, Stu escapes | [Thundering Ninja at 46:18](https://youtu.be/9nQFjyzVWdU?t=2778)
 Gordon hike turns deadly | [Ninja Showdown at 27:52](https://youtu.be/FmKn_V25XKc?t=1672)
 Magic Chainsaw | [Haunted House Elf at 71:49](https://youtu.be/O0A-U404Gng?t=4309)
+From Hillside Gophers to Perforated Tunnels | [Fatal Command at 28:17](https://youtu.be/5BqfqczQ8Vc?t=1697) | "capitalist pig"
+Stu interrupts Shuriken Headband | [Thundering Ninja at 44:27](https://youtu.be/9nQFjyzVWdU?t=2667) | "hahhahaha ... ATAKEM"
+
