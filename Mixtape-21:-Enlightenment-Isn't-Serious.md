@@ -71,4 +71,5 @@ Isgar has a lot on his plate(s) | [Ninja Phantom Heroes at 81:35](https://youtu.
 Wolf in Boss' Lair | [Wolf Devil Woman (Wolfen Ninja) at 71:40](https://youtu.be/-e8RWvA3nAI?t=4600)
 I'm Bald Jackass | [Stone Cold VHS at 61:02](https://youtu.be/Qnkun6347ps?t=3662)
 Beach Botch | Fatal Glory at ?
-White Collar Engineer Merc'd | [Ninja Operation 3: Licensed to Terminate at 44:56](https://youtu.be/7J7Ge73C4DE?t=2696) 
+White Collar Engineer Merc'd | [Ninja Operation 3: Licensed to Terminate at 44:56](https://youtu.be/7J7Ge73C4DE?t=2696) | "Asshole"
+| [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  [in all mixtapes including 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759873793) |
