@@ -62,3 +62,4 @@ Mysterious Makeout Session | ?? | [James Last - Glow](https://www.youtube.com/wa
 | [Your Hert](https://www.instagram.com/p/CKzE3n9h871/) | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26?t=41) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
 Those guys really want his bowling ball | Fatal Glory at ?
 Gordon lets Red Blue Ninja escape | [Ninja Operation 3: Licensed to Terminate at 31:49](https://youtu.be/7J7Ge73C4DE?t=1909)
+Hanuman smokes a dude | [Hanuman and the 5 Kamen Riders at 96:50](https://youtu.be/yOSSptr3MZo?t=5810)
