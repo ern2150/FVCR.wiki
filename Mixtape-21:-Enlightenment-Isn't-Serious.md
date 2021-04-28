@@ -65,3 +65,5 @@ Gordon lets Red Blue Ninja escape | [Ninja Operation 3: Licensed to Terminate at
 Hanuman smokes a dude | [Hanuman and the 5 Kamen Riders at 96:50](https://youtu.be/yOSSptr3MZo?t=5810)
 Frame Explodes, Stu--hey waitaminute | (ibid)
 We ride to destruction | [Wolf Devil Woman (Wolfen Ninja) at 70:46](https://youtu.be/-e8RWvA3nAI?t=4246)
+| [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
+Wolf v Gophers | (continues from prior Wolfen Ninja source)
