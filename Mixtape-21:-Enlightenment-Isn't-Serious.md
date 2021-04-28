@@ -60,3 +60,5 @@ From Hillside Gophers to Perforated Tunnels | [Fatal Command at 28:17](https://y
 Stu interrupts Shuriken Headband | [Thundering Ninja at 44:27](https://youtu.be/9nQFjyzVWdU?t=2667) | "hahhahaha ... ATAKEM"
 Mysterious Makeout Session | ?? | [James Last - Glow](https://www.youtube.com/watch?v=j0GWzP9iWp8) 
 | [Your Hert](https://www.instagram.com/p/CKzE3n9h871/) | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26?t=41) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
+Those guys really want his bowling ball | Fatal Glory at ?
+Gordon lets Red Blue Ninja escape | [Ninja Operation 3: Licensed to Terminate at 31:49](https://youtu.be/7J7Ge73C4DE?t=1909)
