@@ -70,3 +70,5 @@ Wolf v Gophers | (continues from prior Wolfen Ninja source)
 Isgar has a lot on his plate(s) | [Ninja Phantom Heroes at 81:35](https://youtu.be/6pD_UqU4FaI?t=4895)
 Wolf in Boss' Lair | [Wolf Devil Woman (Wolfen Ninja) at 71:40](https://youtu.be/-e8RWvA3nAI?t=4600)
 I'm Bald Jackass | [Stone Cold VHS at 61:02](https://youtu.be/Qnkun6347ps?t=3662)
+Beach Botch | Fatal Glory at ?
+White Collar Engineer Merc'd | [Ninja Operation 3: Licensed to Terminate at 44:56](https://youtu.be/7J7Ge73C4DE?t=2696) 
