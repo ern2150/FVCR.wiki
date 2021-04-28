@@ -63,3 +63,4 @@ Mysterious Makeout Session | ?? | [James Last - Glow](https://www.youtube.com/wa
 Those guys really want his bowling ball | Fatal Glory at ?
 Gordon lets Red Blue Ninja escape | [Ninja Operation 3: Licensed to Terminate at 31:49](https://youtu.be/7J7Ge73C4DE?t=1909)
 Hanuman smokes a dude | [Hanuman and the 5 Kamen Riders at 96:50](https://youtu.be/yOSSptr3MZo?t=5810)
+Frame Explodes, Stu--hey waitaminute | (ibid)
