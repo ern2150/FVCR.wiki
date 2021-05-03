@@ -66,3 +66,4 @@ Sheriff on the Beach | [Space Sheriff Shaider ep 1 at 6:54](https://youtu.be/Nf8
 Gettin Shiggy widdit, egg | [Space Sheriff Shaider ep 1 at 7:15](https://youtu.be/Nf8IrBtD6S4?t=435)
 Egg goes POP | [Invasion of the Robot Dinosaurs at 1:35](https://youtu.be/Xuj5v1bpCO4?t=95)
 T-Rex v Triceratops | [The Last Dinosaur 1977 at 49:09](https://archive.org/details/TheLastDinosaur_201701?start=2949)
+They got Yoko? | [Space Sheriff Shaider ep 5 at ~8:04](https://ia800903.us.archive.org/6/items/Shaider_201903/Shaider5.ogv)
