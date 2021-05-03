@@ -61,3 +61,4 @@ Camo Stu surprised by frog | [Ninja in the Killing Fields at 89:19](https://yout
 See the world through Amber glasses | ?? | "My boss doesn't like nosey guys"
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 Purple Ninjas report back | [Ninja Showdown at 30:22](https://youtu.be/FmKn_V25XKc?t=1822)
+Sheriff on the Beach | [Space Sheriff Shaider ep 1 at 6:54](https://youtu.be/Nf8IrBtD6S4?t=414)
