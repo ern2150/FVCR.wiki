@@ -56,3 +56,6 @@ Pool Humans | [Ninja in the Killing Fields at 50:46](https://youtu.be/jkgc4Q0pM9
 | [Your Hert](https://www.instagram.com/p/CKzE3n9h871/) CONTINUES | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26&t=59) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
 Blunt Dance Entertainment | [Ninja Champion at 50:32](https://youtu.be/BeA8taFIA6I?t=3032)
 Sidewalk Shakedown | [Bionic Ninja at 21:48](https://youtu.be/-xatX3MsHAY?t=1308)
+Spoil the whole movie I guess | [Ninja vs Ninja at 5:58](https://youtu.be/4u98ydab7-c?t=358)
+Camo Stu surprised by frog | [Ninja in the Killing Fields at 89:19](https://youtu.be/jkgc4Q0pM9A?t=5359)
+See the world through Amber glasses | ?? | "My boss doesn't like nosey guys"
