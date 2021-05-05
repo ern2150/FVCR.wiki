@@ -113,3 +113,7 @@ The show is called "Good Trip / Dream Mood" depending on its incarnation, accord
 https://youtu.be/H1NxmczTnmo?t=2817  
 https://youtu.be/EaeVr6_-cCE?t=2869  
 https://youtu.be/Pixqx0xhXZs?t=2738  
+
+Versions:
+
+Broadcast version of this has a YE- before 2YL8R
