@@ -74,3 +74,4 @@ Bridge semaphore | [Ninja Champion at 52:00](https://youtu.be/BeA8taFIA6I?t=3120
 Ninja shiatzu | [Ninja Project Daredevils / Masters of Death at 65:37](https://youtu.be/MjG8GybZaaM?t=3937)
 Everyone starts shooting | [Ninja Squad at 48:00](https://youtu.be/6gpACMv8hU4?t=2880) | [Hawkwind - Masters of the Universe](https://www.youtube.com/watch?v=rFKhj5UUfJs&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=52)
 Dance moves and Toyotas | [Ninja Operation: Knight and Warrior at 34:23](https://youtu.be/JNgfixFG6zY?t=2063) | "WHACH WRONG WIDDEM FUGGIN CARZH MAN"
+Roof Knife Tape Fight | [Ninja vs Ninja at 59:20](https://youtu.be/4u98ydab7-c?t=3560)
