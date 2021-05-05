@@ -69,5 +69,6 @@ T-Rex v Triceratops | [The Last Dinosaur 1977 at 49:09](https://archive.org/deta
 They got Yoko? | [Space Sheriff Shaider ep 5 at ~8:04](https://ia800903.us.archive.org/6/items/Shaider_201903/Shaider5.ogv)
 Target Practice interrupted by ninja | [Ninja American Warrior at 13:45](https://youtu.be/qJw7meWUEDU?t=825)
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [reacts](https://youtu.be/0wuMrjnLMdE?t=6) | ibid | Y'know from the billiards thing earlier |
-White Ninja Black Boots defeats human and ninja guards | ??
+White Ninja Black Boots defeats human and ninja guards | [Ninja American Warrior at 46:02](https://youtu.be/qJw7meWUEDU?t=2762)
 Bridge semaphore | [Ninja Champion at 52:00](https://youtu.be/BeA8taFIA6I?t=3120)
+Ninja shiatzu | ??
