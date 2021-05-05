@@ -48,7 +48,7 @@ Terror Vortex | [Terrorvision at 15:31](https://youtu.be/F_5TUg9GOCo?t=931)
 | [Scamlord Sylver](https://www.instagram.com/p/CKcfbOShgA1/?igshid=1wzp1xt2eld84) | [Marshall Sylver's Self Hypnosis at 0:20](https://youtu.be/SGdpvqLNYfI?t=20) | 
 | [Chikara](https://www.instagram.com/p/CKcfmkKhU82/?igshid=1aoyhra95v6i4) | [Orochi the Eight Headed Dragon at 71:55](https://archive.org/details/orochitheeightheadeddragon1994japaneseversion?start=4315) |
 | [Ninja Hill](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=xvot8t4p17kw), [Please Rise](https://www.instagram.com/p/CKcgifdB-L_/?igshid=1psryebf4tl5i) | [Ninja Kill at 83:56](https://youtu.be/_WN2sK0Jhz8?t=5036) | [Windham Hill Artists - Epilogue and Hymn](https://www.youtube.com/watch?v=mOa6Xl4Ep4I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=31) | 
-| [10 YEARS LATER, STEVE](https://www.instagram.com/p/CKfZ2--hl9B/?igshid=asubmfkt6tvk) |
+| [LATE STEVE](https://www.instagram.com/p/CKfZ2--hl9B/?igshid=133o80u5nsgqx) | [Ninja Commandments at 45:47](https://youtu.be/gaT6a9p5eFk?t=2747) |
 Canoe Catman Cardiac | [Ninja American Warrior at 7:24](https://youtu.be/qJw7meWUEDU?t=444)
 | [My Hert](https://www.instagram.com/p/CKzE3n9h871/) BRIEF | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26&t=41) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
 Attack Faked | [Ninja American Warrior at 9:05](https://youtu.be/qJw7meWUEDU?t=545)
@@ -76,3 +76,6 @@ Everyone starts shooting | [Ninja Squad at 48:00](https://youtu.be/6gpACMv8hU4?t
 Dance moves and Toyotas | [Ninja Operation: Knight and Warrior at 34:23](https://youtu.be/JNgfixFG6zY?t=2063) | "WHACH WRONG WIDDEM FUGGIN CARZH MAN"
 Roof Knife Tape Fight ... Splat | [Ninja vs Ninja at 59:20](https://youtu.be/4u98ydab7-c?t=3560)
 Pearl vs Trigger Boss | [Wolf Devil Woman (Wolfen Ninja) at 87:38](https://youtu.be/-e8RWvA3nAI?t=5258)
+Grandma's a secret Fushigirl | [Space Sheriff Shaider ep 7 at ~13:33](https://ia800903.us.archive.org/6/items/Shaider_201903/Shaider7.ogv)
+Red and Yellow discover firearms interrupted by Purple Kirby | [Full Metal Ninja at 84:12](https://youtu.be/e1zN28DeRqo?t=5052)
+| [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  [in all mixtapes including 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759873793) |
