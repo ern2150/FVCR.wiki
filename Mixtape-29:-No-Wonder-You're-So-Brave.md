@@ -72,3 +72,4 @@ Target Practice interrupted by ninja | [Ninja American Warrior at 13:45](https:/
 White Ninja Black Boots defeats human and ninja guards | [Ninja American Warrior at 46:02](https://youtu.be/qJw7meWUEDU?t=2762)
 Bridge semaphore | [Ninja Champion at 52:00](https://youtu.be/BeA8taFIA6I?t=3120)
 Ninja shiatzu | [Ninja Project Daredevils / Masters of Death at 65:37](https://youtu.be/MjG8GybZaaM?t=3937)
+Everyone starts shooting | [Ninja Squad at 48:00](https://youtu.be/6gpACMv8hU4?t=2880) | [Hawkwind - Masters of the Universe](https://www.youtube.com/watch?v=rFKhj5UUfJs&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=52)
