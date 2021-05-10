@@ -49,6 +49,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 | [EMOTION](https://www.instagram.com/p/CKcdWdXBL97/?igshid=6z6ev9pm0byo) | [Emotion video logo](https://www.youtube.com/watch?v=CqasQ2W-0Iw) |
 | [YE-](https://www.instagram.com/p/CLWxIN-BzYa/?igshid=1fiquje6ykx5u) | [Ninja Kids (and the Samurai Sword)](https://www.youtube.com/watch?v=wbWXIPadaY0) |  
 | [2y l8r HK](https://www.instagram.com/p/CKeGNCAhLcy/?igshid=l4xhzojgz1pl) |
+| [HONG KONG?](https://www.instagram.com/p/CLWxRmWhhNV/?igshid=1is7cjlebljj4) | [The Super Ninja at 55:03](https://youtu.be/2pJteYIJi5g?t=3303) |
 | [Harry Look](https://www.instagram.com/p/CKKZUo7B6iw) | [Ninja Terminator at 73:08](https://youtu.be/wQW0_rBq5RQ?t=4388) | [Steve Hillage - Crystal City](https://www.youtube.com/watch?v=WwSfPSoubIE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=34) | [Notes from Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-758284119) 1. |
 | [Man in a Robot Suit?](https://www.instagram.com/p/CKcei9RBvIo/?igshid=1vszp5cyg3akl) | [Asimov’s Robots VHS commercial](https://youtu.be/z6r5o8csocE) |
 | [THEN](https://www.instagram.com/p/CKcep5vBR2X/?igshid=1v1ifmh08su17) | [National Video Recorder demonstration at 2:06](https://youtu.be/MJAUqovXhTA?t=126) | | [press the play button music?](https://github.com/ern2150/FVCR/issues/6#issuecomment-758286284) |
