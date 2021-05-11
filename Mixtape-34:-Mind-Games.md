@@ -18,7 +18,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 [World Wide Wrestling](https://www.instagram.com/p/CMc3UpjBFxm) | [NWA WWW 19850622](https://www.youtube.com/watch?v=wd4QI7R9rEo) | | 
 [Wrestler Antenna Broken](https://www.instagram.com/p/CMc3bhShVg5/) | [Dr Slump Arale-Chan episode 211 at 24:19](archive.org/details/vintage-anime-original-broadcasts/%5BNantoRaws+-+Dougo13+Beta+HiFi+rip%5D+Dr.+Slump+%26+Arale-chan+211+(original+Japanese+broadcast)+%5B76CEE020%5D.mp4?start=1459), [intro](archive.org/details/vintage-anime-original-broadcasts/%5BNantoRaws+-+Dougo13+Beta+HiFi+rip%5D+Dr.+Slump+%26+Arale-chan+211+(original+Japanese+broadcast)+%5B76CEE020%5D.mp4) | | 
 | [Purple Q?6? (Samwon)](https://www.instagram.com/p/CKcbR9Vhh9E/?igshid=12mjhwpbo9h9n) | [Samwon video logo](https://youtu.be/nXDboCSSQes?t=52) | | [Mixtape 17 notes](https://github.com/ern2150/FVCR/issues/5#issuecomment-753680937) |
-[Spectrum Wrestling](https://www.instagram.com/p/CMc3mR6ByJd/) |
+[Spectrum Wrestling](https://www.instagram.com/p/CMc3mR6ByJd/) | [WWF Spectrum 19830219](https://www.youtube.com/watch?v=xLIl2pNHdIM)
 | [PRESENTEERT](https://www.instagram.com/p/CKcbYxfhfNz/?igshid=apz90e198emj) | [ARPA video logo](https://youtu.be/o4bV5mC1QTU) | [Network Music Ensemble - Determination](https://www.youtube.com/watch?v=OfBR2Z3cggk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=5) |
 | [Media Asia](https://www.instagram.com/p/CLWvDGkBFRB/?igshid=szpecng1k8c5) | [Media Asia Group video logo](https://youtu.be/p6Ol9qyDpBY) | 
 | [Noel tracking](https://www.instagram.com/p/CLWvIFPh28Y/?igshid=6iab9skmz40s) | [Just for Kids intro](https://youtu.be/WBSawletUGA) | 
