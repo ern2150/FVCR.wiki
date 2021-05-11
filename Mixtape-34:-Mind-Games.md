@@ -83,7 +83,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 [Toyota rental, Pepsi](https://www.instagram.com/p/CMdOaRzBcNY/) | (follows from previous source, skips one commercial to bepis) | | You are da fish!
 [Wrestlers post-game, freeze frame, who’s to blame?](https://www.instagram.com/p/CMdOieBBuoa/) | Mid-Atlantic Championship Wrestling ep ? | (ibid) | TITLE DROP
 [only a ninja can arrest another](https://www.instagram.com/p/CMdOthQBFm2/) | [Ninja the Protector at 22:24](https://youtu.be/EEhsUOTodYg?t=1344)
-[Meiji Slate](https://www.instagram.com/p/CMdO0cxhi8x/) | ?
+[Meiji Slate](https://www.instagram.com/p/CMdO0cxhi8x/) | [JOTX 1988 Commercials at +9:27](https://archive.org/details/JPCM_51_1988?start=567) | Same music as Food Quiz hmmmm
 [Amazon prices](https://www.instagram.com/p/CMdPCNahsUy/) | [Kamen Rider Amazon ep ? at ?]()
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 [White Killer(s)](https://www.instagram.com/p/CMdPTF8B4kb/) | [Shadow Ninja at 84:35](https://youtu.be/5WZbabatWtI?t=5075)
