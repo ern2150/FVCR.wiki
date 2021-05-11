@@ -66,7 +66,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 [Kamen Rider condolences](https://www.instagram.com/p/CMdAlFyh9lw/) | [Kamen Rider ep 81 at 2:09](https://shoutfactorytv.com/kamen-rider/kamen-rider-s1-e81-kamen-rider-dies-twice/5e732c70d157bc0001d1a175)
 [IMDblank faces](https://www.instagram.com/p/CMdAtsDhAMj/) | [Ninja Knight Thunder Fox at 68:56](archive.org/details/godfreyhoninjacollectionpart5/Ninja+Knight+-+Thunder+Fox+DVD-Rip+English+by+OnkelMP.avi?start=4136) | | [HKDb](http://hkmdb.com/db/movies/view.mhtml?id=15153&display_set=eng) has faces
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
-[Kobe Tilt](https://www.instagram.com/p/CMdA15UB1sJ/) | ?? | | missing from "New"
+[Kobe Tilt](https://www.instagram.com/p/CMdA15UB1sJ/) | [Kobe Fair promo 1982?](https://youtu.be/osMq_nLYumo?t=25) | | missing from "New"
 [Pokka Mr Coffee mini scooter](https://www.instagram.com/p/CMdA7LXhNH9/) | ?? | | missing from "New"
 [Green pages flying off the shelves](https://www.instagram.com/p/CMdBBachuMx/) | ?? | | missing from "New"
 [Glamorous Street Water](https://www.instagram.com/p/CMdBG7uBmWi/) | ?? | | missing from "New"
