@@ -104,6 +104,7 @@ Medium:
  - “American Wrestling Stars in Japan” https://youtu.be/-HHR5e1s9_o (had to ocr and trim off nonsense)
  - “Food Quiz” Google Translate has a feature that lets you draw Japanese characters, and since the image lookup failed, I resorted to that.  It found plenty of matches once I directly translated the word “quiz” I heard and paired it with the drawn last word in the title.
  - Kamen Rider recap of previous ep 80 is in ep 81
+ - https://archive.org/details/JPCM_51_1988 at 9:27 for Meiji slate?
 
 Hard: 
  - "Japan Jeep Travel Show" has been a slow burn in a few tapes in the 30s.  OCR doesn't do the best job translating stylized logos, and image recognition for some reason wasn't directly linking me to this (at 12:18):  
