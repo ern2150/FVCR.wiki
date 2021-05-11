@@ -39,7 +39,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 [Worldwide Hair](https://www.instagram.com/p/CMc4Kk9h2xO/) | [(Food) Quiz Chikyu Marukajiri intro](https://archive.org/details/FoodQuiz_11_88) | ? |
 | [TIGA](https://www.instagram.com/p/CLWv1S8BRJ8/) | [TIGA video logo](https://youtu.be/chfwiW9JIpE) |
 | [AIP](https://www.instagram.com/p/CLWv5nshKFA/?igshid=1jswly61wmbyk) | [AIP video logo](https://youtu.be/Zk8yfcVoVGI) |
-[Damn you Blue Animask](https://www.instagram.com/p/CMc4VkEhIMa/) | Highlights of Road Warriors from an unknown source?
+[Damn you Blue Animask](https://www.instagram.com/p/CMc4VkEhIMa/) | Highlights of Road Warriors from an unknown source? | | missing from "New"
 | [GOODTIMES](https://www.instagram.com/p/CLWwHyvBf3U/?igshid=17rs7bno549wa) | [Goodtimes video logo](https://youtu.be/PKZ7N3xJbvE?t=77) |
 | [SCF](https://www.instagram.com/p/CLWwM-Hh8fj/?igshid=1rh8qhhyecrgr) | [Shochiku CBS Fox video logo](https://youtu.be/jvhAUcVUNpg) |
 | [Owwoooooo](https://www.instagram.com/p/CKcc67BBx6U/?igshid=dh8nx2kbi2i9) | [Caution video logo](https://www.youtube.com/watch?v=5jIHPATiziY) |
