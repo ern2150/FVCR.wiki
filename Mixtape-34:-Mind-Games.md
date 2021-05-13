@@ -29,7 +29,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 | [Hi I'm Gong Shin](https://www.instagram.com/p/CKcb89GB4dU/?igshid=w1uk2lvbsa2j) | [Ocean Shores video logo serpent at 0:16](https://youtu.be/ETMZBuCew0o?t=16) |
 | [Ocean Shores Wave](https://www.instagram.com/p/CKccGpLBsjg/?igshid=34il5p8u9s5x) | [Ocean Shores video logo wave](https://youtu.be/2jueU05oleU) |
 | [George Joseph Lai Lucas](https://www.instagram.com/p/CKccNEAhrmS/?igshid=1sosetkr7eaxv) | [IFD Films and Arts logo](https://youtu.be/XZJ7GwmVTfk) | | [Star Wars song?](https://github.com/ern2150/FVCR/issues/6#issuecomment-758762250) |
-[Golden Ninja Warrior](https://www.instagram.com/p/CMc3xJohoQ9/) | [Golden Ninja Warrior titles](https://youtu.be/lOTmB9E127c) | 
+[Golden Ninja Warrior](https://www.instagram.com/p/CMc3xJohoQ9/) | [Golden Ninja Warrior titles](https://youtu.be/lOTmB9E127c) | [ERUPTION - LOUDNESS](https://youtu.be/mfp5BekJ9FE) 
 | [JM Chair](https://www.instagram.com/p/CKccU6bhk5n/?igshid=e366z5odmkqt) | [Johnny Mak video logo](https://youtu.be/2-zVMuj9yRU?t=19) |
 | [LSD Thai](https://www.instagram.com/p/CKccdwqhtsa/?igshid=1pfrqrnpga15m) | [Chaiyo video logo](https://www.youtube.com/watch?v=YSEqk5rEVkY) | | TaTe |
 | [Atlas](https://www.instagram.com/p/CKccp84Bq6B/?igshid=1sxzd5ns4zivr) | [atlas video logo](https://youtu.be/XXBxgg9C0AA) | [Space...Face?](https://youtu.be/S_btO0kAs8I?t=98) | Dr. Who Howlaround |
