@@ -86,7 +86,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 [Meiji Slate](https://www.instagram.com/p/CMdO0cxhi8x/) | [JOTX 1988 Commercials at +9:27](https://archive.org/details/JPCM_51_1988?start=567) | Same music as Food Quiz hmmmm
 [Amazon prices](https://www.instagram.com/p/CMdPCNahsUy/) | [Kamen Rider Amazon ep ? at ?]()
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
-[White Killer(s)](https://www.instagram.com/p/CMdPTF8B4kb/) | [Shadow Ninja at 84:35](https://youtu.be/5WZbabatWtI?t=5075)
+[White Killer(s)](https://www.instagram.com/p/CMdPTF8B4kb/) | [Shadow Ninja at ~81:13](https://youtu.be/QxHOIJSobrY?t=4873)
 | [CHAMP](https://www.instagram.com/p/CLW92a6hdDZ/?igshid=m9jxjs0vuj80) | [ASACO](https://archive.org/details/JPCM_43_1982) |
 [Ninja Drugs](https://www.instagram.com/p/CMdQ6_KB6I8/) | [Ninja’s Extreme Weapons at 85:09](https://youtu.be/bAQCL3QRfcM?t=5108)
 | [PROJECTOR DISCUSSION TOMATO TOWER](https://www.instagram.com/p/CKKxOZzB2Ro/) | ?
