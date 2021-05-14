@@ -22,7 +22,7 @@ Screenshots | Video Source | Music Source | Notes
 [AB COLLECTION](https://www.instagram.com/p/CKcdKjkBjQ9/?igshid=16n9h8y71xbns) | [(known)](https://youtu.be/TVZ3yECTwT0) |   | 00:04:01.100
 [EZ MOVIE](https://www.instagram.com/p/CKKZeSmhBZD/?igshid=11gs1jtdjfz6c) | [(known)](https://www.youtube.com/watch?v=_bZYsYmowdQ) |   | 00:04:51.733
 [AT LAST](https://www.instagram.com/p/CKzostKhYpW/?igshid=iez92fkmefh8) | [(known)](https://www.youtube.com/watch?t=118&v=Z8x88HefbMM) |   | 00:05:23.100
-[HI FI VIDEO ZARATHUSTRA](https://www.instagram.com/p/CKzowkwBphf/?igshid=tb2obdddonz) | [(recurring)]() |   | 00:05:57.100
+[HI FI VIDEO ZARATHUSTRA](https://www.instagram.com/p/CKzowkwBphf/?igshid=tb2obdddonz) | (recurring) |   | 00:05:57.100
 [Dk Strat? Eyepatch gathers men](https://www.instagram.com/p/CL0Ow4DBzkQ/?igshid=kdw4kl18izop) | [Eyepatch 1](https://youtu.be/JoUH3apz5RE?t=20) |   | 00:07:09.400
 [Commercial Block 1](https://www.instagram.com/p/CL0PboeBjbn/?igshid=9hu9hmhibo0b) | [Commercial Block 1](https://youtu.be/xDPILzRXARQ?t=654) |   | 00:09:20.233
 [jacket overlook](https://www.instagram.com/p/CL0QFkGhJK1/?igshid=pl2xjdnzxt95) | [American Commando 2: Hunting Express at 54:20](https://youtu.be/V5RplmKJmLE?t=3260) |   | 00:10:42.233
@@ -30,7 +30,7 @@ Screenshots | Video Source | Music Source | Notes
 [Warble Beach](https://www.instagram.com/p/CL0Qx1whcxm/?igshid=1vccsls9huta) | [Warble Beach](https://youtu.be/JoUH3apz5RE?t=1349) |   | 00:18:05.433
 [MY HERT](https://www.instagram.com/p/CKzE3n9h871/?igshid=theyg4gh0t9x) | [(known)](https://www.youtube.com/watch?t=41&v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26) |   | 00:19:47.033
 [Warble beach 2](https://www.instagram.com/p/CL0RR22hidW/?igshid=qjietyql6cxh) | [Warble beach 2](https://youtu.be/JoUH3apz5RE?t=1540) |   | 00:20:32.900
-[Unknown Mountain Slate](https://www.instagram.com/p/CL0RbrRhXvo/?igshid=es07ittlgdw1) | [Unknown Mountain Slate]() |   | 00:23:15.500
+[Unknown Mountain Slate](https://www.instagram.com/p/CL0RbrRhXvo/?igshid=es07ittlgdw1) | ?? |   | 00:23:15.500
 [Beer Suds](https://www.instagram.com/p/CL0RtOphRaV/?igshid=2pkg11v5cgbo) | [Wash lesson](https://archive.org/details/JPCM_52_1988?start=918) |   | 00:23:37.600
 [Born a Ninja Playground](https://www.instagram.com/p/CL0S3y9hqlg/?igshid=vzdp1hpfm0un) | [Born a Ninja Playground](https://youtu.be/JUQ_i4tOMO8?t=548) |   | 00:26:56.433
 [LONGER](https://www.instagram.com/p/CL0TS-7BMf2/?igshid=1elmik25k7c59) [SEASIDE TWILIGHT](https://www.instagram.com/p/CKKnpw1h7il/?igshid=15twgjjfxqvfw) | [(modified known)](https://archive.org/details/JOAX-TV_SignOff_1982?start=556) |   | 00:32:30.100
@@ -40,7 +40,7 @@ Screenshots | Video Source | Music Source | Notes
 [Dk Strat Meets Warble Beach](https://www.instagram.com/p/CL0W0TMh5m3/?igshid=skpdfukfpmpe) | [Dk Strat Meets Warble Beach](https://youtu.be/JoUH3apz5RE?t=2663) |   | 00:46:42.033
 [Boomerang](https://www.instagram.com/p/CLxZYG3hvEb/?igshid=7h7cg698hcu3) | [(recurring)](https://www.youtube.com/watch?v=msrPlXqLJUM) |   | 00:52:34.667
 [Dk Strat? Eyepatch turns tables](https://www.instagram.com/p/CL0XOrKh2Lt/?igshid=kgpaz612zz8a) | [Dk Strat? Eyepatch turns tables](https://youtu.be/JoUH3apz5RE?t=3376) |   | 00:54:07.500
-[PROJECTOR DISCUSSION TOMATO TOWER](https://www.instagram.com/p/CKKxOZzB2Ro/?igshid=13xl5htwlimmg) [goes on location](https://www.instagram.com/p/CL0XiWrBEPj/?igshid=14ming4w6oqp9) | [(modified known)]() |   | 00:56:51.867
+[PROJECTOR DISCUSSION TOMATO TOWER](https://www.instagram.com/p/CKKxOZzB2Ro/?igshid=13xl5htwlimmg) [goes on location](https://www.instagram.com/p/CL0XiWrBEPj/?igshid=14ming4w6oqp9) | (modified recurring) |   | 00:56:51.867
 [Croc Fury 2](https://www.instagram.com/p/CL0XyljBGap/?igshid=1x5v1ct6gus2o) | [Croc Fury 2](https://youtu.be/z8U2VB5sX_U?t=413) |   | 00:59:10.267
 [Bamboo (22)](https://www.instagram.com/p/CKKqJMGhVfc/?igshid=1g23hojsjia7m) | [(recurring)](https://archive.org/details/ScienceShow22?start=45) |   | 01:00:21.333
 [Born a Ninja](https://www.instagram.com/p/CL0ZFYfBW4i/?igshid=1f4eegxj6af4t), [Die a Ninja](https://www.instagram.com/p/CL0ZLVOBujZ/?igshid=bh30qoo4nccs) | [diff youtube source less ads music id](https://youtu.be/J1YLNQtm7mc?t=3929) |   | 01:00:36.200
