@@ -33,30 +33,23 @@ Screenshots | Video Source | Music Source | Notes
 [Unknown Mountain Slate](https://www.instagram.com/p/CL0RbrRhXvo/?igshid=es07ittlgdw1) | [Unknown Mountain Slate]() |   | 00:23:15.500
 [Beer Suds](https://www.instagram.com/p/CL0RtOphRaV/?igshid=2pkg11v5cgbo) | [Wash lesson](https://archive.org/details/JPCM_52_1988?start=918) |   | 00:23:37.600
 [Born a Ninja Playground](https://www.instagram.com/p/CL0S3y9hqlg/?igshid=vzdp1hpfm0un) | [Born a Ninja Playground](https://youtu.be/JUQ_i4tOMO8?t=548) |   | 00:26:56.433
-[LONGER SEASIDE TWILIGHT](https://www.instagram.com/p/CL0TS-7BMf2/?igshid=1elmik25k7c59) | [(modified known)]() |   | 00:31:25.400
-[LONGER SEASIDE TWILIGHT](https://www.instagram.com/p/CKKnpw1h7il/?igshid=15twgjjfxqvfw) | [(modified known)](https://archive.org/details/JOAX-TV_SignOff_1982?start=556) |   | 00:32:30.100
+[LONGER](https://www.instagram.com/p/CL0TS-7BMf2/?igshid=1elmik25k7c59) [SEASIDE TWILIGHT](https://www.instagram.com/p/CKKnpw1h7il/?igshid=15twgjjfxqvfw) | [(modified known)](https://archive.org/details/JOAX-TV_SignOff_1982?start=556) |   | 00:32:30.100
 [Supergun Docks](https://www.instagram.com/p/CL0UgL8hZKS/?igshid=13wkvjg2yaoba) | [Supergun Docks](https://youtu.be/mXSMybFBHiE?t=4683) |   | 00:32:31.467
 [Crocodile Fury Interlude ](https://www.instagram.com/p/CL0VLGUhVXk/?igshid=1u44t7w8i1vwq) | [(modified known)](https://youtu.be/z8U2VB5sX_U?t=4271) |   | 00:39:45.233
-[Dr Slump ad block](https://www.instagram.com/p/CL0V8Uvh0_c/?igshid=1c2r7oiftohx5) | [miki house slate](https://archive.org/details/vintage-anime-original-broadcasts/%5BNantoRaws+-+Dougo13+Beta+HiFi+rip%5D+Dr.+Slump+%26+Arale-chan+211+(original+Japanese+broadcast)+%5B76CEE020%5D.mp4) |   | 00:40:03.134
-[Dr Slump Ad Block](https://www.instagram.com/p/CL0WSAUhwHA/?igshid=nmh2xw4p7wpc) | [end slump crack world muscle]() |   | 00:46:39.333
+[Dr Slump ad block](https://www.instagram.com/p/CL0V8Uvh0_c/?igshid=1c2r7oiftohx5),[crack the world](https://www.instagram.com/p/CL0WSAUhwHA/?igshid=nmh2xw4p7wpc) | [miki house slate](https://archive.org/details/vintage-anime-original-broadcasts/%5BNantoRaws+-+Dougo13+Beta+HiFi+rip%5D+Dr.+Slump+%26+Arale-chan+211+(original+Japanese+broadcast)+%5B76CEE020%5D.mp4) |   | 00:40:03.134
 [Dk Strat Meets Warble Beach](https://www.instagram.com/p/CL0W0TMh5m3/?igshid=skpdfukfpmpe) | [Dk Strat Meets Warble Beach](https://youtu.be/JoUH3apz5RE?t=2663) |   | 00:46:42.033
 [Boomerang](https://www.instagram.com/p/CLxZYG3hvEb/?igshid=7h7cg698hcu3) | [(recurring)](https://www.youtube.com/watch?v=msrPlXqLJUM) |   | 00:52:34.667
 [Dk Strat? Eyepatch turns tables](https://www.instagram.com/p/CL0XOrKh2Lt/?igshid=kgpaz612zz8a) | [Dk Strat? Eyepatch turns tables](https://youtu.be/JoUH3apz5RE?t=3376) |   | 00:54:07.500
-[PROJECTOR DISCUSSION TOMATO TOWER](https://www.instagram.com/p/CKKxOZzB2Ro/?igshid=13xl5htwlimmg) | [(modified known)]() |   | 00:56:51.867
-[PROJECTOR DISCUSSION TOMATO TOWER](https://www.instagram.com/p/CL0XiWrBEPj/?igshid=14ming4w6oqp9) | [(modified known)]() |   | 00:59:06.700
+[PROJECTOR DISCUSSION TOMATO TOWER](https://www.instagram.com/p/CKKxOZzB2Ro/?igshid=13xl5htwlimmg) [goes on location](https://www.instagram.com/p/CL0XiWrBEPj/?igshid=14ming4w6oqp9) | [(modified known)]() |   | 00:56:51.867
 [Croc Fury 2](https://www.instagram.com/p/CL0XyljBGap/?igshid=1x5v1ct6gus2o) | [Croc Fury 2](https://youtu.be/z8U2VB5sX_U?t=413) |   | 00:59:10.267
 [Bamboo (22)](https://www.instagram.com/p/CKKqJMGhVfc/?igshid=1g23hojsjia7m) | [(recurring)](https://archive.org/details/ScienceShow22?start=45) |   | 01:00:21.333
-[Born a Ninja 2](https://www.instagram.com/p/CL0ZFYfBW4i/?igshid=1f4eegxj6af4t) | [diff youtube source less ads music id](https://youtu.be/J1YLNQtm7mc?t=3929) |   | 01:00:36.200
-[Born a Ninja 2](https://www.instagram.com/p/CL0ZLVOBujZ/?igshid=bh30qoo4nccs) | [Born a Ninja 2]() |   | 01:11:11.867
-[Ad block 2](https://www.instagram.com/p/CL0ZmC3h_he/?igshid=x01pkx9np6nh) | [begin mazda equestrian](https://archive.org/details/1980_CM_2_80s_Japanese_Commercials_part_2_Fuji_TV_March_1983) |   | 01:11:13.033
-[Ad block 2](https://www.instagram.com/p/CL0Z1fthPwK/?igshid=pkcidjuxeeq6) | [full house slate]() |   | 01:14:08.267
-[Stu v Fro Credits](https://www.instagram.com/p/CL0bU4ThvoR/?igshid=a1y5ikj6cq8s) | [Stu v Fro Credits](https://youtu.be/KwJkzmO29XI) |   | 01:14:10.366
-[Stu v Fro Credits](https://www.instagram.com/p/CL0be-Jhhde/?igshid=59wgffbpg0vn) | [Stu v Fro Credits]() |   | 01:16:38.133
+[Born a Ninja](https://www.instagram.com/p/CL0ZFYfBW4i/?igshid=1f4eegxj6af4t), [Die a Ninja](https://www.instagram.com/p/CL0ZLVOBujZ/?igshid=bh30qoo4nccs) | [diff youtube source less ads music id](https://youtu.be/J1YLNQtm7mc?t=3929) |   | 01:00:36.200
+[Ad block](https://www.instagram.com/p/CL0ZmC3h_he/?igshid=x01pkx9np6nh), [Full House slate](https://www.instagram.com/p/CL0Z1fthPwK/?igshid=pkcidjuxeeq6)  | [begin mazda equestrian](https://archive.org/details/1980_CM_2_80s_Japanese_Commercials_part_2_Fuji_TV_March_1983) |   | 01:11:13.033
+[Stu v Fro](https://www.instagram.com/p/CL0bU4ThvoR/?igshid=a1y5ikj6cq8s), [Credits](https://www.instagram.com/p/CL0be-Jhhde/?igshid=59wgffbpg0vn) | [Stu v Fro Credits](https://youtu.be/KwJkzmO29XI) |   | 01:14:10.366
 [CHAMP](https://www.instagram.com/p/CLW92a6hdDZ/?igshid=m9jxjs0vuj80) | [(recurring)](https://archive.org/details/JPCM_43_1982) |   | 01:17:08.233
 [Gordon Hotdog v Oreo](https://www.instagram.com/p/CL0b4Aih7Kv/?igshid=18rkf2se6g1qj) | [Gordon Hotdog v Oreo](https://youtu.be/KwJkzmO29XI?t=2758) |   | 01:17:11.067
 [INDY 500 DREAM](https://www.instagram.com/p/CKKw7sDBW8J/?igshid=19uxzb7y115pg) | [(known)](https://archive.org/details/JOKRTVSignOff19880539) |   | 01:18:50.233
-[Hotdog Gordon v Stuart](https://www.instagram.com/p/CL0cyexBl84/?igshid=4n5b8h6w7qo2) | [contains title drop](https://youtu.be/KwJkzmO29XI?t=4950) |   | 01:19:24.033
-[Hotdog Gordon v Stu](https://www.instagram.com/p/CL0c4LLhptn/?igshid=ot2yw5duggh9) | [Hotdog Gordon v Stu]() |   | 01:23:18.667
+[Hotdog Gordon](https://www.instagram.com/p/CL0cyexBl84/?igshid=4n5b8h6w7qo2) [vs Stuart](https://www.instagram.com/p/CL0c4LLhptn/?igshid=ot2yw5duggh9) | [contains title drop](https://youtu.be/KwJkzmO29XI?t=4950) |   | 01:19:24.033
 [Warble Beach 3](https://www.instagram.com/p/CL0dAWuBPo2/?igshid=fak32kdyftfh) | [Warble Beach 3](https://youtu.be/JoUH3apz5RE?t=1446) |   | 01:23:21.166
 [BERL](https://www.instagram.com/p/CKKxatiBWlr/?igshid=tep9qjus9op6) | [(known)](https://twitter.com/i/status/1036818768461275136) |   | 01:23:51.067
 
