@@ -1,10 +1,11 @@
-First Broadcast: 20210401
+First Broadcast: 20210401 Length: 01:40:00
 
 Summary: _99_ minutes of music videos and interstitials.   
 The first 80ish minutes were ones that had been broadcast before as part of the stream's Opening (often referred to as "the Intro(s)", but not to be confused with the introductory parts of a mixtape itself).  
 Most take a video source (like the trailer for an IFD movie or the intro theme of an anime) and mix it with a song that wasn't there originally, but still "matches" -- shots will change or actors will move, seemingly on the beat.  Some video sources already have perfect audio (Daicon IV's ELO's Twilight et al), but most are a mix.
 
-Length: 01:40:00, contents:
+Contents
+--------
 
 | Timecode | Video Source | Music Source | Notes |
 |----------|--------------|--------------|-------|
@@ -45,8 +46,8 @@ Length: 01:40:00, contents:
 91:12.5 | [Mugen Marvels](https://youtu.be/zPR_BWS-7Cw) | [Marvel vs Capcom 2 - River Stage](https://youtu.be/HczHuO_ch-s) | Premiere
 96:17.5 | THEN [VHS Instructional tape], Strong Men VCRs, Alpha Digital, Lookie, Canyon TV, Disinterested Dancers, YMO Rydeen, Purple Timeclock Top right 2:59 | [Doktor Plekter - Kavo](https://firstclasscollective.bandcamp.com/track/kavo) |  
 
-
-
+Notes
+-----
 Over-explanation of the evolution of Forced Stereo: The mixtapes themselves edit together clips from various sources, 99% of the time retaining their original audio.  
 The 2019 and early 2020 stream Openers, by contrast, were largely focused on running a cool music playlist (by MF Doom and YMO, for example) while unrelated cool video (Ultraman) played, usually with some indication that you were waiting for the stream to start, or waiting to vote on a set of mixtapes to replay.  
 The stream Closers (sometimes called "the Outro") usually had their audio and video more in-sync: most of the time the audio would be Vic Sepanski - Starglide (just like the closing parts of a mixtape itself always ended with Greatest Sports Legends credits with this music).  Some of the time the visuals (Cynthia Rothrock's Defend Yourself "motion capture" footage, for example) would match the length of the song more or less on purpose.  
