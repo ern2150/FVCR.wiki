@@ -1,0 +1,16 @@
+Title (from 20200414 til "now"): Magic Hand
+
+Original title (when new on 20200412): Winning's the Easy Part
+
+Summary: Birth of Evil Mary?
+
+Broadcasts
+----------
+Date | Version | Length
+--|--|--
+20200412 20:47 | New | 00:59
+20200414 22:24 | Repeat | 01:10
+20200516 11:00 | Repeat | 01:10
+20200531* | *Archive | 01:10
+
+
