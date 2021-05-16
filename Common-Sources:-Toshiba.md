@@ -1,10 +1,11 @@
-Mary
-----
+Toshiba Betamax Demonstration featuring Stewardess Mary Roberts
+
 ### Betamax Demonstration 00:02:04
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 | [Stewardess](https://www.instagram.com/p/CKy_qeuBkit/) | [Toshiba Betamax Demonstration at ~2:04] DEAD LINK: youtu.be/2nOnCkcYtFk?t=124 | [Pierre Porte - Lazy Game](https://www.youtube.com/watch?v=dxtrwvAYkpY&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=6) | Starts with plane touchdown, Mary gets home |
 
+### Vortex Mary
 ### Betamax Demonstration 00:02:54
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
@@ -19,3 +20,18 @@ Mary
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 | [Mary on Speed and Horse](https://www.instagram.com/p/CKzBlbABrQO/) | [Toshiba Betamax Demonstration at ~5:45] DEAD LINK: youtu.be/2nOnCkcYtFk?t=345 | ? |  |
+
+### Betamax Demonstration 00:06:25
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [Mary Sports](https://www.instagram.com/p/CKzCDByhr1V/) | [Toshiba Betamax Demonstration at ~6:25] DEAD LINK: youtu.be/2nOnCkcYtFk?t=385 | ? |  |
+
+### Betamax Demonstration 00:08:26
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [Mary and the Missus prepare a missive](https://www.instagram.com/p/CKzDxAtBmNZ/) | [Toshiba Betamax Demonstration at ~8:26] DEAD LINK: youtu.be/2nOnCkcYtFk?t=486 | ? |  |
+
+### Betamax Demonstration 00:10:31
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [Mary sets it and forgets it](https://www.instagram.com/p/CKzEaOWBXLb/) | [Toshiba Betamax Demonstration at ~10:31] DEAD LINK: youtu.be/2nOnCkcYtFk?t=631) | ? |  |
