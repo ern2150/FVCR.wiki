@@ -6,22 +6,22 @@ Summary: Birth of Evil Mary?
 
 Broadcasts
 ----------
-Date | Version | Length
+Date | Version | Length (min)
 --|--|--
-20200412 20:47 | New | 00:59
-20200414 22:24 | Repeat | 01:10
-20200516 11:00 | Repeat | 01:10
-20200531* | *Archive | 01:10
-20200716 20:49 | Repeat | 01:10
-20200910 21:59 | Repeat | 01:10
-20201124 22:19 | Repeat | 01:10
-20210124 23:00 | Repeat | 01:10
+20200412 20:47 | New | 59
+20200414 22:24 | Repeat | 70
+20200516 11:00 | Repeat | "
+20200531* | *Archive | "
+20200716 20:49 | Repeat | "
+20200910 21:59 | Repeat | "
+20201124 22:19 | Repeat | "
+20210124 23:00 | Repeat | "
 
 Contents
 --------
-[[Common Sources: Toshiba#Vortex Mary]]
+[[Common Sources: Toshiba#Vortex Mary]] 60s
 
-[[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]]
+[[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 23s
 
 
 
