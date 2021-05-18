@@ -38,3 +38,5 @@ Contents
 [[Vortex#ARPA]] 20s
 
 [[Vortex#Media Asia]] 19s
+
+[[Common Sources: Doberman Cop (1977)#Toei Logo]] 13s
