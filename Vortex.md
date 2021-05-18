@@ -16,3 +16,12 @@ Zodiac Video Logo
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 | [ZODIAC](https://www.instagram.com/p/CKca-ZDhEL7/?igshid=1gfzbk6bx2xuz) | [Zodiac video logo](https://www.youtube.com/watch?v=e4OHtojItEA) | [War of the Worlds Musical - Eve of the War](https://www.youtube.com/watch?v=WsPoCMDEWeE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=70) | ME TO NOMO | 
+
+
+Samwon Video Logo
+
+### Samwon
+### Samwon Video Logo 00:00:52
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [Purple Q?6? (Samwon)](https://www.instagram.com/p/CKcbR9Vhh9E/?igshid=12mjhwpbo9h9n) | [Samwon video logo](https://youtu.be/nXDboCSSQes?t=52) [Alternate source](https://youtu.be/ZEsdSAv8Eb0?t=1537) | Music also in [D&S International Logo](https://www.youtube.com/watch?v=nlZkIFosZhg) | [more...](https://github.com/ern2150/FVCR/issues/5#issuecomment-753680937) | 
