@@ -47,3 +47,9 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 | [George Joseph Lai Lucas](https://www.instagram.com/p/CKccNEAhrmS/?igshid=1sosetkr7eaxv) | [IFD Films and Arts logo](https://youtu.be/XZJ7GwmVTfk) | | [Star Wars song?](https://github.com/ern2150/FVCR/issues/6#issuecomment-758762250) |
+
+### JM Chair
+### Golden Harvest / Johnny Mak Video Logo 00:00:19
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [JM Chair](https://www.instagram.com/p/CKccU6bhk5n/?igshid=e366z5odmkqt) | [Johnny Mak video logo](https://youtu.be/2-zVMuj9yRU?t=19) |
