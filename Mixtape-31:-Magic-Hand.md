@@ -44,3 +44,9 @@ Contents
 [[Common Sources: Golden Harvest#Big G]] 17s
 
 [[Vortex#Bhanu]] 19s
+
+[[Vortex#Olympic]] 10s
+
+[[Common Sources: Ocean Shores#Vortex Gong Shin]] 4s
+
+[[Common Sources: Ocean Shores#Vortex Ocean Wave]] 31s
