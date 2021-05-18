@@ -36,3 +36,5 @@ Contents
 [[Vortex#Samwon]] 24s
 
 [[Vortex#ARPA]] 20s
+
+[[Vortex#Media Asia]] 19s
