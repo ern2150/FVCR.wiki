@@ -71,3 +71,9 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 | [Rapi Films](https://www.instagram.com/p/CLWvnc6B-J4/) | [Rapi Films logo](https://youtu.be/Q0MMgzEwoKY) |
+
+### SCF
+### Shochiku CBS Fox Logo 00:00:00
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [SCF](https://www.instagram.com/p/CLWwM-Hh8fj/?igshid=1rh8qhhyecrgr) | [Shochiku CBS Fox video logo](https://youtu.be/jvhAUcVUNpg) |
