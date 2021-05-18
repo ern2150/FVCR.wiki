@@ -89,3 +89,9 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 | [A B Collection](https://www.instagram.com/p/CKcdKjkBjQ9/?igshid=lu3zaobhz3hb) | [A B Collection copyright and video logo](https://youtu.be/TVZ3yECTwT0) | [Buckaroo Banzai end titles](https://www.youtube.com/watch?v=8MqJ3iGBdOo&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=10) |
+
+### TWE
+#### TransWorldEntertainment Video Logo 00:00:00
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [TWE](https://www.instagram.com/p/CKcdQgrBN3B/?igshid=1dphrpkusk240) | [TransWorldEntertainment video logo](https://youtu.be/v2VXgdAvVi4) |
