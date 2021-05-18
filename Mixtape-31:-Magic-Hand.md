@@ -32,3 +32,5 @@ Contents
 [Mysterious Lady of Hats](https://www.instagram.com/p/CPA6cactNl6/) from ?? / [Yang Xiao Ping - Lovely Today](https://www.youtube.com/watch?v=5009v5FnriQ) 2:08
 
 [[Vortex#Zodiac]] 49s
+
+[[Vortex#Samwon]] 24s
