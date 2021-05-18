@@ -28,3 +28,9 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 |-------------|--------------|--------------|-------|
 | [PRESENTEERT](https://www.instagram.com/p/CKcbYxfhfNz/?igshid=apz90e198emj) | [ARPA video logo](https://youtu.be/o4bV5mC1QTU) | [Network Music Ensemble - Determination](https://www.youtube.com/watch?v=OfBR2Z3cggk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=5) |
 
+
+### Media Asia
+### Media Asia Video Logo 00:00:00
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [Media Asia](https://www.instagram.com/p/CLWvDGkBFRB/?igshid=szpecng1k8c5) | [Media Asia Group video logo](https://www.youtube.com/watch?v=sabX0pzjyaM) | 
