@@ -42,3 +42,5 @@ Contents
 [[Common Sources: Doberman Cop (1977)#Toei Logo]] 13s
 
 [[Common Sources: Golden Harvest#Big G]] 17s
+
+[[Vortex#Bhanu]] 19s
