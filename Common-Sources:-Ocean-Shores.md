@@ -17,7 +17,7 @@ Ocean Shores Logo Ribbon, Spoken
 Ocean Shores Logo Wave
 
 ### Vortex Ocean Wave
-### Ocean Shores Video Presentation
+### Ocean Shores Video Presentation 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 | [Ocean Shores Wave](https://www.instagram.com/p/CKccGpLBsjg/?igshid=34il5p8u9s5x) | [Ocean Shores video logo wave](https://youtu.be/2jueU05oleU) |
