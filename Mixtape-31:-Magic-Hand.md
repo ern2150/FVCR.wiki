@@ -60,3 +60,5 @@ Contents*
 [[Vortex#Atlas]] 17s
 
 [[Vortex#Rapi]] 9s
+
+[[Common Sources: Golden Queen's Commando#Opening]] 7s
