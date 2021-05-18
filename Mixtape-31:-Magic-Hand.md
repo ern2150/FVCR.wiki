@@ -72,3 +72,5 @@ Contents*
 [[Vortex#A B Collection]] 44s
 
 [[Vortex#TWE]] 9s
+
+[[Vortex#EMOTION]] 19s
