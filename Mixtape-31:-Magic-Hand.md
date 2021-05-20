@@ -83,13 +83,13 @@ Contents*
 
 [[Vortex#2YL8RHK]] 3s
 
-[[Common Sources: Ninja Terminator#Vortex Harry LOOK]] 1:05
+[[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]] 1:05
 
 [[Common Sources: Asimov Robots#Vortex Man in a robot suit]] 11s
 
 [[Common Sources: National#Vortex THEN]] 9s
 
-[[Common Sources: Ninja Terminator#Vortex Let's find out]] 24s
+[[Common Sources: Ninja Terminator (1985)#Vortex Let's find out]] 24s
 
 [[Common Sources: National#Vortex EZ Movie]] 29s
 
