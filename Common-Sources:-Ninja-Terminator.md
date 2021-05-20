@@ -3,3 +3,9 @@
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Harry Look](https://www.instagram.com/p/CKKZUo7B6iw) | [Ninja Terminator at 73:08](https://youtu.be/wQW0_rBq5RQ?t=4388) | [Steve Hillage - Crystal City](https://www.youtube.com/watch?v=WwSfPSoubIE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=34) | [More...](https://github.com/ern2150/FVCR/issues/6#issuecomment-758284119) |
+
+### Vortex Let's find out
+#### Ninja Terminator 01:01:47
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [Let’s Find Out](https://www.instagram.com/p/CKcewh2hr7H/?igshid=sy6egagnbnz0) | [Ninja Terminator at 61:47](https://youtu.be/wQW0_rBq5RQ?t=3707) | [Isiao Tomita - Round Spaceship... Emitting Signal](https://www.youtube.com/watch?v=_NPMCu_5RD4&feature=youtu.be&t=50) | 
