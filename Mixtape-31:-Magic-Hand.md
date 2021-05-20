@@ -100,3 +100,5 @@ Contents*
 [[Common Sources: Orochi (1994)#Vortex Chikara]] 20s
 
 [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
+
+[[Vortex#10 YEARS LATER]] 3s
