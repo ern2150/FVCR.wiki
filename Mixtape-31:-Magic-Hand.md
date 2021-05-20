@@ -86,3 +86,5 @@ Contents*
 [[Common Sources: Ninja Terminator#Vortex Harry LOOK]] 1:05
 
 [[Common Sources: Asimov Robots#Vortex Man in a robot suit]] 11s
+
+[[Common Sources: National#Vortex THEN]]
