@@ -97,4 +97,4 @@ Contents*
 
 [[Common Sources: Marshall Sylver#Vortex Scam Lord]] 12s
 
-[[Common Sources: Orochi#Vortex Chikara]] 20s
+[[Common Sources: Orochi (1994)#Vortex Chikara]] 20s
