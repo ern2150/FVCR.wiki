@@ -87,4 +87,4 @@ Contents*
 
 [[Common Sources: Asimov Robots#Vortex Man in a robot suit]] 11s
 
-[[Common Sources: National#Vortex THEN]]
+[[Common Sources: National#Vortex THEN]] 9s
