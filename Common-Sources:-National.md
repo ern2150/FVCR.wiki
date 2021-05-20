@@ -9,11 +9,11 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Peter Allen Commercials 00:00:00
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [EZ Movie](https://www.instagram.com/p/CKKZeSmhBZD) | [National EZ Movie til 0:30](https://www.youtube.com/watch?v=_bZYsYmowdQ) | Instrumental of "I Still Call Australia Home" refrain? | [It even plays pre-recorded tapes!](https://github.com/ern2150/FVCR/issues/6#issuecomment-758881472) |
+| [EZ Movie](https://www.instagram.com/p/CKKZeSmhBZD) | [Peter Allen Commercials EZ Movie til 0:30](https://www.youtube.com/watch?v=_bZYsYmowdQ) | Instrumental of "I Still Call Australia Home" refrain? | [It even plays pre-recorded tapes!](https://github.com/ern2150/FVCR/issues/6#issuecomment-758881472) |
 
 
 ### Vortex National Grid
 #### National VCRs 00:00:25
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [FROM NATional.](https://www.instagram.com/p/CKcfUSmB-6Z/?igshid=h5p2hcvtd5m3) | [National VCRs Peter Allen commercial at 0:25](https://archive.org/details/National_VCRs_1983?start=25) | | Jingle goes down in notes instead of usual up |
+| [FROM NATional.](https://www.instagram.com/p/CKcfUSmB-6Z/?igshid=h5p2hcvtd5m3) | [National VCRs commercial at 0:25](https://archive.org/details/National_VCRs_1983?start=25) | | Jingle goes down in notes instead of usual up |
