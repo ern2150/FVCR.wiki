@@ -96,3 +96,5 @@ Contents*
 [[Common Sources: National#Vortex National Grid]] 5s
 
 [[Common Sources: Marshall Sylver#Vortex Scam Lord]] 12s
+
+[[Common Sources: Orochi#Vortex Chikara]] 20s
