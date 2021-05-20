@@ -39,9 +39,9 @@ Contents*
 
 [[Vortex#Media Asia]] 19s
 
-[[Common Sources: Doberman Cop (1977)#Toei Logo]] 13s
+[[Common Sources: Doberman Cop (1977)#Vortex Toei]] 13s
 
-[[Common Sources: Golden Harvest#Big G]] 17s
+[[Common Sources: Golden Harvest#Vortex Big G]] 17s
 
 [[Vortex#Bhanu]] 19s
 
