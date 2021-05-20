@@ -61,7 +61,7 @@ Contents*
 
 [[Vortex#Rapi]] 9s
 
-[[Common Sources: Golden Queen's Commando#Opening]] 7s
+[[Common Sources: Golden Queen's Commando (1984)#Opening]] 7s
 
 [Mysterious car and hats](https://www.instagram.com/p/CPBY1XDNSrZ/) from ?? / ?? 23s
 
