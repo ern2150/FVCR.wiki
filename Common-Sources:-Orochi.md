@@ -1,0 +1,5 @@
+### Vortex Chikara
+#### Orochi, the Eight-headed Dragon 01:11:55
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [Chikara](https://www.instagram.com/p/CKcfmkKhU82/?igshid=1aoyhra95v6i4) | [Orochi the Eight Headed Dragon at 71:55](https://archive.org/details/orochitheeightheadeddragon1994japaneseversion?start=4315) |
