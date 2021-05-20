@@ -98,3 +98,5 @@ Contents*
 [[Common Sources: Marshall Sylver#Vortex Scam Lord]] 12s
 
 [[Common Sources: Orochi (1994)#Vortex Chikara]] 20s
+
+[[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
