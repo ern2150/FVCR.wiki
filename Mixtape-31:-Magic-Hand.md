@@ -110,3 +110,5 @@ Shaider ep ?? / [Vavilos Theme](https://www.youtube.com/watch?v=Jhx7Dvi44co) 1:2
 [Ultracop 2000 (1992) at 10:40](https://youtu.be/k7x4-5Lgxvs?t=640) (wrong sub wrong sub) 1:23
 
 [Kill Squad (1982) at 0:28](https://youtu.be/hXi9P1aFHPc?t=28) 1:32
+
+[Hawkeye at 2:16](https://youtu.be/5S0Z2SQ5BXY?t=136) 2:34
