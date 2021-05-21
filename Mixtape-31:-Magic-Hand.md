@@ -104,3 +104,8 @@ Contents*
 [[Vortex#10 YEARS LATER]] 3s
 
 [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 32s
+
+Shaider ep ?? / [Vavilos Theme](https://www.youtube.com/watch?v=Jhx7Dvi44co) 1:23
+
+
+
