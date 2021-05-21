@@ -107,5 +107,5 @@ Contents*
 
 Shaider ep ?? / [Vavilos Theme](https://www.youtube.com/watch?v=Jhx7Dvi44co) 1:23
 
-
+[Ultracop 2000 at 10:40](https://youtu.be/k7x4-5Lgxvs?t=640) (wrong sub wrong sub) 1:23
 
