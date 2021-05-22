@@ -119,4 +119,4 @@ Shaider ep ?? / [Vavilos Theme](https://www.youtube.com/watch?v=Jhx7Dvi44co) 1:2
 
 [Honor and Glory at 26:10](https://youtu.be/i5pPFD12Iks?t=1540) 1:21
 
-Golden Ninja Invasion at 2:18
+[Golden Ninja Invasion at 2:18](https://youtu.be/_GAJsMQ1U1U?t=138) 1:30
