@@ -118,3 +118,5 @@ Shaider ep ?? / [Vavilos Theme](https://www.youtube.com/watch?v=Jhx7Dvi44co) 1:2
 [Ultracop 2000 (1992) at 43:16](https://youtu.be/k7x4-5Lgxvs?t=2596) ~1:15
 
 [Honor and Glory at 26:10](https://youtu.be/i5pPFD12Iks?t=1540) 1:21
+
+Golden Ninja Invasion at 2:18
