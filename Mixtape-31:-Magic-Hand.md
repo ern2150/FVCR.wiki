@@ -130,3 +130,5 @@ EVIL MARY [Kickboxer from Hell at 42:11](https://youtu.be/YGEA7NSCij0?t=2531) 1:
 TITLE DROP [Golden Ninja Invasion at 3:48](https://youtu.be/_GAJsMQ1U1U?t=228) 40s
 
 [Ultracop 2000 (1992) at 51:14](https://youtu.be/k7x4-5Lgxvs?t=3074) 3:29
+
+[Ninja Avengers (1987) at 1:09:39](https://youtu.be/crKne1uUO_I?t=4179) 2:15
