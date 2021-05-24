@@ -113,3 +113,9 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 | [10 YEARS LATER](https://www.instagram.com/p/CKfZ2--hl9B/?igshid=asubmfkt6tvk) | ?? (I know, I'll kick myself when I find it)
+
+### Seaside
+#### JOAX-TV Sign-off 00:10:10
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) |
