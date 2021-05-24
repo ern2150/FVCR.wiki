@@ -126,3 +126,5 @@ Shaider ep ?? / [Vavilos Theme](https://www.youtube.com/watch?v=Jhx7Dvi44co) 1:2
 EVIL MARY [Kickboxer from Hell at 42:11](https://youtu.be/YGEA7NSCij0?t=2531) 1:54
 
 [[Vortex#Seaside]] 1:10
+
+TITLE DROP [Golden Ninja Invasion at 3:48](https://youtu.be/_GAJsMQ1U1U?t=228) 40s
