@@ -137,3 +137,8 @@ Wedding Drama, Airplane Drama, Weather Drama [JOAX-TV 19820808 at +2:20](https:/
 
 Ninja Avengers (1987) continues 3:44
 
+[Kindergarten Ninja (1994) at 1:49](https://youtu.be/IcFcg0wGXOE?t=109) 1:22
+
+Ninja Avengers (1987) continues 50s
+
+[[Vortex#PROJECTOR]] 17s
