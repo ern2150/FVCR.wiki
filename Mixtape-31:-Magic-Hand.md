@@ -2,7 +2,7 @@ Title (from first repeat til "now"): Magic Hand
 
 Original title (when new on 20200412): Winning's the Easy Part
 
-Summary: Birth of Evil Mary?
+Summary: Birth of Evil Mary!
 
 Broadcasts
 ----------
@@ -146,3 +146,5 @@ Ninja Avengers (1987) continues 50s
 [Manhattan Chase (2000) at 1:23:09](https://youtu.be/Jy55DUsXGEQ?t=4989) 1:57
 
 [Hawkeye at 1:22:54](https://youtu.be/5S0Z2SQ5BXY?t=4974) ~1:30
+
+[Ninja Warriors (1985) at 12:27](https://youtu.be/Sr4QHGPQ178?t=747) 1:06
