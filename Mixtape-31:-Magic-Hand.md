@@ -144,3 +144,5 @@ Ninja Avengers (1987) continues 50s
 [[Vortex#PROJECTOR]] 17s
 
 [Manhattan Chase (2000) at 1:23:09](https://youtu.be/Jy55DUsXGEQ?t=4989) 1:57
+
+[Hawkeye at 1:22:54](https://youtu.be/5S0Z2SQ5BXY?t=4974) ~1:30
