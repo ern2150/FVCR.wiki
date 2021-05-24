@@ -124,3 +124,5 @@ Shaider ep ?? / [Vavilos Theme](https://www.youtube.com/watch?v=Jhx7Dvi44co) 1:2
 [Mystery Beach Couple](https://www.instagram.com/p/CPMLC-jNIGy/) from ?? / [Bill Wyman - Si Si](https://youtu.be/JmgFrIFtIAc) 54s
 
 EVIL MARY [Kickboxer from Hell at 42:11](https://youtu.be/YGEA7NSCij0?t=2531) 1:54
+
+[[Vortex#Seaside]] 1:10
