@@ -132,3 +132,5 @@ TITLE DROP [Golden Ninja Invasion at 3:48](https://youtu.be/_GAJsMQ1U1U?t=228) 4
 [Ultracop 2000 (1992) at 51:14](https://youtu.be/k7x4-5Lgxvs?t=3074) 3:29
 
 [Ninja Avengers (1987) at 1:09:39](https://youtu.be/crKne1uUO_I?t=4179) 2:15
+
+Wedding Drama, Airplane Drama, Weather Drama [JOAX-TV 19820808 at +2:20](https://archive.org/details/JPCM_43_1982?start=140) 39s
