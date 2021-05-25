@@ -158,3 +158,5 @@ Ninja Avengers (1987) continues 50s
 [Robowar (1988) at 1:28:39](https://youtu.be/n973Nxqb5Ts?t=5319) 35s
 
 [Kindergarten Ninja (1994) at 1:12:28](https://youtu.be/IcFcg0wGXOE?t=4348) 1:45
+
+[Ninja Warriors (1985) at 56:27](https://youtu.be/Sr4QHGPQ178?t=3387) 3:15
