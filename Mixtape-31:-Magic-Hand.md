@@ -119,7 +119,7 @@ Shaider ep ?? / [Vavilos Theme](https://www.youtube.com/watch?v=Jhx7Dvi44co) 1:2
 
 [Honor and Glory at 26:15](https://youtu.be/i5pPFD12Iks?t=1545) 1:21
 
-[Golden Ninja Invasion at 2:18](https://youtu.be/_GAJsMQ1U1U?t=138) 1:30
+[Golden Ninja Invasion (1987) at 2:18](https://youtu.be/_GAJsMQ1U1U?t=138) 1:30
 
 [Mystery Beach Couple](https://www.instagram.com/p/CPMLC-jNIGy/) from ?? / [Bill Wyman - Si Si](https://youtu.be/JmgFrIFtIAc) 54s
 
@@ -127,7 +127,7 @@ EVIL MARY [Kickboxer from Hell at 42:11](https://youtu.be/YGEA7NSCij0?t=2531) 1:
 
 [[Vortex#Seaside]] 1:10
 
-TITLE DROP [Golden Ninja Invasion at 3:48](https://youtu.be/_GAJsMQ1U1U?t=228) 40s
+TITLE DROP [Golden Ninja Invasion (1987) at 3:48](https://youtu.be/_GAJsMQ1U1U?t=228) 40s
 
 [Ultracop 2000 (1992) at 51:14](https://youtu.be/k7x4-5Lgxvs?t=3074) 3:29
 
@@ -150,3 +150,5 @@ Ninja Avengers (1987) continues 50s
 [Ninja Warriors (1985) at 12:27](https://youtu.be/Sr4QHGPQ178?t=747) 1:06
 
 [Mysterious Datsun Parking Lot fight](https://www.instagram.com/p/CPS8O9mNehn/) from ?? 1:38
+
+[Golden Ninja Invasion (1987) at 35:23](https://youtu.be/_GAJsMQ1U1U?t=2123) 3:04
