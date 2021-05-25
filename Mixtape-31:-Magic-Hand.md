@@ -154,3 +154,5 @@ Ninja Avengers (1987) continues 50s
 [Golden Ninja Invasion (1987) at 35:23](https://youtu.be/_GAJsMQ1U1U?t=2123) 3:04
 
 [[Vortex#22]] 13s
+
+[Robowar (1988) at 1:28:39](https://youtu.be/n973Nxqb5Ts?t=5319) 35s
