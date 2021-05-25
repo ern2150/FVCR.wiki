@@ -111,7 +111,7 @@ Shaider ep ?? / [Vavilos Theme](https://www.youtube.com/watch?v=Jhx7Dvi44co) 1:2
 
 [Kill Squad (1982) at 0:28](https://youtu.be/hXi9P1aFHPc?t=28) 1:32
 
-[Hawkeye at 2:16](https://youtu.be/5S0Z2SQ5BXY?t=136) 2:34
+[Hawkeye (1988) at 2:16](https://youtu.be/5S0Z2SQ5BXY?t=136) 2:34
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 20s
 
@@ -145,6 +145,7 @@ Ninja Avengers (1987) continues 50s
 
 [Manhattan Chase (2000) at 1:23:09](https://youtu.be/Jy55DUsXGEQ?t=4989) 1:57
 
-[Hawkeye at 1:22:54](https://youtu.be/5S0Z2SQ5BXY?t=4974) ~1:30
+[Hawkeye (1988) at 1:22:54](https://youtu.be/5S0Z2SQ5BXY?t=4974) ~1:30
 
 [Ninja Warriors (1985) at 12:27](https://youtu.be/Sr4QHGPQ178?t=747) 1:06
+
