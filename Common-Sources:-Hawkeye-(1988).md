@@ -8,4 +8,4 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Hawkeye 01:22:54
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Hawkeye (1988) at 1:22:54](https://youtu.be/5S0Z2SQ5BXY?t=4974) ~1:30 | | Chuck Jeffreys is Not Eddie Murphy 
+|  | [Hawkeye (1988) at 1:22:54](https://youtu.be/5S0Z2SQ5BXY?t=4974) | | Chuck Jeffreys is Not Eddie Murphy 
