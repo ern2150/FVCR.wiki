@@ -125,3 +125,12 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 | [PROJECTOR DISCUSSION TOMATO TOWER](https://www.instagram.com/p/CKKxOZzB2Ro/) | ??
+
+
+### 22
+### Bamboo
+#### Science Show 22 00:00:44
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [doot doot 22 bamboo](https://www.instagram.com/p/CKKqJMGhVfc) | [Science Show ep 22 at 0:44](https://ia802903.us.archive.org/12/items/ScienceShow22/ScienceShow22.ogv) | ? | we sourced the bamboo! |
+
