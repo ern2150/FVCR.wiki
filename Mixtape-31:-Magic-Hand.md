@@ -77,7 +77,7 @@ Contents*
 
 [[Common Sources: Daicon#IV]] 4:14
 
-[Profiles in Interpol](https://www.instagram.com/p/CPB7tY_NHPN/) from Interpol 1982 / [Bill Conti - Runaway](https://m.youtube.com/watch?v=ax5scn5KhOY&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=27) 2:47
+[Profiles in Interpol](https://www.instagram.com/p/CPB7tY_NHPN/) from Interpol (1982) / [Bill Conti - Runaway](https://m.youtube.com/watch?v=ax5scn5KhOY&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=27) 2:47
 
 [[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]] 40s
 
