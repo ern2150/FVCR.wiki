@@ -156,3 +156,5 @@ Ninja Avengers (1987) continues 50s
 [[Vortex#22]] 13s
 
 [Robowar (1988) at 1:28:39](https://youtu.be/n973Nxqb5Ts?t=5319) 35s
+
+[Kindergarten Ninja (1994) at 1:12:28](https://youtu.be/IcFcg0wGXOE?t=4348) 1:45
