@@ -151,7 +151,7 @@ Ninja Avengers (1987) continues 50s
 
 [Mysterious Datsun Parking Lot fight](https://www.instagram.com/p/CPS8O9mNehn/) from ?? 1:38
 
-[Golden Ninja Invasion (1987) at 35:23](https://youtu.be/_GAJsMQ1U1U?t=2123) 3:04
+[[Common Sources: Golden Ninja Invasion (1987)#Face Crush]] 3:04
 
 [[Vortex#22]] 13s
 
