@@ -149,3 +149,4 @@ Ninja Avengers (1987) continues 50s
 
 [Ninja Warriors (1985) at 12:27](https://youtu.be/Sr4QHGPQ178?t=747) 1:06
 
+[Mysterious Datsun Parking Lot fight](https://www.instagram.com/p/CPS8O9mNehn/) from ?? 1:38
