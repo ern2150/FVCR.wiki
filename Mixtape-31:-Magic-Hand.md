@@ -1,4 +1,4 @@
-Title (from first repeat til "now"): Magic Hand
+Title (since first repeat): Magic Hand
 
 Original title (when new on 20200412): Winning's the Easy Part
 
