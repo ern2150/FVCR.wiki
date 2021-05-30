@@ -1,0 +1,19 @@
+Title: Dangerous and Coldblooded
+
+Summary: Death of Gordon?
+
+Broadcasts
+----------
+Date | Version | Length (min)
+--|--|--
+2/11/2020 | New | 86
+2/13/2020 | Repeat | "
+3/3/2020 | Archive* | "
+5/31/2020 | " | "
+7/5/2020 | " | "
+9/1/2020 | " | "
+11/24/2020 | " | "
+1/26/2021 | " | "
+
+Contents*
+---------
