@@ -1,0 +1,19 @@
+Title (since first repeat): Easy Movie Intro Vortex
+
+Original title (when new on 20200114): Easy Movie
+
+Summary: (family look at title)
+
+Broadcasts
+----------
+Date | Version | Length (min)
+--|--|--
+20200114 | New | ??
+20200308 22:30 | Repeat | ??
+20200611 23:15 | Repeat | ??
+20200709 22:00 | Repeat | ??
+20200820 21:59 | Repeat | ??
+~~20200531~~ 20210613* | *Archive | 85
+
+Contents*
+--------
