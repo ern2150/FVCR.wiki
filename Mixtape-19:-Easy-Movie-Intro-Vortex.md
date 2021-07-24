@@ -12,7 +12,7 @@ Date | Version | Length (min)
 20200308 22:10? | Repeat | 85?
 20200611 23:12? | Repeat | 85?
 20200709 21:52? | Repeat | 86
-20200820 21:59 | Repeat | ??
+20200820 21:58 | Repeat | 86
 ~~20200531~~ 20210613* | *Archive | 85
 
 Contents*
