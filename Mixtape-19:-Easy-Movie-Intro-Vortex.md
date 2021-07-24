@@ -9,7 +9,7 @@ Broadcasts
 Date | Version | Length (min)
 --|--|--
 20200114 20:45? | New | 90?
-20200308 22:30 | Repeat | ??
+20200308 22:10? | Repeat | ??
 20200611 23:15 | Repeat | ??
 20200709 22:00 | Repeat | ??
 20200820 21:59 | Repeat | ??
