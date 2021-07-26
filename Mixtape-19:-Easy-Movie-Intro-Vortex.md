@@ -17,3 +17,67 @@ Date | Version | Length (min)
 
 Contents*
 --------
+timecode | segment
+-- | --
+00:00:00.000 | FOR-BIDDEN
+00:00:27.200 | ORIGINAL
+00:00:47.520 | VIDEWO
+00:01:03.720 | SAMWON
+00:01:37.920 | BIG G GOLDEN HARVEST
+00:01:47.840 | OLYMPIC
+00:01:59.600 | OCEAN SHORES WAVE
+00:02:30.320 | IFD WARS
+00:02:45.400 | CAUTION
+00:02:56.400 | AB COLLECTION
+00:03:48.800 | EMOTION
+00:03:55.720 | GoLion
+00:05:21.400 | Silver Dragon Ninja Credits
+00:10:47.480 | Gingaman Credits
+00:12:01.440 | Ninja Squad Credits
+00:14:16.080 | 10 YEARS LATER
+00:14:20.520 | Gunbuster Prologue
+00:17:22.080 | HI-FI VIDEO
+00:18:30.320 | Ninja Dragon Credits
+00:21:04.640 | Wolfen Ninja Credits
+00:26:01.360 | High School Anime Op 1
+00:27:50.800 | Zyuranger Credits
+00:29:18.720 | Yattodettaman
+00:30:49.880 | The Shadow Killer
+00:33:15.400 | SEASIDE
+00:35:42.040 | Strike Commando Credits
+00:36:10.640 | High school anime Op 2
+00:37:42.080 | NINJA PWRFRCE
+00:40:11.480 | Isn't Red Isn't Real
+00:41:04.840 | Kamen Rider Stronger Credits
+00:42:23.280 | D'Viewers Choice Corporation
+00:42:33.920 | Commando Fury Credits
+00:44:21.320 | ULTRAMAN 80
+00:45:38.120 | Salamander Ep ?
+00:48:04.280 | Wrestling Promo incl Road Warriors
+00:50:31.960 | warning blue and white
+00:50:44.120 | IFD WARS
+00:50:59.520 | Ninja of the Magnificence Credits til Why Ross
+00:54:08.080 | ULTRAMAN TEO
+00:55:29.120 | Safety's Sake til Bike Crash
+00:57:19.760 | BMX TORQUE
+00:58:35.640 | Thunder of Gigantic Serpent Credits
+01:01:37.960 | Rock's Winning Workout Without Weights
+01:03:11.600 | Mission Thunderbolt Credits
+01:06:09.560 | ZODIAC
+01:06:52.680 | Rainbow Force Credits
+01:08:23.559 | GONG SHIN
+01:08:27.920 | This Articles Offense
+01:08:39.360 | Lethal Panther Credits
+01:09:31.960 | Full Metal Ninja Credits
+01:12:18.440 | Exciting Womens' Wrestling
+01:12:56.080 | Maskman Credits
+01:14:23.120 | Parade Video Logo
+01:14:36.360 | Ninja La Conquista Del Mondo
+01:18:47.760 | Ninja Terminator Credits
+01:22:57.680 | 2YL8R HK
+01:23:13.360 | HARRY LOOK
+01:24:02.320 | THEN
+01:24:04.520 | (vcPErV here)
+01:24:20.440 | LET'S FIND OUT
+01:24:47.160 | EZ MOVIE
+01:25:53.800 | BERL
