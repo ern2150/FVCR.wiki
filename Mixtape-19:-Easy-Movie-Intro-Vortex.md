@@ -39,9 +39,10 @@ Contents*
 
 [[Vortex#EMOTION]] 6s
 
+[Golion Opener](https://www.youtube.com/watch?v=bVw5khpgbSw) 85s
+
 timecode | segment
 -- | --
-00:03:55.720 | GoLion
 00:05:21.400 | Silver Dragon Ninja Credits
 00:10:47.480 | Gingaman Credits
 00:12:01.440 | Ninja Squad Credits
