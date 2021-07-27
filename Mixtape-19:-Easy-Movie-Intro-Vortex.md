@@ -57,9 +57,10 @@ HiFi Video 1:08 ([screenshots](https://www.instagram.com/p/CKzowkwBphf/))
 
 [Wolfen Ninja Credits](https://www.youtube.com/watch?v=RxxJUra2ovI) 4:56
 
+[Kimengumi Closing Credits](https://www.youtube.com/watch?v=P9ZQWMLzM-M) 1:49
+
 timecode | segment
 -- | --
-00:26:01.360 | High School Anime Op 1
 00:27:50.800 | Zyuranger Credits
 00:29:18.720 | Yattodettaman
 00:30:49.880 | The Shadow Killer
