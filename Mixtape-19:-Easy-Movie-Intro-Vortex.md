@@ -47,9 +47,10 @@ Contents*
 
 [Ninja Squad Credits](https://www.youtube.com/watch?v=6gpACMv8hU4) 2:14
 
+[[Vortex#10 YEARS LATER]] 4s (follows on from previous clip's source)
+
 timecode | segment
 -- | --
-00:14:16.080 | 10 YEARS LATER
 00:14:20.520 | Gunbuster Prologue
 00:17:22.080 | HI-FI VIDEO
 00:18:30.320 | Ninja Dragon Credits
