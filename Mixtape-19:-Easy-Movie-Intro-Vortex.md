@@ -49,10 +49,12 @@ Contents*
 
 [[Vortex#10 YEARS LATER]] 4s (follows on from previous clip's source)
 
+[Gunbuster Ep 2 Prologue and Opener](https://www.youtube.com/watch?v=Pa48ul8Zd9o) 3:01
+
+HiFi Video 1:08 ([screenshots](https://www.instagram.com/p/CKzowkwBphf/))
+
 timecode | segment
 -- | --
-00:14:20.520 | Gunbuster Prologue
-00:17:22.080 | HI-FI VIDEO
 00:18:30.320 | Ninja Dragon Credits
 00:21:04.640 | Wolfen Ninja Credits
 00:26:01.360 | High School Anime Op 1
