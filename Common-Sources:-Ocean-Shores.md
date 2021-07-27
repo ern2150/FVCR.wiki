@@ -1,7 +1,7 @@
 Ocean Shores Copyright Notice
 
 ### Vortex FOR-BIDDEN
-### FVCR Sampler 00:00:88
+### FVCR Sampler 00:01:28
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 | [FOR-BIDDEN](https://www.instagram.com/p/CKcZ4CVhr6R/?igshid=vwh89jlxfuq7) | [Ocean Shores Copyright from FVCR Sampler](https://youtu.be/E7R11S-LjlM?t=88) | Voiceover description | 
