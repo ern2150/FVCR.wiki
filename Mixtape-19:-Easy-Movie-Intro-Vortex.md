@@ -45,9 +45,10 @@ Contents*
 
 [Gingaman Credits](https://youtu.be/Vj14UctIfxU?t=8) 1:13
 
+[Ninja Squad Credits](https://www.youtube.com/watch?v=6gpACMv8hU4) 2:14
+
 timecode | segment
 -- | --
-00:12:01.440 | Ninja Squad Credits
 00:14:16.080 | 10 YEARS LATER
 00:14:20.520 | Gunbuster Prologue
 00:17:22.080 | HI-FI VIDEO
