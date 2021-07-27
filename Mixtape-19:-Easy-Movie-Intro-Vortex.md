@@ -43,9 +43,10 @@ Contents*
 
 [Silver Dragon Ninja Credits](https://www.youtube.com/watch?v=sEk_X9wotqM) 5:17
 
+[Gingaman Credits](https://youtu.be/Vj14UctIfxU?t=8) 1:13
+
 timecode | segment
 -- | --
-00:10:47.480 | Gingaman Credits
 00:12:01.440 | Ninja Squad Credits
 00:14:16.080 | 10 YEARS LATER
 00:14:20.520 | Gunbuster Prologue
