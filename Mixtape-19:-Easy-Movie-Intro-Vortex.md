@@ -57,11 +57,12 @@ HiFi Video 1:08 ([screenshots](https://www.instagram.com/p/CKzowkwBphf/))
 
 [Wolfen Ninja Credits](https://www.youtube.com/watch?v=RxxJUra2ovI) 4:56
 
-[Kimengumi Closing Credits](https://www.youtube.com/watch?v=P9ZQWMLzM-M) 1:49
+[Kimengumi Credits](https://www.youtube.com/watch?v=P9ZQWMLzM-M) 1:49
+
+[Zyuranger Credits](https://www.youtube.com/watch?v=VqVTL8SAjrc) 1:28
 
 timecode | segment
 -- | --
-00:27:50.800 | Zyuranger Credits
 00:29:18.720 | Yattodettaman
 00:30:49.880 | The Shadow Killer
 00:33:15.400 | SEASIDE
