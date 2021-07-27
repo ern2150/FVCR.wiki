@@ -53,9 +53,10 @@ Contents*
 
 HiFi Video 1:08 ([screenshots](https://www.instagram.com/p/CKzowkwBphf/))
 
+[Ninja Dragon Credits](https://youtu.be/GgGlCymWbLQ?t=19) 2:24
+
 timecode | segment
 -- | --
-00:18:30.320 | Ninja Dragon Credits
 00:21:04.640 | Wolfen Ninja Credits
 00:26:01.360 | High School Anime Op 1
 00:27:50.800 | Zyuranger Credits
