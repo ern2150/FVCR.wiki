@@ -17,19 +17,30 @@ Date | Version | Length (min)
 
 Contents*
 --------
+[[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 27s
+
+[[Vortex#Original]] 20s
+
+[[Common Sources: MegaKidsTV#Vortex VIDEWO]] 14s
+
+[[Vortex#Samwon]] 34s
+
+[[Common Sources: Golden Harvest#Vortex Big G]] 9s
+
+[[Vortex#Olympic]] 11s
+
+[[Common Sources: Ocean Shores#Vortex Ocean Wave]] 30s
+
+[[Vortex#IFD]] 15s
+
+[[Vortex#Caution]] 11s
+
+[[Vortex#A B Collection]] 52s
+
+[[Vortex#EMOTION]] 6s
+
 timecode | segment
 -- | --
-00:00:00.000 | FOR-BIDDEN
-00:00:27.200 | ORIGINAL
-00:00:47.520 | VIDEWO
-00:01:03.720 | SAMWON
-00:01:37.920 | BIG G GOLDEN HARVEST
-00:01:47.840 | OLYMPIC
-00:01:59.600 | OCEAN SHORES WAVE
-00:02:30.320 | IFD WARS
-00:02:45.400 | CAUTION
-00:02:56.400 | AB COLLECTION
-00:03:48.800 | EMOTION
 00:03:55.720 | GoLion
 00:05:21.400 | Silver Dragon Ninja Credits
 00:10:47.480 | Gingaman Credits
