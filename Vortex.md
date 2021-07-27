@@ -112,7 +112,7 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 #### TEN YEARS LATER
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [10 YEARS LATER](https://www.instagram.com/p/CKfZ2--hl9B/?igshid=asubmfkt6tvk) | ?? (I know, I'll kick myself when I find it)
+| [10 YEARS LATER](https://www.instagram.com/p/CKfZ2--hl9B/?igshid=asubmfkt6tvk) | [Ninja Squad at 2:15](https://youtu.be/6gpACMv8hU4?t=135) | | (kicked myself when I found it)
 
 ### Seaside
 #### JOAX-TV Sign-off 00:10:10
