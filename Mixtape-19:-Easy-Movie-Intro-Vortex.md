@@ -59,7 +59,7 @@ HiFi Video 1:08 ([screenshots](https://www.instagram.com/p/CKzowkwBphf/))
 
 [Kimengumi Credits](https://www.youtube.com/watch?v=P9ZQWMLzM-M) 1:49
 
-[Zyuranger Credits](https://www.youtube.com/watch?v=VqVTL8SAjrc) 1:28
+[Zyuranger Credits](https://www.youtube.com/watch?v=VqVTL8SAjrc) 1:01
 
 timecode | segment
 -- | --
