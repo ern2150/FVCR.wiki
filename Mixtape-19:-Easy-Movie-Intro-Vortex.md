@@ -71,9 +71,10 @@ HiFi Video 1:08 ([screenshots](https://www.instagram.com/p/CKzowkwBphf/))
 
 [Kimengumi Opener 2 Credits](https://www.youtube.com/watch?v=4-x40hqapFA) 1:32
 
+[Ninja Powerforce Credits](https://www.youtube.com/watch?v=7UcFdGuU1eI) 2:30
+
 timecode | segment
 -- | --
-00:37:42.080 | NINJA PWRFRCE
 00:40:11.480 | Isn't Red Isn't Real
 00:41:04.840 | Kamen Rider Stronger Credits
 00:42:23.280 | D'Viewers Choice Corporation
