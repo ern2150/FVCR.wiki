@@ -83,9 +83,10 @@ HiFi Video 1:08 ([screenshots](https://www.instagram.com/p/CKzowkwBphf/))
 
 [Ultraman 80 Episode 20 Credits](https://www.youtube.com/watch?v=VmQWWcf9mHY) 1:23 
 
+[Salamander OVA Ep 2](https://youtu.be/8ektvm92WMI?t=246) 2:27
+
 timecode | segment
 -- | --
-00:45:38.120 | Salamander Ep ?
 00:48:04.280 | Wrestling Promo incl Road Warriors
 00:50:31.960 | warning blue and white
 00:50:44.120 | IFD WARS
