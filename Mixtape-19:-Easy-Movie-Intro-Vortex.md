@@ -73,9 +73,10 @@ HiFi Video 1:08 ([screenshots](https://www.instagram.com/p/CKzowkwBphf/))
 
 [Ninja Powerforce Credits](https://www.youtube.com/watch?v=7UcFdGuU1eI) 2:30
 
+[If it isn't Red, it isn't Real.](https://www.youtube.com/watch?v=ioVgd2cewZ4) 1:16
+
 timecode | segment
 -- | --
-00:40:11.480 | Isn't Red Isn't Real
 00:41:04.840 | Kamen Rider Stronger Credits
 00:42:23.280 | D'Viewers Choice Corporation
 00:42:33.920 | Commando Fury Credits
