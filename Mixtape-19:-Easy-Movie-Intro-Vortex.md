@@ -89,7 +89,6 @@ All Japan Wrestling ‘89 Excite Series Promo 2:33 ([screen](https://www.instagr
 
 timecode | segment
 -- | --
-00:48:04.280 | Wrestling Promo incl Road Warriors
 00:50:31.960 | warning blue and white
 00:50:44.120 | IFD WARS
 00:50:59.520 | Ninja of the Magnificence Credits til Why Ross
