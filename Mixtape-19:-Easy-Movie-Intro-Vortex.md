@@ -85,6 +85,8 @@ HiFi Video 1:08 ([screenshots](https://www.instagram.com/p/CKzowkwBphf/))
 
 [Salamander OVA Ep 2](https://youtu.be/8ektvm92WMI?t=246) 2:27
 
+All Japan Wrestling ‘89 Excite Series Promo 2:33 ([screen](https://www.instagram.com/p/CR4jTDcN3lH/) [shots](https://www.instagram.com/p/CR4jd8KNmPk/))
+
 timecode | segment
 -- | --
 00:48:04.280 | Wrestling Promo incl Road Warriors
