@@ -57,7 +57,7 @@ HiFi Video 1:08 ([screenshots](https://www.instagram.com/p/CKzowkwBphf/))
 
 [Wolfen Ninja Credits](https://www.youtube.com/watch?v=RxxJUra2ovI) 4:56
 
-[Kimengumi Credits](https://www.youtube.com/watch?v=P9ZQWMLzM-M) 1:49
+[Kimengumi Opener 1 Credits](https://www.youtube.com/watch?v=P9ZQWMLzM-M) 1:49
 
 [Zyuranger Credits](https://www.youtube.com/watch?v=VqVTL8SAjrc) 1:01
 
@@ -69,9 +69,10 @@ HiFi Video 1:08 ([screenshots](https://www.instagram.com/p/CKzowkwBphf/))
 
 [Strike Commando Credits](https://youtu.be/uwGDyDL4fiM?t=451) 2:30
 
+[Kimengumi Opener 2 Credits](https://www.youtube.com/watch?v=4-x40hqapFA) 1:32
+
 timecode | segment
 -- | --
-00:36:10.640 | High school anime Op 2
 00:37:42.080 | NINJA PWRFRCE
 00:40:11.480 | Isn't Red Isn't Real
 00:41:04.840 | Kamen Rider Stronger Credits
