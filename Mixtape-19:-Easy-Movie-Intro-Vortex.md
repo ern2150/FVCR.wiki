@@ -77,11 +77,12 @@ HiFi Video 1:08 ([screenshots](https://www.instagram.com/p/CKzowkwBphf/))
 
 [Kamen Rider Stronger Credits](https://www.youtube.com/watch?v=T8Bi-7_WTcM) 1:24 (need to find one with English subs, ideally red ones, duh)
 
-D'Viewers Choice Corporation 11s ([screenshots](https://www.instagram.com/p/CRzlstWtJlG/), [more info](https://www.imdb.com/search/title/?companies=co0603133))
+[D'Viewers Choice Corporation Video Logo](https://archive.org/details/godfreyhoninjacollectionpart4/commando+fury.avi) 11s ([more info](https://www.imdb.com/search/title/?companies=co0603133))
+
+[Commando Fury Credits](https://archive.org/details/godfreyhoninjacollectionpart4/commando+fury.avi?start=32) 1:38 (follows on from previous clip's source, skips the IFD logo)
 
 timecode | segment
 -- | --
-00:42:33.920 | Commando Fury Credits
 00:44:21.320 | ULTRAMAN 80
 00:45:38.120 | Salamander Ep ?
 00:48:04.280 | Wrestling Promo incl Road Warriors
