@@ -77,9 +77,10 @@ HiFi Video 1:08 ([screenshots](https://www.instagram.com/p/CKzowkwBphf/))
 
 [Kamen Rider Stronger Credits](https://www.youtube.com/watch?v=T8Bi-7_WTcM) 1:24 (need to find one with English subs, ideally red ones, duh)
 
+D'Viewers Choice Corporation 11s ([screenshots](https://www.instagram.com/p/CRzlstWtJlG/), [more info](https://www.imdb.com/search/title/?companies=co0603133))
+
 timecode | segment
 -- | --
-00:42:23.280 | D'Viewers Choice Corporation
 00:42:33.920 | Commando Fury Credits
 00:44:21.320 | ULTRAMAN 80
 00:45:38.120 | Salamander Ep ?
