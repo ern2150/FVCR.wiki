@@ -61,12 +61,16 @@ HiFi Video 1:08 ([screenshots](https://www.instagram.com/p/CKzowkwBphf/))
 
 [Zyuranger Credits](https://www.youtube.com/watch?v=VqVTL8SAjrc) 1:01
 
+[Yattodetaman 1982 Credits](https://youtu.be/IR-1SX7vh7c) 1:17
+
+[The Shadow Killer Credits](https://www.youtube.com/watch?v=TFOW13U9Keo) 1:58
+
+[[Vortex#Seaside]] 1:08
+
+[Strike Commando Credits](https://youtu.be/uwGDyDL4fiM?t=451) 2:30
+
 timecode | segment
 -- | --
-00:29:18.720 | Yattodettaman
-00:30:49.880 | The Shadow Killer
-00:33:15.400 | SEASIDE
-00:35:42.040 | Strike Commando Credits
 00:36:10.640 | High school anime Op 2
 00:37:42.080 | NINJA PWRFRCE
 00:40:11.480 | Isn't Red Isn't Real
