@@ -81,9 +81,10 @@ HiFi Video 1:08 ([screenshots](https://www.instagram.com/p/CKzowkwBphf/))
 
 [Commando Fury Credits](https://archive.org/details/godfreyhoninjacollectionpart4/commando+fury.avi?start=32) 1:38 (follows on from previous clip's source, skips the IFD logo)
 
+[Ultraman 80 Episode 20 Credits](https://www.youtube.com/watch?v=VmQWWcf9mHY) 1:23 
+
 timecode | segment
 -- | --
-00:44:21.320 | ULTRAMAN 80
 00:45:38.120 | Salamander Ep ?
 00:48:04.280 | Wrestling Promo incl Road Warriors
 00:50:31.960 | warning blue and white
