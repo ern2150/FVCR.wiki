@@ -103,10 +103,12 @@ All Japan Wrestling ‘89 Excite Series Promo 2:27 ([screen](https://www.instagr
 
 [Rock's Winning Workout without Weights Credits](https://youtu.be/cyV-X6fP9wU?t=24) 1:33
 
+[Crown Entertainment Corp Presents Logo](https://www.youtube.com/watch?v=Ak8vNGhkJpc) 7s (other video sources for Mission Thunderbolt lack this logo)
+
+[Mission Thunderbolt Credits](https://www.youtube.com/watch?v=Ak8vNGhkJpc?t=7) 2:42 (follows on from previous clip's source)
+
 timecode | segment
 -- | --
-?? Crown Entertainment Corp Presents
-01:03:11.600 | Mission Thunderbolt Credits
 01:06:09.560 | ZODIAC
 01:06:52.680 | Rainbow Force Credits
 01:08:23.559 | GONG SHIN
