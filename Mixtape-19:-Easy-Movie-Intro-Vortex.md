@@ -85,13 +85,16 @@ HiFi Video 1:08 ([screenshots](https://www.instagram.com/p/CKzowkwBphf/))
 
 [Salamander OVA Ep 2](https://youtu.be/8ektvm92WMI?t=246) 2:27
 
-All Japan Wrestling ‘89 Excite Series Promo 2:33 ([screen](https://www.instagram.com/p/CR4jTDcN3lH/) [shots](https://www.instagram.com/p/CR4jd8KNmPk/))
+All Japan Wrestling ‘89 Excite Series Promo 2:27 ([screen](https://www.instagram.com/p/CR4jTDcN3lH/) [shots](https://www.instagram.com/p/CR4jd8KNmPk/))
+
+[Warning White on Blue](https://archive.org/details/ninja.-of.-the.-magnificence.-vhs-rip.-xvid) 7s
+
+[IFD WARS](https://archive.org/details/ninja.-of.-the.-magnificence.-vhs-rip.-xvid?start=7) 20s (follows on from previous clip's source)
+
+[Ninja of the Magnificence Credits](https://archive.org/details/ninja.-of.-the.-magnificence.-vhs-rip.-xvid?start=27) 2:51 ("Why, Ross?")
 
 timecode | segment
 -- | --
-00:50:31.960 | warning blue and white
-00:50:44.120 | IFD WARS
-00:50:59.520 | Ninja of the Magnificence Credits til Why Ross
 00:54:08.080 | ULTRAMAN TEO
 00:55:29.120 | Safety's Sake til Bike Crash
 00:57:19.760 | BMX TORQUE
