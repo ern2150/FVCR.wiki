@@ -93,9 +93,10 @@ All Japan Wrestling ‘89 Excite Series Promo 2:27 ([screen](https://www.instagr
 
 [Ninja of the Magnificence Credits](https://archive.org/details/ninja.-of.-the.-magnificence.-vhs-rip.-xvid?start=27) 2:51 ("Why, Ross?")
 
+[Ultraman Leo Episode 29 Credits](https://www.youtube.com/watch?v=V6tVygF-9hw) 1:32
+
 timecode | segment
 -- | --
-00:54:08.080 | ULTRAMAN TEO
 00:55:29.120 | Safety's Sake til Bike Crash
 00:57:19.760 | BMX TORQUE
 00:58:35.640 | Thunder of Gigantic Serpent Credits
