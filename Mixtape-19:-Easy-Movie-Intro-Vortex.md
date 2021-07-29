@@ -99,9 +99,10 @@ All Japan Wrestling ‘89 Excite Series Promo 2:27 ([screen](https://www.instagr
 
 [BMX Plus: Freestyle's Raddest Tricks End Credits](https://youtu.be/L9-KhUSCQQE?t=1595) 1:20 (HI-TORQUE)
 
+[Thunder of Gigantic Serpent Credits](https://www.youtube.com/watch?v=_gjI5SkNOB4) 3:02
+
 timecode | segment
 -- | --
-00:58:35.640 | Thunder of Gigantic Serpent Credits
 01:01:37.960 | Rock's Winning Workout Without Weights
 01:03:11.600 | Mission Thunderbolt Credits
 01:06:09.560 | ZODIAC
