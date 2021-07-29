@@ -101,9 +101,10 @@ All Japan Wrestling ‘89 Excite Series Promo 2:27 ([screen](https://www.instagr
 
 [Thunder of Gigantic Serpent Credits](https://www.youtube.com/watch?v=_gjI5SkNOB4) 3:02
 
+[Rock's Winning Workout without Weights Credits](https://youtu.be/cyV-X6fP9wU?t=24) 1:33
+
 timecode | segment
 -- | --
-01:01:37.960 | Rock's Winning Workout Without Weights
 01:03:11.600 | Mission Thunderbolt Credits
 01:06:09.560 | ZODIAC
 01:06:52.680 | Rainbow Force Credits
