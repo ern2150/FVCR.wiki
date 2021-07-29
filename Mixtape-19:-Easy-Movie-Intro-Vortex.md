@@ -95,10 +95,12 @@ All Japan Wrestling ‘89 Excite Series Promo 2:27 ([screen](https://www.instagr
 
 [Ultraman Leo Episode 29 Credits](https://www.youtube.com/watch?v=V6tVygF-9hw) 1:32
 
+[Gary Coleman: For Safety's Sake Credits](https://archive.org/details/GaryColemanForSafetySake?start=9) 1:47
+
+[BMX Plus: Freestyle's Raddest Tricks End Credits](https://youtu.be/L9-KhUSCQQE?t=1595) 1:20 (HI-TORQUE)
+
 timecode | segment
 -- | --
-00:55:29.120 | Safety's Sake til Bike Crash
-00:57:19.760 | BMX TORQUE
 00:58:35.640 | Thunder of Gigantic Serpent Credits
 01:01:37.960 | Rock's Winning Workout Without Weights
 01:03:11.600 | Mission Thunderbolt Credits
