@@ -107,9 +107,10 @@ All Japan Wrestling ‘89 Excite Series Promo 2:27 ([screen](https://www.instagr
 
 [Mission Thunderbolt Credits](https://www.youtube.com/watch?v=Ak8vNGhkJpc?t=7) 2:42 (follows on from previous clip's source)
 
+[[Vortex#Zodiac]] 50s
+
 timecode | segment
 -- | --
-01:06:09.560 | ZODIAC
 01:06:52.680 | Rainbow Force Credits
 01:08:23.559 | GONG SHIN
 01:08:27.920 | This Articles Offense
