@@ -106,7 +106,7 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 #### TWO YEARS LATER HONG KONG
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [2y l8r HK](https://www.instagram.com/p/CKeGNCAhLcy/?igshid=l4xhzojgz1pl) | ?? (I know, I'll kick myself when I find it)
+| [2y l8r HK](https://www.instagram.com/p/CKeGNCAhLcy/?igshid=l4xhzojgz1pl) | [Ninja Terminator at 7:27](https://youtu.be/wQW0_rBq5RQ?t=447) | | (kicked myself when I found it)
 
 ### 10 YEARS LATER
 #### TEN YEARS LATER
