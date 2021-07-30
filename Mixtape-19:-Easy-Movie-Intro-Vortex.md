@@ -111,9 +111,10 @@ All Japan Wrestling ‘89 Excite Series Promo 2:27 ([screen](https://www.instagr
 
 Rainbow Force Credits 1:30 ([screenshots](https://www.instagram.com/p/CR8-qJILEIm/))
 
+[[Common Sources: Ocean Shores#Gong Shin]] 4s
+
 timecode | segment
 -- | --
-01:08:23.559 | GONG SHIN
 01:08:27.920 | This Articles Offense
 01:08:39.360 | Lethal Panther Credits
 01:09:31.960 | Full Metal Ninja Credits
