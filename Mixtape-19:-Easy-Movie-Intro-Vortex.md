@@ -109,9 +109,10 @@ All Japan Wrestling ‘89 Excite Series Promo 2:27 ([screen](https://www.instagr
 
 [[Vortex#Zodiac]] 50s
 
+Rainbow Force Credits 1:30 ([screenshots](https://www.instagram.com/p/CR8-qJILEIm/))
+
 timecode | segment
 -- | --
-01:06:52.680 | Rainbow Force Credits
 01:08:23.559 | GONG SHIN
 01:08:27.920 | This Articles Offense
 01:08:39.360 | Lethal Panther Credits
