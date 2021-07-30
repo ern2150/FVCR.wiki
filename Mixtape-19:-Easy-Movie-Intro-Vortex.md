@@ -127,10 +127,12 @@ Rainbow Force Credits 1:30 ([screenshots](https://www.instagram.com/p/CR8-qJILEI
 
 [Thundering Ninja / Ninja La Conquista Del Mondo Credits](https://www.youtube.com/watch?v=9nQFjyzVWdU) 4:18
 
+[Ninja Terminator Credits](https://youtu.be/wQW0_rBq5RQ?t=20) 4:08 (edits out a scene with lanterns)
+
+[[Vortex#2YL8RHK]] 3s (also present immediately following previous clip in Ninja Terminator source)
+
 timecode | segment
 -- | --
-01:18:47.760 | Ninja Terminator Credits
-01:22:57.680 | 2YL8R HK
 01:23:13.360 | HARRY LOOK
 01:24:02.320 | THEN
 01:24:04.520 | (vcPErV here)
