@@ -119,9 +119,10 @@ Rainbow Force Credits 1:30 ([screenshots](https://www.instagram.com/p/CR8-qJILEI
 
 [Full Metal Ninja Credits](https://youtu.be/e1zN28DeRqo?t=22) 2:43
 
+[All Japan Exciting Women's Wrestling Credits](https://youtu.be/EAI-ZK_NZoY?t=51) 38s
+
 timecode | segment
 -- | --
-01:12:18.440 | Exciting Womens' Wrestling
 01:12:56.080 | Maskman Credits
 01:14:23.120 | Parade Video Logo
 01:14:36.360 | Ninja La Conquista Del Mondo
