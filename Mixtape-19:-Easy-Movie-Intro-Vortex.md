@@ -123,9 +123,10 @@ Rainbow Force Credits 1:30 ([screenshots](https://www.instagram.com/p/CR8-qJILEI
 
 [Maskman Episode 1 Credits](https://archive.org/details/HikariSentaiMaskmanEpisode001) 1:30
 
+[Parade Video Logo](https://youtu.be/NY65US1ImKU?t=5) 5s
+
 timecode | segment
 -- | --
-01:14:23.120 | Parade Video Logo
 01:14:36.360 | Ninja La Conquista Del Mondo
 01:18:47.760 | Ninja Terminator Credits
 01:22:57.680 | 2YL8R HK
