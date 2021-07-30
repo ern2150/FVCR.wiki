@@ -131,11 +131,12 @@ Rainbow Force Credits 1:30 ([screenshots](https://www.instagram.com/p/CR8-qJILEI
 
 [[Vortex#2YL8RHK]] 3s (also present immediately following previous clip in Ninja Terminator source)
 
-timecode | segment
--- | --
-01:23:13.360 | HARRY LOOK
-01:24:02.320 | THEN
-01:24:04.520 | (vcPErV here)
-01:24:20.440 | LET'S FIND OUT
-01:24:47.160 | EZ MOVIE
-01:25:53.800 | BERL
+[[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]] 1:05
+
+[[Common Sources: National#Vortex THEN]] 9s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex Let's find out]] 24s
+
+[[Common Sources: National#Vortex EZ Movie]] 29s
+
+[[Vortex#BERL]] 45s
