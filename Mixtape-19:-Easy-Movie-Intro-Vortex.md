@@ -121,9 +121,10 @@ Rainbow Force Credits 1:30 ([screenshots](https://www.instagram.com/p/CR8-qJILEI
 
 [All Japan Exciting Women's Wrestling Credits](https://youtu.be/EAI-ZK_NZoY?t=51) 38s
 
+[Maskman Episode 1 Credits](https://archive.org/details/HikariSentaiMaskmanEpisode001) 1:30
+
 timecode | segment
 -- | --
-01:12:56.080 | Maskman Credits
 01:14:23.120 | Parade Video Logo
 01:14:36.360 | Ninja La Conquista Del Mondo
 01:18:47.760 | Ninja Terminator Credits
