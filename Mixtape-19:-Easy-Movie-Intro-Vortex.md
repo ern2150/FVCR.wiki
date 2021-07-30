@@ -111,12 +111,14 @@ All Japan Wrestling ‘89 Excite Series Promo 2:27 ([screen](https://www.instagr
 
 Rainbow Force Credits 1:30 ([screenshots](https://www.instagram.com/p/CR8-qJILEIm/))
 
-[[Common Sources: Ocean Shores#Gong Shin]] 4s
+[[Common Sources: Ocean Shores#Gong Shin]] 4s (also present in below video source for Lethal Panther)
+
+[This Articles Offense](https://archive.org/details/godfreyhoninjacollectionpart2/Lethal+Panther+(1990)+GUNBAYvhsrip.avi?start=5) 10s
+
+[Lethal Panther Credits](https://archive.org/details/godfreyhoninjacollectionpart2/Lethal+Panther+(1990)+GUNBAYvhsrip.avi?start=15) 51s (follows on from previous clip's source)
 
 timecode | segment
 -- | --
-01:08:27.920 | This Articles Offense
-01:08:39.360 | Lethal Panther Credits
 01:09:31.960 | Full Metal Ninja Credits
 01:12:18.440 | Exciting Womens' Wrestling
 01:12:56.080 | Maskman Credits
