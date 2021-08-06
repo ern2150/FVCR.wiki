@@ -41,7 +41,7 @@ Contents*
 
 [[Common Sources: GoLion#GOLION]] 1:25
 
-[Silver Dragon Ninja Credits](https://www.youtube.com/watch?v=sEk_X9wotqM) 5:17
+[[Common Sources: Silver Dragon Ninja (1986)#Credits]] 5:17
 
 [Gingaman Credits](https://youtu.be/Vj14UctIfxU?t=8) 1:13
 
