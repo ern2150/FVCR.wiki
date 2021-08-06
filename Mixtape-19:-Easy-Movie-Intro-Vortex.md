@@ -53,7 +53,7 @@ Contents*
 
 HiFi Video 1:08 ([screenshots](https://www.instagram.com/p/CKzowkwBphf/))
 
-[Ninja Dragon Credits](https://youtu.be/GgGlCymWbLQ?t=19) 2:24
+[[Common Sources: Ninja Dragon (1985)#HAH]] 2:24
 
 [Wolfen Ninja Credits](https://www.youtube.com/watch?v=RxxJUra2ovI) 4:56
 
