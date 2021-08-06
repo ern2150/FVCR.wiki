@@ -22,7 +22,7 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [EZ Movie](https://www.instagram.com/p/CKKZeSmhBZD) | [National EZ Movie til 0:30](https://www.youtube.com/watch?v=_bZYsYmowdQ) | ? | [It even plays pre-recorded tapes!](https://github.com/ern2150/FVCR/issues/6#issuecomment-758881472) |
 | [At Last](https://www.instagram.com/p/CKzostKhYpW/) | [1983 Sony Beta Hi-Fi Demonstration](https://youtu.be/Z8x88HefbMM?t=118) | | At Last... https://github.com/ern2150/FVCR/issues/6#issuecomment-758976815 |
 | [Hi Fi Video](https://www.instagram.com/p/CKzowkwBphf/) | ? | [Thus Spoke Zarathustra](https://youtu.be/WufKsOhkTL8?t=57) | https://github.com/ern2150/FVCR/issues/6#issuecomment-760495509 1. |
-| [Red Weapon Inventory](https://www.instagram.com/p/CK7VG3WhIkW/) | [Ninja Dragon opening](https://youtu.be/GgGlCymWbLQ) | 
+| | [[Common Sources: Ninja Dragon (1985)#HAH]]
 | [They Live](https://www.instagram.com/p/CK7VUvBB4ZN/), [DIY Sushi Art](https://www.instagram.com/p/CK7VvzYB6iE/), [Scary Lion Mascot Meatballs](https://www.instagram.com/p/CK7V5qLB-bZ/) | TBS/JORX 19890123 commercial block: [They Live promo, DIY Sushi Art, Meatballs](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=1439) |
 | [Subaru](https://www.instagram.com/p/CK7WEa2h17j/), [Hair club for Japan](https://www.instagram.com/p/CK7WMxVhufS/), [Tomato](https://www.instagram.com/p/CK7WUj7hbvr/) | TBS/JORX 19890123 commercial block: [Subaru, Art Nature, Shin-Etsu](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=750) |
 | [Golf](https://www.instagram.com/p/CK7WaeoBaGK/), [Fainting Couch](https://www.instagram.com/p/CK7WhgGhwxd/), [Regain drink](https://www.instagram.com/p/CK7WmKVhM3-/), [Toshiba EMI artist promo](https://www.instagram.com/p/CK7XbJchJG2/), [STEP Mattress](https://www.instagram.com/p/CK7Xl1bBxhI/) | TBS/JORX 19890123 commercial block: [Golf, Towa Decor, Regain, Hiroko Yaksuhimaru, SEIWA](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=630) |
@@ -32,12 +32,12 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [The Badge Means You Care](https://www.instagram.com/p/CK7dhwVB6pi/) | [KPLC Police Promo](https://youtu.be/UFrPUjgagEs?t=14) |
 | [Squib Letterman](https://www.instagram.com/p/CK7dub5BXTj/) | [Savini on Letterman 1986](https://youtu.be/d_F_m0YlxG0?t=2666) |
 | [Your Hert](https://www.instagram.com/p/CKzE3n9h871/) | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26?t=41) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
-| [Gordon darts a photo](https://www.instagram.com/p/CK7eIJBhi3d/) | [Ninja Dragon at 39:18](https://youtu.be/GgGlCymWbLQ?t=2358) |
+| | [[Common Sources: Ninja Dragon (1985)#Photo Dart]]
 | [Defend your briefcase with the 10 master moves](https://www.instagram.com/p/CK7eZUJB-S-/) | [Defend Yourself with Cynthia Rothrock opening](https://www.youtube.com/watch?v=k2gyZ6ZFtuM) |
 | [Nog Meer twins](https://www.instagram.com/p/CK7ehbChopi/) | [Rivals of the Dragon II at 11:32](https://youtu.be/GhPmA6XbpsY?t=692)
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [reacts](https://youtu.be/0wuMrjnLMdE?t=6) | ibid | Y'know from the billiards thing earlier |
 | [Veggie man eat weiner](https://www.instagram.com/p/CK7epYuh-yv/), [Romance sink](https://www.instagram.com/p/CK7ezmFBNOm/), [Arvina](https://www.instagram.com/p/CK7e8VJh06C/), [Kids love workbooks](https://www.instagram.com/p/CK7fIJjBCt9/), [S.TAC](https://www.instagram.com/p/CK7fQY0B1IF/) [Pin-Pon](https://www.instagram.com/p/CK7fWtDBLy_/) | TBS/JORX 19890123 commercial block: [GREAT TASTE, Braun, Arvina, Learn with Mercari, S.TAC](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=869) | | [S.Tac jingle translation](http://overthemoon.rgr.jp/miho/cm/estac04.html) |
-| [Tassle Triumph Ticks-off Toucha](https://www.instagram.com/p/CK7krLuBMhq/) | [Ninja Dragon at 42:12](https://youtu.be/GgGlCymWbLQ?t=2532) |
+|  | [[Common Sources: Ninja Dragon (1985)#GODDAMMIT NOTHINGS WORKING]]
 | [Space Robot Bucket Robot](https://www.instagram.com/p/CK7k1tHB_7T/) | [Raiders of Galaxy at 9:36](https://youtu.be/HYyX2WQLbHc?t=576) | | [breakdown of Raiders of Galaxy](http://spectrumofmadness.blogspot.com/2012/08/raiders-of-galaxy.html) |
 | [Letterman bloodmouth coverup](https://www.instagram.com/p/CK7lB5vBTeB/) | [Savini on Letterman 1985](https://youtu.be/d_F_m0YlxG0?t=1906) |
 | [Ninja sandcastles](https://www.instagram.com/p/CK7lV7AhBDX/) | [Ninja in the Dragon’s Den opener](https://youtu.be/uhn7fGCwzB0) | [Casey Rankin - Legend of the Ninja](https://www.youtube.com/watch?v=NLmDcZM7L44) | Shaka Ninja |
@@ -47,7 +47,7 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [Tai Chi vs Red Blur](https://www.instagram.com/p/CK7m888hAgE/) | [Diamond Ninja Force at 73:11](https://youtu.be/WUcr2l4zwSk?t=4391) | 
 | [Paul Bearer video game](https://www.instagram.com/p/CK7nMRpBdIK/) | [Wrestlemania the arcade game at 7:26](https://youtu.be/zcQF4T41Ptc?t=446) |
 | [Pink Lady and Jeff Hot Tub](https://www.instagram.com/p/CK7nS_mBWrp/) | [Pink Lady and Jeff promo 1980 NBC](https://youtu.be/DcJGGRyeLuQ) |
-| [Hat death](https://www.instagram.com/p/CK7ncgshaQk/) | [Ninja Dragon at 48:56](https://youtu.be/GgGlCymWbLQ?t=2936) |
+|  | [[Common Sources: Ninja Dragon (1985)#Shot through the hat]]
 | [Women in Prison](https://www.instagram.com/p/CK7nvjQhw8i/) | [Women in Prison opener](https://youtu.be/jwoCmnGkB1o) |
 | [Die? Sure I can](https://www.instagram.com/p/CK7n6Y9BKYh/) | [Diamond Ninja Force at 89:07](https://youtu.be/WUcr2l4zwSk?t=5347) |
 | [Sling in the Ring](https://www.instagram.com/p/CK7oCqeB692/) | [All-Japan highlights feat Funk](https://youtu.be/-W6-mB_sifI) |
@@ -59,7 +59,7 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [GARPHONE HELLO](https://www.instagram.com/p/CK2MVcmBQ_v/) | [Diamond Ninja Force at 34:00](https://youtu.be/WUcr2l4zwSk?t=2040) |
 | [Road Warriors 86](https://www.instagram.com/p/CK7pnMfBzof/) [All-Japan](https://www.instagram.com/p/CK7p4GbBBRq/) [Special](https://www.instagram.com/p/CK7qYzeB56O/) | [All-Japan Road Warriors Special](https://www.youtube.com/watch?v=7QxSZSc0OuI) |
 | [Pin-Pon](https://www.instagram.com/p/CK7fWtDBLy_/) | [S.TAC](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=973) |
-| [Get Him, Camo Gordon](https://www.instagram.com/p/CK7rAJnhSeZ/) | [Ninja Dragon at 58:03](https://youtu.be/GgGlCymWbLQ?t=3483) |
+|  | [[Common Sources: Ninja Dragon (1985)#IT WAS GORDON ALL THE TIME]]
 | [Projector room review](https://www.instagram.com/p/CKKxOZzB2Ro) | ? | ? | Cut off before she speaks unlike [Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751476906) |
 | [Ninja Chess](https://www.instagram.com/p/CK7rumBBOdt/) | [Ninja Checkmate opener](https://youtu.be/JA4DIgY3pFg)
 | [Ninja Checkers](https://www.instagram.com/p/CK7rumBBOdt/) | [[Common Sources: Silver Dragon Ninja (1986)#THIS IS ONLY A PHYSICAL DEATH]] 
