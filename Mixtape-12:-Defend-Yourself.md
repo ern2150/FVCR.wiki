@@ -61,7 +61,8 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [Pin-Pon](https://www.instagram.com/p/CK7fWtDBLy_/) | [S.TAC](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=973) |
 | [Get Him, Camo Gordon](https://www.instagram.com/p/CK7rAJnhSeZ/) | [Ninja Dragon at 58:03](https://youtu.be/GgGlCymWbLQ?t=3483) |
 | [Projector room review](https://www.instagram.com/p/CKKxOZzB2Ro) | ? | ? | Cut off before she speaks unlike [Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751476906) |
-| [Ninja Chess](https://www.instagram.com/p/CK7rumBBOdt/), [Ninja Checkers](https://www.instagram.com/p/CK7rumBBOdt/) | [Ninja Checkmate opener](https://youtu.be/JA4DIgY3pFg), [Silver Dragon Ninja at 80:43](https://youtu.be/44YpWb5IBeo?t=4843) | | THIS IS ONLY A PHYSICAL DEATH |
+| [Ninja Chess](https://www.instagram.com/p/CK7rumBBOdt/) | [Ninja Checkmate opener](https://youtu.be/JA4DIgY3pFg)
+| [Ninja Checkers](https://www.instagram.com/p/CK7rumBBOdt/) | [[Common Sources: Silver Dragon Ninja (1986)#THIS IS ONLY A PHYSICAL DEATH]] 
 | [Moe-cap tech](https://www.instagram.com/p/CK7r5uWBdZr/) | [Defend Yourself at 47:02](https://youtu.be/k2gyZ6ZFtuM?t=2822) | | slam George's head into (soft) wall |
 | [hook me once](https://www.instagram.com/p/CK7sx6gBQBD/), [shame on you](https://www.instagram.com/p/CK7s2txhg70/) | [Undefeatable at 89:54](https://youtu.be/JCf4dDCqGPM?t=5394) |
 | [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  [in all mixtapes including 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759873793) |
