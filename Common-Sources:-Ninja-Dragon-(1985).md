@@ -4,3 +4,27 @@
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Red Weapon Inventory](https://www.instagram.com/p/CK7VG3WhIkW/) | [Ninja Dragon Credits](https://youtu.be/GgGlCymWbLQ?t=19) | [Kamui no Ken OST 01. Kamui Densetsu](https://www.youtube.com/watch?v=DcIMEnoyOrY&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=32) | "Cheers."
+
+### Photo Dart
+#### Ninja Dragon 00:39:18
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [Gordon darts a photo](https://www.instagram.com/p/CK7eIJBhi3d/) | [Ninja Dragon at 39:18](https://youtu.be/GgGlCymWbLQ?t=2358) |
+
+### GODDAMMIT NOTHING'S WORKING
+#### Ninja Dragon 00:42:12
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [Tassle Triumph Ticks-off Toucha](https://www.instagram.com/p/CK7krLuBMhq/) | [Ninja Dragon at 42:12](https://youtu.be/GgGlCymWbLQ?t=2532) |
+
+### Shot through the hat
+#### Ninja Dragon 00:48:56
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [Hat death](https://www.instagram.com/p/CK7ncgshaQk/) | [Ninja Dragon at 48:56](https://youtu.be/GgGlCymWbLQ?t=2936) |
+
+### IT WAS GORDON ALL THE TIME
+#### Ninja Dragon 00:58:03
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [Get Him, Camo Gordon](https://www.instagram.com/p/CK7rAJnhSeZ/) | [Ninja Dragon at 58:03](https://youtu.be/GgGlCymWbLQ?t=3483) |
