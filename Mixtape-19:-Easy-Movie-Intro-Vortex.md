@@ -39,7 +39,7 @@ Contents*
 
 [[Vortex#EMOTION]] 6s
 
-[Golion Opener](https://www.youtube.com/watch?v=bVw5khpgbSw) 1:25
+[[Common Sources: GoLion#GOLION]] 1:25
 
 [Silver Dragon Ninja Credits](https://www.youtube.com/watch?v=sEk_X9wotqM) 5:17
 
