@@ -45,9 +45,9 @@ Contents*
 
 [Gingaman Credits](https://youtu.be/Vj14UctIfxU?t=8) 1:13
 
-[Ninja Squad Credits](https://www.youtube.com/watch?v=6gpACMv8hU4) 2:14
+[[Common Sources: Ninja Squad (1986)#Credits]] 2:14
 
-[[Vortex#10 YEARS LATER]] 4s (follows on from previous clip's source)
+[[Common Sources: Ninja Squad (1986)#Vortex 10 YEARS LATER]] 4s (follows on from previous clip's source)
 
 [Gunbuster Ep 2 Prologue and Opener](https://www.youtube.com/watch?v=Pa48ul8Zd9o) 3:01
 
