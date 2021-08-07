@@ -51,7 +51,7 @@ Cyberjackin | [Virtual Assassin at 23:03](https://youtu.be/XHWxHg1rqSY?t=1383)
 Stuart smokes when the phone rings | [Thundering Ninja at 43:56](https://youtu.be/9nQFjyzVWdU?t=2636)
 Stuart v Bulldog, wall shooter, run over | [Ninja Demon's Massacre at 81:07](https://youtu.be/BsXrzeYJlic?t=4867) | "Target is a PROACH ing"
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
-Hanging Ninja, Conehead Wizard | [Wolf Devil Woman (Wolfen Ninja) at 45:24](https://youtu.be/-e8RWvA3nAI?t=2724)
+Hanging Ninja, Conehead Wizard | [[Common Sources: Wolfen Ninja (1982)#Wolf Trigger Boss]]
 Trigger Boss | [Yes I Can! An Asthma ... Program at 9:29](https://youtu.be/YSwdKsGYUlw?t=569)
 Frame Explodes, Stu escapes | [Thundering Ninja at 46:18](https://youtu.be/9nQFjyzVWdU?t=2778)
 Gordon hike turns deadly | [Ninja Showdown at 27:52](https://youtu.be/FmKn_V25XKc?t=1672)
@@ -64,11 +64,11 @@ Those guys really want his bowling ball | Fatal Glory at ?
 Gordon lets Red Blue Ninja escape | [Ninja Operation 3: Licensed to Terminate at 31:49](https://youtu.be/7J7Ge73C4DE?t=1909)
 Hanuman smokes a dude | [Hanuman and the 5 Kamen Riders at 96:50](https://youtu.be/yOSSptr3MZo?t=5810)
 Frame Explodes, Stu--hey waitaminute | (ibid)
-We ride to destruction | [Wolf Devil Woman (Wolfen Ninja) at 70:46](https://youtu.be/-e8RWvA3nAI?t=4246)
+We ride to destruction | [[Common Sources: Wolfen Ninja (1982)#White sand decapitation]]
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
-Wolf v Gophers | (continues from prior Wolfen Ninja source)
+Wolf v Gophers | [[Common Sources: Wolfen Ninja (1982)#White sand gophers]]
 Isgar has a lot on his plate(s) | [Ninja Phantom Heroes at 81:35](https://youtu.be/6pD_UqU4FaI?t=4895)
-Wolf in Boss' Lair | [Wolf Devil Woman (Wolfen Ninja) at 71:40](https://youtu.be/-e8RWvA3nAI?t=4600)
+Wolf in Boss' Lair | [[Common Sources: Wolfen Ninja (1982)#Wolf Trigger Lair]]
 I'm Bald Jackass | [Stone Cold VHS at 61:02](https://youtu.be/Qnkun6347ps?t=3662)
 Beach Botch | Fatal Glory at ?
 White Collar Engineer Merc'd | [Ninja Operation 3: Licensed to Terminate at 44:56](https://youtu.be/7J7Ge73C4DE?t=2696) | "Asshole"
