@@ -36,3 +36,8 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Wolf Devil Woman](https://youtu.be/-e8RWvA3nAI?t=4600)
 
+### NO WONDER YOU'RE SO BRAVE
+#### Wolf Devil Woman 01:27:38
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Wolf Devil Woman (Wolfen Ninja) at 87:38](https://youtu.be/-e8RWvA3nAI?t=5258)
