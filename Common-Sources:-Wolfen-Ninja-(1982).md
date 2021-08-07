@@ -12,6 +12,11 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Wolf Devil Woman (Wolfen Ninja) at 45:24](https://youtu.be/-e8RWvA3nAI?t=2724)
 
+### RUDEE
+#### Wolf Devil Woman 00:49:20
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|-
+|  | [Wolf Devil Woman at 49:20](https://youtu.be/-e8RWvA3nAI?t=2960)
 
 ### White Sand Decapitation
 #### Wolf Devil Woman 01:10:46
