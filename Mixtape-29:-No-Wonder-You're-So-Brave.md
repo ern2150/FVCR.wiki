@@ -75,7 +75,7 @@ Ninja shiatzu | [Ninja Project Daredevils / Masters of Death at 65:37](https://y
 | | [[Common Sources: Ninja Squad (1986)#Everyone starts shooting]]
 Dance moves and Toyotas | [Ninja Operation: Knight and Warrior at 34:23](https://youtu.be/JNgfixFG6zY?t=2063) | "WHACH WRONG WIDDEM FUGGIN CARZH MAN"
 Roof Knife Tape Fight ... Splat | [Ninja vs Ninja at 59:20](https://youtu.be/4u98ydab7-c?t=3560)
-Pearl vs Trigger Boss | [Wolf Devil Woman (Wolfen Ninja) at 87:38](https://youtu.be/-e8RWvA3nAI?t=5258)
+Pearl vs Trigger Boss | [[Common Sources: Wolfen Ninja (1982)#NO WONDER YOURE SO BRAVE]] | | He said the thing
 Grandma's a secret Fushigirl | [Space Sheriff Shaider ep 7 at ~13:33](https://ia800903.us.archive.org/6/items/Shaider_201903/Shaider7.ogv)
 Red and Yellow discover firearms interrupted by Purple Kirby | [Full Metal Ninja at 84:12](https://youtu.be/e1zN28DeRqo?t=5052)
 | [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  [in all mixtapes including 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759873793) |
