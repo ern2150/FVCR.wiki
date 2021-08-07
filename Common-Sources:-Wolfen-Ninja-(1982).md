@@ -1,0 +1,33 @@
+AKA Wolf Devil Woman.  It's confusing.
+
+### Credits
+#### Wolfen Ninja 00:00:00
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Wolfen Ninja Credits](https://www.youtube.com/watch?v=RxxJUra2ovI)
+
+### Wolf Trigger Boss
+#### Wolf Devil Woman 00:45:24
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Wolf Devil Woman (Wolfen Ninja) at 45:24](https://youtu.be/-e8RWvA3nAI?t=2724)
+
+
+### White Sand Decapitation
+#### Wolf Devil Woman 01:10:46
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Wolf Devil Woman (Wolfen Ninja) at 70:46](https://youtu.be/-e8RWvA3nAI?t=4246)
+
+### White Sand Gophers
+#### Wolf Devil Woman 01:16:13
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Wolf Devil Woman](https://youtu.be/-e8RWvA3nAI?t=4573)
+
+### Wolf Trigger Lair
+#### Wolf Devil Woman 01:17:00
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Wolf Devil Woman](https://youtu.be/-e8RWvA3nAI?t=4600)
+
