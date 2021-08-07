@@ -55,7 +55,7 @@ HiFi Video 1:08 ([screenshots](https://www.instagram.com/p/CKzowkwBphf/))
 
 [[Common Sources: Ninja Dragon (1985)#HAH]] 2:24
 
-[Wolfen Ninja Credits](https://www.youtube.com/watch?v=RxxJUra2ovI) 4:56
+[[Common Sources: Wolfen Ninja (1982)#Credits]] 4:56
 
 [Kimengumi Opener 1 Credits](https://www.youtube.com/watch?v=P9ZQWMLzM-M) 1:49
 
