@@ -63,7 +63,7 @@ HiFi Video 1:08 ([screenshots](https://www.instagram.com/p/CKzowkwBphf/))
 
 [Yattodetaman 1982 Credits](https://youtu.be/IR-1SX7vh7c) 1:17
 
-[The Shadow Killer Credits](https://www.youtube.com/watch?v=TFOW13U9Keo) 1:58
+[[Common Sources: Shadow Killer (1986)#Credits]] 1:58
 
 [[Vortex#Seaside]] 1:08
 
