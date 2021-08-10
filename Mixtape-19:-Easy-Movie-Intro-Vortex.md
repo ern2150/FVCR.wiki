@@ -75,7 +75,7 @@ HiFi Video 1:08 ([screenshots](https://www.instagram.com/p/CKzowkwBphf/))
 
 [If it isn't Red, it isn't Real.](https://www.youtube.com/watch?v=ioVgd2cewZ4) 1:16
 
-[Kamen Rider Stronger Credits](https://www.youtube.com/watch?v=T8Bi-7_WTcM) 1:24 (need to find one with English subs, ideally red ones, duh)
+[[Common Sources: Kamen Rider Stronger (1975)#Credits]] 1:24 
 
 [D'Viewers Choice Corporation Video Logo](https://archive.org/details/godfreyhoninjacollectionpart4/commando+fury.avi) 11s ([more info](https://www.imdb.com/search/title/?companies=co0603133))
 
