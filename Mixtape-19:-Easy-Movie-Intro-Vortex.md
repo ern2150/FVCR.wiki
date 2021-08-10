@@ -71,7 +71,7 @@ HiFi Video 1:08 ([screenshots](https://www.instagram.com/p/CKzowkwBphf/))
 
 [Kimengumi Opener 2 Credits](https://www.youtube.com/watch?v=4-x40hqapFA) 1:32
 
-[Ninja Powerforce Credits](https://www.youtube.com/watch?v=7UcFdGuU1eI) 2:30
+[[Common Sources: Ninja Powerforce (1988)#Credits]] 2:30
 
 [If it isn't Red, it isn't Real.](https://www.youtube.com/watch?v=ioVgd2cewZ4) 1:16
 
