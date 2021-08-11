@@ -34,7 +34,7 @@ Screenshots | Video Source | Music Source | Notes
 [Your Hert](https://www.instagram.com/p/CKzE3n9h871/) | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26?t=41) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | 00:17:37.800
 [Wat doe jij hier](https://www.instagram.com/p/CL7SEXSh0j0/?igshid=94k9mn3m50yb) | [Ninja Warriors from Beyond at 35:41](https://youtu.be/teJ48iWUO48?t=2141) |   | 00:19:00.800
 [GONG SHIN](https://www.instagram.com/p/CKcb89GB4dU/?igshid=1wbmtedbncwto) | [Ocean Shores video logo serpent](https://youtu.be/ETMZBuCew0o?t=16) |   | 00:19:19.433
-[Ultra-Mad at Baltan](https://www.instagram.com/p/CL7SSRNhEcx/?igshid=f9o60g4ofq7h) | [Ultraman 80 Ep 45 at 0:40](https://youtu.be/m2Tbbpnd08s?t=40) |   | 00:19:23.899
+| | [[Common Sources: Ultraman 80 (1980)#GET MAD]] |   | 00:19:23.899
 [Ninja Silent Assassin Credits](https://www.instagram.com/p/CL7S4IcB6_Q/?igshid=62foghzm0a5r) | [Ninja: Silent Assassin til 1:46](https://www.youtube.com/watch?v=JNgfixFG6zY) | [Jan Hammer - Miami Vice Theme](https://www.youtube.com/watch?v=PZIA5GJ26IE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=38) | 00:20:53.733
 [Hang Lung wave](https://www.instagram.com/p/CKccGpLBsjg/?igshid=1t8n4vk639u6m) |[Ocean Shores video logo wave](https://youtu.be/2jueU05oleU) |   | 00:22:42.499
 [Bus Window Stunt](https://www.instagram.com/p/CL7TVCqBelp/?igshid=1tdhqiglkd0xh) | [Ninja: Silent Assassin at 63:08](https://youtu.be/JNgfixFG6zY?t=3788) | [Genesis - Tonight Tonight Tonight](https://www.youtube.com/watch?v=dGYz2E7kTFo&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=35) | 00:23:10.000
