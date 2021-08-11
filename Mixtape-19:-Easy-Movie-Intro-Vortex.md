@@ -81,7 +81,7 @@ HiFi Video 1:08 ([screenshots](https://www.instagram.com/p/CKzowkwBphf/))
 
 [Commando Fury Credits](https://archive.org/details/godfreyhoninjacollectionpart4/commando+fury.avi?start=32) 1:38 (follows on from previous clip's source, skips the IFD logo)
 
-[Ultraman 80 Episode 20 Credits](https://www.youtube.com/watch?v=VmQWWcf9mHY) 1:23 
+[[Common Sources: Ultraman 80 (1980)#Credits]] 1:23 
 
 [Salamander OVA Ep 2](https://youtu.be/8ektvm92WMI?t=246) 2:27
 
