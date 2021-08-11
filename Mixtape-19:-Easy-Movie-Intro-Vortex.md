@@ -91,7 +91,7 @@ All Japan Wrestling ‘89 Excite Series Promo 2:27 ([screen](https://www.instagr
 
 [IFD WARS](https://archive.org/details/ninja.-of.-the.-magnificence.-vhs-rip.-xvid?start=7) 20s (follows on from previous clip's source)
 
-[Ninja of the Magnificence Credits](https://archive.org/details/ninja.-of.-the.-magnificence.-vhs-rip.-xvid?start=27) 2:51 ("Why, Ross?")
+[Ninja of the Magnificence Credits](https://archive.org/details/ninja.-of.-the.-magnificence.-vhs-rip.-xvid?start=27) 2:51 ("Why, Ross?" follows on from previous clip's source)
 
 [Ultraman Leo Episode 29 Credits](https://www.youtube.com/watch?v=V6tVygF-9hw) 1:32
 
