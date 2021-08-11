@@ -83,7 +83,7 @@ HiFi Video 1:08 ([screenshots](https://www.instagram.com/p/CKzowkwBphf/))
 
 [[Common Sources: Ultraman 80 (1980)#Credits]] 1:23 
 
-[Salamander OVA Ep 2](https://youtu.be/8ektvm92WMI?t=246) 2:27
+[[Common Sources: Salamander OVA (1988)#Dragon Credits]] 2:27
 
 All Japan Wrestling ‘89 Excite Series Promo 2:27 ([screen](https://www.instagram.com/p/CR4jTDcN3lH/) [shots](https://www.instagram.com/p/CR4jd8KNmPk/))
 
