@@ -34,7 +34,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 | [EZ Movie](https://www.instagram.com/p/CKKZeSmhBZD) | [National EZ Movie til 0:30](https://www.youtube.com/watch?v=_bZYsYmowdQ) | ? | [It even plays pre-recorded tapes!](https://github.com/ern2150/FVCR/issues/6#issuecomment-758881472) |
 | [Ninja Hill](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=xvot8t4p17kw), [Please Rise](https://www.instagram.com/p/CKcgifdB-L_/?igshid=1psryebf4tl5i) | [Ninja Kill at 83:56](https://youtu.be/_WN2sK0Jhz8?t=5036) | [Windham Hill Artists - Epilogue and Hymn](https://www.youtube.com/watch?v=mOa6Xl4Ep4I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=31) |
 5 Kamen Riders Wave | [Hanuman and the 5 Kamen Riders Opening](https://youtu.be/yOSSptr3MZo?t=31) | "Shaddap!" "Xuuuu!"
-Ribbon Slap Queen | [Battle Wizard at 26:37](vimeo.com/314919481#t=26m37s) | "Why are you so violent?"
+Ribbon Slap Queen | [Battle Wizard at 26:37](https://vimeo.com/314919481#t=26m37s) | "Why are you so violent?"
 Exposition Gazebo | [Zombie v Ninja ~ 20:17](https://youtu.be/R-z5JCB7GZg?t=1217) | "The Dragon's Fire Burns Hot" | This movie has many titles
 Pearl Flashbacks | [[Common Sources: Wolfen Ninja (1982)#RUDEE]]
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
