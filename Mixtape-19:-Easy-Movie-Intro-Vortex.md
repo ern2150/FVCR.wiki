@@ -95,7 +95,7 @@ All Japan Wrestling ‘89 Excite Series Promo 2:27 ([screen](https://www.instagr
 
 [Ultraman Leo Episode 29 Credits](https://www.youtube.com/watch?v=V6tVygF-9hw) 1:32
 
-[Gary Coleman: For Safety's Sake Credits](https://archive.org/details/GaryColemanForSafetySake?start=9) 1:47
+[[Common Sources: Gary Coleman - For Safety's Sake (1986)#Control Room]] 1:47
 
 [BMX Plus: Freestyle's Raddest Tricks End Credits](https://youtu.be/L9-KhUSCQQE?t=1595) 1:20 (HI-TORQUE)
 
