@@ -40,7 +40,7 @@ Version studied: 20200102 (Archive), Length: 01:21:30, contents:
 | [United Colors of Battleton](https://www.instagram.com/p/CKzBsLHh7m-/) | [Battle Fever J end credits](https://twitter.com/tetsuya_kuroki/status/1101148774867456000?s=21) | ? |
 | [Camo vs Scooby the White](https://www.instagram.com/p/CKzBykPBqG5/) | [Tough Ninja Shadow Warrior](https://youtu.be/xmwvIbQPUx4?t=5091) | ? | TITLE DROP |
 | [Mary Sports](https://www.instagram.com/p/CKzCDByhr1V/) | [Toshiba Betamax Demonstration from 6:25 til 8:25](https://youtu.be/2nOnCkcYtFk?t=385) | ? |  |
-| [HI-TORQUE](https://www.instagram.com/p/CKzCn4uh52G/) | [BMX Freestyle Raddest Tricks at 27:36](https://youtu.be/L9-KhUSCQQE?t=1656) | [Network Music Ensemble - Rollercoaster](https://www.youtube.com/watch?v=MNPiorkTMxA) | [Mixtape 11 notes](https://github.com/ern2150/FVCR/issues/6#issuecomment-759114739) |
+|  | [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI-TORQUE]] 
 | [ProPaint and ProPaint Accessories](https://www.instagram.com/p/CKzC151hfQ_/) | ? | ? | [Proto-photoshop demonstration video](https://www.worldcat.org/title/targa-computer-graphic-paintbox-digitized-video-imaging/oclc/31020898) |
 | [Castle blows up on beach](https://www.instagram.com/p/CKzC-YgB-Ip/) | [Dragon Ball Korea from 75:24 til 76:10](https://youtu.be/BTZ1DPoK_OI?t=4524) |
 | [OH!](https://www.instagram.com/p/CKKp8eVhIAY) | ibid | ibid | 
