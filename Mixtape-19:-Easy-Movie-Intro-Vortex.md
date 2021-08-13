@@ -101,7 +101,7 @@ All Japan Wrestling ‘89 Excite Series Promo 2:27 ([screen](https://www.instagr
 
 [[Common Sources: Thunder of Gigantic Serpent (1988)#Credits]] 3:02
 
-[Rock's Winning Workout without Weights Credits](https://youtu.be/cyV-X6fP9wU?t=24) 1:33
+[[Common Sources: Rock's Winning Workout Without Weights (1990)#Credits]] 1:33
 
 [Crown Entertainment Corp Presents Logo](https://www.youtube.com/watch?v=Ak8vNGhkJpc) 7s (other video sources for Mission Thunderbolt lack this logo)
 
