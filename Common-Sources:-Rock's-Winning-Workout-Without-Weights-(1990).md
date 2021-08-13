@@ -3,7 +3,7 @@
 #### Rock's Winning Workout Without Weights 00:00:24
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [[Rock's Winning Workout without Weights Credits](https://youtu.be/cyV-X6fP9wU?t=24) |  | 
+|  | [Rock's Winning Workout without Weights Credits](https://youtu.be/cyV-X6fP9wU?t=24) |  | 
 
 ### ZAR Vertical
 ### ZAR vs Big Zaddy
