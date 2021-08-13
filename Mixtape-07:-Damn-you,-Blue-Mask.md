@@ -30,7 +30,7 @@ Version 20191105 (Archive) Length: 01:32:44, contents:
 | [Title card and Fist of the North Star S2 Intro](https://www.instagram.com/p/CKKmWvWhQGZ) | [FotNS S2 Intro](https://www.youtube.com/watch?v=PnRuhAc8GAc) | [Tom Cat - Tough Boy](https://www.youtube.com/watch?v=Mdju-W_ZAnw&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=38) | We still fight! Fightin in 90s! |
 | [Couple rips seaweed strip with mouths](https://www.instagram.com/p/CKKmjKYBKNv) | ? | ? | OCR "Sea vegetables, I give it to you, Saga Ariake Sun Li" Brand "SAN" |
 | [Lollipop parade](https://www.instagram.com/p/CKKmwRQBBIb) | [peropero](https://youtu.be/nq2JpEpmFV8) | ? | [other screenshots](https://twitter.com/screw_cork/status/722059244036468736) |
-| [Zar chills in his own pool](https://www.instagram.com/p/CKKm9p6hJ2_/) | [Rock's Winning Workout Without Weights at 21:33](https://youtu.be/cyV-X6fP9wU?t=1173) | ? | [other clips in Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751400914) | 
+|  | [[Common Sources: Rock's Winning Workout Without Weights (1990)#Zar Pool]]
 | [Technics CDer carrying case](https://www.instagram.com/p/CKKnHOohPIL) | ? | ? | mmm mint hifi |
 | [Henshin Hert playset](https://www.instagram.com/p/CKKnM9qBsHO) | [Carranger White Racer](https://youtu.be/NuDaMICtZG4?t=340) | [she has a theme](https://www.youtube.com/watch?v=lpFMGP7oO9A) | turns out this is a show! bubble background vfx match... | 
 | [NNN](https://www.instagram.com/p/CKKnT9PBhTX) | ? | ? | Nippon News Network Ident with three clips with unhelpfully generic subtitles |
