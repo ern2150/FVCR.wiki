@@ -73,7 +73,7 @@ Screenshots | Video Source | Music Source | Notes
 [catch the big egg wave](https://www.instagram.com/p/CMxoPzAhpJJ/) | [All Japan Women’s 1994 10 31 at 41:03](https://youtu.be/6pH03IT-c3c?t=2463) 
 [lewd clay travel](https://www.instagram.com/p/CMxopE8hWyv/) | | | not exactly [34](https://github.com/ern2150/FVCR/wiki/Mixtape-34:-Mind-Games#research-notes)’s find
 | [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) |
-[roadside assassin](https://www.instagram.com/p/CMxo3nfhZUG/) | [Mission Thunderbolt at 43:16](https://youtu.be/sUXROY85Cqw?t=2595)
+|  | [[Common Sources: Mission Thunderbolt (1983)#Roadside Assassin]]
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
 [shadowy title](https://www.instagram.com/p/CMxpBlYhGvr/) | [Shadow Ninja intro](https://www.youtube.com/watch?v=5WZbabatWtI)
 [massage boss](https://www.instagram.com/p/CMxpJB2hfBK/) | [Ninja's Extreme Weapons at 47:01](https://youtu.be/-s-9PsXwsaI?t=2821)
