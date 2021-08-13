@@ -1,0 +1,19 @@
+### Crown Entertainment Corp
+#### Mission Thunderbolt 00:00:00
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Crown Entertainment Corp Presents Logo](https://www.youtube.com/watch?v=Ak8vNGhkJpc) |  | (not many sources have this logo)
+
+### Roller Murder
+### London Killing
+#### Mission Thunderbolt 00:00:07
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Mission Thunderbolt at 0:07](https://www.youtube.com/watch?v=Ak8vNGhkJpc?t=7) | | Starring John Ladalski as the Mullet Murderer
+
+
+### Credits
+#### Mission Thunderbolt 00:02:09
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [Seaside Office Park Credits Junque](https://www.instagram.com/p/CKzAhfchKGi/) | [Mission Thunderbolt Credits](https://www.youtube.com/watch?v=Ak8vNGhkJpc?t=129) | [Jean-Michel Jarre - Orient Express](https://www.youtube.com/watch?v=QMV2lvwPXhs&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=7) | 
