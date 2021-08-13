@@ -103,9 +103,9 @@ All Japan Wrestling ‘89 Excite Series Promo 2:27 ([screen](https://www.instagr
 
 [[Common Sources: Rock's Winning Workout Without Weights (1990)#Credits]] 1:33
 
-[Crown Entertainment Corp Presents Logo](https://www.youtube.com/watch?v=Ak8vNGhkJpc) 7s (other video sources for Mission Thunderbolt lack this logo)
+[[Common Sources: Mission Thunderbolt (1983)#Crown Entertainment Corp]] 7s (other video sources for Mission Thunderbolt lack this logo)
 
-[Mission Thunderbolt Credits](https://www.youtube.com/watch?v=Ak8vNGhkJpc?t=7) 2:42 (follows on from previous clip's source)
+[[Common Sources: Mission Thunderbolt (1983)#Roller Murder]], [[Common Sources: Mission Thunderbolt (1983)#Credits]] 2:42 (follows on from previous clip's source, edit from London to Hong Kong)
 
 [[Vortex#Zodiac]] 50s
 
