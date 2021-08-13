@@ -99,7 +99,7 @@ All Japan Wrestling ‘89 Excite Series Promo 2:27 ([screen](https://www.instagr
 
 [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI-TORQUE]] 1:20 
 
-[Thunder of Gigantic Serpent Credits](https://www.youtube.com/watch?v=_gjI5SkNOB4) 3:02
+[[Common Sources: Thunder of Gigantic Serpent (1988)#Credits]] 3:02
 
 [Rock's Winning Workout without Weights Credits](https://youtu.be/cyV-X6fP9wU?t=24) 1:33
 
