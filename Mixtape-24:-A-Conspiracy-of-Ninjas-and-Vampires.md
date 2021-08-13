@@ -48,18 +48,18 @@ Exposition Shadow Shelter | [Zombie v Ninja ~ 31:44](https://youtu.be/R-z5JCB7GZ
 Beach Jiangshi Attack | [Vampire Raiders v Ninja Queen at 25:05](https://youtu.be/6k2RuOPeqoA?t=1505) |
 | [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | [NICE BOATS in Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759111613) |
 Columns Fountain Meeting | [Vampire Raiders v Ninja Queen at 29:46](https://youtu.be/6k2RuOPeqoA?t=1786) | "I have confidence. I can destroy them all." |
-cs_scientist | [Thunder of Gigantic Serpent at 11:42](https://youtu.be/_gjI5SkNOB4?t=702) | "Dr. T!"
+|  | [[Common Sources: Thunder of Gigantic Serpent (1988)#cs_scientist]] |  | "Dr. T!"
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 one ringy dingy | [Vampire Raiders v Ninja Queen at 33:07](https://youtu.be/6k2RuOPeqoA?t=1987) | TITLE DROP and "Mr. Ho!"
 random punching near office breakables, letter reading, lakeside kill | [Tiger Fighting ~ 15:20](https://youtu.be/SE3uBNZmm9c?t=920) | "TOOSMALL", "herezhurmuny"
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
 Exposition practice | [Zombie v Ninja ~ 51:54](https://youtu.be/R-z5JCB7GZg?t=3114) | "A piece of the action" | 
-Roller ... skiing?, grass ... fishing?, ball ... and seek? | [Thunder of Gigantic Serpent at 22:50](https://youtu.be/_gjI5SkNOB4?t=1370) | "They're sore losers", "Do you like fish"
+|  | [[Common Sources: Thunder of Gigantic Serpent (1988)#Roller Skiing]] |  | "They're sore losers", "Do you like fish"
 slap queen v snake | [Battle Wizard at 38:00](https://vimeo.com/314919481#t=38m) | "bite its neck"
-mosler sneak | [Thunder of Gigantic Serpent at 25:43](https://youtu.be/_gjI5SkNOB4?t=1543) | "don't be like that now"
+|  | [[Common Sources: Thunder of Gigantic Serpent (1988)#Mosler Sneak]] |  | "don't be like that now"
 push car go boom, lady ninja intervenes | [Vampire Raiders v Ninja Queen at 42:07](https://youtu.be/6k2RuOPeqoA?t=2527) | "We'll see what happens"
 kirby ambush | [Zombie v Ninja ~ 60:14](https://youtu.be/R-z5JCB7GZg?t=3614) | "You're pretty confident yourself" | 
-nightclub, kirby meeting | [Thunder of Gigantic Serpent at 27:19](https://youtu.be/_gjI5SkNOB4?t=1639) | "That snake must be connected to the formula somehow" | Kirby skidood from the other movie!
+|  | [[Common Sources: Thunder of Gigantic Serpent (1988)#Kirby Nightclub]] |  | "That snake must be connected to the formula somehow" Kirby skidood from the other movie!
 painful piano, but cows are dull to music, henshin time | [Haunted House Elf at 85:22](https://youtu.be/O0A-U404Gng?t=5122) |
 | [YOUR HERT](https://www.instagram.com/p/CKzE3n9h871/) | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26?t=41) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
 don't forget your wife | [Haunted House Elf at 87:42](https://youtu.be/O0A-U404Gng?t=5262) |
