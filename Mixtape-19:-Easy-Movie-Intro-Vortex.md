@@ -97,7 +97,7 @@ All Japan Wrestling ‘89 Excite Series Promo 2:27 ([screen](https://www.instagr
 
 [[Common Sources: Gary Coleman - For Safety's Sake (1986)#Control Room]] 1:47
 
-[BMX Plus: Freestyle's Raddest Tricks End Credits](https://youtu.be/L9-KhUSCQQE?t=1595) 1:20 (HI-TORQUE)
+[[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI-TORQUE]] 1:20 
 
 [Thunder of Gigantic Serpent Credits](https://www.youtube.com/watch?v=_gjI5SkNOB4) 3:02
 
