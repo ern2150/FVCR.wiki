@@ -41,7 +41,7 @@ Version 20191105 (Archive) Length: 01:32:44, contents:
 | [Keyboards in Space](https://www.instagram.com/p/CKKn733hGcG) | [YMO - Rydeen](https://www.youtube.com/watch?v=wJZYFUFMNOU&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=1) | [YMO - Rydeen](https://open.spotify.com/track/1YuQx0kg7RmQpbplPkJUQx?si=KsS9C7n4RTCqPMcIOxVRUA) | tiny drums or giant of percussion you decide |
 |  | [[Common Sources: Ninja Powerforce (1988)#Gordon vs Red Ninja]]
 | [same background as Technics CDer, karaoke machine](https://www.instagram.com/p/CKKofnfBTSp) | ? | ? | more of the lady singing karaoke in other mixtapes |
-| [Light Force Maskman credits](https://www.instagram.com/p/CKKowF_hMpZ) | ? | [Hikari Sentai Maskman theme](https://www.youtube.com/watch?v=_1x_qmxxtGw) | | 
+|   | [[Common Sources: Maskman (1987)#Credits]]
 | [Neon glove ring pop keyboard](https://www.instagram.com/p/CKKoqRQBLMv) | [Wink - 淋しい熱帯魚](https://www.youtube.com/watch?v=qazEhYX5Qkk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=36) | [Wink - 淋しい熱帯魚](https://open.spotify.com/track/77K5zzltmaQLkiXEo5csth?si=I5LFC5rZQ0OYFf27x6wP0w) | Lonely Tropical Fish |
 | | [[Common Sources: Ninja Squad (1986)#Camo vs Hotdog]]
 | [Let's enjoy corn](https://www.instagram.com/p/CKKo_l9hGo4) | [Corn Chip commercial at source's 6:00](https://youtu.be/QJOhVsv6cLk?t=360) | [of course it’s Naoko](https://youtu.be/tH5mlCdP8TU) | Horsies |
