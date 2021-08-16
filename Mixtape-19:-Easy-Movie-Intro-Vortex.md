@@ -125,7 +125,7 @@ Rainbow Force Credits 1:30 ([screenshots](https://www.instagram.com/p/CR8-qJILEI
 
 [Parade Video Logo](https://youtu.be/NY65US1ImKU?t=5) 5s
 
-[Thundering Ninja / Ninja La Conquista Del Mondo Credits](https://www.youtube.com/watch?v=9nQFjyzVWdU) 4:18
+[[Common Sources: Thundering Ninja (1986)#Credits]] 4:18
 
 [Ninja Terminator Credits](https://youtu.be/wQW0_rBq5RQ?t=20) 4:08 (edits out a scene with lanterns)
 
