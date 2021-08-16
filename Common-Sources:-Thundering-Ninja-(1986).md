@@ -29,3 +29,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Stu vs Camo Redband](https://www.instagram.com/p/CKkQRpZB7gG/?igshid=130r7cllxnvqt) | [Thundering Ninja at 69:22](https://youtu.be/9nQFjyzVWdU?t=4162) | [Joy Division - Atrocity Exhibition](https://www.youtube.com/watch?v=VnM9X0IgUmg&list=PLlW6-KX5Nzeo9WnW27O1n2cQ4uHqQRkUJ&index=20) | 
+
+### Ambush Stu
+#### Thundering Ninja 01:20:35
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Thundering Ninja at 80:35](https://youtu.be/9nQFjyzVWdU?t=4835)
