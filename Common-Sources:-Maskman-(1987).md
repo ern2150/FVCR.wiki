@@ -1,0 +1,11 @@
+### Credits
+#### Maskman Ep 1 00:00:00
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [Light Force Maskman](https://www.instagram.com/p/CKKowF_hMpZ/) | [Maskman Ep 1](https://archive.org/details/HikariSentaiMaskmanEpisode001)
+
+### Introducing Red Mask
+#### Maskman Ep 1 00:01:33
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [Lucky Strike Racer 1987](https://www.instagram.com/p/CLISjHFBI_5/) | [Maskman Ep 1 at 1:33](https://archive.org/details/HikariSentaiMaskmanEpisode001?start=93) 
