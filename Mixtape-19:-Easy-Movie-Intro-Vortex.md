@@ -117,7 +117,7 @@ Rainbow Force Credits 1:30 ([screenshots](https://www.instagram.com/p/CR8-qJILEI
 
 [Lethal Panther Credits](https://archive.org/details/godfreyhoninjacollectionpart2/Lethal+Panther+(1990)+GUNBAYvhsrip.avi?start=15) 51s (follows on from previous clip's source)
 
-[Full Metal Ninja Credits](https://youtu.be/e1zN28DeRqo?t=22) 2:43
+[[Common Sources: Full Metal Ninja (1989)#Credits]] 2:43
 
 [All Japan Exciting Women's Wrestling Credits](https://youtu.be/EAI-ZK_NZoY?t=51) 38s
 
