@@ -17,6 +17,14 @@
 |-------------|--------------|--------------|-------|
 | [2y l8r HK](https://www.instagram.com/p/CKeGNCAhLcy/?igshid=l4xhzojgz1pl) | [Ninja Terminator at 7:27](https://youtu.be/wQW0_rBq5RQ?t=447) | | (kicked myself when I found it)
 
+
+### Peekaboo
+### Red Ninja Shuriken
+#### Ninja Terminator 00:25:03
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+|  | [Ninja Terminator at 25:03](https://youtu.be/wQW0_rBq5RQ?t=1503)
+
 ### Vortex Let's find out
 #### Ninja Terminator 01:01:47
 Screenshot | Video Source | Music Source(s) | Notes
@@ -28,12 +36,11 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Ninja Terminator 01:04:08
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [GOODBYE WATERMELONS](https://www.instagram.com/p/CK2MfJjB-wC/) | [Ninja Terminator at 64:08]( https://youtu.be/wQW0_rBq5RQ?t=3848) | [De Cat - Base Machine Works](https://www.youtube.com/watch?v=hS1WgpV8vNw&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=236) | https://github.com/ern2150/FVCR/issues/6#issuecomment-759495888 |
+| [GOODBYE WATERMELONS](https://www.instagram.com/p/CK2MfJjB-wC/) | [Ninja Terminator at 64:08]( https://youtu.be/wQW0_rBq5RQ?t=3848) | [De Cat - Base Machine Works](https://www.youtube.com/watch?v=hS1WgpV8vNw&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=236) 
 
 ### Vortex Harry LOOK
 #### Ninja Terminator 01:13:08
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [Harry Look](https://www.instagram.com/p/CKKZUo7B6iw) | [Ninja Terminator at 73:08](https://youtu.be/wQW0_rBq5RQ?t=4388) | [Steve Hillage - Crystal City](https://www.youtube.com/watch?v=WwSfPSoubIE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=34) | [More...](https://github.com/ern2150/FVCR/issues/6#issuecomment-758284119) |
-
+| [Harry Look](https://www.instagram.com/p/CKKZUo7B6iw) | [Ninja Terminator at 73:08](https://youtu.be/wQW0_rBq5RQ?t=4388) | [Steve Hillage - Crystal City](https://www.youtube.com/watch?v=WwSfPSoubIE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=34) 
 
