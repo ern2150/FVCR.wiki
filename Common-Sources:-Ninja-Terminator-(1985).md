@@ -4,6 +4,12 @@
 |-------------|--------------|--------------|-------|
 |  | [Ninja Terminator Credits](https://youtu.be/wQW0_rBq5RQ?t=20)
 
+### Raid
+#### Ninja Terminator 00:04:50
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+|  | [Ninja Terminator at 4:50](https://youtu.be/wQW0_rBq5RQ?t=290)
+
 ### Vortex 2YL8RHK
 #### Vortex TWO YEARS LATER HONG KONG
 #### Ninja Terminator 00:07:27
