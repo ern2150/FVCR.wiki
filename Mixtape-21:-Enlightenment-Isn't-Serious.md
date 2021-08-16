@@ -48,16 +48,16 @@ Seaside in the Twilight continues | (ibid)
 Blonde Stu v Beach Ninjas | [Ninja Demon’s Massacre at 37:49](https://youtu.be/BsXrzeYJlic?t=2269)
 Cyberjackin | [Virtual Assassin at 23:03](https://youtu.be/XHWxHg1rqSY?t=1383)
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
-Stuart smokes when the phone rings | [Thundering Ninja at 43:56](https://youtu.be/9nQFjyzVWdU?t=2636)
+|  | [[Common Sources: Thundering Ninja (1986)#When the phone rings]]
 Stuart v Bulldog, wall shooter, run over | [Ninja Demon's Massacre at 81:07](https://youtu.be/BsXrzeYJlic?t=4867) | "Target is a PROACH ing"
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
 Hanging Ninja, Conehead Wizard | [[Common Sources: Wolfen Ninja (1982)#Wolf Trigger Boss]]
 Trigger Boss | [Yes I Can! An Asthma ... Program at 9:29](https://youtu.be/YSwdKsGYUlw?t=569)
-Frame Explodes, Stu escapes | [Thundering Ninja at 46:18](https://youtu.be/9nQFjyzVWdU?t=2778)
+|  | [[Common Sources: Thundering Ninja (1986)#Stu escapes down stairs]]
 Gordon hike turns deadly | [Ninja Showdown at 27:52](https://youtu.be/FmKn_V25XKc?t=1672)
 Magic Chainsaw | [Haunted House Elf at 71:49](https://youtu.be/O0A-U404Gng?t=4309)
 From Hillside Gophers to Perforated Tunnels | [Fatal Command at 28:17](https://youtu.be/5BqfqczQ8Vc?t=1697) | "capitalist pig"
-Stu interrupts Shuriken Headband | [Thundering Ninja at 44:27](https://youtu.be/9nQFjyzVWdU?t=2667) | "hahhahaha ... ATAKEM"
+|  | [[Common Sources: Thundering Ninja (1986)#Stu vs shuriken headband]]
 Mysterious Makeout Session | [Life of Ninja at 22:28](https://youtu.be/g7Bey4sJRTU?t=1348) | [James Last - Glow](https://www.youtube.com/watch?v=j0GWzP9iWp8) 
 | [Your Hert](https://www.instagram.com/p/CKzE3n9h871/) | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26?t=41) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
 Those guys really want his bowling ball | Fatal Glory at ?
