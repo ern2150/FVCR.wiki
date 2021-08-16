@@ -127,9 +127,9 @@ Rainbow Force Credits 1:30 ([screenshots](https://www.instagram.com/p/CR8-qJILEI
 
 [[Common Sources: Thundering Ninja (1986)#Credits]] 4:18
 
-[Ninja Terminator Credits](https://youtu.be/wQW0_rBq5RQ?t=20) 4:08 (edits out a scene with lanterns)
+[[Common Sources: Ninja Terminator (1985)#Credits]] 4:08 (edits out a scene with lanterns)
 
-[[Vortex#2YL8RHK]] 3s (also present immediately following previous clip in Ninja Terminator source)
+[[Common Sources: Ninja Terminator (1985)#Vortex 2YL8RHK]] 3s (also present immediately following previous clip in Ninja Terminator source)
 
 [[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]] 1:05
 
