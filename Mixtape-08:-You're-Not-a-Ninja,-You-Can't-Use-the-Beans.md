@@ -43,7 +43,7 @@ Version studied: 20200531 (Archive), Length: 01:27:09, Contents:
 [beginning of Stan v Motoshi](https://www.instagram.com/p/CLHiXSbBW8O/?igshid=1rl0w7kw0j69x) | [Stan Hansen vs Motoshi Okuma til 4:51](https://youtu.be/xYXD5UzqUoo) | [AJPW All-Stars - Stan Hansen Sunrise](https://www.youtube.com/watch?v=FfMTVG3Ii8M&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=19) | video source missing "45" title card  
 [Gorenger introduces Kenji Asuka](https://www.instagram.com/p/CLPiqyZhYMC/?igshid=1ktyqrtwkm1ls) | [Gorenger Ep 1 at 6:35](https://archive.org/details/TVNiponGorenger01TN01EP01BDV2?start=395) |  
 [The old sand trick](https://www.instagram.com/p/CLM91BYhkxZ/?igshid=12n2hf7i3z8r) | [Ninja Force of Assassins at 5:20](https://youtu.be/LuFh3cvOdgg?t=320) | | Youtube link identifies some music sources  
-[Lucky Strike Racer 1987](https://www.instagram.com/p/CLISjHFBI_5/?igshid=xe4vre9mr284) | [Maskman Ep 1 til 0:10](https://youtu.be/umxH7sUitiU) |  
+|  | [[Common Sources: Maskman (1987)#Introducing Red Mask]]  
 [yellow ninja exploding rainbow beans](https://www.instagram.com/p/CLPiykkhQU9/?igshid=10byihq7j1ydb) | [Ninja Demon Massacre at 51:22](https://youtu.be/BsXrzeYJlic?t=3082) | | ends up with distressingly wet mask  
 | [April O’Neil wins](https://www.instagram.com/p/CKKw7sDBW8J) | https://archive.org/details/JOKRTVSignOff19880539 | [David Sanborn - The Dream](https://open.spotify.com/track/2mJ7KstZWE9LBtJwB4CLNT?si=PacsM9BITZS578_kdVXwdg) | Indy 500 [also in Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751827257) |
 [Stuart's doll](https://www.instagram.com/p/CLJGYExBn3q/?igshid=1olx6wk1iorp7) | [The Ultimate Ninja at 78:34](https://youtu.be/B3QnctevLPk?t=4714) |  
