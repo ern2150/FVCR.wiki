@@ -121,7 +121,7 @@ Rainbow Force Credits 1:30 ([screenshots](https://www.instagram.com/p/CR8-qJILEI
 
 [All Japan Exciting Women's Wrestling Credits](https://youtu.be/EAI-ZK_NZoY?t=51) 38s
 
-[Maskman Episode 1 Credits](https://archive.org/details/HikariSentaiMaskmanEpisode001) 1:30
+[[Common Sources: Maskman (1987)#Credits]] 1:30
 
 [Parade Video Logo](https://youtu.be/NY65US1ImKU?t=5) 5s
 
