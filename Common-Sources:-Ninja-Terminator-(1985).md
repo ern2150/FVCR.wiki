@@ -1,5 +1,12 @@
+### Credits
+#### Ninja Terminator 00:00:20
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+|  | [Ninja Terminator Credits](https://youtu.be/wQW0_rBq5RQ?t=20)
+
 ### Vortex 2YL8RHK
 #### Vortex TWO YEARS LATER HONG KONG
+#### Ninja Terminator 00:07:27
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 | [2y l8r HK](https://www.instagram.com/p/CKeGNCAhLcy/?igshid=l4xhzojgz1pl) | [Ninja Terminator at 7:27](https://youtu.be/wQW0_rBq5RQ?t=447) | | (kicked myself when I found it)
