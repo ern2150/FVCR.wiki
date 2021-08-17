@@ -36,9 +36,10 @@ Contents
 
 [[Vortex#HI FI VIDEO]] 1:18
 
+[American Force 4: Soldier Terminators (1988) at 0:20](https://youtu.be/JoUH3apz5RE?t=20) 2:11 ([screenshot](https://www.instagram.com/p/CL0Ow4DBzkQ/?igshid=kdw4kl18izop))
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[Dk Strat? Eyepatch gathers men](https://www.instagram.com/p/CL0Ow4DBzkQ/?igshid=kdw4kl18izop) | [Eyepatch 1](https://youtu.be/JoUH3apz5RE?t=20) |   | 00:07:09.400
 [Commercial Block 1](https://www.instagram.com/p/CL0PboeBjbn/?igshid=9hu9hmhibo0b) | [Commercial Block 1](https://youtu.be/xDPILzRXARQ?t=654) |   | 00:09:20.233
 [jacket overlook](https://www.instagram.com/p/CL0QFkGhJK1/?igshid=pl2xjdnzxt95) | [American Commando 2: Hunting Express at 54:20](https://youtu.be/V5RplmKJmLE?t=3260) |   | 00:10:42.233
 [Adelic Penguins](https://www.instagram.com/p/CL0Qcxkhicv/?igshid=14dswcio4mi1n) | [Adelic Penguins](https://www.youtube.com/watch?v=BGvU5lv_VF0) |   | 00:12:04.533
