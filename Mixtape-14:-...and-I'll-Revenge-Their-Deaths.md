@@ -20,16 +20,21 @@ Contents
 
 [[Vortex#IFD]] 19s
 
+[Video International logo](https://youtu.be/ZK_KPKHtbXg) 20s ([screenshot](https://www.instagram.com/p/CLxWdaZBTw_/))
 
+[[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]] 1:05
+
+[[Common Sources: National#Vortex THEN]] 12s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex Let's find out]] 23s
+
+[[Vortex#A B Collection]] 50s
+
+[[Common Sources: National#Vortex EZ Movie]] 31s
 
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[Video International logo](https://www.instagram.com/p/CLxWdaZBTw_/?igshid=1lcqy6o1bodbi) | [(recurring)](https://youtu.be/ZK_KPKHtbXg) |   | 00:02:21
-[HARRY LOOK](https://www.instagram.com/p/CKKZUo7B6iw/?igshid=1lmpho1402izv) | [(known)](https://youtu.be/wQW0_rBq5RQ?t=4388) |   | 00:02:21.566
-[THEN](https://www.instagram.com/p/CKcep5vBR2X/?igshid=1fkc7elrew35n) | [(known)](https://youtu.be/MJAUqovXhTA?t=126) |   | 00:03:26.200
-[LET'S FIND OUT](https://www.instagram.com/p/CKcewh2hr7H/?igshid=bvu9nc9mkuhk) | [(known)](https://www.youtube.com/watch?t=3707&v=wQW0_rBq5RQ) |   | 00:03:38.300
-[AB COLLECTION](https://www.instagram.com/p/CKcdKjkBjQ9/?igshid=16n9h8y71xbns) | [(known)](https://youtu.be/TVZ3yECTwT0) |   | 00:04:01.100
-[EZ MOVIE](https://www.instagram.com/p/CKKZeSmhBZD/?igshid=11gs1jtdjfz6c) | [(known)](https://www.youtube.com/watch?v=_bZYsYmowdQ) |   | 00:04:51.733
+00:04:51.733
 [AT LAST](https://www.instagram.com/p/CKzostKhYpW/?igshid=iez92fkmefh8) | [(known)](https://www.youtube.com/watch?t=118&v=Z8x88HefbMM) |   | 00:05:23.100
 [HI FI VIDEO ZARATHUSTRA](https://www.instagram.com/p/CKzowkwBphf/?igshid=tb2obdddonz) | (recurring) |   | 00:05:57.100
 [Dk Strat? Eyepatch gathers men](https://www.instagram.com/p/CL0Ow4DBzkQ/?igshid=kdw4kl18izop) | [Eyepatch 1](https://youtu.be/JoUH3apz5RE?t=20) |   | 00:07:09.400
