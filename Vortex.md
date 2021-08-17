@@ -12,6 +12,12 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 |-------------|--------------|--------------|-------|
 | [ZODIAC](https://www.instagram.com/p/CKca-ZDhEL7/?igshid=1gfzbk6bx2xuz) | [Zodiac video logo](https://www.youtube.com/watch?v=e4OHtojItEA) | [War of the Worlds Musical - Eve of the War](https://www.youtube.com/watch?v=WsPoCMDEWeE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=70) | ME TO NOMO | 
 
+### AT LAST
+#### Sony Beta Hi-Fi Demonstration 00:01:58
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [At Last](https://www.instagram.com/p/CKzostKhYpW/) | [1983 Sony Beta Hi-Fi Demonstration at 1:58](https://youtu.be/Z8x88HefbMM?t=118)
+
 ### Samwon
 #### Samwon Video Logo 00:00:52
 | Screenshots | Video Source | Music Source | Notes |
