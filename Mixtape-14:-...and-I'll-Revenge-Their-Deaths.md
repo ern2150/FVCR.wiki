@@ -34,10 +34,10 @@ Contents
 
 [[Vortex#At Last]] 29s
 
+[[Vortex#HI FI VIDEO]] 1:18
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
- 00:05:23.100
-[HI FI VIDEO ZARATHUSTRA](https://www.instagram.com/p/CKzowkwBphf/?igshid=tb2obdddonz) | (recurring) |   | 00:05:57.100
 [Dk Strat? Eyepatch gathers men](https://www.instagram.com/p/CL0Ow4DBzkQ/?igshid=kdw4kl18izop) | [Eyepatch 1](https://youtu.be/JoUH3apz5RE?t=20) |   | 00:07:09.400
 [Commercial Block 1](https://www.instagram.com/p/CL0PboeBjbn/?igshid=9hu9hmhibo0b) | [Commercial Block 1](https://youtu.be/xDPILzRXARQ?t=654) |   | 00:09:20.233
 [jacket overlook](https://www.instagram.com/p/CL0QFkGhJK1/?igshid=pl2xjdnzxt95) | [American Commando 2: Hunting Express at 54:20](https://youtu.be/V5RplmKJmLE?t=3260) |   | 00:10:42.233
