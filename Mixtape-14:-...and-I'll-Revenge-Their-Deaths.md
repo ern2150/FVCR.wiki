@@ -4,17 +4,26 @@ Other Broadcasts: 2020428, 20200707
 
 Summary: it means omerta, it means rewengae
 
-Version 20191210 (Archive) Length: 01:24:35, contents:
+Version 20191210 (Archive) Length: 01:24:35.
+
+Contents
+--------
+[[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 22s
+
+[[Vortex#Original]] 14s
+
+[[Common Sources: MegaKidsTV#Vortex VIDEWO]] 22s
+
+[[Vortex#Olympic]] 16s
+
+[[Common Sources: Ocean Shores#Vortex Ocean Wave]] 26s
+
+[[Vortex#IFD]] 19s
+
 
 
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[FOR-BIDDEN](https://www.instagram.com/p/CKcZ4CVhr6R/?igshid=19wpzb18owic8) | [(known)](https://youtu.be/E7R11S-LjlM?t=88) |   | 00:00:00.000
-[ORIGINAL](https://www.instagram.com/p/CKcadHmh51-/?igshid=1hbo6y6mmucx0) | [(known)](https://youtu.be/Y4f0n_kZar4) |   | 00:00:22.500
-[VIDEWO](https://www.instagram.com/p/CKcat7dhMaT/?igshid=1bajm52w2953j) | [(known)](https://youtu.be/1sySLj8MTg8?t=253) |   | 00:00:36.800
-[OLYMPIC](https://www.instagram.com/p/CKcb1XuBu6m/?igshid=lev741yd4l7q) | [(known)](https://youtu.be/fKASB65a1As) |   | 00:00:59.433
-[HANG LUNG OCEAN SHORES](https://www.instagram.com/p/CKccGpLBsjg/?igshid=1lehf65xuk1u0) | [(known)](https://youtu.be/2jueU05oleU) |   | 00:01:16.200
-[IFD STAR WARS](https://www.instagram.com/p/CKccNEAhrmS/?igshid=lp79eg8k46xh) | [(known)](https://youtu.be/XZJ7GwmVTfk) |   | 00:01:42.366
 [Video International logo](https://www.instagram.com/p/CLxWdaZBTw_/?igshid=1lcqy6o1bodbi) | [(recurring)](https://youtu.be/ZK_KPKHtbXg) |   | 00:02:21
 [HARRY LOOK](https://www.instagram.com/p/CKKZUo7B6iw/?igshid=1lmpho1402izv) | [(known)](https://youtu.be/wQW0_rBq5RQ?t=4388) |   | 00:02:21.566
 [THEN](https://www.instagram.com/p/CKcep5vBR2X/?igshid=1fkc7elrew35n) | [(known)](https://youtu.be/MJAUqovXhTA?t=126) |   | 00:03:26.200
