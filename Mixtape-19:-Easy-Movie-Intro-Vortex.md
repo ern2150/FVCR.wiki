@@ -2,7 +2,7 @@ Title (since first repeat): Easy Movie Intro Vortex
 
 Original title (when new on 20200114): Easy Movie
 
-Summary: (family look at title)
+Summary: The vortex was fairly well-established when this mixtape was made, but if you just put it all together with the transitional pieces like Seaside in the Twilight (which I also call Vortex, but whatever) at the time, this would be pretty short.  So in addition, the actual full credits to most of the common video sources used at the time were thrown in, as well as some uncommon ones.  This functions as a Rosetta Stone of sorts -- most of the time these mixtape clips don't include an obvious tie to their source movie title.  Now that you have a visual reference of print quality, subtitle format, or more obvious things like actors or locations, you can narrow down whether another clip comes from that movie.  Granted the Codex does a good job of this at the metadata level, but a visual association also helps. 
 
 Broadcasts
 ----------
