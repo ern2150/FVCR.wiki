@@ -21,7 +21,7 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [Let’s Find Out](https://www.instagram.com/p/CKcewh2hr7H/?igshid=sy6egagnbnz0) | [Ninja Terminator at 61:47](https://www.youtube.com/watch?t=3707&v=wQW0_rBq5RQ) | [Isiao Tomita - Round Spaceship... Emitting Signal](https://www.youtube.com/watch?v=_NPMCu_5RD4&feature=youtu.be&t=50) | 
 | [EZ Movie](https://www.instagram.com/p/CKKZeSmhBZD) | [National EZ Movie til 0:30](https://www.youtube.com/watch?v=_bZYsYmowdQ) | ? | [It even plays pre-recorded tapes!](https://github.com/ern2150/FVCR/issues/6#issuecomment-758881472) |
 |  | [[Vortex#At Last]] 
-| [Hi Fi Video](https://www.instagram.com/p/CKzowkwBphf/) | ? | [Thus Spoke Zarathustra](https://youtu.be/WufKsOhkTL8?t=57) | https://github.com/ern2150/FVCR/issues/6#issuecomment-760495509 1. |
+|  | [[Vortex#HI FI VIDEO]] 
 | | [[Common Sources: Ninja Dragon (1985)#HAH]]
 | [They Live](https://www.instagram.com/p/CK7VUvBB4ZN/), [DIY Sushi Art](https://www.instagram.com/p/CK7VvzYB6iE/), [Scary Lion Mascot Meatballs](https://www.instagram.com/p/CK7V5qLB-bZ/) | TBS/JORX 19890123 commercial block: [They Live promo, DIY Sushi Art, Meatballs](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=1439) |
 | [Subaru](https://www.instagram.com/p/CK7WEa2h17j/), [Hair club for Japan](https://www.instagram.com/p/CK7WMxVhufS/), [Tomato](https://www.instagram.com/p/CK7WUj7hbvr/) | TBS/JORX 19890123 commercial block: [Subaru, Art Nature, Shin-Etsu](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=750) |
