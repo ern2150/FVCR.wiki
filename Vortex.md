@@ -18,6 +18,11 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 |-------------|--------------|--------------|-------|
 | [At Last](https://www.instagram.com/p/CKzostKhYpW/) | [1983 Sony Beta Hi-Fi Demonstration at 1:58](https://youtu.be/Z8x88HefbMM?t=118)
 
+### HI FI VIDEO
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [Hi Fi Video](https://www.instagram.com/p/CKzowkwBphf/) | (video link since taken down) | [Thus Spoke Zarathustra](https://youtu.be/WufKsOhkTL8?t=57) | WOO |
+
 ### Samwon
 #### Samwon Video Logo 00:00:52
 | Screenshots | Video Source | Music Source | Notes |
