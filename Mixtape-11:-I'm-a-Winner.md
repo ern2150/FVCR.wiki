@@ -21,7 +21,7 @@ Version studied: 20191120 (Archive), Length: 01:30:47, contents:
 | [Exciting Video](https://www.instagram.com/p/CKzntfAh2FH/), [Then](https://www.instagram.com/p/CKcep5vBR2X/) | [National Video Recorder demonstration til 2:06](https://youtu.be/MJAUqovXhTA) | | Then, press the play button https://github.com/ern2150/FVCR/issues/6#issuecomment-758286284 |
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
 | [EZ Movie](https://www.instagram.com/p/CKKZeSmhBZD) | [National EZ Movie til 0:30](https://www.youtube.com/watch?v=_bZYsYmowdQ) | ? | [It even plays pre-recorded tapes!](https://github.com/ern2150/FVCR/issues/6#issuecomment-758881472) |
-| [At Last](https://www.instagram.com/p/CKzostKhYpW/) | [1983 Sony Beta Hi-Fi Demonstration](https://youtu.be/Z8x88HefbMM?t=118) | | At Last... https://github.com/ern2150/FVCR/issues/6#issuecomment-758976815 |
+|  | [[Vortex#At Last]] 
 | [Hi Fi Video](https://www.instagram.com/p/CKzowkwBphf/) | ? | [Thus Spoke Zarathustra](https://youtu.be/WufKsOhkTL8?t=57) | https://github.com/ern2150/FVCR/issues/6#issuecomment-760495509 1. |
 | [MUS](https://www.instagram.com/p/CKzpR-ShAPZ/)[IC](https://www.instagram.com/p/CKzpY2OhoYY/) | [Young Ones episode Bambi at 15:17](https://youtu.be/GTd1SSYYyss) | [Motörhead - The Ace of Spades](https://www.youtube.com/watch?v=J-QAKCP8ong&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=16) | https://github.com/ern2150/FVCR/issues/6#issuecomment-758281516 |
 | [Car ballet](https://www.instagram.com/p/CKzpv3whbAe/) | [Isuzu Gemini ad](https://youtu.be/ikWSo-eqjFM?t=299) | [Percy Faith - Fascination](https://www.youtube.com/watch?v=zD34V3ZNUAc&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=64) | https://github.com/ern2150/FVCR/issues/6#issuecomment-757480440 |
