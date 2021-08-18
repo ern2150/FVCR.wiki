@@ -38,9 +38,10 @@ Contents
 
 [American Force 4: Soldier Terminators (1988) at 0:20](https://youtu.be/JoUH3apz5RE?t=20) 2:11 ([screenshot](https://www.instagram.com/p/CL0Ow4DBzkQ/?igshid=kdw4kl18izop))
 
+[Japan Commercials including 7-Eleven](https://archive.org/details/JPCM_51_1988?start=652) 1:22 ([screenshots](https://www.instagram.com/p/CL0PboeBjbn/?igshid=9hu9hmhibo0b)), August 1988 broadcast on JOTX-TV
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[Commercial Block 1](https://www.instagram.com/p/CL0PboeBjbn/?igshid=9hu9hmhibo0b) | [Commercial Block 1](https://youtu.be/xDPILzRXARQ?t=654) |   | 00:09:20.233
 [jacket overlook](https://www.instagram.com/p/CL0QFkGhJK1/?igshid=pl2xjdnzxt95) | [American Commando 2: Hunting Express at 54:20](https://youtu.be/V5RplmKJmLE?t=3260) |   | 00:10:42.233
 [Adelic Penguins](https://www.instagram.com/p/CL0Qcxkhicv/?igshid=14dswcio4mi1n) | [Adelic Penguins](https://www.youtube.com/watch?v=BGvU5lv_VF0) |   | 00:12:04.533
 [Warble Beach](https://www.instagram.com/p/CL0Qx1whcxm/?igshid=1vccsls9huta) | [Warble Beach](https://youtu.be/JoUH3apz5RE?t=1349) |   | 00:18:05.433
