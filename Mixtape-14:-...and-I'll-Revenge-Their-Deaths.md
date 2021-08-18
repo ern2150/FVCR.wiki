@@ -42,9 +42,10 @@ Contents
 
 [[Common Sources: American Commando 2 - Hunting Express (1988)#Overlook Ambush]] 1:22
 
+[Adelic Penguins](https://www.youtube.com/watch?v=BGvU5lv_VF0) 6:00 (!) ([screenshot](https://www.instagram.com/p/CL0Qcxkhicv/))
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[Adelic Penguins](https://www.instagram.com/p/CL0Qcxkhicv/?igshid=14dswcio4mi1n) | [Adelic Penguins](https://www.youtube.com/watch?v=BGvU5lv_VF0) |   | 00:12:04.533
 [Warble Beach](https://www.instagram.com/p/CL0Qx1whcxm/?igshid=1vccsls9huta) | [Warble Beach](https://youtu.be/JoUH3apz5RE?t=1349) |   | 00:18:05.433
 [MY HERT](https://www.instagram.com/p/CKzE3n9h871/?igshid=theyg4gh0t9x) | [(known)](https://www.youtube.com/watch?t=41&v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26) |   | 00:19:47.033
 [Warble beach 2](https://www.instagram.com/p/CL0RR22hidW/?igshid=qjietyql6cxh) | [Warble beach 2](https://youtu.be/JoUH3apz5RE?t=1540) |   | 00:20:32.900
