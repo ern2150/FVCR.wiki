@@ -36,7 +36,7 @@ Contents
 
 [[Vortex#HI FI VIDEO]] 1:18
 
-[American Force 4: Soldier Terminators (1988) at 0:20](https://youtu.be/JoUH3apz5RE?t=20) 2:11 ([screenshot](https://www.instagram.com/p/CL0Ow4DBzkQ/?igshid=kdw4kl18izop))
+[[Common Sources: American Force 4 Soldier Terminators (1988)#Stanners]] 2:11 
 
 [Japan Commercials including 7-Eleven](https://archive.org/details/JPCM_51_1988?start=652) 1:22 ([screenshots](https://www.instagram.com/p/CL0PboeBjbn/?igshid=9hu9hmhibo0b)), August 1988 broadcast on JOTX-TV
 
@@ -44,9 +44,10 @@ Contents
 
 [Adelic Penguins](https://www.youtube.com/watch?v=BGvU5lv_VF0) 6:00 (!) ([screenshot](https://www.instagram.com/p/CL0Qcxkhicv/))
 
+[[Common Sources: American Force 4 Soldier Terminators (1988)#No Vacation]], [[Common Sources: American Force 4 Soldier Terminators (1988)#Warble]] 1:42
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[Warble Beach](https://www.instagram.com/p/CL0Qx1whcxm/?igshid=1vccsls9huta) | [Warble Beach](https://youtu.be/JoUH3apz5RE?t=1349) |   | 00:18:05.433
 [MY HERT](https://www.instagram.com/p/CKzE3n9h871/?igshid=theyg4gh0t9x) | [(known)](https://www.youtube.com/watch?t=41&v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26) |   | 00:19:47.033
 [Warble beach 2](https://www.instagram.com/p/CL0RR22hidW/?igshid=qjietyql6cxh) | [Warble beach 2](https://youtu.be/JoUH3apz5RE?t=1540) |   | 00:20:32.900
 [Unknown Mountain Slate](https://www.instagram.com/p/CL0RbrRhXvo/?igshid=es07ittlgdw1) | ?? |   | 00:23:15.500
