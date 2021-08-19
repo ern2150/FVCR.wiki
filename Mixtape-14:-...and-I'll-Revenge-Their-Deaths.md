@@ -36,7 +36,7 @@ Contents
 
 [[Vortex#HI FI VIDEO]] 1:18
 
-[[Common Sources: American Force 4 Soldier Terminators (1988)#Stanners]] 2:11 
+[[Common Sources: American Force 4 - Soldier Terminators (1988)#Stanners]] 2:11 
 
 [Japan Commercials including 7-Eleven](https://archive.org/details/JPCM_51_1988?start=652) 1:22 ([screenshots](https://www.instagram.com/p/CL0PboeBjbn/?igshid=9hu9hmhibo0b)), August 1988 broadcast on JOTX-TV
 
@@ -44,7 +44,7 @@ Contents
 
 [Adelic Penguins](https://www.youtube.com/watch?v=BGvU5lv_VF0) 6:00 (!) ([screenshot](https://www.instagram.com/p/CL0Qcxkhicv/))
 
-[[Common Sources: American Force 4 Soldier Terminators (1988)#No Vacation]], [[Common Sources: American Force 4 Soldier Terminators (1988)#Warble]] 1:42
+[[Common Sources: American Force 4 - Soldier Terminators (1988)#No Vacation]], [[Common Sources: American Force 4 - Soldier Terminators (1988)#Warble]] 1:42
 
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
