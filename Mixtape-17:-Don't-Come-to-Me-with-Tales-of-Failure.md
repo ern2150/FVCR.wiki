@@ -60,7 +60,7 @@ Version studied: 20200102 (Archive), Length: 01:21:30, contents:
 | [Sneak attack falls flat in cave](https://www.instagram.com/p/CKzEmedBrMZ/) | [Dragon Ball Korea from 82:05 til 84:09](https://youtu.be/BTZ1DPoK_OI?t=4905) |
 | [Dear in the headlights](https://www.instagram.com/p/CKzErDUhzQU/) | [MUSE Hi-Vision Metamorphosis at 1:44](https://youtu.be/YW26YMe8iUQ?t=104) |
 | [Herts Sai](https://www.instagram.com/p/CKzEvVyBjIo/) | [Ninja in the Killing Fields at 44:17](https://youtu.be/WRSCb8tn6_c?t=2657) |
-| [Your Hert](https://www.instagram.com/p/CKzE3n9h871/) | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26?t=41) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
+|  | [[Vortex#MY HERT]]
 | [Junker v Robot](https://www.instagram.com/p/CKzE_VyhJTH/) | [Dragon Ball Korea from 84:16 til 88:50](https://youtu.be/BTZ1DPoK_OI?t=5056) |
 | [OH!](https://www.instagram.com/p/CKKp8eVhIAY) | ibid | ibid | 
 | [Napoleon Ninjamite is Michael Myers in](https://www.instagram.com/p/CKzFON4BTPT/) | [Ninja American Warrior til 3:40](https://youtu.be/qJw7meWUEDU) | ? |
