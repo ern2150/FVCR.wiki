@@ -46,9 +46,10 @@ Contents
 
 [[Common Sources: American Force 4 - Soldier Terminators (1988)#No Vacation]], [[Common Sources: American Force 4 - Soldier Terminators (1988)#Warble]] 1:42
 
+[[Vortex#MY HERT]] 43s
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[MY HERT](https://www.instagram.com/p/CKzE3n9h871/?igshid=theyg4gh0t9x) | [(known)](https://www.youtube.com/watch?t=41&v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26) |   | 00:19:47.033
 [Warble beach 2](https://www.instagram.com/p/CL0RR22hidW/?igshid=qjietyql6cxh) | [Warble beach 2](https://youtu.be/JoUH3apz5RE?t=1540) |   | 00:20:32.900
 [Unknown Mountain Slate](https://www.instagram.com/p/CL0RbrRhXvo/?igshid=es07ittlgdw1) | ?? |   | 00:23:15.500
 [Beer Suds](https://www.instagram.com/p/CL0RtOphRaV/?igshid=2pkg11v5cgbo) | [Wash lesson](https://archive.org/details/JPCM_52_1988?start=918) |   | 00:23:37.600
