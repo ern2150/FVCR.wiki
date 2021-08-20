@@ -31,7 +31,7 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [OH full](https://www.instagram.com/p/CKKnZm-hjRj) | [Billiards Commercial](https://youtu.be/0wuMrjnLMdE) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) | [notes from Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751398081) |
 | [The Badge Means You Care](https://www.instagram.com/p/CK7dhwVB6pi/) | [KPLC Police Promo](https://youtu.be/UFrPUjgagEs?t=14) |
 | [Squib Letterman](https://www.instagram.com/p/CK7dub5BXTj/) | [Savini on Letterman 1986](https://youtu.be/d_F_m0YlxG0?t=2666) |
-| [Your Hert](https://www.instagram.com/p/CKzE3n9h871/) | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26?t=41) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
+|  | [[Vortex#MY HERT]]
 | | [[Common Sources: Ninja Dragon (1985)#Photo Dart]]
 | [Defend your briefcase with the 10 master moves](https://www.instagram.com/p/CK7eZUJB-S-/) | [Defend Yourself with Cynthia Rothrock opening](https://www.youtube.com/watch?v=k2gyZ6ZFtuM) |
 | [Nog Meer twins](https://www.instagram.com/p/CK7ehbChopi/) | [Rivals of the Dragon II at 11:32](https://youtu.be/GhPmA6XbpsY?t=692)
