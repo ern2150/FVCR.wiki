@@ -41,7 +41,7 @@ Screenshots | Video Source | Music Source | Notes
 [brian chekov's gun](https://www.instagram.com/p/CNK-mQshI7X/) | Fatal Glory at ? |
 [sprites invade 8:52-3](https://www.instagram.com/p/CNK-5kChbXl/) [music by 8:53-4](https://www.instagram.com/p/CNK_DuaB83q/) | [MegaKidsTV ep 19900415 at 23:02](https://youtu.be/UbGXUP15Q-I?t=1382) | [SST Band - Phantasy Star III Theme](https://youtu.be/1FmGy6nyduk) | 
 [protracted spin...sit](https://www.instagram.com/p/CNLLSDohN_K/), [beard v brian](https://www.instagram.com/p/CNLLiSZBWxy/), [bike and/or die](https://www.instagram.com/p/CNLLuFWBLGE), [lady saves brian from pottymouth](https://www.instagram.com/p/CNLL-xlBnzW/), [die fluffy](https://www.instagram.com/p/CNLMIo5h5Or/) | Fatal Glory at ? | | all the same damn movie
-| [YOUR HERT](https://www.instagram.com/p/CKzE3n9h871/) | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26?t=41) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
+|  | [[Vortex#MY HERT]]
 [godzilla report sponsored by SEIYU](https://www.instagram.com/p/CNLMiwihDv3/) | [Godzilla Ad Block](https://youtu.be/H_q6TzBCtdA) |
 [purple v gordon place bets](https://www.instagram.com/p/CNLM0heBeom/) | [Royal Warriors at 53:45](https://youtu.be/QJAoIskM0RY?t=3225) |
 | [(22)](https://www.instagram.com/p/CKKqJMGhVfc) | [Science Show ep 22](https://archive.org/details/ScienceShow22) | ? | we sourced the bamboo! |
