@@ -52,7 +52,7 @@ Contents
 
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[Unknown Mountain Slate](https://www.instagram.com/p/CL0RbrRhXvo/?igshid=es07ittlgdw1) | (Credits appear to be for a Fuji TV airing 19820509 of the movie "The Proud Ones" as part of a regular movie block on this channel, and looking forward to next week's movie) |   | 00:23:15.500
+[Unknown Mountain Slate](https://www.instagram.com/p/CL0RbrRhXvo/?igshid=es07ittlgdw1) | (Credits from Fuji TV 19820509 movie "The Proud Ones", then advertising "Sun Rises Again" on 19820623?) |   | 00:23:15.500
 [Beer Suds](https://www.instagram.com/p/CL0RtOphRaV/?igshid=2pkg11v5cgbo) | [Wash lesson](https://archive.org/details/JPCM_52_1988?start=918) |   | 00:23:37.600
 [Born a Ninja Playground](https://www.instagram.com/p/CL0S3y9hqlg/?igshid=vzdp1hpfm0un) | [Born a Ninja Playground](https://youtu.be/JUQ_i4tOMO8?t=548) |   | 00:26:56.433
 [LONGER](https://www.instagram.com/p/CL0TS-7BMf2/?igshid=1elmik25k7c59) [SEASIDE TWILIGHT](https://www.instagram.com/p/CKKnpw1h7il/?igshid=15twgjjfxqvfw) | [(modified known)](https://archive.org/details/JOAX-TV_SignOff_1982?start=556) |   | 00:32:30.100
