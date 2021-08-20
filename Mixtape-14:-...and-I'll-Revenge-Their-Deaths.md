@@ -48,9 +48,10 @@ Contents
 
 [[Vortex#MY HERT]] 43s
 
+[[Common Sources: American Force 4 - Soldier Terminators (1988)#This Guys Got a Seiko]] 2:43
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[Warble beach 2](https://www.instagram.com/p/CL0RR22hidW/?igshid=qjietyql6cxh) | [Warble beach 2](https://youtu.be/JoUH3apz5RE?t=1540) |   | 00:20:32.900
 [Unknown Mountain Slate](https://www.instagram.com/p/CL0RbrRhXvo/?igshid=es07ittlgdw1) | ?? |   | 00:23:15.500
 [Beer Suds](https://www.instagram.com/p/CL0RtOphRaV/?igshid=2pkg11v5cgbo) | [Wash lesson](https://archive.org/details/JPCM_52_1988?start=918) |   | 00:23:37.600
 [Born a Ninja Playground](https://www.instagram.com/p/CL0S3y9hqlg/?igshid=vzdp1hpfm0un) | [Born a Ninja Playground](https://youtu.be/JUQ_i4tOMO8?t=548) |   | 00:26:56.433
