@@ -31,7 +31,7 @@ Screenshots | Video Source | Music Source | Notes
 [Olympic](https://www.instagram.com/p/CKcb1XuBu6m/?igshid=3ihwo31tkxe6) | [Olympic video logo](https://youtu.be/fKASB65a1As) | [Jean-Michel Jarre - Orient Express](https://www.youtube.com/watch?v=urwcXKY91y0&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=61) | 00:12:51.966
 [Cemetery Hostage Corridor](https://www.instagram.com/p/CL7KzQPhM1I/?igshid=1qvgn36tnns4o) | [Ninja Warriors from Beyond at 25:15](https://youtu.be/teJ48iWUO48?t=1515) | [Tangerine Dream - Horizon](https://youtu.be/I5x7wK7GDUs?t=910) | 00:13:02.099
 [Shadow Car Assassin](https://www.instagram.com/p/CL7K9laBVtY/?igshid=18i6unkrt3m9b) | [Unknown IFD?](?) |   | 00:16:53.699
-[Your Hert](https://www.instagram.com/p/CKzE3n9h871/) | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26?t=41) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | 00:17:37.800
+|  | [[Vortex#MY HERT]] |  | 00:17:37.800
 [Wat doe jij hier](https://www.instagram.com/p/CL7SEXSh0j0/?igshid=94k9mn3m50yb) | [Ninja Warriors from Beyond at 35:41](https://youtu.be/teJ48iWUO48?t=2141) |   | 00:19:00.800
 [GONG SHIN](https://www.instagram.com/p/CKcb89GB4dU/?igshid=1wbmtedbncwto) | [Ocean Shores video logo serpent](https://youtu.be/ETMZBuCew0o?t=16) |   | 00:19:19.433
 | | [[Common Sources: Ultraman 80 (1980)#GET MAD]] |   | 00:19:23.899
