@@ -73,7 +73,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 [QJIN Rentals](https://www.instagram.com/p/CMdBLjchTpE/) | [Job related commercials at +7:00](https://m.youtube.com/watch?v=BmFGHkUbQIM&t=420s) | | missing from "New"
 [Say it ain’t so](https://www.instagram.com/p/CMdBR7fB8WG/) | [ECWeezer](https://youtu.be/7Worj_jgjDA) | [Weezer - Say It Ain't So](https://www.youtube.com/watch?v=ENXvZ9YRjbo)
 [Chivalry ain’t dead](https://www.instagram.com/p/CMdBX92B1EE/) | [Golden Ninja Warrior at 31:11](https://youtu.be/NY05mY0Bxz4?t=1871)
-| [Your Hert](https://www.instagram.com/p/CKzE3n9h871/) | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26?t=41) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
+|  | [[Vortex#MY HERT]]
 [Yuko Mob](https://www.instagram.com/p/CMdBtjghaQE/), [Golgom plot](https://www.instagram.com/p/CL7U1uEhdpg/?igshid=kkkiexdsxwd) | [Kamen Rider Black ep 39 at 4:44](https://archive.org/details/699FPJPSIVW6PFIIQUUAD?start=284)
 [oxford assassins](https://www.instagram.com/p/CMdMT_MhdWX/) | [Ninja, Force of Assassins at 0:10](https://youtu.be/LuFh3cvOdgg?t=10) | [Azul y Negra - Isadora](https://www.youtube.com/watch?v=BLSMJnrXKDQ&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=246)
 [big wrestlers in Japan](https://www.instagram.com/p/CMdMdd1Bjcx/) | [1985 Super Power Wars promo](https://youtu.be/-HHR5e1s9_o) | [Meco - Star Wars Disco](https://www.youtube.com/watch?v=a3w6j-jOOXU&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=56) | missing from "New"
