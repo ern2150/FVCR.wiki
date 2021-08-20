@@ -61,7 +61,7 @@ push car go boom, lady ninja intervenes | [Vampire Raiders v Ninja Queen at 42:0
 kirby ambush | [Zombie v Ninja ~ 60:14](https://youtu.be/R-z5JCB7GZg?t=3614) | "You're pretty confident yourself" | 
 |  | [[Common Sources: Thunder of Gigantic Serpent (1988)#Kirby Nightclub]] |  | "That snake must be connected to the formula somehow" Kirby skidood from the other movie!
 painful piano, but cows are dull to music, henshin time | [Haunted House Elf at 85:22](https://youtu.be/O0A-U404Gng?t=5122) |
-| [YOUR HERT](https://www.instagram.com/p/CKzE3n9h871/) | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26?t=41) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
+|  | [[Vortex#MY HERT]]
 don't forget your wife | [Haunted House Elf at 87:42](https://youtu.be/O0A-U404Gng?t=5262) |
 knockoff power rangers | ? Venom Rangers ? | "Yum-sah, yum-sah... yooo moooooom"
 3 Head v Ginseng | [Three Head King at 76:32](https://youtu.be/Z9mhIyV3JQE?t=4592) | 
