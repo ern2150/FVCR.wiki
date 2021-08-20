@@ -19,3 +19,10 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Warble Beach](https://www.instagram.com/p/CL0Qx1whcxm/?igshid=1vccsls9huta) | [Soldier Terminators at 23:56](https://youtu.be/JoUH3apz5RE?t=1436) 
+
+### Hut Blows Up
+### This Guy's Got a Seiko
+#### Soldier Terminators 00:25:40
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[Warble beach 2](https://www.instagram.com/p/CL0RR22hidW/?igshid=qjietyql6cxh) | [Soldier Terminators at 25:40](https://youtu.be/JoUH3apz5RE?t=1540) |   
