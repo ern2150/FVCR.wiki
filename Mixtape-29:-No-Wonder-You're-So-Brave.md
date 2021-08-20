@@ -50,7 +50,7 @@ Terror Vortex | [Terrorvision at 15:31](https://youtu.be/F_5TUg9GOCo?t=931)
 | [Ninja Hill](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=xvot8t4p17kw), [Please Rise](https://www.instagram.com/p/CKcgifdB-L_/?igshid=1psryebf4tl5i) | [Ninja Kill at 83:56](https://youtu.be/_WN2sK0Jhz8?t=5036) | [Windham Hill Artists - Epilogue and Hymn](https://www.youtube.com/watch?v=mOa6Xl4Ep4I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=31) | 
 | [LATE STEVE](https://www.instagram.com/p/CKfZ2--hl9B/?igshid=133o80u5nsgqx) | [Ninja Commandments at 45:47](https://youtu.be/gaT6a9p5eFk?t=2747) |
 Canoe Catman Cardiac | [Ninja American Warrior at 7:24](https://youtu.be/qJw7meWUEDU?t=444)
-| [My Hert](https://www.instagram.com/p/CKzE3n9h871/) BRIEF | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26&t=41) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
+|  | [[Vortex#MY HERT]] |  | Interrupted...
 Attack Faked | [Ninja American Warrior at 9:05](https://youtu.be/qJw7meWUEDU?t=545)
 Pool Humans | [Ninja in the Killing Fields at 50:46](https://youtu.be/jkgc4Q0pM9A?t=3046)
 | [Your Hert](https://www.instagram.com/p/CKzE3n9h871/) CONTINUES | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26&t=59) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
