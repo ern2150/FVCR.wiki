@@ -38,7 +38,7 @@ Contents
 
 [[Common Sources: American Force 4 - Soldier Terminators (1988)#Stanners]] 2:11 
 
-[Japan Commercials including 7-Eleven](https://archive.org/details/JPCM_51_1988?start=652) 1:22 ([screenshots](https://www.instagram.com/p/CL0PboeBjbn/?igshid=9hu9hmhibo0b)), August 1988 broadcast on JOTX-TV
+[Commercials from Japan including 7-Eleven](https://archive.org/details/JPCM_51_1988?start=652) 1:22 ([screenshots](https://www.instagram.com/p/CL0PboeBjbn/?igshid=9hu9hmhibo0b)), August 1988 broadcast on JOTX-TV
 
 [[Common Sources: American Commando 2 - Hunting Express (1988)#Overlook Ambush]] 1:22
 
@@ -50,11 +50,12 @@ Contents
 
 [[Common Sources: American Force 4 - Soldier Terminators (1988)#This Guys Got a Seiko]] 2:43
 
-[Mystery Mountain Credits](https://www.instagram.com/p/CL0RbrRhXvo/?igshid=es07ittlgdw1) 3:41 (Credits from Fuji TV 19820509 movie "The Proud Ones", then advertising "Sun Rises Again" on 19820623?)
+[Mystery Mountain Credits](https://www.instagram.com/p/CL0RbrRhXvo/?igshid=es07ittlgdw1) 23s (Credits from Fuji TV 19820509 movie "The Proud Ones", then advertising "Sun Rises Again" on 19820623?)
+ 
+[Beer suds, Sapporo, Amex](https://archive.org/details/JPCM_52_1988?start=918) 3:10 ([screenshots](https://www.instagram.com/p/CL0RtOphRaV/?igshid=2pkg11v5cgbo))
 
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[Beer Suds](https://www.instagram.com/p/CL0RtOphRaV/?igshid=2pkg11v5cgbo) | [Wash lesson](https://archive.org/details/JPCM_52_1988?start=918) |   | 00:23:37.600
 [Born a Ninja Playground](https://www.instagram.com/p/CL0S3y9hqlg/?igshid=vzdp1hpfm0un) | [Born a Ninja Playground](https://youtu.be/JUQ_i4tOMO8?t=548) |   | 00:26:56.433
 [LONGER](https://www.instagram.com/p/CL0TS-7BMf2/?igshid=1elmik25k7c59) [SEASIDE TWILIGHT](https://www.instagram.com/p/CKKnpw1h7il/?igshid=15twgjjfxqvfw) | [(modified known)](https://archive.org/details/JOAX-TV_SignOff_1982?start=556) |   | 00:32:30.100
 [Supergun Docks](https://www.instagram.com/p/CL0UgL8hZKS/?igshid=13wkvjg2yaoba) | [Supergun Docks](https://youtu.be/mXSMybFBHiE?t=4683) |   | 00:32:31.467
