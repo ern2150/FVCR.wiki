@@ -31,7 +31,7 @@ Screenshots | Video Source | Music Source | Notes
 [BMX above and beyond](https://www.instagram.com/p/CNK67mXhAwB/) | [BMX Hot Rad Trick at 9:04](https://youtu.be/bbYaWrOFyds?t=544) | | starting with "free-style, free-style"
 | [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | [NICE BOATS in Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759111613) |
 [bikes go splash](https://www.instagram.com/p/CNK7S8KhQAe/) | Hot Rad Trick contd | |
-|[INTERRUPTING CROC](https://www.instagram.com/p/CL0XyljBGap/) | [Crocodile Fury at 6:53](https://youtu.be/z8U2VB5sX_U?t=413) | | |
+|  | [[Common Sources: Crocodile Fury (1988)#Interrupting Croc]]
 [OP BMX](https://www.instagram.com/p/CNK8GcnBAGD/) | Hot Rad Trick contd | |
 [fuck you brian](https://www.instagram.com/p/CNK8wplhRnB/) | Fatal Glory at ? |
 [dating style 8:31-4](https://www.instagram.com/p/CNK9Jf8BmOP/) | [MegaKidsTV ep 19900415 at 1:15](https://youtu.be/UbGXUP15Q-I?t=75) | 
