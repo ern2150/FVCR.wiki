@@ -8,9 +8,17 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Arale Chan Ep 211 00:05:53
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [Smoke break](https://www.instagram.com/p/CL0V8Uvh0_c/) | [Dr Slump 211 ad break at 5:53](https://archive.org/details/vintage-anime-original-broadcasts/%5BNantoRaws+-+Dougo13+Beta+HiFi+rip%5D+Dr.+Slump+%26+Arale-chan+211+(original+Japanese+broadcast)+%5B76CEE020%5D.mp4?start=353)
+| [Smoke break](https://www.instagram.com/p/CL0V8Uvh0_c/) | [Dr Slump 211 at 5:53](https://archive.org/details/vintage-anime-original-broadcasts/%5BNantoRaws+-+Dougo13+Beta+HiFi+rip%5D+Dr.+Slump+%26+Arale-chan+211+(original+Japanese+broadcast)+%5B76CEE020%5D.mp4?start=353)
 
+### Milo
+#### Arale Chan Ep 211 00:13:00
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [Milo ad break](https://www.instagram.com/p/CL0V8Uvh0_c/) | [Dr Slump 211 at 13:00](https://archive.org/details/vintage-anime-original-broadcasts/%5BNantoRaws+-+Dougo13+Beta+HiFi+rip%5D+Dr.+Slump+%26+Arale-chan+211+(original+Japanese+broadcast)+%5B76CEE020%5D.mp4?start=780)
 
-
-| [crack the world](https://www.instagram.com/p/CL0WSAUhwHA/?igshid=nmh2xw4p7wpc) |
+### Crack the world
+#### Arale Chan Ep 211 00:24:19
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|-
+| [crack the world](https://www.instagram.com/p/CL0WSAUhwHA/?igshid=nmh2xw4p7wpc) | [Dr Slump 211 at 24:19](https://github.com/ern2150/FVCR/wiki/archive.org/details/vintage-anime-original-broadcasts/%5BNantoRaws+-+Dougo13+Beta+HiFi+rip%5D+Dr.+Slump+%26+Arale-chan+211+(original+Japanese+broadcast)+%5B76CEE020%5D.mp4?start=1459)
 
