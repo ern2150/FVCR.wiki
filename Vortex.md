@@ -121,6 +121,12 @@ See [[Common Sources: Ninja Terminator (1985)#Vortex 2YL8RHK]]
 #### TEN YEARS LATER
 See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 
+### Hanabi
+#### JOAX-TV Sign-off 00:09:16
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [Hanabi](https://www.instagram.com/p/CL0TS-7BMf2/?igshid=1elmik25k7c59) | [JOAX-TV sign-off at 9:16](https://archive.org/details/JOAX-TV_SignOff_1982?start=556) | (see below) | (leads into Seaside)
+
 ### Seaside
 #### JOAX-TV Sign-off 00:10:10
 | Screenshots | Video Source | Music Source | Notes |
