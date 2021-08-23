@@ -64,6 +64,6 @@ Version studied: 20200102 (Archive), Length: 01:21:30, contents:
 | [Junker v Robot](https://www.instagram.com/p/CKzE_VyhJTH/) | [Dragon Ball Korea from 84:16 til 88:50](https://youtu.be/BTZ1DPoK_OI?t=5056) |
 | [OH!](https://www.instagram.com/p/CKKp8eVhIAY) | ibid | ibid | 
 | [Napoleon Ninjamite is Michael Myers in](https://www.instagram.com/p/CKzFON4BTPT/) | [Ninja American Warrior til 3:40](https://youtu.be/qJw7meWUEDU) | ? |
-| [Camo v Straw Men, Rando walks up](https://www.instagram.com/p/CKzFT9JhbSU/) | [Born a Ninja at 82:41](https://youtu.be/jeul6BeOrhc?t=4941) | ? | jug n bass? |
+|  | [[Common Sources: Born a Ninja (1988)#Clear the shot]]
 | [Cap Trap, Airshaft, Cap Chap](https://www.instagram.com/p/CKzFaxHhh38/) | [Ninja American Warrior from 54:50](https://youtu.be/qJw7meWUEDU?t=3290) | [A-Ha - Sun Always Shines on TV](https://www.youtube.com/watch?v=a3ir9HC9vYg&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=57), [Tangerine Dream - Airshaft](https://www.youtube.com/watch?v=bSPvnJptyQU&list=PLlW6-KX5Nzeo9WnW27O1n2cQ4uHqQRkUJ&index=185) |
 | [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  [in all mixtapes including 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759873793) |
