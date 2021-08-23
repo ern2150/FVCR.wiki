@@ -61,7 +61,7 @@ Version 20200423 (Archive) Length: 01:08:50, contents:
 |  | [[Common Sources: Thunder of Gigantic Serpent (1988)#Mosler vs small crowd]]
 | [Tiny Ninja Teleportation Trouble](https://www.instagram.com/p/CKkIXjPBdTs/?igshid=rkl7c37nxu07) | [Thunder Kids 2: Wonderful Mission at 64:00](https://youtu.be/Xfy-lJ-74Ws?t=3840) |
 | [Gordon recovers Catastrophe sword](https://www.instagram.com/p/CKkIok7h87q/?igshid=msw8qj16yp0) | [Ninja Strike Force at 84:20](https://youtu.be/4TrHv7-9whQ?t=5060) | ?CrazyZoq-Fot-PiqSong?,[Alphaville - Sounds Like a Melody](https://www.youtube.com/watch?v=8COJPsHiVH8&list=PLJtR8g5T43rswvQtnj7YwHNckhZT8oMXc&index=145) | |
-| [April O’Neil wins](https://www.instagram.com/p/CKKw7sDBW8J) | ? | [David Sanborn - The Dream](https://open.spotify.com/track/2mJ7KstZWE9LBtJwB4CLNT?si=PacsM9BITZS578_kdVXwdg) | Indy 500 [also in Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751827257) |
+|  | [[Vortex#INDY 500]]
 | [Hert plate Satanist vs Canadian Gi](https://www.instagram.com/p/CKkJTHKhqni/?igshid=i2zodzs6915v) | [Thunder Kids 3 at end](https://youtu.be/dfN7ABB16zY?t=4369) |
 | [Bun Bois Beat Butt (but flee females)](https://www.instagram.com/p/CKkJ9AKhRbv/?igshid=kmah3bmf9tgk) | [Thunder Kids Golden Adventure at 20:24](https://youtu.be/Z4xIVGsImNw?t=1224) |
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [reacts](https://youtu.be/0wuMrjnLMdE?t=6) | ibid | Y'know from the billiards thing earlier |
