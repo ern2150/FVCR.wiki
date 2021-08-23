@@ -60,9 +60,10 @@ Mystery Mountain Credits 23s ([screenshots](https://www.instagram.com/p/CL0RbrRh
 
 [American Force 2 - Untouchable Glory at 1:18:05](https://youtu.be/mXSMybFBHiE?t=4685) 6:00 (!) ([screenshots](https://www.instagram.com/p/CL0UgL8hZKS/))
 
+[[Common Sources: Crocodile Fury (1988)#Croc Wrasslin]] 1:33
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[Crocodile Fury Interlude ](https://www.instagram.com/p/CL0VLGUhVXk/?igshid=1u44t7w8i1vwq) | [(modified known)](https://youtu.be/z8U2VB5sX_U?t=4271) |   | 00:39:45.233
 [Dr Slump ad block](https://www.instagram.com/p/CL0V8Uvh0_c/?igshid=1c2r7oiftohx5),[crack the world](https://www.instagram.com/p/CL0WSAUhwHA/?igshid=nmh2xw4p7wpc) | [miki house slate](https://archive.org/details/vintage-anime-original-broadcasts/%5BNantoRaws+-+Dougo13+Beta+HiFi+rip%5D+Dr.+Slump+%26+Arale-chan+211+(original+Japanese+broadcast)+%5B76CEE020%5D.mp4) |   | 00:40:03.134
 [Dk Strat Meets Warble Beach](https://www.instagram.com/p/CL0W0TMh5m3/?igshid=skpdfukfpmpe) | [Dk Strat Meets Warble Beach](https://youtu.be/JoUH3apz5RE?t=2663) |   | 00:46:42.033
 [Boomerang](https://www.instagram.com/p/CLxZYG3hvEb/?igshid=7h7cg698hcu3) | [(recurring)](https://www.youtube.com/watch?v=msrPlXqLJUM) |   | 00:52:34.667
