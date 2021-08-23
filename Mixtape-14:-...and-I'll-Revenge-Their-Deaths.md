@@ -66,9 +66,10 @@ Mystery Mountain Credits 23s ([screenshots](https://www.instagram.com/p/CL0RbrRh
 
 [[Common Sources: American Force 4 - Soldier Terminators (1988)#Foolish Mistake]] 5:52
 
+[[Vortex#BOOMERANG]] 1:24
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[Boomerang](https://www.instagram.com/p/CLxZYG3hvEb/?igshid=7h7cg698hcu3) | [(recurring)](https://www.youtube.com/watch?v=msrPlXqLJUM) |   | 00:52:34.667
 [Dk Strat? Eyepatch turns tables](https://www.instagram.com/p/CL0XOrKh2Lt/?igshid=kgpaz612zz8a) | [Dk Strat? Eyepatch turns tables](https://youtu.be/JoUH3apz5RE?t=3376) |   | 00:54:07.500
 [PROJECTOR DISCUSSION TOMATO TOWER](https://www.instagram.com/p/CKKxOZzB2Ro/?igshid=13xl5htwlimmg) [goes on location](https://www.instagram.com/p/CL0XiWrBEPj/?igshid=14ming4w6oqp9) | (modified recurring) |   | 00:56:51.867
 [Croc Fury 2](https://www.instagram.com/p/CL0XyljBGap/?igshid=1x5v1ct6gus2o) | [Croc Fury 2](https://youtu.be/z8U2VB5sX_U?t=413) |   | 00:59:10.267
