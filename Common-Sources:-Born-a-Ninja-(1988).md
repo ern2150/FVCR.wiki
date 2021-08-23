@@ -6,6 +6,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Born a Ninja Playground](https://www.instagram.com/p/CL0S3y9hqlg/?igshid=vzdp1hpfm0un) | [Born a Ninja at 9:08](https://youtu.be/JUQ_i4tOMO8?t=548)
 
+### Boing
+#### Born a Ninja 01:05:29
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[Born a Ninja](https://www.instagram.com/p/CL0ZFYfBW4i/?igshid=1f4eegxj6af4t), [Die a Ninja](https://www.instagram.com/p/CL0ZLVOBujZ/?igshid=bh30qoo4nccs) | [Born a Ninja at 75:29](https://youtu.be/J1YLNQtm7mc?t=3929)
+
 ### Clear the shot
 ### Ninjus Interruptus
 #### Born a Ninja 01:22:41
