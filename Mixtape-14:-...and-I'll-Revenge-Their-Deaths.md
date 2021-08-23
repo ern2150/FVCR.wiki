@@ -92,5 +92,5 @@ Mystery Mountain Credits 23s ([screenshots](https://www.instagram.com/p/CL0RbrRh
 
 [[Common Sources: American Force 4 - Soldier Terminators (1988)#MORE WARBLE]] 26s
 
-[[Vorex#BERL]] 46s
+[[Vortex#BERL]] 46s
 
