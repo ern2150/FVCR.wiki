@@ -1,0 +1,23 @@
+AKA Cobra vs Ninja
+
+### Credits
+#### Cobra against Ninja 00:00:28
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[Stu v Fro](https://www.instagram.com/p/CL0bU4ThvoR/?igshid=a1y5ikj6cq8s)| [Cobra vs Ninja at 0:28](https://youtu.be/KwJkzmO29XI?t=28)
+
+### Alfred Pears
+### Jimmy Bosco
+### Bella Chumpon
+### Henry Wang
+### Fred Tang
+#### Cobra against Ninja 00:00:34
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[Stu v Fro](https://www.instagram.com/p/CL0bU4ThvoR/?igshid=a1y5ikj6cq8s) | [Cobra vs Ninja at 0:34](https://youtu.be/KwJkzmO29XI?t=34)
+
+### Stu vs Fro
+#### Cobra against Ninja 00:00:55
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[Stu v Fro](https://www.instagram.com/p/CL0bU4ThvoR/?igshid=a1y5ikj6cq8s), [Credits](https://www.instagram.com/p/CL0be-Jhhde/?igshid=59wgffbpg0vn) | [Cobra vs Ninja at 0:55](https://youtu.be/KwJkzmO29XI?t=55)
