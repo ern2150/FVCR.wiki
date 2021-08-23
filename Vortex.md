@@ -117,6 +117,9 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 #### TWO YEARS LATER HONG KONG
 See [[Common Sources: Ninja Terminator (1985)#Vortex 2YL8RHK]]
 
+### ALFRED PEARS
+See [[Common Sources: Cobra against Ninja (1987)#Alfred Pears]]
+
 ### 10 YEARS LATER
 #### TEN YEARS LATER
 See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
