@@ -59,7 +59,7 @@ Screenshots | Video Source | Music Source | Notes
 [CM Cruise](https://www.instagram.com/p/CL7WV8lh6wK/?igshid=vt87w0vojatu) | [Cruise]() |   | 00:33:54.499
 [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | 00:34:47.000
 [Nature Confrontation](https://www.instagram.com/p/CL7XCc_B3ab/?igshid=18j4bjjxn6156) | [Super Power at 32:05](https://youtu.be/zxqrSmkKkUk?t=1925) |   | 00:36:04.899
-[CHAMP](https://www.instagram.com/p/CLW92a6hdDZ/?igshid=m9jxjs0vuj80) | [(recurring)](https://archive.org/details/JPCM_43_1982) |   | 00:39:45.200
+|  | [[Vortex#CHAMP]] |  | 00:39:45.200
 [Dining Room Fight 1](https://www.instagram.com/p/CL7Xo4ihN-R/?igshid=upcdgs7aeupw) | [Ninja The Protector at 75:57](https://youtu.be/YT2yIPj0jhs?t=4557) |   | 00:40:00.166
 [GOODTIMES](https://www.instagram.com/p/CLWwHyvBf3U/?igshid=17rs7bno549wa) | [(known)](https://youtu.be/PKZ7N3xJbvE?t=77) |   | 00:42:24.200
 [Dining Room Fight 2](https://www.instagram.com/p/CL7X5HNBMNj/?igshid=kfod0b859klf) | [Ninja The Protector at 78:20](https://youtu.be/YT2yIPj0jhs?t=4700) |   | 00:42:54.299
