@@ -62,9 +62,10 @@ Mystery Mountain Credits 23s ([screenshots](https://www.instagram.com/p/CL0RbrRh
 
 [[Common Sources: Crocodile Fury (1988)#Croc Wrasslin]] 1:33
 
+[[Common Sources: Dr. Slump Arale-Chan (1981)#Miki House Slate]], [[Common Sources: Dr. Slump Arale-Chan (1981)#Smoke Break]], [[Common Sources: Dr. Slump Arale-Chan (1981)#Milo]], [[Common Sources: Dr. Slump Arale-Chan (1981)#Wrestler Attacks Slump]], [[Common Sources: Dr. Slump Arale-Chan (1981)#Ra men]], [[Common Sources: Dr. Slump Arale-Chan (1981)#Crack the World]] 6:35 (!)
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[Dr Slump ad block](https://www.instagram.com/p/CL0V8Uvh0_c/?igshid=1c2r7oiftohx5),[crack the world](https://www.instagram.com/p/CL0WSAUhwHA/?igshid=nmh2xw4p7wpc) | [miki house slate](https://archive.org/details/vintage-anime-original-broadcasts/%5BNantoRaws+-+Dougo13+Beta+HiFi+rip%5D+Dr.+Slump+%26+Arale-chan+211+(original+Japanese+broadcast)+%5B76CEE020%5D.mp4) |   | 00:40:03.134
 [Dk Strat Meets Warble Beach](https://www.instagram.com/p/CL0W0TMh5m3/?igshid=skpdfukfpmpe) | [Dk Strat Meets Warble Beach](https://youtu.be/JoUH3apz5RE?t=2663) |   | 00:46:42.033
 [Boomerang](https://www.instagram.com/p/CLxZYG3hvEb/?igshid=7h7cg698hcu3) | [(recurring)](https://www.youtube.com/watch?v=msrPlXqLJUM) |   | 00:52:34.667
 [Dk Strat? Eyepatch turns tables](https://www.instagram.com/p/CL0XOrKh2Lt/?igshid=kgpaz612zz8a) | [Dk Strat? Eyepatch turns tables](https://youtu.be/JoUH3apz5RE?t=3376) |   | 00:54:07.500
