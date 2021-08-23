@@ -154,6 +154,12 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 |-------------|--------------|--------------|-------|
 | [PROJECTOR DISCUSSION TOMATO TOWER](https://www.instagram.com/p/CKKxOZzB2Ro/) | ??
 
+### CHAMP
+### ASACO
+#### JOAX-TV 1982-08-08 +00:00:05
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [CHAMP](https://www.instagram.com/p/CLW92a6hdDZ/?igshid=m9jxjs0vuj80) | [JOAX-TV commercial block](https://archive.org/details/JPCM_43_1982?start=5) |
 
 ### 22
 ### Bamboo
