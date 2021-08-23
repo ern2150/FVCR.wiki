@@ -26,3 +26,11 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Warble beach 2](https://www.instagram.com/p/CL0RR22hidW/?igshid=qjietyql6cxh) | [Soldier Terminators at 25:40](https://youtu.be/JoUH3apz5RE?t=1540) |   
+
+
+### Foolish Mistake
+### Friendly Fire
+#### Soldier Terminators 00:44:25
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[Dk Strat Meets Warble Beach](https://www.instagram.com/p/CL0W0TMh5m3/?igshid=skpdfukfpmpe) | [Soldier Terminators at 44:25](https://youtu.be/JoUH3apz5RE?t=2663)
