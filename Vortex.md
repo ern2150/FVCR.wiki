@@ -139,6 +139,12 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 |-------------|--------------|--------------|-------|
 | [Your Hert](https://www.instagram.com/p/CKzE3n9h871/) | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26?t=41) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=xh3zxFf2Y8I) | Shimmy |
 
+### BOOMERANG
+#### Young Song Festival 1977-05-05 +00:00:00
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [Boomerang](https://www.instagram.com/p/CLxZYG3hvEb/?igshid=7h7cg698hcu3) | [Hideki Saijo performance of Boomerang Street on Young Song Festival](https://www.youtube.com/watch?v=msrPlXqLJUM) 
+
 ### PROJECTOR
 #### TOMATO TOWER MOMOYA
 | Screenshots | Video Source | Music Source | Notes |
