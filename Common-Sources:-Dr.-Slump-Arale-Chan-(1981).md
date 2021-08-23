@@ -2,7 +2,7 @@
 #### Arale Chan Ep 211 00:01:09
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [Intro](https://www.instagram.com/p/CMc3bhShVg5/) | [intro](https://archive.org/details/vintage-anime-original-broadcasts/%5BNantoRaws+-+Dougo13+Beta+HiFi+rip%5D+Dr.+Slump+%26+Arale-chan+211+(original+Japanese+broadcast)+%5B76CEE020%5D.mp4) | [Marching Intro "Waiwai Koushinkyoku"](https://www.youtube.com/watch?v=eQtdpenKC-A) 
+|  | [intro](https://archive.org/details/vintage-anime-original-broadcasts/%5BNantoRaws+-+Dougo13+Beta+HiFi+rip%5D+Dr.+Slump+%26+Arale-chan+211+(original+Japanese+broadcast)+%5B76CEE020%5D.mp4) | [Marching Intro "Waiwai Koushinkyoku"](https://www.youtube.com/watch?v=eQtdpenKC-A) 
 
 ### Miki House Slate
 #### Arale Chan Ep 211 00:01:09
@@ -28,17 +28,17 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Slump Dazed](https://www.instagram.com/p/CL0V8Uvh0_c/) | [Dr Slump 211 at 16:47](https://archive.org/details/vintage-anime-original-broadcasts/%5BNantoRaws+-+Dougo13+Beta+HiFi+rip%5D+Dr.+Slump+%26+Arale-chan+211+(original+Japanese+broadcast)+%5B76CEE020%5D.mp4?start=1007)
 
+### Crack the World
+#### Arale Chan Ep 211 00:21:08
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|-
+|  | [Dr Slump 211 at 21:08](https://github.com/ern2150/FVCR/wiki/archive.org/details/vintage-anime-original-broadcasts/%5BNantoRaws+-+Dougo13+Beta+HiFi+rip%5D+Dr.+Slump+%26+Arale-chan+211+(original+Japanese+broadcast)+%5B76CEE020%5D.mp4?start=1268)
+
 ### Lariato
 #### Arale Chan Ep 211 00:24:19
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|-
 | [Lariato](https://www.instagram.com/p/CMc3bhShVg5/) | [Dr Slump 211 at 24:19](https://github.com/ern2150/FVCR/wiki/archive.org/details/vintage-anime-original-broadcasts/%5BNantoRaws+-+Dougo13+Beta+HiFi+rip%5D+Dr.+Slump+%26+Arale-chan+211+(original+Japanese+broadcast)+%5B76CEE020%5D.mp4?start=1459)
-
-### Crack the World
-#### Arale Chan Ep 211 00:24:19
-Screenshot | Video Source | Music Source(s) | Notes
--|-|-|-
-| [Crack the world](https://www.instagram.com/p/CMc3bhShVg5/) | [Dr Slump 211 at 24:19](https://github.com/ern2150/FVCR/wiki/archive.org/details/vintage-anime-original-broadcasts/%5BNantoRaws+-+Dougo13+Beta+HiFi+rip%5D+Dr.+Slump+%26+Arale-chan+211+(original+Japanese+broadcast)+%5B76CEE020%5D.mp4?start=1459)
 
 ### Ra men
 ### AAAAAHHHH
