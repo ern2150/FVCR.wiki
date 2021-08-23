@@ -72,10 +72,10 @@ Mystery Mountain Credits 23s ([screenshots](https://www.instagram.com/p/CL0RbrRh
 
 [[Vortex#PROJECTOR]] 2:20 (extended, looking at agricultural work including wetlands, leading to...)
 
+[[Common Sources: Crocodile Fury (1988)#Interrupting Croc]] 1:13
 
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[Croc Fury 2](https://www.instagram.com/p/CL0XyljBGap/?igshid=1x5v1ct6gus2o) | [Croc Fury 2](https://youtu.be/z8U2VB5sX_U?t=413) |   | 00:59:10.267
 [Bamboo (22)](https://www.instagram.com/p/CKKqJMGhVfc/?igshid=1g23hojsjia7m) | [(recurring)](https://archive.org/details/ScienceShow22?start=45) |   | 01:00:21.333
 [Born a Ninja](https://www.instagram.com/p/CL0ZFYfBW4i/?igshid=1f4eegxj6af4t), [Die a Ninja](https://www.instagram.com/p/CL0ZLVOBujZ/?igshid=bh30qoo4nccs) | [diff youtube source less ads music id](https://youtu.be/J1YLNQtm7mc?t=3929) |   | 01:00:36.200
 [Ad block](https://www.instagram.com/p/CL0ZmC3h_he/?igshid=x01pkx9np6nh), [Full House slate](https://www.instagram.com/p/CL0Z1fthPwK/?igshid=pkcidjuxeeq6)  | [begin mazda equestrian](https://archive.org/details/1980_CM_2_80s_Japanese_Commercials_part_2_Fuji_TV_March_1983) |   | 01:11:13.033
