@@ -168,6 +168,14 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 |-------------|--------------|--------------|-------|
 | [doot doot 22 bamboo](https://www.instagram.com/p/CKKqJMGhVfc) | [Science Show ep 22 at 0:44](https://ia802903.us.archive.org/12/items/ScienceShow22/ScienceShow22.ogv) | ? | we sourced the bamboo! |
 
+### INDY 500
+### THE DREAM
+### APRIL O'NEIL WINS
+#### JOKR-TV Signoff 1988-05-29 00:00:00
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [April O’Neil wins](https://www.instagram.com/p/CKKw7sDBW8J) | [JOKR-TV Signoff](https://archive.org/details/JOKRTVSignOff19880539) | [David Sanborn - The Dream](https://open.spotify.com/track/2mJ7KstZWE9LBtJwB4CLNT?si=PacsM9BITZS578_kdVXwdg) | Indy 500 [also in Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751827257) |
+
 ### BERL
 #### GREATEST SPORTS LEGENDS
 | Screenshots | Video Source | Music Source | Notes |
