@@ -88,9 +88,10 @@ Mystery Mountain Credits 23s ([screenshots](https://www.instagram.com/p/CL0RbrRh
 
 [[Vortex#INDY 500]] 34s
 
+[[Common Sources: Cobra against Ninja (1987)#and Ill Revenge Their Deaths]] 3:58 (title drop)
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[Hotdog Gordon](https://www.instagram.com/p/CL0cyexBl84/?igshid=4n5b8h6w7qo2) [vs Stuart](https://www.instagram.com/p/CL0c4LLhptn/?igshid=ot2yw5duggh9) | [contains title drop](https://youtu.be/KwJkzmO29XI?t=4950) |   | 01:19:24.033
 [Warble Beach 3](https://www.instagram.com/p/CL0dAWuBPo2/?igshid=fak32kdyftfh) | [Warble Beach 3](https://youtu.be/JoUH3apz5RE?t=1446) |   | 01:23:21.166
 [BERL](https://www.instagram.com/p/CKKxatiBWlr/?igshid=tep9qjus9op6) | [(known)](https://twitter.com/i/status/1036818768461275136) |   | 01:23:51.067
 
