@@ -54,9 +54,10 @@ Mystery Mountain Credits 23s ([screenshots](https://www.instagram.com/p/CL0RbrRh
  
 [Beer suds, Sapporo, Amex](https://archive.org/details/JPCM_52_1988?start=918) 3:10 ([screenshots](https://www.instagram.com/p/CL0RtOphRaV/?igshid=2pkg11v5cgbo))
 
+[[Common Sources: Born a Ninja (1988)#Playground]] 4:39
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[Born a Ninja Playground](https://www.instagram.com/p/CL0S3y9hqlg/?igshid=vzdp1hpfm0un) | [Born a Ninja Playground](https://youtu.be/JUQ_i4tOMO8?t=548) |   | 00:26:56.433
 [LONGER](https://www.instagram.com/p/CL0TS-7BMf2/?igshid=1elmik25k7c59) [SEASIDE TWILIGHT](https://www.instagram.com/p/CKKnpw1h7il/?igshid=15twgjjfxqvfw) | [(modified known)](https://archive.org/details/JOAX-TV_SignOff_1982?start=556) |   | 00:32:30.100
 [Supergun Docks](https://www.instagram.com/p/CL0UgL8hZKS/?igshid=13wkvjg2yaoba) | [Supergun Docks](https://youtu.be/mXSMybFBHiE?t=4683) |   | 00:32:31.467
 [Crocodile Fury Interlude ](https://www.instagram.com/p/CL0VLGUhVXk/?igshid=1u44t7w8i1vwq) | [(modified known)](https://youtu.be/z8U2VB5sX_U?t=4271) |   | 00:39:45.233
