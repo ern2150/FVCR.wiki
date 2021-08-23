@@ -1,0 +1,16 @@
+### Miki House Slate
+#### Arale Chan Ep 211 00:01:09
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [Dr Slump ad block](https://www.instagram.com/p/CL0V8Uvh0_c/) | [Dr Slump 211 ad break at 1:09](https://archive.org/details/vintage-anime-original-broadcasts/%5BNantoRaws+-+Dougo13+Beta+HiFi+rip%5D+Dr.+Slump+%26+Arale-chan+211+(original+Japanese+broadcast)+%5B76CEE020%5D.mp4?start=69)
+
+### Smoke Break
+#### Arale Chan Ep 211 00:05:53
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [Smoke break(https://www.instagram.com/p/CL0V8Uvh0_c/) | [Dr Slump 211 ad break at 5:53](https://archive.org/details/vintage-anime-original-broadcasts/%5BNantoRaws+-+Dougo13+Beta+HiFi+rip%5D+Dr.+Slump+%26+Arale-chan+211+(original+Japanese+broadcast)+%5B76CEE020%5D.mp4?start=353)
+
+
+
+| [crack the world](https://www.instagram.com/p/CL0WSAUhwHA/?igshid=nmh2xw4p7wpc) |
+
