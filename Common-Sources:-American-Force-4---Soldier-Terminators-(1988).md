@@ -34,3 +34,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Dk Strat Meets Warble Beach](https://www.instagram.com/p/CL0W0TMh5m3/?igshid=skpdfukfpmpe) | [Soldier Terminators at 44:25](https://youtu.be/JoUH3apz5RE?t=2663)
+
+### Cast Fakeout
+#### Soldier Terminators 00:56:16
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[Dk Strat Eyepatch turns tables](https://www.instagram.com/p/CL0XOrKh2Lt/?igshid=kgpaz612zz8a) | [Soldier Terminators at 56:16](https://youtu.be/JoUH3apz5RE?t=3376)
