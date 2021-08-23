@@ -56,10 +56,12 @@ Mystery Mountain Credits 23s ([screenshots](https://www.instagram.com/p/CL0RbrRh
 
 [[Common Sources: Born a Ninja (1988)#Playground]] 4:39
 
+[[Vortex#Hanabi]] 1:04 (Pre-aside in the twilight)
+
+[American Force 2 - Untouchable Glory at 1:18:05](https://youtu.be/mXSMybFBHiE?t=4685) 6:00 (!) ([screenshots](https://www.instagram.com/p/CL0UgL8hZKS/))
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[LONGER](https://www.instagram.com/p/CL0TS-7BMf2/?igshid=1elmik25k7c59) [SEASIDE TWILIGHT](https://www.instagram.com/p/CKKnpw1h7il/?igshid=15twgjjfxqvfw) | [(modified known)](https://archive.org/details/JOAX-TV_SignOff_1982?start=556) |   | 00:32:30.100
-[Supergun Docks](https://www.instagram.com/p/CL0UgL8hZKS/?igshid=13wkvjg2yaoba) | [Supergun Docks](https://youtu.be/mXSMybFBHiE?t=4683) |   | 00:32:31.467
 [Crocodile Fury Interlude ](https://www.instagram.com/p/CL0VLGUhVXk/?igshid=1u44t7w8i1vwq) | [(modified known)](https://youtu.be/z8U2VB5sX_U?t=4271) |   | 00:39:45.233
 [Dr Slump ad block](https://www.instagram.com/p/CL0V8Uvh0_c/?igshid=1c2r7oiftohx5),[crack the world](https://www.instagram.com/p/CL0WSAUhwHA/?igshid=nmh2xw4p7wpc) | [miki house slate](https://archive.org/details/vintage-anime-original-broadcasts/%5BNantoRaws+-+Dougo13+Beta+HiFi+rip%5D+Dr.+Slump+%26+Arale-chan+211+(original+Japanese+broadcast)+%5B76CEE020%5D.mp4) |   | 00:40:03.134
 [Dk Strat Meets Warble Beach](https://www.instagram.com/p/CL0W0TMh5m3/?igshid=skpdfukfpmpe) | [Dk Strat Meets Warble Beach](https://youtu.be/JoUH3apz5RE?t=2663) |   | 00:46:42.033
