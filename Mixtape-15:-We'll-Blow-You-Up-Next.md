@@ -53,7 +53,7 @@ Screenshots | Video Source | Music Source | Notes
 [five star squad](https://www.instagram.com/p/CNLPk4IBerO/) | [Dairanger theme for ep 23](https://archive.org/details/01KamenRider28/04+-+Dairanger+23.mp4) | 
 [puppets love guitar](https://www.instagram.com/p/CNLVhWmBUhZ/) | [Tony's appearance on Pure Rock](https://www.youtube.com/watch?v=o77irg095bA) | Tony McAlpine - Tears of the Sahara 
 [abbott v gordon](https://www.instagram.com/p/CNLV9KnhdUQ/), [axe v chain](https://www.instagram.com/p/CNLWq-5BnfB/), [bomb backfires](https://www.instagram.com/p/CNLW58lBnfI/) | [Royal Warriors at 86:03](https://youtu.be/QJAoIskM0RY?t=5163) |
-| [April O’Neil wins](https://www.instagram.com/p/CKKw7sDBW8J) | [JOKR-TV Sign-off with 1988 Indy 500 Footage](https://archive.org/details/JOKRTVSignOff19880539) | [David Sanborn - The Dream](https://open.spotify.com/track/2mJ7KstZWE9LBtJwB4CLNT?si=PacsM9BITZS578_kdVXwdg) | Indy 500 [also in Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751827257) |
+|  | [[Vortex#INDY 500]]
 [mis-led by seller](https://www.instagram.com/p/CNLXiG4BkDG/), [missled by buyer](https://www.instagram.com/p/CNLXzCUh6HE/) | Fatal Glory at ? 
 [low-poly bazooka'd](https://www.instagram.com/p/CNLYGbxh5q4/), [slashed](https://www.instagram.com/p/CNLYXD7BIVJ/) | [Changeman ep 5 at 12:00](https://archive.org/details/01KamenRiderStronger31/02+-+Changeman+05.mp4?start=720) | 
 [CATMAN grenaded?](https://www.instagram.com/p/CNLYmoyh_3j/), [ALLEY-OOP](https://www.instagram.com/p/CNLY-RBh8Mj/), [CATMAN grenades back](https://www.instagram.com/p/CNLZJReBPGT/) | [CATMAN in Boxer's Blow at 85:00](https://youtu.be/DcRJ8hxTnDE?t=5100) |
