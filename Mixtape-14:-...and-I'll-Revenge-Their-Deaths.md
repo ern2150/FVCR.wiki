@@ -64,9 +64,10 @@ Mystery Mountain Credits 23s ([screenshots](https://www.instagram.com/p/CL0RbrRh
 
 [[Common Sources: Dr. Slump Arale-Chan (1981)#Miki House Slate]], [[Common Sources: Dr. Slump Arale-Chan (1981)#Smoke Break]], [[Common Sources: Dr. Slump Arale-Chan (1981)#Milo]], [[Common Sources: Dr. Slump Arale-Chan (1981)#Wrestler Attacks Slump]], [[Common Sources: Dr. Slump Arale-Chan (1981)#Ra men]], [[Common Sources: Dr. Slump Arale-Chan (1981)#Crack the World]] 6:35 (cumulative)
 
+[[Common Sources: American Force 4 - Soldier Terminators (1988)#Foolish Mistake]] 5:52
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[Dk Strat Meets Warble Beach](https://www.instagram.com/p/CL0W0TMh5m3/?igshid=skpdfukfpmpe) | [Dk Strat Meets Warble Beach](https://youtu.be/JoUH3apz5RE?t=2663) |   | 00:46:42.033
 [Boomerang](https://www.instagram.com/p/CLxZYG3hvEb/?igshid=7h7cg698hcu3) | [(recurring)](https://www.youtube.com/watch?v=msrPlXqLJUM) |   | 00:52:34.667
 [Dk Strat? Eyepatch turns tables](https://www.instagram.com/p/CL0XOrKh2Lt/?igshid=kgpaz612zz8a) | [Dk Strat? Eyepatch turns tables](https://youtu.be/JoUH3apz5RE?t=3376) |   | 00:54:07.500
 [PROJECTOR DISCUSSION TOMATO TOWER](https://www.instagram.com/p/CKKxOZzB2Ro/?igshid=13xl5htwlimmg) [goes on location](https://www.instagram.com/p/CL0XiWrBEPj/?igshid=14ming4w6oqp9) | (modified recurring) |   | 00:56:51.867
