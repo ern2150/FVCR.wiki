@@ -82,9 +82,10 @@ Mystery Mountain Credits 23s ([screenshots](https://www.instagram.com/p/CL0RbrRh
 
 [[Common Sources: Cobra against Ninja (1987)#Alfred Pears]] 2:30 
 
+[[Vortex#CHAMP]] 27s
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[CHAMP](https://www.instagram.com/p/CLW92a6hdDZ/?igshid=m9jxjs0vuj80) | [(recurring)](https://archive.org/details/JPCM_43_1982) |   | 01:17:08.233
 [Gordon Hotdog v Oreo](https://www.instagram.com/p/CL0b4Aih7Kv/?igshid=18rkf2se6g1qj) | [Gordon Hotdog v Oreo](https://youtu.be/KwJkzmO29XI?t=2758) |   | 01:17:11.067
 [INDY 500 DREAM](https://www.instagram.com/p/CKKw7sDBW8J/?igshid=19uxzb7y115pg) | [(known)](https://archive.org/details/JOKRTVSignOff19880539) |   | 01:18:50.233
 [Hotdog Gordon](https://www.instagram.com/p/CL0cyexBl84/?igshid=4n5b8h6w7qo2) [vs Stuart](https://www.instagram.com/p/CL0c4LLhptn/?igshid=ot2yw5duggh9) | [contains title drop](https://youtu.be/KwJkzmO29XI?t=4950) |   | 01:19:24.033
