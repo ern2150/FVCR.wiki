@@ -5,7 +5,7 @@ Date | Version | Length (min)
 --|--|--
 20201004 22:00 | New | 51
 20201007* | Archive | 51
-20201101 21:00 | Repeat | 
+20201101 21:00 | Repeat | 51
 
 
 Contents*:
