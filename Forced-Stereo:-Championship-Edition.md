@@ -37,7 +37,7 @@ Contents
 67:12.5 | [SoundMarket - Earthshine](https://youtu.be/HEWsXpPwVf4) | (same as video) | FS1
 70:23.5 | Good lookin swords, Gordon Cycle Battle, "I am the champion of the ninjas" [(Ninja the Protector)](https://youtu.be/EEhsUOTodYg?t=4827) | Original audio, [Bill Conti - Runaway](https://www.youtube.com/watch?v=ax5scn5KhOY&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=27), [Dandy Cologne](https://www.youtube.com/watch?v=vxfY0AlgM5U&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=325) | FS1
 74:47.0 | [Kill for Love (and others) trailer](https://youtu.be/-XZiUVw29_E) hates these cans | [Le Matos - Rage of Honor](https://youtu.be/9Raqzffr1RA) |  
-79:41.5 | [Zoofunkel Strike Force](https://youtu.be/4TrHv7-9whQ?t=2406) | [Simon & Garfunkel - At the Zoo](https://youtu.be/6xKLBne1CoI) | Premiere
+79:41.5 | [[Common Sources: Ninja Strike Force (1988)#Vortex ZOO]] | [Simon & Garfunkel - At the Zoo](https://youtu.be/6xKLBne1CoI) | Premiere
 81:05.5 | [Future Cops Jazzy Jeff](https://youtu.be/9F6000SeXKo) | [Capcom Sound Team - Jazzy NYC '99](https://www.youtube.com/watch?v=f8f0yxg9CuM) | Premiere
 83:41.0 | 2yl8r [Hong Kong?](https://youtu.be/2pJteYIJi5g?t=3303) | (same as video) | from many mixtapes
 83:51.0 | [Island Rydeen](https://www.youtube.com/watch?v=wJZYFUFMNOU&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=1) | [Senor Coconut - Rydeen](https://youtu.be/W8uOezuEweA?t=47) | Premiere
