@@ -52,7 +52,7 @@ Aliens Japan CM  0:00:30 [screenshots](https://www.instagram.com/p/CTFEG3cLTiu/)
 
 [Law Enforcement Guide to Satanic Cults at 0:48:15](https://youtu.be/VW32CYJrOMI?t=2895)  0:06:11
 
-[Ninja Strike Force at 40:06](https://youtu.be/4TrHv7-9whQ?t=2406)  0:01:11
+[[Common Sources: Ninja Strike Force (1988)#Vortex ZOO]]  0:01:11
 
 [Tales from the Far Side Vol 1 at 0:13:36](https://youtu.be/Ru0H9upZNxA?t=817)  0:02:24
 
