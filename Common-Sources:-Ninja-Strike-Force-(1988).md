@@ -1,3 +1,9 @@
+### Credits
+#### Ninja Strike Force 00:00:00
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [Silhouetto](https://www.instagram.com/p/CKffnYxhJIS/?igshid=706rdss9762k) [of a man](https://www.instagram.com/p/CKff0oIhbcr/?igshid=llkdt2dmplcp), [spare him his life from this catastrophe](https://www.instagram.com/p/CKfgGqVh2uh/?igshid=buqwbqs3noze) | [Ninja Strike Force til 3:23](https://youtu.be/4TrHv7-9whQ) | [Alphaville - Sounds Like a Melody](https://open.spotify.com/track/4yDCTzaFfr7YOuYKpwgidL) |
+
 ### Sword of Catastrophe
 #### Ninja Strike Force 00:02:50
 | Screenshots | Video Source | Music Source | Notes |
