@@ -4,6 +4,11 @@
 |-------------|--------------|--------------|-------|
 | [Sword Stolen](https://www.instagram.com/p/CKKp3V_h-jb) | [Ninja Strike Force at 2:50](https://youtu.be/4TrHv7-9whQ?t=170) | Zoq-Fot-Pik soundin tune | |
 
+### Vortex SWOLEDON
+#### Ninja Strike Force 00:38:04
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [Harry got swole](https://www.instagram.com/p/CKfaiR9hvi9/?igshid=s3zhauam8jzj) | [Ninja Strike Force at 38:04](https://youtu.be/4TrHv7-9whQ?t=2284) | [Alphaville - Sounds Like a Melody](https://youtu.be/FkWZVxnG5Yw) |
 
 ### Vortex ZOO
 ### Let's go to the Zoo
