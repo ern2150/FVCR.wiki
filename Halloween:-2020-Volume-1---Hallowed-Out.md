@@ -78,4 +78,4 @@ Aliens Japan CM  0:00:30 [screenshots](https://www.instagram.com/p/CTFEG3cLTiu/)
 
 [W*ing champ forum intro at +0:00:13](https://youtu.be/9IuntNl0uSU?t=13)  0:00:17
 
-Music Video: Jason vs New Jason at IWA 1994 / [Misfits - Last Caress](https://youtu.be/F39UP1mjAnc)  0:03:51
+Music Video: Jason vs New Jason at IWA 1994 / [Misfits - Last Caress](https://youtu.be/F39UP1mjAnc)  0:03:51 [screenshots](https://www.instagram.com/p/CTFIyLnLeeZ/)
