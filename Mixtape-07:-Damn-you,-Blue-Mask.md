@@ -58,7 +58,7 @@ Version 20191105 (Archive) Length: 01:32:44, contents:
 | [doot doot 22 bamboo](https://www.instagram.com/p/CKKqJMGhVfc) | [Science Show ep 22](https://archive.org/details/ScienceShow22) | ? | we sourced the bamboo! |
 | [OK boomer](https://www.instagram.com/p/CKKqR2zB4qk) | [Bicycle Safety Camp credits](https://archive.org/details/Bicycle_Safety_Camp_1989_VHSRip?start=1311) | ? | the actual short was Rifftraxd |
 | [Satanic Calendar brief](https://www.instagram.com/p/CKKqXWEh5il) | [Law Enforcement Guide to Satanic Cults at 48:15](https://youtu.be/IfkLxurd1ME?t=2895) | ? | |
-| [ZOO](https://www.instagram.com/p/CKKvchKBvf3) | [Ninja Strike Force at 40:06](https://youtu.be/4TrHv7-9whQ?t=2406) | [Public Passion - Flash in the Night](https://www.youtube.com/watch?v=hpXAdbb3JFc&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=248) | Palate cleanser |
+|  | [[Common Sources: Ninja Strike Force (1988)#Vortex ZOO]]
 | [White ninja training and battle with black ninja clones](https://www.instagram.com/p/CKKvoflBif5) | [Ninja vs Ninja til 2:16](https://youtu.be/4u98ydab7-c) | [Theme from Electric Horsemen](https://youtu.be/H2_oCm1ZVbA) | Disco track at beginning is used elsewhere, [other movie scenes in Mixtape 11]( https://github.com/ern2150/FVCR/issues/6#issuecomment-759127081 ) |
 | [Burning Aura](https://www.instagram.com/p/CKKvt95hYva) | [Maskman Ai No Soldier](https://www.youtube.com/watch?v=tDuAp6rheD4&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=197) | | |
 | [Grease the rails](https://www.instagram.com/p/CKKv9_2hGnt) | [Gou Miyagi Overground](https://youtu.be/JVGgqvsz3qA) | [Moochy - Snake Head Koza](https://youtu.be/G_lS2-Z0Els) | |
