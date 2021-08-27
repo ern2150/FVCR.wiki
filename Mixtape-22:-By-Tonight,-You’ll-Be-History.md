@@ -50,7 +50,7 @@ Nerd [storms gate](https://www.instagram.com/p/CMOprAaBy6S/), [kicks butt](https
 [Cheetah lady flees while Go-Kart boy leads baddies to spiky death](https://www.instagram.com/p/CMQTLHbhrnk/) | [Legend of the Fist of the North Star at 23:49](https://youtu.be/Z4CcFJ40d8I?t=1429)
 |  | [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI-TORQUE]] 
 [Eagle abduction and bat-tracking](https://www.instagram.com/p/CMQb0scBWZe/?igshid=8507uvwmc681) | [Hanuman and the 5 Kamen Riders at 42:37](https://youtu.be/yOSSptr3MZo?t=2557) |
-| [ZOO](https://www.instagram.com/p/CKKvchKBvf3) | [Ninja Strike Force at 40:06](https://youtu.be/4TrHv7-9whQ?t=2406) | [Public Passion - Flash in the Night](https://www.youtube.com/watch?v=hpXAdbb3JFc&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=248) | Palate cleanser |
+|  | [[Common Sources: Ninja Strike Force (1988)#Vortex ZOO]]
 [Kamen Riders vs](https://www.instagram.com/p/CMR53heBEqd/) [Rogue's Gallery](https://www.instagram.com/p/CMR5cL_Bu-4/), [Guess who wins](https://www.instagram.com/p/CMR6PxJhUiK/) | [Hanuman and the 5 Kamen Riders at 45:34](https://youtu.be/yOSSptr3MZo?t=2734) |
 [Boy seeks ginseng, gets hurt](https://www.instagram.com/p/CMR7ko9BDg4/) | [Three Headed Monster at 2:08](https://youtu.be/Z9mhIyV3JQE?t=128) |
 | [doot doot 22 bamboo](https://www.instagram.com/p/CKKqJMGhVfc) | [Science Show ep 22](https://archive.org/details/ScienceShow22) | ? | we sourced the bamboo! |
