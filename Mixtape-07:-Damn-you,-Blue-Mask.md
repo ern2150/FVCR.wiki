@@ -57,7 +57,7 @@ Version 20191105 (Archive) Length: 01:32:44, contents:
 | [Giant Inframan squish tiny crab boy](https://www.instagram.com/p/CKKqDdIB_2u) | [The SuperInframan at 45:00](https://archive.org/details/thesuperinframant00?start=2700) | ? | from a little bit ago in the mix |
 | [doot doot 22 bamboo](https://www.instagram.com/p/CKKqJMGhVfc) | [Science Show ep 22](https://archive.org/details/ScienceShow22) | ? | we sourced the bamboo! |
 | [OK boomer](https://www.instagram.com/p/CKKqR2zB4qk) | [Bicycle Safety Camp credits](https://archive.org/details/Bicycle_Safety_Camp_1989_VHSRip?start=1311) | ? | the actual short was Rifftraxd |
-| [Satanic Calendar brief](https://www.instagram.com/p/CKKqXWEh5il) | [Law Enforcement Guide to Satanic Cults at 48:15](https://youtu.be/IfkLxurd1ME?t=2895) | ? | |
+|  | [[Vortex#Satanic Calendar]] | | (brief)
 |  | [[Common Sources: Ninja Strike Force (1988)#Vortex ZOO]]
 | [White ninja training and battle with black ninja clones](https://www.instagram.com/p/CKKvoflBif5) | [Ninja vs Ninja til 2:16](https://youtu.be/4u98ydab7-c) | [Theme from Electric Horsemen](https://youtu.be/H2_oCm1ZVbA) | Disco track at beginning is used elsewhere, [other movie scenes in Mixtape 11]( https://github.com/ern2150/FVCR/issues/6#issuecomment-759127081 ) |
 | [Burning Aura](https://www.instagram.com/p/CKKvt95hYva) | [Maskman Ai No Soldier](https://www.youtube.com/watch?v=tDuAp6rheD4&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=197) | | |
