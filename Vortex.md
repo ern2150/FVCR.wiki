@@ -148,6 +148,12 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 |-------------|--------------|--------------|-------|
 | [Boomerang](https://www.instagram.com/p/CLxZYG3hvEb/?igshid=7h7cg698hcu3) | [Hideki Saijo performance of Boomerang Street on Young Song Festival](https://www.youtube.com/watch?v=msrPlXqLJUM) 
 
+### Satanic Calendar
+#### Law Enforcement Guide to Satanic Cults 00:48:15
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [Satanic Calendar brief](https://www.instagram.com/p/CKKqXWEh5il) | [Law Enforcement Guide to Satanic Cults at 48:15](https://youtu.be/IfkLxurd1ME?t=2895) |
+
 ### PROJECTOR
 #### TOMATO TOWER MOMOYA
 | Screenshots | Video Source | Music Source | Notes |
