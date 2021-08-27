@@ -29,3 +29,9 @@
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 | [Mickey’s Balloons](https://www.instagram.com/p/CKfbiHABWli/?igshid=1qii0udwyhsk2), [Gordon pleads w Jim](https://www.instagram.com/p/CKfbq0tBvKm/?igshid=zr7cinbksq2r) | [Ninja Strike Force from 41:29 til 43:41](https://youtu.be/4TrHv7-9whQ?t=2489) |
+
+### Gordon recovers sword
+#### Ninja Strike Force 01:24:20
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [Gordon recovers Catastrophe sword](https://www.instagram.com/p/CKkIok7h87q/?igshid=msw8qj16yp0) | [Ninja Strike Force at 84:20](https://youtu.be/4TrHv7-9whQ?t=5060) | ?CrazyZoq-Fot-PiqSong?,[Alphaville - Sounds Like a Melody](https://www.youtube.com/watch?v=8COJPsHiVH8&list=PLJtR8g5T43rswvQtnj7YwHNckhZT8oMXc&index=145) | |
