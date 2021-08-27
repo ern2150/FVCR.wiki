@@ -46,13 +46,13 @@ Version 20200423 (Archive) Length: 01:08:50, contents:
 | [2y l8r HK again](https://www.instagram.com/p/CKeGNCAhLcy/?igshid=l4xhzojgz1pl) |
 |  | [[Common Sources: Ninja Strike Force (1988)#Vortex SWOLEDON]]
 | [Tiny Ninja v Everyone](https://www.instagram.com/p/CKfbPtChXPk/?igshid=1v8gg0qz3qoj9) | [Thunder Kids 2: Wonderful Mission at 81:35](https://youtu.be/Xfy-lJ-74Ws?t=4895) | 
-| [Mickey’s Balloons](https://www.instagram.com/p/CKfbiHABWli/?igshid=1qii0udwyhsk2), [Gordon pleads w Jim](https://www.instagram.com/p/CKfbq0tBvKm/?igshid=zr7cinbksq2r) | [Ninja Strike Force from 41:29 til 43:41](https://youtu.be/4TrHv7-9whQ?t=2489) |
+|  | [[Common Sources: Ninja Strike Force (1988)#Balloons for Mickey]]
 | [T](https://www.instagram.com/p/CKfcKUyhM3N/?igshid=yg72l0cix6r2)[O](https://www.instagram.com/p/CKfcTRUhQNs/?igshid=cwxlja1vil1c) [P Mission](https://www.instagram.com/p/CKfc1-0BJ4Y/?igshid=1izqfc4fmsg0d) | [Top Mission til 1:46](https://youtu.be/2xacHh7r4og) |
 |  | [[Common Sources: Thunder of Gigantic Serpent (1988)#Finish him off]]
 | [Unlucky in Junk?](https://www.instagram.com/p/CKfdtADB59P/?igshid=eqrv04mlxi07)[Forget about Luck](https://www.instagram.com/p/CKfeFjhhsMg/?igshid=1793vwlnaqr1k) | [Ninja Knight Thunder Fox at 51:20](https://archive.org/details/godfreyhoninjacollectionpart5/Ninja+Knight+-+Thunder+Fox+DVD-Rip+English+by+OnkelMP.avi?start=3080) |
 | [Delicious](https://www.instagram.com/p/CKfegpZBnli/?igshid=1cvuz7s4ehmmg) [Buns](https://www.instagram.com/p/CKfeoclB_0i/?igshid=1fnnnda2vba2g) | [Thunder Kids Golden Adventure at 25:11](https://youtu.be/Z4xIVGsImNw?t=1511) | [Yellow Magic Orchestra - La femme Chinoise](https://www.youtube.com/watch?v=dKW6eqlPcBY&list=PLJtR8g5T43rswvQtnj7YwHNckhZT8oMXc&index=364) |
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
-| [Silhouetto](https://www.instagram.com/p/CKffnYxhJIS/?igshid=706rdss9762k) [of a man](https://www.instagram.com/p/CKff0oIhbcr/?igshid=llkdt2dmplcp), [spare him his life from this catastrophe](https://www.instagram.com/p/CKfgGqVh2uh/?igshid=buqwbqs3noze) | [Ninja Strike Force til 3:23](https://youtu.be/4TrHv7-9whQ) | [Alphaville - Sounds Like a Melody](https://open.spotify.com/track/4yDCTzaFfr7YOuYKpwgidL) |
+|  | [[Common Sources: Ninja Strike Force (1988)#Credits]]
 | [Canadian Gi](https://www.instagram.com/p/CKkFyb2hLHn/?igshid=1qbt6jpyswgj7) vs [Pink Ninja](https://www.instagram.com/p/CKkF8-vhW-6/?igshid=15wbvlgxa2yj) | [Thunder Kids 3: Hunt for the Devil Boxer at 69:44](https://youtu.be/dfN7ABB16zY?t=4184) |
 | [Yellow tracksuit vs Red Ninjas](https://www.instagram.com/p/CKkGSW5Bf4T/?igshid=1wii3spoxpa88) | [Thunder Kids 3: Hunt for the Devil Boxer at 23:54](https://youtu.be/dfN7ABB16zY?t=1434) |
 | [Alphonse and partner in the grasslands](https://www.instagram.com/p/CKkGo1SB-jK/?igshid=1t88opne2lqw7) | [Top Mission at 34:25](https://youtu.be/2xacHh7r4og?t=2065) |
@@ -60,7 +60,7 @@ Version 20200423 (Archive) Length: 01:08:50, contents:
 | [Not Catman Grandpa](https://www.instagram.com/p/CKkHgwTBhCK/?igshid=10l2wtrvwh3f7) and [Grandson fend off Ninja](https://www.instagram.com/p/CKkHsRMhLh_/?igshid=1462z724o2obt) | [Thunder Kids Golden Adventure at 2:28](https://youtu.be/Z4xIVGsImNw?t=148) |
 |  | [[Common Sources: Thunder of Gigantic Serpent (1988)#Mosler vs small crowd]]
 | [Tiny Ninja Teleportation Trouble](https://www.instagram.com/p/CKkIXjPBdTs/?igshid=rkl7c37nxu07) | [Thunder Kids 2: Wonderful Mission at 64:00](https://youtu.be/Xfy-lJ-74Ws?t=3840) |
-| [Gordon recovers Catastrophe sword](https://www.instagram.com/p/CKkIok7h87q/?igshid=msw8qj16yp0) | [Ninja Strike Force at 84:20](https://youtu.be/4TrHv7-9whQ?t=5060) | ?CrazyZoq-Fot-PiqSong?,[Alphaville - Sounds Like a Melody](https://www.youtube.com/watch?v=8COJPsHiVH8&list=PLJtR8g5T43rswvQtnj7YwHNckhZT8oMXc&index=145) | |
+|  | [[Common Sources: Ninja Strike Force (1988)#Gordon recovers sword]]
 |  | [[Vortex#INDY 500]]
 | [Hert plate Satanist vs Canadian Gi](https://www.instagram.com/p/CKkJTHKhqni/?igshid=i2zodzs6915v) | [Thunder Kids 3 at end](https://youtu.be/dfN7ABB16zY?t=4369) |
 | [Bun Bois Beat Butt (but flee females)](https://www.instagram.com/p/CKkJ9AKhRbv/?igshid=kmah3bmf9tgk) | [Thunder Kids Golden Adventure at 20:24](https://youtu.be/Z4xIVGsImNw?t=1224) |
