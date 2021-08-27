@@ -3,7 +3,7 @@ Summary: Mix made out of spooky things to celebrate the season.  Compiled from f
 Broadcasts: 
 Date | Version | Length (min)
 --|--|--
-20201004 22:00 | New | 
+20201004 22:00 | New | 51
 20201007* | Archive | 51
 20201101 21:00 | Repeat | 
 
