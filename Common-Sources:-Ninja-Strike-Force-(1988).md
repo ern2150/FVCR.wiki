@@ -1,3 +1,10 @@
+### Sword of Catastrophe
+#### Ninja Strike Force 00:02:50
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [Sword Stolen](https://www.instagram.com/p/CKKp3V_h-jb) | [Ninja Strike Force at 2:50](https://youtu.be/4TrHv7-9whQ?t=170) | Zoq-Fot-Pik soundin tune | |
+
+
 ### Vortex ZOO
 ### Let's go to the Zoo
 #### Ninja Strike Force 00:40:06
