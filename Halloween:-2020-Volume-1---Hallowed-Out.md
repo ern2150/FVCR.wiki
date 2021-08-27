@@ -50,7 +50,7 @@ Aliens Japan CM  0:00:30 [screenshots](https://www.instagram.com/p/CTFEG3cLTiu/)
 
 [Splatterhouse Turbografx-16 ad](https://youtu.be/IX_eRkjpiTc)  0:00:30
 
-[Law Enforcement Guide to Satanic Cults at 0:48:15](https://youtu.be/VW32CYJrOMI?t=2895)  0:06:11
+[[Vortex#Satanic Calendar]]  0:06:11 (!)
 
 [[Common Sources: Ninja Strike Force (1988)#Vortex ZOO]]  0:01:11
 
