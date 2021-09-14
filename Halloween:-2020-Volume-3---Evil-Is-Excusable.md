@@ -4,7 +4,7 @@ Broadcasts:
 
 Date | Version | Length (min)
 --|--|--
-20201027 22:00 | New | 35
+20201027 22:00 | *New | 35
 20201101 23:30 | Repeat | 30
 
 Contents*:
