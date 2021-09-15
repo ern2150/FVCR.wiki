@@ -30,16 +30,16 @@ Version studied: 20200102 (Archive), Length: 01:21:30, contents:
 | [Buncha no-good shitheads](https://www.instagram.com/p/CKzATLMBASS/) | [Golden Ninja Warrior at 72:55](https://archive.org/details/godfreyhoninjacollectionpart4/Golden.Ninja.Warrior.1986.DVDRIP.XViD%5Bdrguildo%5D-CG.avi?start=4375) |
 |  | [[Common Sources: Mission Thunderbolt (1983)#Credits]]
 | [Ain't Easy Bein' Green](https://www.instagram.com/p/CKzAn3GBgJj/) | [Boxer’s Omen at 12:44](https://youtu.be/XDCRBrogB2Q?t=764) | | until bat flies away |
-| [Stewardess](https://www.instagram.com/p/CKy_qeuBkit/) [Mary Roberts](https://www.instagram.com/p/CKcZsJ4Bbec/?igshid=1a8o6hebrko1n) | [Toshiba Betamax Demonstration from 2:04 til 3:55](https://youtu.be/2nOnCkcYtFk?t=124) | [Pierre Porte - Lazy Game](https://www.youtube.com/watch?v=dxtrwvAYkpY&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=6) | Includes plane touchdown |
+|  | [[Common Sources: Toshiba#Mary Stewardess]] |
 | [Big Earwig](https://www.instagram.com/p/CKzAu97hUC-/) | [Guzoo at 30:30](https://youtu.be/Sh5nMq6qV50?t=1830) | | do not watch ick |
-| [Mary's recording week](https://www.instagram.com/p/CKzA8Oshhx0/) | [Toshiba Betamax Demonstration from 3:55 til 4:57](https://youtu.be/2nOnCkcYtFk?t=235) | ? | music changes halfway through |
+|  | [[Common Sources: Toshiba#VVVVVVV]] |
 | [Bad Guy blows up on beach](https://www.instagram.com/p/CKzBEtwBqYP/) | [Dragon Ball Korea from 58:35 til 59:45](https://youtu.be/BTZ1DPoK_OI?t=3515) |
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) | 
 | [Goblin parade until stomped](https://www.instagram.com/p/CKzBKxzBQTC/) | [Yokai Monsters Spook Warfare at 68:15](https://youtu.be/c50unnENBoo?t=4095) |
-| [Mary on Speed and Horse](https://www.instagram.com/p/CKzBlbABrQO/) | [Toshiba Betamax Demonstration from 5:45 til 6:25](https://youtu.be/2nOnCkcYtFk?t=345) | ? |  |
+|  | [[Common Sources: Toshiba#Speed Control]] |
 | [United Colors of Battleton](https://www.instagram.com/p/CKzBsLHh7m-/) | [Battle Fever J end credits](https://twitter.com/tetsuya_kuroki/status/1101148774867456000?s=21) | ? |
 | [Camo vs Scooby the White](https://www.instagram.com/p/CKzBykPBqG5/) | [Tough Ninja Shadow Warrior](https://youtu.be/xmwvIbQPUx4?t=5091) | ? | TITLE DROP |
-| [Mary Sports](https://www.instagram.com/p/CKzCDByhr1V/) | [Toshiba Betamax Demonstration from 6:25 til 8:25](https://youtu.be/2nOnCkcYtFk?t=385) | ? |  |
+|  | [[Common Sources: Toshiba#Sports]] |
 |  | [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI-TORQUE]] 
 | [ProPaint and ProPaint Accessories](https://www.instagram.com/p/CKzC151hfQ_/) | ? | ? | [Proto-photoshop demonstration video](https://www.worldcat.org/title/targa-computer-graphic-paintbox-digitized-video-imaging/oclc/31020898) |
 | [Castle blows up on beach](https://www.instagram.com/p/CKzC-YgB-Ip/) | [Dragon Ball Korea from 75:24 til 76:10](https://youtu.be/BTZ1DPoK_OI?t=4524) |
@@ -47,7 +47,7 @@ Version studied: 20200102 (Archive), Length: 01:21:30, contents:
 | [Wrestler Wallpaper Woes](https://www.instagram.com/p/CKzDKHmBFNf/) | [Road Warriors slo-mo growling at 1:07](https://youtu.be/esImF-bj5rs?t=67) | | 3:17-8 in top left |
 | [Fishnets vs Mario unitard](https://www.instagram.com/p/CKzDj8QhRPa/) | [Devil Masami vs Chigusa Nagayo April 2, 1993 at 2:40](https://youtu.be/z9CcuKAhyRg?t=160) | | All Japan Women’s Pro Wrestling, lots of edits from start til 21:36 |
 | [Pipes](https://www.instagram.com/p/CKzDsJlh3jf/) | [BMX Freestyle Hot, Rad, & Trick at 21:00](https://youtu.be/bbYaWrOFyds?t=1260) | [Mark Hudson - Body Shop](https://www.youtube.com/watch?v=TyS1dCfSezc&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=244) | 
-| [Mary and the Missus prepare a missive](https://www.instagram.com/p/CKzDxAtBmNZ/) | [Toshiba Betamax Demonstration from 8:26 til 10:31](https://youtu.be/2nOnCkcYtFk?t=486) | ? |  |
+|  | [[Common Sources: Toshiba#Misses]] |
 | [Roof Cats](https://www.instagram.com/p/CKzD1Hyhrbx/) | [Dark Cat OVA at 5:12](https://youtu.be/BcLI9fk4n5Q?t=312) |
 | [Cat-crobatics](https://www.instagram.com/p/CKzD8sLhQjt/) | [The Cat 1992 aka 1000 Years Cat aka Wisely’s Old Cat at 42:50](https://www.dailymotion.com/video/xs1fzf) | ? | see next |
 | [Anyone for tennis](https://www.instagram.com/p/CKzD_ltBylF/) | [The Cat (see previous) at 22:55](https://www.dailymotion.com/video/xs1fzf) | ? | don't watch the rest of this movie if squeamish |
@@ -55,7 +55,7 @@ Version studied: 20200102 (Archive), Length: 01:21:30, contents:
 | [CAD-3D National](https://www.instagram.com/p/CKzEMpIB4IM/) | [National Panasonic Video Demonstration at 2:00](https://youtu.be/JWy5qHjSJQE?t=120) | ? | different than "THEN press the play button" |
 | [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | [NICE BOATS in Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759111613) |
 | [Suitcase bombs, flaming arrows, ninja Stu](https://www.instagram.com/p/CKzEWIRBsc8/) | [Ninja in the Killing Fields at 30:22](https://youtu.be/WRSCb8tn6_c?t=1822) | ?,[Stop - Wake Up](https://www.youtube.com/watch?v=QuOQkvTgX1U&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=50) |
-| [Mary sets it and forgets it](https://www.instagram.com/p/CKzEaOWBXLb/) | [Toshiba Betamax Demonstration from 10:31 til 11:22](https://youtu.be/2nOnCkcYtFk?t=631) | ? |  |
+|  | [[Common Sources: Toshiba#Set It and Forget It]] |
 | [Shirtless Stu](https://www.instagram.com/p/CKzEhKmhAjk/) | [Ninja in the Killing Fields at 34:39](https://youtu.be/WRSCb8tn6_c?t=2079) | ? | YESCHIEF |
 | [Sneak attack falls flat in cave](https://www.instagram.com/p/CKzEmedBrMZ/) | [Dragon Ball Korea from 82:05 til 84:09](https://youtu.be/BTZ1DPoK_OI?t=4905) |
 | [Dear in the headlights](https://www.instagram.com/p/CKzErDUhzQU/) | [MUSE Hi-Vision Metamorphosis at 1:44](https://youtu.be/YW26YMe8iUQ?t=104) |
