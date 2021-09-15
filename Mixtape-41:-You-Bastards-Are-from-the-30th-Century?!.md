@@ -9,7 +9,7 @@ Version 20210105 (Archive) Length: 00:57:33, contents:
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
 [JACK](https://www.instagram.com/p/CL6u-JKhTtm/?igshid=mhha9nhz7l4g) [READY](https://www.instagram.com/p/CL6wVkrhJ81/?igshid=1742hz0d9lmsm) | [(recurring)](https://www.youtube.com/watch?v=E7R11S-LjlM) |   | 00:00:00.000
-[Mary Roberts, Stewardess](https://www.instagram.com/p/CKcZsJ4Bbec/?igshid=1a8o6hebrko1n) | [Toshiba Betamax Demonstration from 2:55 til 3:55](https://youtu.be/2nOnCkcYtFk?t=175) | [Pierre Porte - Lazy Game](https://www.youtube.com/watch?v=dxtrwvAYkpY&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=6)  | 00:00:17.866
+|  | [[Common Sources: Toshiba#Vortex Mary]] |  | 00:00:17.866
 [FOR-BIDDEN](https://www.instagram.com/p/CKcZ4CVhr6R/?igshid=uilgi6h4hzjt) | [(recurring)](https://youtu.be/E7R11S-LjlM?t=88) | narration  | 00:01:17.933
 [Lawn ornaments unite!](https://www.instagram.com/p/CKcaHP4h5eL/?igshid=126ged6raiqph) | [Madballs Gross Jokes](https://www.youtube.com/watch?v=RSX88VHDCs0) | Voiceover reading | 00:01:52.299
 [Original](https://www.instagram.com/p/CKcadHmh51-/?igshid=1mflwrolapnmu) |[Original video logo](https://youtu.be/Y4f0n_kZar4) | [Space - Just Blue](https://www.youtube.com/watch?v=kLbU6sEm9iE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=68) | 00:02:17.267
