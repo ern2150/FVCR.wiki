@@ -4,16 +4,23 @@ Other Broadcasts: 20200526, 20200630, 20200816, 20201220 (weirdly more like the 
 
 Summary: Fakeout city
 
-Version 20200531 (Archive) Length: 01:09:40, contents:
+Version 20200531 (Archive) Length: 01:09:40 
+
+Contents:
+---------
+[[Common Sources: Toshiba#Vortex Mary]] 61s
+
+[[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 22s
+
+[[Common Sources: Madballs#Vortex Lawn Ornaments]] 40s
+
+[[Vortex#Original]] 21s
+
+[[Common Sources: MegaKidsTV#Vortex VIDEWO]] 00:02:24
 
 
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[![(known)](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/141742049_163788468870681_8487002130407415581_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=109&_nc_ohc=q03Rjct7M_wAX_11eyb&tp=1&oh=3a24d898f30410d28515e9840d6dc0aa&oe=605A63AD "Mary Roberts, Stewardess")](https://www.instagram.com/p/CKcZsJ4Bbec/?igshid=1a8o6hebrko1n) | [![#20200531_33.00:00:00](http://i3.ytimg.com/vi/2nOnCkcYtFk/hqdefault.jpg "Toshiba Betamax Demonstration from 2:55 til 3:55")](https://youtu.be/2nOnCkcYtFk?t=175) | [![#20200531_33.00:00:00](http://i3.ytimg.com/vi/dxtrwvAYkpY/hqdefault.jpg "Pierre Porte - Lazy Game")](https://www.youtube.com/watch?v=dxtrwvAYkpY&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=6) | 
-[![(known)](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/141296638_245119997061312_2783278515122521713_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=100&_nc_ohc=nJE-sFhbumAAX_qnp2d&tp=1&oh=f3eca502185e431d81e53bfa2c559918&oe=605AE771 "FOR-BIDDEN")](https://www.instagram.com/p/CKcZ4CVhr6R/) | [![#20200531_33.00:01:01](http://i3.ytimg.com/vi/E7R11S-LjlM/hqdefault.jpg "FVCR Demo at 1:28")](https://youtu.be/E7R11S-LjlM?t=88) | narrator | FVCR source for now  
-[![(known)](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/141839376_1106265789846716_2424176260496701689_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=108&_nc_ohc=ilm1PC4RXycAX9SSOWX&tp=1&oh=cad1cc982a27cfac50baea628e068e5c&oe=605B6745 "Lawn ornaments unite")](https://www.instagram.com/p/CKcaHP4h5eL) | [![#20200531_33.00:01:23](http://i3.ytimg.com/vi/RSX88VHDCs0/hqdefault.jpg "Madballs Gross Jokes intro")](https://www.youtube.com/watch?v=RSX88VHDCs0) | narrator |  
-[![(known)](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/141893433_324431322208909_8241456318083791754_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=101&_nc_ohc=tHoQd7Ne5QwAX_bprGT&tp=1&oh=b935457b2bcd3a2a42c8dd0e9c7f9d5e&oe=6059FDA3 "Original Greek")](https://www.instagram.com/p/CKcadHmh51-/) | [![#20200531_33.00:02:03](http://i3.ytimg.com/vi/Y4f0n_kZar4/hqdefault.jpg "Original Video Logo")](https://youtu.be/Y4f0n_kZar4) | [![#20200531_33.00:02:03](http://i3.ytimg.com/vi/kLbU6sEm9iE/hqdefault.jpg "Space - Just Blue")](https://www.youtube.com/watch?v=kLbU6sEm9iE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=68) | 
-[![(known)](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/141610790_402942561006427_2282228253803526964_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=107&_nc_ohc=kObt82dzZPgAX-HJgiN&tp=1&oh=0eada14962a80c9122affd920ef305c9&oe=6059F40D "VIDEWO")](https://www.instagram.com/p/CKcat7dhMaT/) | [![#20200531_33.00:02:24](http://i3.ytimg.com/vi/1sySLj8MTg8/hqdefault.jpg "MegaKidsTV episode 19900805 at 4:13")](https://youtu.be/1sySLj8MTg8?t=253) | [![#20200531_33.00:02:24](https://i.scdn.co/image/ab67616d00001e021c7bdb0119227402da82d8ed "Lindberg - Rush Life (Spotify)")](https://open.spotify.com/track/2Dn1N4ZXHjrH5mVOS5EHCS?si=LfiNkhuuR7W3g4ndA6Lx5A) |  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150627096_431094204840767_3774246101607061925_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=111&_nc_ohc=S6eyhUthkPsAX-SLHwI&tp=1&oh=e896dc76b471f5bc206e5f015b4515c0&oe=605CC5A6 "Floor stereo begins")](https://www.instagram.com/p/CLWsfgqBUvl/?igshid=g2qtgj0bnsuu) |   |   |  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/151277116_144623034150985_4021594465256827864_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=101&_nc_ohc=5QWdCA3o-HYAX-jD2AA&tp=1&oh=5e49e067b6913900c9a845ec053a5b69&oe=605BE35D "Kamen Rider Zo title zoom")](https://www.instagram.com/p/CLWs80zh9Ce/?igshid=k97ha1jtknvh) | [![#20200531_33.00:05:03](http://i3.ytimg.com/vi/upcblw15yqc/hqdefault.jpg "Kamen Rider Zo begins")](https://youtu.be/upcblw15yqc) |   |  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/141653225_114474850555147_5422916169974300581_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=107&_nc_ohc=EMAoyGUXYJAAX-jP-xz&tp=1&oh=80c5afa7c2b7251c31fa2414d73f7f27&oe=605A03D6 "Zodiac")](https://www.instagram.com/p/CKca-ZDhEL7/?igshid=171filns4dia) | [![#20200531_33.00:05:15](http://i3.ytimg.com/vi/r3TTGFfBV2E/hqdefault.jpg "Zodiac Video Logo")](https://youtu.be/r3TTGFfBV2E) | [![#20200531_33.00:05:15](http://i3.ytimg.com/vi/Poii8JAbtng/hqdefault.jpg "Jeff Wayne - The Eve of the War (The War of The Worlds)")](https://youtu.be/Poii8JAbtng) |  
