@@ -18,13 +18,16 @@ Contents:
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 00:02:24
 
+Floor Stereo begins ?? [screenshots](https://www.instagram.com/p/CLWsfgqBUvl/)
+
+[Kamen Rider ZO](https://youtu.be/upcblw15yqc) 12s
+
+[[Vortex#Zodiac]] 48s
+
+[[Vortex#Samwon]] 24s
 
 Screenshots | Video Source | Music Source | Notes
--- | -- | -- | --
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150627096_431094204840767_3774246101607061925_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=111&_nc_ohc=S6eyhUthkPsAX-SLHwI&tp=1&oh=e896dc76b471f5bc206e5f015b4515c0&oe=605CC5A6 "Floor stereo begins")](https://www.instagram.com/p/CLWsfgqBUvl/?igshid=g2qtgj0bnsuu) |   |   |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/151277116_144623034150985_4021594465256827864_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=101&_nc_ohc=5QWdCA3o-HYAX-jD2AA&tp=1&oh=5e49e067b6913900c9a845ec053a5b69&oe=605BE35D "Kamen Rider Zo title zoom")](https://www.instagram.com/p/CLWs80zh9Ce/?igshid=k97ha1jtknvh) | [![#20200531_33.00:05:03](http://i3.ytimg.com/vi/upcblw15yqc/hqdefault.jpg "Kamen Rider Zo begins")](https://youtu.be/upcblw15yqc) |   |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/141653225_114474850555147_5422916169974300581_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=107&_nc_ohc=EMAoyGUXYJAAX-jP-xz&tp=1&oh=80c5afa7c2b7251c31fa2414d73f7f27&oe=605A03D6 "Zodiac")](https://www.instagram.com/p/CKca-ZDhEL7/?igshid=171filns4dia) | [![#20200531_33.00:05:15](http://i3.ytimg.com/vi/r3TTGFfBV2E/hqdefault.jpg "Zodiac Video Logo")](https://youtu.be/r3TTGFfBV2E) | [![#20200531_33.00:05:15](http://i3.ytimg.com/vi/Poii8JAbtng/hqdefault.jpg "Jeff Wayne - The Eve of the War (The War of The Worlds)")](https://youtu.be/Poii8JAbtng) |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/141264329_168847754663039_5795884376875478602_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=111&_nc_ohc=9c4XWrYe_WoAX9PCweh&tp=1&oh=ed94a8be20dca1885ebb3aa1246cebb0&oe=605943ED "Samwon Logo")](https://www.instagram.com/p/CKcbR9Vhh9E/?igshid=mjdn89g2o5qd) | [![#20200531_33.00:06:03](http://i3.ytimg.com/vi/nXDboCSSQes/hqdefault.jpg "Samwon video logo")](https://youtu.be/nXDboCSSQes?t=52) |  | [Mixtape 17 notes](https://github.com/ern2150/FVCR/issues/5#issuecomment-753680937)  
+-- | -- | -- | -- 
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/151260930_1194832644272114_5886965245463187723_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=102&_nc_ohc=vWJipa-3bkAAX98T0Q5&tp=1&oh=c06c1f4370177644efd41ebc2187d184&oe=6059A566 "Hanuman")](https://www.instagram.com/p/CLWuu3hBj6p/) | [![#20200531_33.00:09:26](http://i3.ytimg.com/vi/ujP7DICUu20/hqdefault.jpg "Hanuman and the 7 Ultra-Brothers til 5:44")](https://youtu.be/ujP7DICUu20) |   | [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150434485_120854606609092_552732395316401348_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=uFh_qcf30sUAX_q56rP&tp=1&oh=e6c67d2353abedc43de44a2f32ae4170&oe=6059712A "vs the Sun")](https://www.instagram.com/p/CLWu6VwBBp-/)  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/140955878_418738679550292_3918512514350174714_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=dyW52pateOcAX_IW5RM&tp=1&oh=505b953a2ec4ee53353fde55fe32a5ae&oe=605A0F00 "PRESENTEERT")](https://www.instagram.com/p/CKcbYxfhfNz/?igshid=1aseilck5sf3v) | [![#20200531_33.00:11:46](http://i3.ytimg.com/vi/o4bV5mC1QTU/hqdefault.jpg "ARPA Film Logo")](https://youtu.be/o4bV5mC1QTU) | [![#20200531_33.00:11:46](http://i3.ytimg.com/vi/OfBR2Z3cggk/hqdefault.jpg "Network Music Ensemble - Determination")](https://www.youtube.com/watch?v=OfBR2Z3cggk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=5) |  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150429895_260162442223041_2211377963053919517_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=109&_nc_ohc=q6Hl94UB65oAX8I58O9&tp=1&oh=dbfdf161a050e948b14cebde6b62733d&oe=605BCCE6 "Media Asia Group")](https://www.instagram.com/p/CLWvDGkBFRB/?igshid=szpecng1k8c5) | [![#20200531_33.00:12:22](http://i3.ytimg.com/vi/p6Ol9qyDpBY/hqdefault.jpg "Media Asia Group Logo")](https://youtu.be/p6Ol9qyDpBY) |   |  
