@@ -56,7 +56,7 @@ split this sword into titles | [Three Swordsmen 83:58](https://youtu.be/Txw_22dx
 I'll just hide in this haunted museum | [Unforgettable Fantasy at 43:34](https://youtu.be/aJBX77-CKBA?t=2614)
 | [YE-](https://www.instagram.com/p/CLWxIN-BzYa/?igshid=1fiquje6ykx5u) | [Ninja Kids (and the Samurai Sword)](https://www.youtube.com/watch?v=wbWXIPadaY0) |
 | [2 YR L8R HK](https://www.instagram.com/p/CKeGNCAhLcy/?igshid=1ot8ltp324yzh) | [(recurring)]() |
-| [HONG KONG?](https://www.instagram.com/p/CLWxRmWhhNV/?igshid=1is7cjlebljj4) | [The Super Ninja at 55:03](https://youtu.be/2pJteYIJi5g?t=3303) |
+|  | [[Vortex#HONG KONG]] |
 | [Harry Look](https://www.instagram.com/p/CKKZUo7B6iw) | [Ninja Terminator at 73:08](https://youtu.be/wQW0_rBq5RQ?t=4388) | [Steve Hillage - Crystal City](https://www.youtube.com/watch?v=WwSfPSoubIE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=34) | 
 | [THEN](https://www.instagram.com/p/CKcep5vBR2X/?igshid=1v1ifmh08su17) | [National Video Recorder demonstration at 2:06](https://youtu.be/MJAUqovXhTA?t=126) |
 | [Let’s Find Out](https://www.instagram.com/p/CKcewh2hr7H/?igshid=sy6egagnbnz0) | [Ninja Terminator at 61:47](https://www.youtube.com/watch?t=3707&v=wQW0_rBq5RQ) | [Isiao Tomita - Round Spaceship... Emitting Signal](https://www.youtube.com/watch?v=_NPMCu_5RD4&feature=youtu.be&t=50) | 
