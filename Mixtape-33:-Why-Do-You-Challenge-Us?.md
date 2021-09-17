@@ -26,22 +26,36 @@ Floor Stereo begins ?? [screenshots](https://www.instagram.com/p/CLWsfgqBUvl/)
 
 [[Vortex#Samwon]] 24s
 
+[Hanuman and the 7 Ultra-Brothers at 00:00:37](https://youtu.be/ujP7DICUu20?t=31) 5:20
+
+[[Vortex#ARPA]] 20s
+
+[[Vortex#Media Asia]] 19s
+
+[Just for Kids intro feat. Noel](https://youtu.be/WBSawletUGA) 28s
+
+[[Common Sources: Doberman Cop (1977)#Vortex Toei]] 13s
+
+[[Common Sources: Golden Harvest#Vortex Big G]] 17s
+
+[[Vortex#Bhanu]] 19s
+
+[[Vortex#Olympic]] 10s
+
+[[Common Sources: Ocean Shores#Vortex Gong Shin]] 4s
+
+[[Common Sources: Ocean Shores#Vortex Ocean Wave]] 31s
+
+[[Vortex#IFD]] 19s
+
+[[Vortex#JM Chair]] 20s
+
+[[Vortex#Chaiyo]] 31s
+
+[[Vortex#Atlas]] 17s
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | -- 
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/151260930_1194832644272114_5886965245463187723_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=102&_nc_ohc=vWJipa-3bkAAX98T0Q5&tp=1&oh=c06c1f4370177644efd41ebc2187d184&oe=6059A566 "Hanuman")](https://www.instagram.com/p/CLWuu3hBj6p/) | [![#20200531_33.00:09:26](http://i3.ytimg.com/vi/ujP7DICUu20/hqdefault.jpg "Hanuman and the 7 Ultra-Brothers til 5:44")](https://youtu.be/ujP7DICUu20) |   | [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150434485_120854606609092_552732395316401348_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=uFh_qcf30sUAX_q56rP&tp=1&oh=e6c67d2353abedc43de44a2f32ae4170&oe=6059712A "vs the Sun")](https://www.instagram.com/p/CLWu6VwBBp-/)  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/140955878_418738679550292_3918512514350174714_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=dyW52pateOcAX_IW5RM&tp=1&oh=505b953a2ec4ee53353fde55fe32a5ae&oe=605A0F00 "PRESENTEERT")](https://www.instagram.com/p/CKcbYxfhfNz/?igshid=1aseilck5sf3v) | [![#20200531_33.00:11:46](http://i3.ytimg.com/vi/o4bV5mC1QTU/hqdefault.jpg "ARPA Film Logo")](https://youtu.be/o4bV5mC1QTU) | [![#20200531_33.00:11:46](http://i3.ytimg.com/vi/OfBR2Z3cggk/hqdefault.jpg "Network Music Ensemble - Determination")](https://www.youtube.com/watch?v=OfBR2Z3cggk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=5) |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150429895_260162442223041_2211377963053919517_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=109&_nc_ohc=q6Hl94UB65oAX8I58O9&tp=1&oh=dbfdf161a050e948b14cebde6b62733d&oe=605BCCE6 "Media Asia Group")](https://www.instagram.com/p/CLWvDGkBFRB/?igshid=szpecng1k8c5) | [![#20200531_33.00:12:22](http://i3.ytimg.com/vi/p6Ol9qyDpBY/hqdefault.jpg "Media Asia Group Logo")](https://youtu.be/p6Ol9qyDpBY) |   |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150446629_2906334202930719_6500985584865359290_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=103&_nc_ohc=N8xFn_u2nJMAX__chFH&tp=1&oh=eb4bc797641e8ec1167778bfae71ad52&oe=605A8701 "Noel Tracking")](https://www.instagram.com/p/CLWvIFPh28Y/?igshid=6iab9skmz40s) | [![#20200531_33.00:12:25](http://i3.ytimg.com/vi/WBSawletUGA/hqdefault.jpg "Just for Kids intro")](https://youtu.be/WBSawletUGA) | narrator  |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150116367_356362608893884_3322464562513529758_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=3B1Q0yKa1t8AX_40KLF&tp=1&oh=edb00a21f4f3eb652da0d8f53635a450&oe=605B6AB0 "Funky Toei")](https://www.instagram.com/p/CLWvOvYBD5U/?igshid=deesmrtyzfqh) | [![#20200531_33.00:12:57](http://i3.ytimg.com/vi/A3D18qEvrl8/hqdefault.jpg "Doberman Cop 1977 til 0:17")](https://youtu.be/A3D18qEvrl8) | (intro music from doberman cop 1977) | (Toei logo rarely overrides movie audio) 
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/142345927_1159303531193738_5777297121837000112_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=102&_nc_ohc=0U7ivUGo3g8AX-80nV7&tp=1&oh=cb848f9940787a846a309ef121cf0924&oe=605AFE0F "Golden Harvest")](https://www.instagram.com/p/CKcbfpOBvoG/?igshid=1rspz4fflidrp) | [![#20200531_33.00:13:20](http://i3.ytimg.com/vi/r22oFniTuQ0/hqdefault.jpg "Golden Harvest Video Logo at 1:37")](https://youtu.be/r22oFniTuQ0?t=97) |  |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/141313722_325523852145258_7659669036775032522_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=106&_nc_ohc=olt2Ok4gv3QAX9mobGs&tp=1&oh=56914c849eb62736f2d23f9129ac4f54&oe=605BCE2C "Bhanu Art")](https://www.instagram.com/p/CKcboPMBK_p/?igshid=1x3y42sdkeq3h) | [![#20200531_33.00:13:42](http://i3.ytimg.com/vi/MWB2s8nqkDs/hqdefault.jpg "Bhanu Video Logo")](https://youtu.be/MWB2s8nqkDs) |  |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/142255236_1633747913484533_194197339103098874_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=105&_nc_ohc=qck434HR8AEAX9oGlSH&tp=1&oh=b44ebdae566256b49d14b752a79bf474&oe=605BB4F4 "Olympic")](https://www.instagram.com/p/CKcb1XuBu6m/?igshid=zwhiaa3tw4lk) | [![#20200531_33.00:13:50](http://i3.ytimg.com/vi/fKASB65a1As/hqdefault.jpg "Olympic Video Logo")](https://youtu.be/fKASB65a1As) | [![#20200531_33.00:13:50](http://i3.ytimg.com/vi/urwcXKY91y0/hqdefault.jpg "Jean-Michel Jarre - Orient Express")](https://www.youtube.com/watch?v=urwcXKY91y0&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=61) |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/141866648_448800966146651_593728314086204372_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=111&_nc_ohc=Z2RFl8Tt498AX8MCzRm&tp=1&oh=14b8d40947c533943a21cc30811e8e35&oe=605A52A3 "Hi I'm Gong Shin")](https://www.instagram.com/p/CKcb89GB4dU/?igshid=w1uk2lvbsa2j) | [![#20200531_33.00:13:53](http://i3.ytimg.com/vi/ETMZBuCew0o/hqdefault.jpg "Ocean Shores video logo serpent at 0:16")](https://youtu.be/ETMZBuCew0o?t=16) |  |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/142890902_1337680086605524_2218582855230366011_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=mwU16_9i7AEAX-6RGux&tp=1&oh=76713ac0d5123db5d5d0bb10281f2305&oe=605B5E1A "Ocean Shores Wave")](https://www.instagram.com/p/CKccGpLBsjg/?igshid=34il5p8u9s5x) | [![#20200531_33.00:14:20](http://i3.ytimg.com/vi/2jueU05oleU/hqdefault.jpg "Ocean Shores video logo wave")](https://youtu.be/2jueU05oleU) | |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/141537644_163738105265108_8783475264288952849_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=108&_nc_ohc=cNFIF4iJQU4AX9BnXgm&tp=1&oh=ee46cb6d87ca6a750b148eaffa961d8d&oe=6059D62F "Joseph Lai Lucas")](https://www.instagram.com/p/CKccNEAhrmS/?igshid=160nwhb9b4h4y) | [![#20200531_33.00:14:37](http://i3.ytimg.com/vi/XZJ7GwmVTfk/hqdefault.jpg "IFD Films and Arts logo")](https://youtu.be/XZJ7GwmVTfk) |  |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/141414173_3389782101131873_1968903512332822257_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=105&_nc_ohc=YJ1CjuR9EDMAX_euPHV&tp=1&oh=7dc546b9d0ec8fa44c330bc0366e2d5a&oe=605D1300 "Chair")](https://www.instagram.com/p/CKccU6bhk5n/?igshid=m6ggucac3f31) | [![#20200531_33.00:15:02](http://i3.ytimg.com/vi/2-zVMuj9yRU/hqdefault.jpg "Johnny Mak video logo at 0:19")](https://youtu.be/2-zVMuj9yRU?t=19) |  |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/141926293_1146136505809059_7291929117394239407_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=103&_nc_ohc=8Vo70sjYkVAAX80jR2x&tp=1&oh=eac564c395d41b4a2375edcfb8317bfa&oe=605A961C "Chaiyo")](https://www.instagram.com/p/CKccdwqhtsa/?igshid=1xbmmvky0s3ep) | [![#20200531_33.00:15:31](http://i3.ytimg.com/vi/YSEqk5rEVkY/hqdefault.jpg "Chaiyo video logo")](https://www.youtube.com/watch?v=YSEqk5rEVkY) |  |  
-[![104](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/141412883_715858042465095_600871005122158897_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=103&_nc_ohc=I-T5PRdwcqUAX8tVAV9&tp=1&oh=4653f9fd1ea100f39fb2f017bf3cd5c3&oe=60597970 "who appears")](https://www.instagram.com/p/CKccp84Bq6B/?igshid=6p78km7qsner) | [![#20200531_33.00:15:50](http://i3.ytimg.com/vi/XXBxgg9C0AA/hqdefault.jpg "atlas video logo")](https://youtu.be/XXBxgg9C0AA) | [![#20200531_33.00:15:50](http://i3.ytimg.com/vi/S_btO0kAs8I/hqdefault.jpg "Space Face at 1:38")](https://youtu.be/S_btO0kAs8I?t=98) |  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150434485_120854606609092_552732395316401348_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=uFh_qcf30sUAX_q56rP&tp=1&oh=e6c67d2353abedc43de44a2f32ae4170&oe=6059712A "Floor stereo resumes")](https://www.instagram.com/p/CLWvcqEB0rQ/?igshid=4ufnyfzd64gf) |   |  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/150948064_338481890748114_7296092848103153551_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=106&_nc_ohc=Mb7FkkH60x0AX9BNYio&tp=1&oh=b86978fbff9a6347976938e6e7fefb3a&oe=60598C89 "Floor stereo pauses")](https://www.instagram.com/p/CLWviV1hVEJ/?igshid=1qnscsw9ljkq4) |   |  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/150185891_257752885973075_1282842580133241701_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=111&_nc_ohc=1m8FeSD1eX0AX_9beJr&tp=1&oh=3fe3dc4e48f919cc19293794f6e78b56&oe=605D0BF5 "Rapi Films")](https://www.instagram.com/p/CLWvnc6B-J4/?igshid=16nk8gtewiun1) | [![](http://i3.ytimg.com/vi/Q0MMgzEwoKY/hqdefault.jpg "#20200531_33.00:16:40")](https://youtu.be/Q0MMgzEwoKY) |  
