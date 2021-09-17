@@ -64,17 +64,22 @@ Floor stereo guy finds a friend ?? 34s [screenshots](https://www.instagram.com/p
 
 [AIP video logo](https://youtu.be/Zk8yfcVoVGI) 9s
 
+[Black Flag - TV Party](https://youtu.be/a6otjCKg594?t=15) 3:30
 
-Screenshots | Video Source | Music Source | Notes
---|--|--|--   
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/150992212_250639083298947_622121493026128108_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=103&_nc_ohc=ShPoujYuJngAX_UN3Lk&tp=1&oh=abd5facd1ad0057bc34251d1c27ce011&oe=605BB884 "Tv party begins")](https://www.instagram.com/p/CLWv-19BWYU/?igshid=1uzyto1o9tahm) | [![](http://i3.ytimg.com/vi/a6otjCKg594/hqdefault.jpg "#20200531_33.00:18:33")](https://youtu.be/a6otjCKg594) |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150434485_120854606609092_552732395316401348_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=uFh_qcf30sUAX_q56rP&tp=1&oh=e6c67d2353abedc43de44a2f32ae4170&oe=6059712A "Tv party ends")](https://www.instagram.com/p/CLWwDk9Bemi/?igshid=eoa1tq4ospz4) | (see above) |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/150539501_259525892355497_9052684598590996833_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=105&_nc_ohc=cS0SElVQw_cAX99nXKH&tp=1&oh=f283e3e2f98d80f0c2cb14443020821b&oe=605A3FBC "Goodtimes")](https://www.instagram.com/p/CLWwHyvBf3U/?igshid=1kgexpbakmyx1) | [![](http://i3.ytimg.com/vi/PKZ7N3xJbvE/hqdefault.jpg "#20200531_33.00:22:06")](https://youtu.be/PKZ7N3xJbvE?t=77) |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/150351901_435825274421945_4711153511457505063_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=105&_nc_ohc=Fk0OuLaorvMAX-hSZwn&tp=1&oh=e6ed956b9343b84bb96804cffe43a012&oe=6059E976 "SCF")](https://www.instagram.com/p/CLWwM-Hh8fj/?igshid=1rh8qhhyecrgr) | [![](http://i3.ytimg.com/vi/jvhAUcVUNpg/hqdefault.jpg "#20200531_33.00:22:26")](https://youtu.be/jvhAUcVUNpg) |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/142148278_446255173172413_3344345425311276950_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=101&_nc_ohc=yirEwmGLdFwAX_7BQiT&tp=1&oh=db5381e2e519531fff791ce1b89e0d13&oe=60596AD4 "Owoooooo")](https://www.instagram.com/p/CKcc67BBx6U/?igshid=1e5qd0lworrcx) | [![](http://i3.ytimg.com/vi/5jIHPATiziY/hqdefault.jpg "#20200531_33.00:22:35")](https://www.youtube.com/watch?v=5jIHPATiziY) | (known)
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/142250173_788452032020387_3053299844602008937_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=111&_nc_ohc=ZNeiJgHQpYgAX_wL7QJ&tp=1&oh=935ad9ea8f7469e3f5a51ead093e1625&oe=605A407E "AB Collection")](https://www.instagram.com/p/CKcdKjkBjQ9/?igshid=1j4mhzgknjfxk) | [![](http://i3.ytimg.com/vi/TVZ3yECTwT0/hqdefault.jpg "#20200531_33.00:22:44")](https://youtu.be/TVZ3yECTwT0) | (known)
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/141202418_347068369614904_3375240648208568254_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=CokN9aJHzbUAX-sooIq&tp=1&oh=c13e675fc534aedd78f1e5a09f79e2cd&oe=605C8D11 "TWE")](https://www.instagram.com/p/CKcdQgrBN3B/?igshid=1fn9pjfj0w47i) | [![](http://i3.ytimg.com/vi/v2VXgdAvVi4/hqdefault.jpg "#20200531_33.00:23:36")](https://youtu.be/v2VXgdAvVi4) | (recurring)
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/141304918_268880698087238_439284545694295775_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=102&_nc_ohc=-WSiLXHUChQAX9tJCwS&tp=1&oh=f521a5d437cd00f3a4d876a388d10614&oe=605951BF "EMOTION")](https://www.instagram.com/p/CKcdWdXBL97/?igshid=meivbwpabtn7) | [![](http://i3.ytimg.com/vi/CqasQ2W-0Iw/hqdefault.jpg "#20200531_33.00:23:56")](https://www.youtube.com/watch?v=CqasQ2W-0Iw) | (recurring)
+[Goodtimes video logo](https://youtu.be/PKZ7N3xJbvE?t=77) 13s
+
+[[Vortex#SCF]] 17s
+
+[[Vortex#Caution]] 11s
+
+[[Vortex#A B Collection]] 44s
+
+[[Vortex#TWE]] 9s
+
+[[Vortex#EMOTION]] 19s
+
+Screenshots | Video Source | Music Source | Notes  
+--|--|--|--  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/149969141_431950917859220_5037878254079833605_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=108&_nc_ohc=mH0Bakr7d4EAX-7CwF7&tp=1&oh=a54e627bcfb18fd55a812018292559b5&oe=605A9626 "Harry photo begins")](https://www.instagram.com/p/CLWw0DdBcp5/?igshid=1w1wig24jj6bt) | [![](http://i3.ytimg.com/vi/_WN2sK0Jhz8/hqdefault.jpg "#20200531_33.00:24:01")](https://youtu.be/_WN2sK0Jhz8?t=79) | [![](http://i3.ytimg.com/vi/dGYz2E7kTFo/hqdefault.jpg "#20200531_33.00:24:01")](https://www.youtube.com/watch?v=dGYz2E7kTFo&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=35)
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150434485_120854606609092_552732395316401348_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=uFh_qcf30sUAX_q56rP&tp=1&oh=e6c67d2353abedc43de44a2f32ae4170&oe=6059712A "Harry photo ends")](https://www.instagram.com/p/CLWw5bwBDef/?igshid=1e10adxc0u338) | (see above) |  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/150290017_132297368689992_5512432568605422223_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=100&_nc_ohc=JBs3xj2hSnYAX8JF8dW&tp=1&oh=f9fa0cd10401a612bf0771b848b720a5&oe=6059E1FB "Tigamask begins")](https://www.instagram.com/p/CLWw-COBxlq/?igshid=5d52zhfi20o0) | [![](http://i3.ytimg.com/vi/21Kjw7d8rUA/hqdefault.jpg "#20200531_33.00:26:26")](https://youtu.be/21Kjw7d8rUA) |  
