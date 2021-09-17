@@ -84,12 +84,14 @@ Floor stereo guy finds a friend ?? 34s [screenshots](https://www.instagram.com/p
 
 [Tigamask Ring Training](https://youtu.be/21Kjw7d8rUA) 48s
 
+[[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]] 40s
+
+[[Vortex#2YL8RHK]] 3s
+
+[[Vortex#HONG KONG]] 6s
+
 Screenshots | Video Source | Music Source | Notes  
 --|--|--|--  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/150240523_174251374499129_236692641042192601_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=105&_nc_ohc=NwBX8vnmXzUAX-5pndk&tp=1&oh=f7f7a55748954e9bfa65b8412e3de965&oe=6059B02A "YE- begins")](https://www.instagram.com/p/CLWxIN-BzYa/?igshid=mbu5t1dvf7x6) | [![](http://i3.ytimg.com/vi/zgHAMyt2-pE/hqdefault.jpg "#20200531_33.00:27:12")](https://youtu.be/zgHAMyt2-pE) |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150434485_120854606609092_552732395316401348_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=uFh_qcf30sUAX_q56rP&tp=1&oh=e6c67d2353abedc43de44a2f32ae4170&oe=6059712A "YE- ends")](https://www.instagram.com/p/CLWxM4LhOc9/?igshid=i2z8u8jnjmls) | (see above) |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150434485_120854606609092_552732395316401348_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=uFh_qcf30sUAX_q56rP&tp=1&oh=e6c67d2353abedc43de44a2f32ae4170&oe=6059712A "2 Years Later Hong Kong")](https://www.instagram.com/p/CKeGNCAhLcy/?igshid=zj3i2cwc7fe5) | (recurring) |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/150252605_3343354415770790_7498193516822913594_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=102&_nc_ohc=9yqxGRnPZjIAX_7JW64&tp=1&oh=cb30c70dea421c4559d957f3d7161d86&oe=605AF330 "Hong Kong?")](https://www.instagram.com/p/CLWxRmWhhNV/?igshid=6m0y1w92i1pi) | (recurring) |  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/s1080x1080/139000624_1322052604835917_183533744323974818_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=101&_nc_ohc=L7Qsh5O6fUQAX8tH7fs&tp=1&oh=b1f0d9d92d2a493f9216dbe18f52a5b7&oe=605AC826 "Harry Look")](https://www.instagram.com/p/CKKZUo7B6iw/?igshid=19h6l6nccvda7) | [![](http://i3.ytimg.com/vi/wQW0_rBq5RQ/hqdefault.jpg "#20200531_33.00:28:01")](https://youtu.be/wQW0_rBq5RQ?t=4388) | [![](http://i3.ytimg.com/vi/WwSfPSoubIE/hqdefault.jpg "#20200531_33.00:28:01")](https://www.youtube.com/watch?v=WwSfPSoubIE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=34)
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/141348734_229691372158389_4614570549841356258_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=109&_nc_ohc=Rqum04urDsUAX9h5vPo&tp=1&oh=ba5b96d3de3a627ff8a297ccdcbe02b2&oe=605C3CD6 "Man in a Robot Suit")](https://www.instagram.com/p/CKcei9RBvIo/?igshid=d6swp9mljkq9) | [![](http://i3.ytimg.com/vi/z6r5o8csocE/hqdefault.jpg "#20200531_33.00:29:04")](https://youtu.be/z6r5o8csocE) |  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/142417530_165920198334086_7716302299782320992_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=102&_nc_ohc=snT_LRJr4_MAX_nnfg-&tp=1&oh=03e6cdae3f7d28df7e96034e4d1fc305&oe=605C95A9 "THEN")](https://www.instagram.com/p/CKcep5vBR2X/?igshid=1wf0m4ogvpf2o) | [![](http://i3.ytimg.com/vi/MJAUqovXhTA/hqdefault.jpg "#20200531_33.00:29:16")](https://youtu.be/MJAUqovXhTA?t=126) |  
