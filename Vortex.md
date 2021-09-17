@@ -117,6 +117,12 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 #### TWO YEARS LATER HONG KONG
 See [[Common Sources: Ninja Terminator (1985)#Vortex 2YL8RHK]]
 
+### HONG KONG?
+#### The Super Ninja 00:55:03
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [HONG KONG?](https://www.instagram.com/p/CLWxRmWhhNV/) | [The Super Ninja at 55:03](https://youtu.be/2pJteYIJi5g?t=3303) |   | 
+
 ### ALFRED PEARS
 See [[Common Sources: Cobra against Ninja (1987)#Alfred Pears]]
 
