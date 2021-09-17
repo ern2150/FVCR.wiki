@@ -90,17 +90,26 @@ Floor stereo guy finds a friend ?? 34s [screenshots](https://www.instagram.com/p
 
 [[Vortex#HONG KONG]] 6s
 
+[[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]] 1:05
+
+[[Common Sources: Asimov Robots#Vortex Man in a robot suit]] 11s
+
+[[Common Sources: National#Vortex THEN]] 9s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex Let's find out]] 24s
+
+[[Common Sources: National#Vortex EZ Movie]] 29s
+
+[[Common Sources: National#Vortex National Grid]] 5s
+
+[[Common Sources: Marshall Sylver#Vortex Scam Lord]] 12s
+
+[[Common Sources: Orochi (1994)#Vortex Chikara]] 20s
+
+[[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
+
 Screenshots | Video Source | Music Source | Notes  
 --|--|--|--  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/s1080x1080/139000624_1322052604835917_183533744323974818_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=101&_nc_ohc=L7Qsh5O6fUQAX8tH7fs&tp=1&oh=b1f0d9d92d2a493f9216dbe18f52a5b7&oe=605AC826 "Harry Look")](https://www.instagram.com/p/CKKZUo7B6iw/?igshid=19h6l6nccvda7) | [![](http://i3.ytimg.com/vi/wQW0_rBq5RQ/hqdefault.jpg "#20200531_33.00:28:01")](https://youtu.be/wQW0_rBq5RQ?t=4388) | [![](http://i3.ytimg.com/vi/WwSfPSoubIE/hqdefault.jpg "#20200531_33.00:28:01")](https://www.youtube.com/watch?v=WwSfPSoubIE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=34)
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/141348734_229691372158389_4614570549841356258_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=109&_nc_ohc=Rqum04urDsUAX9h5vPo&tp=1&oh=ba5b96d3de3a627ff8a297ccdcbe02b2&oe=605C3CD6 "Man in a Robot Suit")](https://www.instagram.com/p/CKcei9RBvIo/?igshid=d6swp9mljkq9) | [![](http://i3.ytimg.com/vi/z6r5o8csocE/hqdefault.jpg "#20200531_33.00:29:04")](https://youtu.be/z6r5o8csocE) |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/142417530_165920198334086_7716302299782320992_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=102&_nc_ohc=snT_LRJr4_MAX_nnfg-&tp=1&oh=03e6cdae3f7d28df7e96034e4d1fc305&oe=605C95A9 "THEN")](https://www.instagram.com/p/CKcep5vBR2X/?igshid=1wf0m4ogvpf2o) | [![](http://i3.ytimg.com/vi/MJAUqovXhTA/hqdefault.jpg "#20200531_33.00:29:16")](https://youtu.be/MJAUqovXhTA?t=126) |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/141269205_748741666064469_6438844303495406369_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=109&_nc_ohc=BO89yC0Ry7UAX-rdp51&tp=1&oh=dc4c92bf854057f520397ad3048163ae&oe=605C4E36 "Let's Find Out")](https://www.instagram.com/p/CKcewh2hr7H/?igshid=yhf054ubx4bt) | [![](http://i3.ytimg.com/vi/wQW0_rBq5RQ/hqdefault.jpg "#20200531_33.00:29:31")](https://www.youtube.com/watch?t=3707&v=wQW0_rBq5RQ) | [![](http://i3.ytimg.com/vi/_NPMCu_5RD4/hqdefault.jpg "#20200531_33.00:29:31")](https://www.youtube.com/watch?v=_NPMCu_5RD4&feature=youtu.be&t=50)
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/s1080x1080/139290701_404831513940196_3052240645589452450_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=vrgFG3SX0fMAX_hiMOu&tp=1&oh=cfdf7adf15c7a9deac3a19b66a848e7b&oe=605ADAF7 "EZ Movie")](https://www.instagram.com/p/CKKZeSmhBZD/?igshid=39ty1typ30yq) | [![](http://i3.ytimg.com/vi/_bZYsYmowdQ/hqdefault.jpg "#20200531_33.00:29:58")](https://www.youtube.com/watch?v=_bZYsYmowdQ) |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/141478301_119941819995693_1670965728778435159_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=109&_nc_ohc=Ny4QxPfGOuAAX8LWAWL&tp=1&oh=b36ee0cb8c537caa7e0032e1e99b05fd&oe=605977A3 "FROM NATional")](https://www.instagram.com/p/CKcfUSmB-6Z/?igshid=1cglha06mk3o7) | [![](https://archive.org/download/National_VCRs_1983/__ia_thumb.jpg "#20200531_33.00:30:24")](https://archive.org/details/National_VCRs_1983?start=25) |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/142808022_706670450213475_1595381167945123787_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=103&_nc_ohc=_fBOSkQw24gAX9D8OI9&tp=1&oh=a6c04cc22da602c87d9a546e2da1cf23&oe=6059511E "Scam Lord")](https://www.instagram.com/p/CKcfbOShgA1/?igshid=1qrjhwaylc07y) | [![](http://i3.ytimg.com/vi/SGdpvqLNYfI/hqdefault.jpg "#20200531_33.00:30:27")](https://youtu.be/SGdpvqLNYfI?t=20) |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/142100985_727729964804509_6728538489799684954_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=101&_nc_ohc=NBu9cFkd2hsAX_X6oIj&tp=1&oh=6dff504358ef7566ec13c830e60994e7&oe=6059B36F "Chikara")](https://www.instagram.com/p/CKcfmkKhU82/?igshid=st5l8f2k878c) | [![](https://archive.org/download/orochitheeightheadeddragon1994japaneseversion/__ia_thumb.jpg "#20200531_33.00:30:42")](https://archive.org/details/orochitheeightheadeddragon1994japaneseversion?start=4315) | (known)
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/140938044_476662170390687_3082531013264468069_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=103&_nc_ohc=VUlH1elqJloAX86qp5H&tp=1&oh=e2280d268379652ac28495b4ace44227&oe=605CF9E6 "All Rise")](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=1jd81z0u1t5yd) | [![](http://i3.ytimg.com/vi/_WN2sK0Jhz8/hqdefault.jpg "#20200531_33.00:30:59")](https://youtu.be/_WN2sK0Jhz8?t=5036) | [![](http://i3.ytimg.com/vi/mOa6Xl4Ep4I/hqdefault.jpg "#20200531_33.00:30:59")](https://www.youtube.com/watch?v=mOa6Xl4Ep4I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=31)
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/150167538_805732606689890_4598709676169289982_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=102&_nc_ohc=bTtsNFSYzrMAX9Cd9fv&tp=1&oh=2958c6f20383fd03edf9f12ea251f2e1&oe=605BD06F "Hanuman resumes")](https://www.instagram.com/p/CLWxY7tBWLb/?igshid=1apebf6aiv4gk) | [![](http://i3.ytimg.com/vi/ujP7DICUu20/hqdefault.jpg "#20200531_33.00:32:25")](https://youtu.be/ujP7DICUu20?t2308) |  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150434485_120854606609092_552732395316401348_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=uFh_qcf30sUAX_q56rP&tp=1&oh=e6c67d2353abedc43de44a2f32ae4170&oe=6059712A "Hanuman pauses")](https://www.instagram.com/p/CLWxdYIhrAF/?igshid=1nkc26jeque9x) | (see above) |  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/151361725_213506080512259_1793987717940369846_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=107&_nc_ohc=juB96lwjK5QAX-KfBSL&tp=1&oh=d97d765c584a05015d1c114440529c7f&oe=605C3C9E "Kamen Shin Heroine Begins")](https://www.instagram.com/p/CLWxhybBFUl/?igshid=uofqoznga3e1) | [![](http://i3.ytimg.com/vi/uL2XWMFUFvg/hqdefault.jpg "#20200531_33.00:33:41")](https://youtu.be/uL2XWMFUFvg?t=1826) |  
