@@ -6,6 +6,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Thundering Ninja / Ninja La Conquista Del Mondo Credits](https://www.youtube.com/watch?v=9nQFjyzVWdU) | | 
 
+### Stu Jogs
+### Tonight Tonight Tonight
+#### Thundering Ninja 00:08:20
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Thundering Ninja / Ninja La Conquista Del Mondo at 8:20](https://youtu.be/9nQFjyzVWdU?t=500) | [Genesis - Tonight](https://www.youtube.com/watch?v=X400gbiscbA&list=PLlW6-KX5Nzeo9WnW27O1n2cQ4uHqQRkUJ&index=665) | 
+
 ### When the phone rings
 #### Thundering Ninja 00:43:56
 Screenshot | Video Source | Music Source(s) | Notes
