@@ -78,10 +78,12 @@ Floor stereo guy finds a friend ?? 34s [screenshots](https://www.instagram.com/p
 
 [[Vortex#EMOTION]] 19s
 
+[[Common Sources: Ninja Kill (1987)#Photograph]] 1:51
+
+Stuart lifting weights while jogging ?? 
+
 Screenshots | Video Source | Music Source | Notes  
 --|--|--|--  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/149969141_431950917859220_5037878254079833605_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=108&_nc_ohc=mH0Bakr7d4EAX-7CwF7&tp=1&oh=a54e627bcfb18fd55a812018292559b5&oe=605A9626 "Harry photo begins")](https://www.instagram.com/p/CLWw0DdBcp5/?igshid=1w1wig24jj6bt) | [![](http://i3.ytimg.com/vi/_WN2sK0Jhz8/hqdefault.jpg "#20200531_33.00:24:01")](https://youtu.be/_WN2sK0Jhz8?t=79) | [![](http://i3.ytimg.com/vi/dGYz2E7kTFo/hqdefault.jpg "#20200531_33.00:24:01")](https://www.youtube.com/watch?v=dGYz2E7kTFo&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=35)
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150434485_120854606609092_552732395316401348_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=uFh_qcf30sUAX_q56rP&tp=1&oh=e6c67d2353abedc43de44a2f32ae4170&oe=6059712A "Harry photo ends")](https://www.instagram.com/p/CLWw5bwBDef/?igshid=1e10adxc0u338) | (see above) |  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/150290017_132297368689992_5512432568605422223_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=100&_nc_ohc=JBs3xj2hSnYAX8JF8dW&tp=1&oh=f9fa0cd10401a612bf0771b848b720a5&oe=6059E1FB "Tigamask begins")](https://www.instagram.com/p/CLWw-COBxlq/?igshid=5d52zhfi20o0) | [![](http://i3.ytimg.com/vi/21Kjw7d8rUA/hqdefault.jpg "#20200531_33.00:26:26")](https://youtu.be/21Kjw7d8rUA) |  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150434485_120854606609092_552732395316401348_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=uFh_qcf30sUAX_q56rP&tp=1&oh=e6c67d2353abedc43de44a2f32ae4170&oe=6059712A "Tigamask ends")](https://www.instagram.com/p/CLWxCnLB_rr/?igshid=1f76cqgnbtmus) | (see above) |  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/150240523_174251374499129_236692641042192601_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=105&_nc_ohc=NwBX8vnmXzUAX-5pndk&tp=1&oh=f7f7a55748954e9bfa65b8412e3de965&oe=6059B02A "YE- begins")](https://www.instagram.com/p/CLWxIN-BzYa/?igshid=mbu5t1dvf7x6) | [![](http://i3.ytimg.com/vi/zgHAMyt2-pE/hqdefault.jpg "#20200531_33.00:27:12")](https://youtu.be/zgHAMyt2-pE) |  
