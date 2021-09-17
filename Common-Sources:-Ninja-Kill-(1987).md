@@ -1,3 +1,9 @@
+### Photograph
+#### Ninja Kill 00:01:19
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| When [Harry](https://www.instagram.com/p/CLWw0DdBcp5/) met [Klootzak](https://www.instagram.com/p/CLWw5bwBDef/) | [Ninja Kill at 1:19](https://youtu.be/_WN2sK0Jhz8?t=79) | 
+
 ### Vortex Ninja Anthem
 #### Ninja Kill 01:23:56
 Screenshot | Video Source | Music Source(s) | Notes
