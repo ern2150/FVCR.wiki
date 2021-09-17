@@ -80,7 +80,7 @@ Floor stereo guy finds a friend ?? 34s [screenshots](https://www.instagram.com/p
 
 [[Common Sources: Ninja Kill (1987)#Photograph]] 1:51
 
-Stuart lifting weights while jogging ?? 
+[[Common Sources: Thundering Ninja (1986)#Stu Jogs]] 30s
 
 Screenshots | Video Source | Music Source | Notes  
 --|--|--|--  
