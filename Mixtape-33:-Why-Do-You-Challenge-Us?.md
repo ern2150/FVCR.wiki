@@ -124,10 +124,10 @@ Floor stereo guy finds a friend ?? 34s [screenshots](https://www.instagram.com/p
 
 Floor Stereo guy roots for cycles ?? 30s [screen](https://www.instagram.com/p/CLWya1ZhBmX/) [shots](https://www.instagram.com/p/CLWyfTuBD7w/)
 
+[Kamen Rider J at 00:44:41](https://youtu.be/Z2c_lSPSlPk?t=2681) 2:13
+
 Screenshots | Video Source | Music Source | Notes  
 --|--|--|--  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/150255292_716229875609007_3068002455426962541_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=103&_nc_ohc=Z0z2FF7hUtkAX8Hblwv&tp=1&oh=f532f05ac6b0c99c2b7496ca1e5f4f22&oe=605C9BD2 "Kamen J end credits")](https://www.instagram.com/p/CLWyk7DB2IE/?igshid=1sqxjeu7jnfss) | [![](http://i3.ytimg.com/vi/Z2c_lSPSlPk/hqdefault.jpg "#20200531_33.00:41:38")](https://youtu.be/Z2c_lSPSlPk?t=2738) |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150434485_120854606609092_552732395316401348_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=uFh_qcf30sUAX_q56rP&tp=1&oh=e6c67d2353abedc43de44a2f32ae4170&oe=6059712A "Kamen J end credits")](https://www.instagram.com/p/CLWypMdhCOh/?igshid=a9mecr7gyyj5) | (see above) |  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/150425381_533187884327870_6498934500419733414_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=102&_nc_ohc=RSlzF6kx-vMAX9muZR4&tp=1&oh=15a253242c1f045e636e67604effcbb9&oe=605A02F5 "Cartoon tentacle face begins")](https://www.instagram.com/p/CLWytWeBiF-/?igshid=xrkrz58bptt8) | [![](http://i3.ytimg.com/vi/_gvhj2pJamg/hqdefault.jpg "#20200531_33.00:43:38")](https://youtu.be/_gvhj2pJamg) | [![](http://i3.ytimg.com/vi/XUzj6JQjK-8/hqdefault.jpg "#20200531_33.00:43:38")](https://youtu.be/XUzj6JQjK-8)
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150434485_120854606609092_552732395316401348_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=uFh_qcf30sUAX_q56rP&tp=1&oh=e6c67d2353abedc43de44a2f32ae4170&oe=6059712A "Cartoon tentacle face ends ")](https://www.instagram.com/p/CLWyxppBxI7/?igshid=12sa9rxmdxh69) | (see above) | (see above)
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150434485_120854606609092_552732395316401348_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=uFh_qcf30sUAX_q56rP&tp=1&oh=e6c67d2353abedc43de44a2f32ae4170&oe=6059712A "TBS write in and sponsors begins")](https://www.instagram.com/p/CLWy11xBV5t/?igshid=cf8y1qsipzhr) | (see below) |  
