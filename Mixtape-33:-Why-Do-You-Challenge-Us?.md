@@ -110,7 +110,7 @@ Floor stereo guy finds a friend ?? 34s [screenshots](https://www.instagram.com/p
 
 [Hanuman and the 7 Ultra-Brothers at 00:38:27](https://youtu.be/ujP7DICUu20?t=2307) 1:16
 
-[Masked Rider Shin at 00:30:27]((https://youtu.be/uL2XWMFUFvg?t=1827) 57s
+[Masked Rider Shin at 00:30:27](https://youtu.be/uL2XWMFUFvg?t=1827) 57s
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 17s
 
