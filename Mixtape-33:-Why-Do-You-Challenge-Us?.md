@@ -118,9 +118,10 @@ Floor stereo guy finds a friend ?? 34s [screenshots](https://www.instagram.com/p
 
 [Hanuman and the 7 Ultra-Brothers at 00:39:39](https://youtu.be/ujP7DICUu20?t=2379) 2:55
 
+[ASICS Tiger ad at 3s](https://youtu.be/xar3EDtgvG4?t=3) 13s
+
 Screenshots | Video Source | Music Source | Notes  
 --|--|--|--  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/150107720_241192844283244_2095091511321547085_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=9NBIHEK8hNEAX_6x6Eg&tp=1&oh=2015ea97c430221930eb4331029771c5&oe=605BA898 "ASICS tiger")](https://www.instagram.com/p/CLWyM1aBY75/?igshid=1j6hq27xtsyx9) | [![](http://i3.ytimg.com/vi/xar3EDtgvG4/hqdefault.jpg "#20200531_33.00:40:31")](https://youtu.be/xar3EDtgvG4) | (none)
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/150180399_336043601036117_1553700178470291905_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=105&_nc_ohc=6mXVPRA8mUAAX_tABIj&tp=1&oh=296073deb95569cdd3cae1fdf7b0d207&oe=605E28D9 "The Hi Fi dream begins")](https://www.instagram.com/p/CLWyRz4hJDU/?igshid=18777e7b00nm) | [![](http://i3.ytimg.com/vi/3MXWhdlAzIg/hqdefault.jpg "#20200531_33.00:40:46")](https://www.youtube.com/watch?v=3MXWhdlAzIg&t=390s) | [![](http://i3.ytimg.com/vi/_yKjg9ytb4A/hqdefault.jpg "#20200531_33.00:40:46")](https://youtu.be/_yKjg9ytb4A)
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150434485_120854606609092_552732395316401348_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=uFh_qcf30sUAX_q56rP&tp=1&oh=e6c67d2353abedc43de44a2f32ae4170&oe=6059712A "The Hi Fi dream ends")](https://www.instagram.com/p/CLWyWeghQ4D/?igshid=1rc7mffdp1iq7) | (see above) | (see above)
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150434485_120854606609092_552732395316401348_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=uFh_qcf30sUAX_q56rP&tp=1&oh=e6c67d2353abedc43de44a2f32ae4170&oe=6059712A "Floor stereo resumes with fist rooting")](https://www.instagram.com/p/CLWya1ZhBmX/?igshid=199ihexm2ie4a) |   |  
