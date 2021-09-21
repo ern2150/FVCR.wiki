@@ -16,9 +16,9 @@ Contents:
 
 [[Vortex#Original]] 21s
 
-[[Common Sources: MegaKidsTV#Vortex VIDEWO]] 00:02:24
+[[Common Sources: MegaKidsTV#Vortex VIDEWO]] 11s
 
-Floor Stereo begins ?? [screenshots](https://www.instagram.com/p/CLWsfgqBUvl/)
+Floor Stereo begins ?? [screenshots](https://www.instagram.com/p/CLWsfgqBUvl/) 23s
 
 [Kamen Rider ZO](https://youtu.be/upcblw15yqc) 12s
 
