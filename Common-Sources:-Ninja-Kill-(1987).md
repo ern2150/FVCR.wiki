@@ -15,3 +15,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Ninja Hill](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=xvot8t4p17kw), [Please Rise](https://www.instagram.com/p/CKcgifdB-L_/?igshid=1psryebf4tl5i) | [Ninja Kill at 83:56](https://youtu.be/_WN2sK0Jhz8?t=5036) | [Windham Hill Artists - Epilogue and Hymn](https://www.youtube.com/watch?v=mOa6Xl4Ep4I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=31) | 
+
+### Gordon v Stuart
+#### Ninja Kill 01:24:47
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [Face off](https://www.instagram.com/p/CLW_LXUhcji/), [Cymbalism](https://www.instagram.com/p/CLW_P6NBWJ9/), [Gordon wins](https://www.instagram.com/p/CLW_WTVhkGj/) | [Ninja Kill at 84:47](https://youtu.be/_WN2sK0Jhz8?t=5087) |  | 
