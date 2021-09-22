@@ -144,10 +144,10 @@ Julio Iglesias concert commercials at [00:00:48](https://archive.org/details/TBS
 
 Vader vs Inoki? 44s [screen](https://www.instagram.com/p/CLW9c12hrBY/) [shots](https://www.instagram.com/p/CLW9hjIhYCU/), unsure what date [this aired](http://murasakilg.blog64.fc2.com/blog-entry-1129.html)
 
+Elegance on [Shougeki Gouraigan ep 7 at 00:03:27](https://www.dailymotion.com/video/x17gs9x#3m27s) 1:25
+
 Screenshots | Video Source | Music Source | Notes  
 --|--|--|--  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/151169918_121093373255210_9163479530704437423_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=102&_nc_ohc=l0aFJoya6AMAX_x0LNY&tp=1&oh=c654b0f40af47c999220a8c8a8294777&oe=605C6ACB "Elegance begins")](https://www.instagram.com/p/CLW9lqPh-GD/?igshid=1gf5znkh14man) | [![](http://i3.ytimg.com/vi/DGKu6HaXRNM/hqdefault.jpg "#20200531_33.00:53:54")](https://youtu.be/DGKu6HaXRNM?t=213) |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150434485_120854606609092_552732395316401348_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=uFh_qcf30sUAX_q56rP&tp=1&oh=e6c67d2353abedc43de44a2f32ae4170&oe=6059712A "Elegance ends")](https://www.instagram.com/p/CLW9pxahrBj/?igshid=1qhvrt5s4nugk) | (see above) |  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/150959361_1672784662894125_8736133391842114642_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=109&_nc_ohc=fEDy2GqWSg8AX_1xEQr&tp=1&oh=58b4f4f2cc2a74e9b75a873fade27184&oe=605AF193 "Kamen Zo abduction resumes")](https://www.instagram.com/p/CLW9t0chMCX/?igshid=frk6g5lnb9iu) | [![](http://i3.ytimg.com/vi/upcblw15yqc/hqdefault.jpg "#20200531_33.00:55:35")](https://youtu.be/upcblw15yqc?t=664) |  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150434485_120854606609092_552732395316401348_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=uFh_qcf30sUAX_q56rP&tp=1&oh=e6c67d2353abedc43de44a2f32ae4170&oe=6059712A "Kamen Zo abduction ends ")](https://www.instagram.com/p/CLW9yW_B1cG/?igshid=efwspr2fv1pj) | (see above) |  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/151039930_113323504097709_2760762910636923_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=109&_nc_ohc=cGSFRAGcSUsAX9tU-Fc&tp=1&oh=33e3c15492c8f7b19435a885b54e1c56&oe=60599854 "Champ")](https://www.instagram.com/p/CLW92a6hdDZ/?igshid=17i5031l6jg5a) | [![](https://archive.org/download/JPCM_43_1982/__ia_thumb.jpg "#20200531_33.00:57:14")](https://archive.org/details/JPCM_43_1982) |  
