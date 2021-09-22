@@ -134,7 +134,7 @@ Julio Iglesias concert commercials at [00:00:48](https://archive.org/details/TBS
 
 [[Vortex#Seaside]] (a second early) 1:05
 
-[Ninja Masters of Death at 27:13](https://youtu.be/MjG8GybZaaM?t=1633) 2:00
+[[Common Sources: Ninja Masters of Death (1985)#Yellow v Purple]] 2:00
 
 [[Vortex#Indy 500]] 32s
 
