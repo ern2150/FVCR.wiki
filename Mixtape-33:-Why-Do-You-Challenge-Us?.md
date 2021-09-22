@@ -154,8 +154,9 @@ Elegance on [Shougeki Gouraigan ep 7 at 00:03:27](https://www.dailymotion.com/vi
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 56s
 
+
 Screenshots | Video Source | Music Source | Notes  
---|--|--|--   
+--|--|--|--  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/150674517_267749818033474_6617671357736951988_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=110&_nc_ohc=Z82lojP9BuYAX-wtc4u&tp=1&oh=a11a27eb065b41976c507b7a6373da40&oe=605C42D3 "Emergency Tone")](https://www.instagram.com/p/CLW-L1yh25F/?igshid=4tm3ydpyfqw1) | [![](http://i3.ytimg.com/vi/-pY-pK0Uyac/hqdefault.jpg "#20200531_33.00:58:36")](https://youtu.be/-pY-pK0Uyac) |  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/150579185_986609458532890_5326390225380807881_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=110&_nc_ohc=YLS_u2LNmIAAX-1X-Qg&tp=1&oh=c93540c09c094583dd3edfa1d2b6cf07&oe=605B3DFB "Minutemen bombing begins")](https://www.instagram.com/p/CLW-Qjth3Z6/?igshid=13b73lazgogry) | [![](http://i3.ytimg.com/vi/UDr25zjd4yM/hqdefault.jpg "#20200531_33.00:59:18")](https://youtu.be/UDr25zjd4yM) | [![](http://i3.ytimg.com/vi/CBxyAj5SbRo/hqdefault.jpg "#20200531_33.00:59:18")](https://youtu.be/CBxyAj5SbRo)
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150434485_120854606609092_552732395316401348_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=uFh_qcf30sUAX_q56rP&tp=1&oh=e6c67d2353abedc43de44a2f32ae4170&oe=6059712A "Minutemen bombing ends")](https://www.instagram.com/p/CLW-UvQBj3S/?igshid=1vrwl6bm0obx2) | (see above) |  
