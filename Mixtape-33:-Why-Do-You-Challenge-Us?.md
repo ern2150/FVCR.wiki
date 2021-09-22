@@ -32,7 +32,7 @@ Floor Stereo begins ?? [screenshots](https://www.instagram.com/p/CLWsfgqBUvl/) 2
 
 [[Vortex#Media Asia]] 19s
 
-[Just for Kids intro feat. Noel](https://youtu.be/WBSawletUGA) 28s
+[[Vortex#Noel]] 28s
 
 [[Common Sources: Doberman Cop (1977)#Vortex Toei]] 13s
 
