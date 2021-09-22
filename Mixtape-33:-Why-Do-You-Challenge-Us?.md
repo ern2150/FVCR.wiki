@@ -162,9 +162,10 @@ Elegance on [Shougeki Gouraigan ep 7 at 00:03:27](https://www.dailymotion.com/vi
 
 [[Vortex#OH]] 3s
 
+[[Common Sources: Ninja Kill (1987)#Credits]] 1:13
+
 Screenshots | Video Source | Music Source | Notes  
 --|--|--|--  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/150932543_755890391977990_1758963657232861788_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=110&_nc_ohc=7hnmAuXaimEAX-4gcCE&tp=1&oh=4f81f159c887c45b67aa02e06cb62d00&oe=60593057 "Ninja Kill titles")](https://www.instagram.com/p/CLW-84Khro2/?igshid=vyhs2l8ynmvq) | [![](http://i3.ytimg.com/vi/_WN2sK0Jhz8/hqdefault.jpg "#20200531_33.01:04:20")](https://youtu.be/_WN2sK0Jhz8) |  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/150588309_247294276897638_2820505838044382127_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=106&_nc_ohc=SauQi--5D8kAX9BPMb0&tp=1&oh=d0b77ad4486060135c7e35657d78f71b&oe=605C8639 "Hanuman resumes for the children")](https://www.instagram.com/p/CLW_BY1hERq/?igshid=befeix7cw0p) | [![](http://i3.ytimg.com/vi/ujP7DICUu20/hqdefault.jpg "#20200531_33.01:05:33")](https://youtu.be/ujP7DICUu20?t=1729) |  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150434485_120854606609092_552732395316401348_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=uFh_qcf30sUAX_q56rP&tp=1&oh=e6c67d2353abedc43de44a2f32ae4170&oe=6059712A "Hanuman ends for the children")](https://www.instagram.com/p/CLW_FRVhbDv/?igshid=1kne2eqn9t24i) | (see above) |  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/139618805_111689077520457_8134293327159332247_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=109&_nc_ohc=RpN6eftuvZoAX-IptAx&tp=1&oh=97649443ea3a0fb3dae74bbb0674c3a5&oe=605C929E "Berl Begins")](https://www.instagram.com/p/CKKxatiBWlr/?igshid=15fkx45o5sytd) | [![](http://i3.ytimg.com/vi/E7R11S-LjlM/hqdefault.jpg "#20200531_33.01:06:53")](https://youtu.be/E7R11S-LjlM?t=1541) | [![](http://i3.ytimg.com/vi/Uhdch7CUwsQ/hqdefault.jpg "#20200531_33.01:06:53")](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74)
