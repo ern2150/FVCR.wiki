@@ -46,3 +46,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Dk Strat Eyepatch turns tables](https://www.instagram.com/p/CL0XOrKh2Lt/?igshid=kgpaz612zz8a) | [Soldier Terminators at 56:16](https://youtu.be/JoUH3apz5RE?t=3376)
+
+### Sneak up
+#### Soldier Terminators 01:22:16
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[Sneak](https://www.instagram.com/p/CLW-ZbPhm4I/), [Agony](https://www.instagram.com/p/CLW-eJxBUaJ/) | [Soldier Terminators at 1:22:16](https://youtu.be/JoUH3apz5RE?t=4936)
