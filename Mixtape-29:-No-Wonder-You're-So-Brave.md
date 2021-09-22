@@ -71,7 +71,7 @@ Target Practice interrupted by ninja | [Ninja American Warrior at 13:45](https:/
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [reacts](https://youtu.be/0wuMrjnLMdE?t=6) | ibid | Y'know from the billiards thing earlier |
 White Ninja Black Boots defeats human and ninja guards | [Ninja American Warrior at 46:02](https://youtu.be/qJw7meWUEDU?t=2762)
 Bridge semaphore | [Ninja Champion at 52:00](https://youtu.be/BeA8taFIA6I?t=3120)
-Ninja shiatzu | [Ninja Project Daredevils / Masters of Death at 65:37](https://youtu.be/MjG8GybZaaM?t=3937)
+| | [[Common Sources: Ninja Masters of Death (1985)#Shiatsu]]
 | | [[Common Sources: Ninja Squad (1986)#Everyone starts shooting]]
 Dance moves and Toyotas | [Ninja Operation: Knight and Warrior at 34:23](https://youtu.be/JNgfixFG6zY?t=2063) | "WHACH WRONG WIDDEM FUGGIN CARZH MAN"
 Roof Knife Tape Fight ... Splat | [Ninja vs Ninja at 59:20](https://youtu.be/4u98ydab7-c?t=3560)
