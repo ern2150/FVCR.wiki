@@ -138,7 +138,7 @@ Julio Iglesias concert commercials at [00:00:48](https://archive.org/details/TBS
 
 [[Vortex#Indy 500]] 32s
 
-[Kamen Rider ZO at 12:04](https://youtu.be/upcblw15yqc?t=504) 2:20
+[Kamen Rider ZO at 00:08:24](https://youtu.be/upcblw15yqc?t=504) 2:20
 
 [Wombat Promo](https://archive.org/details/Wombat_Promo_BTQ-7_January_1985_3) 23s
 
@@ -146,14 +146,16 @@ Vader vs Inoki? 44s [screen](https://www.instagram.com/p/CLW9c12hrBY/) [shots](h
 
 Elegance on [Shougeki Gouraigan ep 7 at 00:03:27](https://www.dailymotion.com/video/x17gs9x#3m27s) 1:25
 
+[Kamen Rider ZO at 00:11:04](https://youtu.be/upcblw15yqc?t=664) 1:29
+
+[[Vortex#CHAMP]] 38s
+
+[Masked Rider Shin at 01:09:06](https://youtu.be/uL2XWMFUFvg?t=4146) 22s
+
+[[Common Sources: Jerry Harris#Vortex EMERGENCY]] 56s
+
 Screenshots | Video Source | Music Source | Notes  
---|--|--|--  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/150959361_1672784662894125_8736133391842114642_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=109&_nc_ohc=fEDy2GqWSg8AX_1xEQr&tp=1&oh=58b4f4f2cc2a74e9b75a873fade27184&oe=605AF193 "Kamen Zo abduction resumes")](https://www.instagram.com/p/CLW9t0chMCX/?igshid=frk6g5lnb9iu) | [![](http://i3.ytimg.com/vi/upcblw15yqc/hqdefault.jpg "#20200531_33.00:55:35")](https://youtu.be/upcblw15yqc?t=664) |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150434485_120854606609092_552732395316401348_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=uFh_qcf30sUAX_q56rP&tp=1&oh=e6c67d2353abedc43de44a2f32ae4170&oe=6059712A "Kamen Zo abduction ends ")](https://www.instagram.com/p/CLW9yW_B1cG/?igshid=efwspr2fv1pj) | (see above) |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/151039930_113323504097709_2760762910636923_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=109&_nc_ohc=cGSFRAGcSUsAX9tU-Fc&tp=1&oh=33e3c15492c8f7b19435a885b54e1c56&oe=60599854 "Champ")](https://www.instagram.com/p/CLW92a6hdDZ/?igshid=17i5031l6jg5a) | [![](https://archive.org/download/JPCM_43_1982/__ia_thumb.jpg "#20200531_33.00:57:14")](https://archive.org/details/JPCM_43_1982) |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/150512266_464710437993327_5137505158047056582_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=103&_nc_ohc=jPQEArnAikAAX_D58Pf&tp=1&oh=72b64995a5b25e94834a553ab0d29173&oe=605B2BD8 "Kamen Shin Highway wire dash begins")](https://www.instagram.com/p/CLW98awhnTE/?igshid=1c2v2dfythcvf) | [![](http://i3.ytimg.com/vi/uL2XWMFUFvg/hqdefault.jpg "#20200531_33.00:57:19")](https://youtu.be/uL2XWMFUFvg?t=4146) |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150434485_120854606609092_552732395316401348_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=uFh_qcf30sUAX_q56rP&tp=1&oh=e6c67d2353abedc43de44a2f32ae4170&oe=6059712A "Kamen Shin Highway wire escape ends")](https://www.instagram.com/p/CLW-GznB6lc/?igshid=1q2qqwd8cwr0q) | (see above) |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/s1080x1080/141750848_113858393965361_809284081378229352_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=105&_nc_ohc=td8M2MStoEkAX-lUFRi&tp=1&oh=17af90cb3c40faf01454847041d26e00&oe=605A9D12 "EMERGENCY")](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=1vxqx5rwc0ynf) | [![](http://i3.ytimg.com/vi/to0rEIsKsaY/hqdefault.jpg "#20200531_33.00:57:43")](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [![](http://i3.ytimg.com/vi/jaccK9Qf8AM/hqdefault.jpg "#20200531_33.00:57:43")](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148)
+--|--|--|--   
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/150674517_267749818033474_6617671357736951988_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=110&_nc_ohc=Z82lojP9BuYAX-wtc4u&tp=1&oh=a11a27eb065b41976c507b7a6373da40&oe=605C42D3 "Emergency Tone")](https://www.instagram.com/p/CLW-L1yh25F/?igshid=4tm3ydpyfqw1) | [![](http://i3.ytimg.com/vi/-pY-pK0Uyac/hqdefault.jpg "#20200531_33.00:58:36")](https://youtu.be/-pY-pK0Uyac) |  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/150579185_986609458532890_5326390225380807881_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=110&_nc_ohc=YLS_u2LNmIAAX-1X-Qg&tp=1&oh=c93540c09c094583dd3edfa1d2b6cf07&oe=605B3DFB "Minutemen bombing begins")](https://www.instagram.com/p/CLW-Qjth3Z6/?igshid=13b73lazgogry) | [![](http://i3.ytimg.com/vi/UDr25zjd4yM/hqdefault.jpg "#20200531_33.00:59:18")](https://youtu.be/UDr25zjd4yM) | [![](http://i3.ytimg.com/vi/CBxyAj5SbRo/hqdefault.jpg "#20200531_33.00:59:18")](https://youtu.be/CBxyAj5SbRo)
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150434485_120854606609092_552732395316401348_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=uFh_qcf30sUAX_q56rP&tp=1&oh=e6c67d2353abedc43de44a2f32ae4170&oe=6059712A "Minutemen bombing ends")](https://www.instagram.com/p/CLW-UvQBj3S/?igshid=1vrwl6bm0obx2) | (see above) |  
