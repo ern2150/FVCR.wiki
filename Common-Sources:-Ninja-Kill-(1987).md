@@ -1,3 +1,9 @@
+### Credits
+#### Ninja Kill 00:00:00
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [Credits](https://www.instagram.com/p/CLW-84Khro2/) | [Ninja Kill credits](https://youtu.be/_WN2sK0Jhz8) | 
+
 ### Photograph
 #### Ninja Kill 00:01:19
 Screenshot | Video Source | Music Source(s) | Notes
