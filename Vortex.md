@@ -41,11 +41,18 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 |-------------|--------------|--------------|-------|
 | [Media Asia](https://www.instagram.com/p/CLWvDGkBFRB/?igshid=szpecng1k8c5) | [Media Asia Group video logo](https://www.youtube.com/watch?v=sabX0pzjyaM) | 
 
-### Bhanu
-#### Bhanu Art Creations 00:00:00
+### Media Asia
+#### Media Asia Video Logo 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Bhanu](https://www.instagram.com/p/CKcboPMBK_p/?igshid=1zlz5018opdn) | [Bhanu Art Creations video logo](https://youtu.be/MWB2s8nqkDs) |
+| [Media Asia](https://www.instagram.com/p/CLWvDGkBFRB/?igshid=szpecng1k8c5) | [Media Asia Group video logo](https://www.youtube.com/watch?v=sabX0pzjyaM) | 
+
+### Noel
+### Ask Big Brother
+#### Just for Kids video intro 00:00:00
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [Noel tracking](https://www.instagram.com/p/CLWvIFPh28Y/) | [Just for Kids intro](https://youtu.be/WBSawletUGA) |
 
 ### Olympic
 #### Olympic Video Logo 00:00:00
