@@ -158,11 +158,12 @@ Elegance on [Shougeki Gouraigan ep 7 at 00:03:27](https://www.dailymotion.com/vi
 
 [Minutemen - This Ain't No Picnic](https://youtu.be/UDr25zjd4yM) 1:51
 
+[Common Sources: American Force 4 Soldier Terminators (1988) at 01:22:16](https://youtu.be/JoUH3apz5RE?t=4936) 3:34
+
+[[Vortex#OH]] 3s
+
 Screenshots | Video Source | Music Source | Notes  
 --|--|--|--  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/150550301_141782537794744_5833255127566631988_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=2wNl6P2_oIAAX-RHOrN&tp=1&oh=48f1d1bfd100c269e7d367e2477f665a&oe=605C6662 "Donkey Kong strat begins with Intellicopter")](https://www.instagram.com/p/CLW-ZbPhm4I/?igshid=1p3fckp1nwods) | [![](http://i3.ytimg.com/vi/JoUH3apz5RE/hqdefault.jpg "#20200531_33.01:00:51")](https://youtu.be/JoUH3apz5RE?t=4936) |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150434485_120854606609092_552732395316401348_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=uFh_qcf30sUAX_q56rP&tp=1&oh=e6c67d2353abedc43de44a2f32ae4170&oe=6059712A "Donkey Kong strat ends in agOny")](https://www.instagram.com/p/CLW-eJxBUaJ/?igshid=s87c8g12dhvw) | (see above) |  
-[![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/139594952_411645183423509_9019994515641254008_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=105&_nc_ohc=eNbuZ1-OK2sAX8QWAKU&tp=1&oh=25aa4637274f68fa99e8a5144e23bf50&oe=605D169C "OH")](https://www.instagram.com/p/CKKp8eVhIAY/?igshid=8sqhlkh3g9aa) | [![](http://i3.ytimg.com/vi/0wuMrjnLMdE/hqdefault.jpg "#20200531_33.01:04:19")](https://youtu.be/0wuMrjnLMdE?t=6) | [![](http://i3.ytimg.com/vi/m9YYdsqspK0/hqdefault.jpg "#20200531_33.01:04:19")](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163)
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/150932543_755890391977990_1758963657232861788_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=110&_nc_ohc=7hnmAuXaimEAX-4gcCE&tp=1&oh=4f81f159c887c45b67aa02e06cb62d00&oe=60593057 "Ninja Kill titles")](https://www.instagram.com/p/CLW-84Khro2/?igshid=vyhs2l8ynmvq) | [![](http://i3.ytimg.com/vi/_WN2sK0Jhz8/hqdefault.jpg "#20200531_33.01:04:20")](https://youtu.be/_WN2sK0Jhz8) |  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/e35/150588309_247294276897638_2820505838044382127_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=106&_nc_ohc=SauQi--5D8kAX9BPMb0&tp=1&oh=d0b77ad4486060135c7e35657d78f71b&oe=605C8639 "Hanuman resumes for the children")](https://www.instagram.com/p/CLW_BY1hERq/?igshid=befeix7cw0p) | [![](http://i3.ytimg.com/vi/ujP7DICUu20/hqdefault.jpg "#20200531_33.01:05:33")](https://youtu.be/ujP7DICUu20?t=1729) |  
 [![](https://instagram.fmli1-1.fna.fbcdn.net/v/t51.2885-15/sh0.08/e35/s640x640/150434485_120854606609092_552732395316401348_n.jpg?_nc_ht=instagram.fmli1-1.fna.fbcdn.net&_nc_cat=104&_nc_ohc=uFh_qcf30sUAX_q56rP&tp=1&oh=e6c67d2353abedc43de44a2f32ae4170&oe=6059712A "Hanuman ends for the children")](https://www.instagram.com/p/CLW_FRVhbDv/?igshid=1kne2eqn9t24i) | (see above) |  
