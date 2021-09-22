@@ -158,7 +158,7 @@ Elegance on [Shougeki Gouraigan ep 7 at 00:03:27](https://www.dailymotion.com/vi
 
 [Minutemen - This Ain't No Picnic](https://youtu.be/UDr25zjd4yM) 1:51
 
-[Common Sources: American Force 4 Soldier Terminators (1988) at 01:22:16](https://youtu.be/JoUH3apz5RE?t=4936) 3:34
+[[Common Sources: American Force 4 - Soldier Terminators (1988)#Sneak Up]] 3:34
 
 [[Vortex#OH]] 3s
 
