@@ -62,7 +62,7 @@ Floor stereo guy finds a friend ?? 34s [screenshots](https://www.instagram.com/p
 
 [[Vortex#TIGA]] 13s
 
-[AIP video logo](https://youtu.be/Zk8yfcVoVGI) 9s
+[[Vortex#AIP]] 9s
 
 [Black Flag - TV Party](https://youtu.be/a6otjCKg594?t=15) 3:30
 
