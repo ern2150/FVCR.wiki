@@ -61,7 +61,7 @@ Screenshots | Video Source | Music Source | Notes
 [Nature Confrontation](https://www.instagram.com/p/CL7XCc_B3ab/?igshid=18j4bjjxn6156) | [Super Power at 32:05](https://youtu.be/zxqrSmkKkUk?t=1925) |   | 00:36:04.899
 |  | [[Vortex#CHAMP]] |  | 00:39:45.200
 [Dining Room Fight 1](https://www.instagram.com/p/CL7Xo4ihN-R/?igshid=upcdgs7aeupw) | [Ninja The Protector at 75:57](https://youtu.be/YT2yIPj0jhs?t=4557) |   | 00:40:00.166
-[GOODTIMES](https://www.instagram.com/p/CLWwHyvBf3U/?igshid=17rs7bno549wa) | [(known)](https://youtu.be/PKZ7N3xJbvE?t=77) |   | 00:42:24.200
+|  | [[Vortex#Goodtimes]] |   | 00:42:24.200
 [Dining Room Fight 2](https://www.instagram.com/p/CL7X5HNBMNj/?igshid=kfod0b859klf) | [Ninja The Protector at 78:20](https://youtu.be/YT2yIPj0jhs?t=4700) |   | 00:42:54.299
 [Dining Room Fight 2]() | [Herbie Hancock - Death Wish Soundtrack at ?](https://youtu.be/918PitSYsOI?t=462) |   | 00:44:19.533
 [EMOTION](https://www.instagram.com/p/CKcdWdXBL97/?igshid=6z6ev9pm0byo) | [Emotion video logo](https://www.youtube.com/watch?v=CqasQ2W-0Iw) |   | 00:44:20.099
