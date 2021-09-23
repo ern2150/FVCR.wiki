@@ -60,7 +60,7 @@ Floor stereo guy finds a friend ?? 34s [screenshots](https://www.instagram.com/p
 
 [Ultraman Zoffy intro](https://youtu.be/RXWQGctJPUM?t=23) 1:22
 
-[TIGA video logo](https://youtu.be/chfwiW9JIpE) 13s
+[[Vortex#TIGA]] 13s
 
 [AIP video logo](https://youtu.be/Zk8yfcVoVGI) 9s
 
