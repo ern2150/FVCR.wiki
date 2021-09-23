@@ -66,7 +66,7 @@ Floor stereo guy finds a friend ?? 34s [screenshots](https://www.instagram.com/p
 
 [Black Flag - TV Party](https://youtu.be/a6otjCKg594?t=15) 3:30
 
-[Goodtimes video logo](https://youtu.be/PKZ7N3xJbvE?t=77) 13s
+[[Vortex#Goodtimes]] 13s
 
 [[Vortex#SCF]] 17s
 
