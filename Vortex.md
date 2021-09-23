@@ -47,12 +47,17 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 |-------------|--------------|--------------|-------|
 | [TIGA](https://www.instagram.com/p/CLWv1S8BRJ8/) | [TIGA video logo](https://youtu.be/chfwiW9JIpE) |
 
-
 ### AIP
 #### AIP Video Logo 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 | [AIP](https://www.instagram.com/p/CLWv5nshKFA/?igshid=1jswly61wmbyk) | [AIP video logo](https://youtu.be/Zk8yfcVoVGI) |
+
+### Goodtimes
+#### Goodtimes Video Logo History 00:01:17
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [GOODTIMES](https://www.instagram.com/p/CLWwHyvBf3U/?igshid=17rs7bno549wa) | [Goodtimes video logo at 77s](https://youtu.be/PKZ7N3xJbvE?t=77) |
 
 ### Noel
 ### Ask Big Brother
