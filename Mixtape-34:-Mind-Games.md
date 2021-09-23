@@ -37,7 +37,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 | [Rapi Films](https://www.instagram.com/p/CLWvnc6B-J4/) | [Rapi Films logo](https://youtu.be/Q0MMgzEwoKY) |
 [wc I cw](https://www.instagram.com/p/CMc4BoAhih9/) | [International World Class Championship Wrestling logo](https://youtu.be/5OE1sGbXyA4)
 [Worldwide Hair](https://www.instagram.com/p/CMc4Kk9h2xO/) | [(Food) Quiz Chikyu Marukajiri intro](https://archive.org/details/FoodQuiz_11_88) | ? |
-| [TIGA](https://www.instagram.com/p/CLWv1S8BRJ8/) | [TIGA video logo](https://youtu.be/chfwiW9JIpE) |
+|  | [[Vortex#TIGA]] |
 | [AIP](https://www.instagram.com/p/CLWv5nshKFA/?igshid=1jswly61wmbyk) | [AIP video logo](https://youtu.be/Zk8yfcVoVGI) |
 [Damn you Blue Animask](https://www.instagram.com/p/CMc4VkEhIMa/) | [AJPW 19850314 at +11:34](https://youtu.be/oElBDZ0jjQ0?t=694) | [Black Sabbath - Iron Man](https://youtu.be/5s7_WbiR79E) | missing from "New"
 | [GOODTIMES](https://www.instagram.com/p/CLWwHyvBf3U/?igshid=17rs7bno549wa) | [Goodtimes video logo](https://youtu.be/PKZ7N3xJbvE?t=77) |
