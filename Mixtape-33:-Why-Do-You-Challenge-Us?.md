@@ -168,6 +168,6 @@ Elegance on [Shougeki Gouraigan ep 7 at 00:03:27](https://www.dailymotion.com/vi
 
 [[Vortex#BERL]] INTERRUPTED 13s
 
-[[Common Sources: Ninja Kill (1987)#Gordon v Stuart]] 2:05
+TITLE DROP [[Common Sources: Ninja Kill (1987)#Gordon v Stuart]] 2:05
 
 [[Vortex#BERL]] RESTARTS 32s
