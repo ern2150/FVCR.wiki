@@ -55,7 +55,7 @@ Hanging Ninja, Conehead Wizard | [[Common Sources: Wolfen Ninja (1982)#Wolf Trig
 Trigger Boss | [Yes I Can! An Asthma ... Program at 9:29](https://youtu.be/YSwdKsGYUlw?t=569)
 |  | [[Common Sources: Thundering Ninja (1986)#Stu escapes down stairs]]
 Gordon hike turns deadly | [Ninja Showdown at 27:52](https://youtu.be/FmKn_V25XKc?t=1672)
-Magic Chainsaw | [Haunted House Elf at 71:49](https://youtu.be/O0A-U404Gng?t=4309)
+|  | [[Common Sources: Haunted House Elf (1990)#Magic chainsaw]]
 From Hillside Gophers to Perforated Tunnels | [Fatal Command at 28:17](https://youtu.be/5BqfqczQ8Vc?t=1697) | "capitalist pig"
 |  | [[Common Sources: Thundering Ninja (1986)#Stu vs shuriken headband]]
 Mysterious Makeout Session | [Life of Ninja at 22:28](https://youtu.be/g7Bey4sJRTU?t=1348) | [James Last - Glow](https://www.youtube.com/watch?v=j0GWzP9iWp8) 
