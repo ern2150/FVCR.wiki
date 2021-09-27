@@ -62,7 +62,7 @@ Mysterious Makeout Session | [Life of Ninja at 22:28](https://youtu.be/g7Bey4sJR
 |  | [[Vortex#MY HERT]]
 Those guys really want his bowling ball | Fatal Glory at ?
 Gordon lets Red Blue Ninja escape | [Ninja Operation 3: Licensed to Terminate at 31:49](https://youtu.be/7J7Ge73C4DE?t=1909)
-Hanuman smokes a dude | [Hanuman and the 5 Kamen Riders at 96:50](https://youtu.be/yOSSptr3MZo?t=5810)
+|  | [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Smoke]]
 Frame Explodes, Stu--hey waitaminute | (ibid)
 We ride to destruction | [[Common Sources: Wolfen Ninja (1982)#White sand decapitation]]
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
