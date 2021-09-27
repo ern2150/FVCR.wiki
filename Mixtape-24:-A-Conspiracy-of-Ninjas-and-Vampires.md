@@ -39,7 +39,7 @@ Exposition Gazebo | [Zombie v Ninja ~ 20:17](https://youtu.be/R-z5JCB7GZg?t=1217
 Pearl Flashbacks | [[Common Sources: Wolfen Ninja (1982)#RUDEE]]
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
 Kirby v Yellow Jackets | [Zombie v Ninja ~ 25:16](https://youtu.be/R-z5JCB7GZg?t=1516) 
-Red Hanuman treehugger | [Noble War at 33:18](https://youtu.be/c3FGihdx1-U?t=1998)
+|  | [[Common Sources: Noble War (1984)#Red Hanuman]]
 Sleepy Jeepy Tiger, Gambling Fights | [Tiger Fighting opening](https://youtu.be/SE3uBNZmm9c) | [Hawkwind - Master of the Universe](https://youtu.be/rFKhj5UUfJs), "I'm a praFASHional" | Several AKAs for this too
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 Purple v Black & Yellow | [Vampire Raiders v Ninja Queen at 52:49](https://youtu.be/6k2RuOPeqoA?t=3169) | | None of these movies have just one name 
