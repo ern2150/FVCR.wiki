@@ -19,6 +19,14 @@
 |-------------|--------------|--------------|-------|
 [Eagle abduction and bat-tracking](https://www.instagram.com/p/CMQb0scBWZe/) | [Hanuman and the 5 Kamen Riders at 42:37](https://youtu.be/yOSSptr3MZo?t=2557) 
 
+### Character Selector
+### Rogue's Gallery
+### Dogpile
+#### Hanuman and the 5 Kamen Riders 00:45:34
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+[Kamen Riders vs](https://www.instagram.com/p/CMR53heBEqd/) [Rogue's Gallery](https://www.instagram.com/p/CMR5cL_Bu-4/), [Guess who wins](https://www.instagram.com/p/CMR6PxJhUiK/) | [Hanuman and the 5 Kamen Riders at 45:34](https://youtu.be/yOSSptr3MZo?t=2734) 
+
 ### Hanumen
 ### Resurrection
 #### Hanuman and the 5 Kamen Riders 01:13:04
