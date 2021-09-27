@@ -19,3 +19,12 @@ hanu-men assemble for hanu-hugs | [Hanuman and the 5 Kamen Riders at 73:04](http
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 Hanuman goes to warp | [Hanuman and the 5 Kamen Riders at 75:32](https://youtu.be/yOSSptr3MZo?t=4532)
+
+
+### Smoke
+### Vape
+### Purple
+#### Hanuman and the 5 Kamen Riders 01:36:50
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+Hanuman smokes a dude | [Hanuman and the 5 Kamen Riders at 96:50](https://youtu.be/yOSSptr3MZo?t=5810)
