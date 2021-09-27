@@ -60,9 +60,9 @@ slap queen v snake | [Battle Wizard at 38:00](https://vimeo.com/314919481#t=38m)
 push car go boom, lady ninja intervenes | [Vampire Raiders v Ninja Queen at 42:07](https://youtu.be/6k2RuOPeqoA?t=2527) | "We'll see what happens"
 kirby ambush | [Zombie v Ninja ~ 60:14](https://youtu.be/R-z5JCB7GZg?t=3614) | "You're pretty confident yourself" | 
 |  | [[Common Sources: Thunder of Gigantic Serpent (1988)#Kirby Nightclub]] |  | "That snake must be connected to the formula somehow" Kirby skidood from the other movie!
-painful piano, but cows are dull to music, henshin time | [Haunted House Elf at 85:22](https://youtu.be/O0A-U404Gng?t=5122) |
+|  | [[Common Sources: Haunted House Elf (1990)#Cows are dull to music]]
 |  | [[Vortex#MY HERT]]
-don't forget your wife | [Haunted House Elf at 87:42](https://youtu.be/O0A-U404Gng?t=5262) |
+|  | [[Common Sources: Haunted House Elf (1990)#Dont forget your wife]]
 knockoff power rangers | ? Venom Rangers ? | "Yum-sah, yum-sah... yooo moooooom"
 3 Head v Ginseng | [Three Head King at 76:32](https://youtu.be/Z9mhIyV3JQE?t=4592) | 
 stay in frame kirby | [Zombie v Ninja ~ 87:40](https://youtu.be/R-z5JCB7GZg?t=5260) | 
