@@ -12,6 +12,13 @@
 |-------------|--------------|--------------|-------|
 [Kamen v Dog Disappear-er](https://www.instagram.com/p/CMQNh-Yhip6/) | [Hanuman and the 5 Kamen Riders at 9:34](https://youtu.be/yOSSptr3MZo?t=574) 
 
+### Eagle
+### Bat
+#### Hanuman and the 5 Kamen Riders 00:42:37
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+[Eagle abduction and bat-tracking](https://www.instagram.com/p/CMQb0scBWZe/) | [Hanuman and the 5 Kamen Riders at 42:37](https://youtu.be/yOSSptr3MZo?t=2557) 
+
 ### Hanumen
 ### Resurrection
 #### Hanuman and the 5 Kamen Riders 01:13:04
