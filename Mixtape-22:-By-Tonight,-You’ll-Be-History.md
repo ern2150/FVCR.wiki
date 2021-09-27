@@ -51,7 +51,7 @@ Nerd [storms gate](https://www.instagram.com/p/CMOprAaBy6S/), [kicks butt](https
 |  | [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI-TORQUE]] 
 |  | [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Eagle]]
 |  | [[Common Sources: Ninja Strike Force (1988)#Vortex ZOO]]
-[Kamen Riders vs](https://www.instagram.com/p/CMR53heBEqd/) [Rogue's Gallery](https://www.instagram.com/p/CMR5cL_Bu-4/), [Guess who wins](https://www.instagram.com/p/CMR6PxJhUiK/) | [Hanuman and the 5 Kamen Riders at 45:34](https://youtu.be/yOSSptr3MZo?t=2734) |
+|  | [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Rogues Gallery]]
 [Boy seeks ginseng, gets hurt](https://www.instagram.com/p/CMR7ko9BDg4/) | [Three Headed Monster at 2:08](https://youtu.be/Z9mhIyV3JQE?t=128) |
 | [doot doot 22 bamboo](https://www.instagram.com/p/CKKqJMGhVfc) | [Science Show ep 22](https://archive.org/details/ScienceShow22) | ? | we sourced the bamboo! |
 [Monks hunt ginseng](https://www.instagram.com/p/CMR77YJhhoX/) | [Three Headed Monster at 6:50](https://youtu.be/Z9mhIyV3JQE?t=410) |
