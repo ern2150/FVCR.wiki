@@ -44,7 +44,7 @@ Nerd [storms gate](https://www.instagram.com/p/CMOprAaBy6S/), [kicks butt](https
 | [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | [NICE BOATS in Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759111613) |
 [Gym Rats](https://www.instagram.com/p/CMQGq0fhj8k/) | [Ninja in the USA at 55:50](https://youtu.be/sbsIuwWd0O8?t=3350) |
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
-[Kamen v Dog Disappear-er](https://www.instagram.com/p/CMQNh-Yhip6/) | [Hanuman and the 5 Kamen Riders at 9:34](https://youtu.be/yOSSptr3MZo?t=574) |
+|  | [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Dog]]
 [Three friends walk into a freeze frame](https://www.instagram.com/p/CMQUGAxBZq6/) | [The Fairy and the Devil at 87:32](https://youtu.be/6Ea7VAw5Cr0?t=5252) | 
 [Mom distracted while Jiangshi exorcizes](https://www.instagram.com/p/CMQSaGJhdpm/) | [Haunted House Elf at 38:19](https://youtu.be/O0A-U404Gng?t=2299) |
 [Cheetah lady flees while Go-Kart boy leads baddies to spiky death](https://www.instagram.com/p/CMQTLHbhrnk/) | [Legend of the Fist of the North Star at 23:49](https://youtu.be/Z4CcFJ40d8I?t=1429)
