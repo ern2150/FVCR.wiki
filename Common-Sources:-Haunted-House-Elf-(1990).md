@@ -1,3 +1,10 @@
+### Credits
+### J&J
+#### Haunted House Elf 00:00:00
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+J&J what the hey | [Haunted House Elf credits](https://youtu.be/O0A-U404Gng) 
+
 ### Painful Piano
 ### Cows are dull to music
 #### Haunted House Elf 01:25:22
