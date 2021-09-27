@@ -6,6 +6,12 @@
 |-------------|--------------|--------------|-------|
 5 Kamen Riders Wave | [Hanuman and the 5 Kamen Riders Opening](https://youtu.be/yOSSptr3MZo?t=31) |  | "Shaddap!" "Xuuuu!"
 
+### Dog
+#### Hanuman and the 5 Kamen Riders 00:09:34
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+[Kamen v Dog Disappear-er](https://www.instagram.com/p/CMQNh-Yhip6/) | [Hanuman and the 5 Kamen Riders at 9:34](https://youtu.be/yOSSptr3MZo?t=574) 
+
 ### Hanumen
 ### Resurrection
 #### Hanuman and the 5 Kamen Riders 01:13:04
