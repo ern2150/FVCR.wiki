@@ -46,7 +46,7 @@ Nerd [storms gate](https://www.instagram.com/p/CMOprAaBy6S/), [kicks butt](https
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
 |  | [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Dog]]
 [Three friends walk into a freeze frame](https://www.instagram.com/p/CMQUGAxBZq6/) | [The Fairy and the Devil at 87:32](https://youtu.be/6Ea7VAw5Cr0?t=5252) | 
-[Mom distracted while Jiangshi exorcizes](https://www.instagram.com/p/CMQSaGJhdpm/) | [Haunted House Elf at 38:19](https://youtu.be/O0A-U404Gng?t=2299) |
+|  | [[Common Sources: Haunted House Elf (1990)#Exercise]]
 [Cheetah lady flees while Go-Kart boy leads baddies to spiky death](https://www.instagram.com/p/CMQTLHbhrnk/) | [Legend of the Fist of the North Star at 23:49](https://youtu.be/Z4CcFJ40d8I?t=1429)
 |  | [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI-TORQUE]] 
 |  | [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Eagle]]
