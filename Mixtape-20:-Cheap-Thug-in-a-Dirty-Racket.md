@@ -43,7 +43,7 @@ epaulettes and knives | [Iron Angels 3 at 27:45](https://youtu.be/vR1xZXVSWR0?t=
 invader Zim insults | [Zhan Shen at 43:26](https://youtu.be/-6JYU8KDPCo?t=2606)
 giantess vs good catch | [Legend of the Fist of the North Star at 21:05](https://youtu.be/Z4CcFJ40d8I?t=1265)
 diamonds and ski masks, kirby sticks around | [Challenge of the Ninja opening](https://youtu.be/jV8Qq_NlpXg), [1:43](https://youtu.be/jV8Qq_NlpXg?t=103)
-hanuman v sun | [Noble War at 68:00](https://youtu.be/c3FGihdx1-U?t=4080)
+|  | [[Common Sources: Noble War (1984)#Hanuman v Sun]]
 earring revenge | [Revenge of the Lady Fighter opening](https://youtu.be/nx2X6nD6WrE)
 non-headband ninjas | [Instant Rage at 22:32](https://youtu.be/VZLU_c5DLrQ?t=1352) | Ninja Wilbur, honestly.
 say hello to my little friend | [Legend of the Fist of the North Star 40:24](https://youtu.be/Z4CcFJ40d8I?t=2424)
