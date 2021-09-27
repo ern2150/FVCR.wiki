@@ -5,6 +5,12 @@
 |-------------|--------------|--------------|-------|
 J&J what the hey | [Haunted House Elf credits](https://youtu.be/O0A-U404Gng) 
 
+### Exercise
+### 1234
+#### Haunted House Elf 00:38:19
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+[Mom distracted while Jiangshi exorcizes](https://www.instagram.com/p/CMQSaGJhdpm/) | [Haunted House Elf at 38:19](https://youtu.be/O0A-U404Gng?t=2299)
 
 ### I want to eat their meat
 ### and use their bones
