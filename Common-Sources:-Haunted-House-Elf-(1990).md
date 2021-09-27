@@ -13,6 +13,12 @@ J&J what the hey | [Haunted House Elf credits](https://youtu.be/O0A-U404Gng)
 |-------------|--------------|--------------|-------|
 Pray to snake for skeleton power | [Haunted House Elf at 69:15](https://youtu.be/O0A-U404Gng?t=4155) |  | “I want to eat their meat... and use their bones”
 
+### Magic chainsaw
+#### Haunted House Elf 01:11:49
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+Magic Chainsaw | [Haunted House Elf at 71:49](https://youtu.be/O0A-U404Gng?t=4309)
+
 
 ### Painful Piano
 ### Cows are dull to music
