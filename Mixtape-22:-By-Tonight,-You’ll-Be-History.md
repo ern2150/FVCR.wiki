@@ -49,7 +49,7 @@ Nerd [storms gate](https://www.instagram.com/p/CMOprAaBy6S/), [kicks butt](https
 [Mom distracted while Jiangshi exorcizes](https://www.instagram.com/p/CMQSaGJhdpm/) | [Haunted House Elf at 38:19](https://youtu.be/O0A-U404Gng?t=2299) |
 [Cheetah lady flees while Go-Kart boy leads baddies to spiky death](https://www.instagram.com/p/CMQTLHbhrnk/) | [Legend of the Fist of the North Star at 23:49](https://youtu.be/Z4CcFJ40d8I?t=1429)
 |  | [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI-TORQUE]] 
-[Eagle abduction and bat-tracking](https://www.instagram.com/p/CMQb0scBWZe/?igshid=8507uvwmc681) | [Hanuman and the 5 Kamen Riders at 42:37](https://youtu.be/yOSSptr3MZo?t=2557) |
+|  | [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Eagle]]
 |  | [[Common Sources: Ninja Strike Force (1988)#Vortex ZOO]]
 [Kamen Riders vs](https://www.instagram.com/p/CMR53heBEqd/) [Rogue's Gallery](https://www.instagram.com/p/CMR5cL_Bu-4/), [Guess who wins](https://www.instagram.com/p/CMR6PxJhUiK/) | [Hanuman and the 5 Kamen Riders at 45:34](https://youtu.be/yOSSptr3MZo?t=2734) |
 [Boy seeks ginseng, gets hurt](https://www.instagram.com/p/CMR7ko9BDg4/) | [Three Headed Monster at 2:08](https://youtu.be/Z9mhIyV3JQE?t=128) |
