@@ -11,7 +11,7 @@ Venom Rangers credits | [Venom Rangers ep 3 at 1:47](https://youtu.be/2c6YzK4RP6
 #### Venom Rangers Ep 3 00:33:46
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-Amazing effects on the dusty trail | [Venom Rangers ep 3 at 33:46](https://youtu.be/2c6YzK4RP6o?t=2026) 
+Amazing effects on the dusty trail | [Venom Rangers ep 3 at 33:46](https://youtu.be/2c6YzK4RP6o?t=2026) | | "Yum-sah, yum-sah... yooo moooooom"
 
 
 
