@@ -42,22 +42,22 @@ Pearl Flashbacks | [[Common Sources: Wolfen Ninja (1982)#RUDEE]]
 |  | [[Common Sources: Noble War (1984)#Red Hanuman]]
 |  | [[Common Sources: Tiger Fighting (1977)#Credits]]
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
-Purple v Black & Yellow | [Vampire Raiders v Ninja Queen at 52:49](https://youtu.be/6k2RuOPeqoA?t=3169) | | None of these movies have just one name 
+|  | [[Common Sources: Vampire Raiders vs. Ninja Queen (1988)#Colorful Ninjas]] 
 |  | [[Common Sources: Zombie vs. Ninja (1989)#Taste the power]] 
 | [Longer Seaside Intro](https://www.instagram.com/p/CKKnpw1h7il/?igshid=15twgjjfxqvfw) | [JOAX Signoff at 9:16](https://archive.org/details/JOAX-TV_SignOff_1982?start=556) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | Cuts off before sails |
-Beach Jiangshi Attack | [Vampire Raiders v Ninja Queen at 25:05](https://youtu.be/6k2RuOPeqoA?t=1505) |
+|  | [[Common Sources: Vampire Raiders vs. Ninja Queen (1988)#Beach vampire]]
 | [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | [NICE BOATS in Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759111613) |
-Columns Fountain Meeting | [Vampire Raiders v Ninja Queen at 29:46](https://youtu.be/6k2RuOPeqoA?t=1786) | "I have confidence. I can destroy them all." |
+|  | [[Common Sources: Vampire Raiders vs. Ninja Queen (1988)#Columns]]
 |  | [[Common Sources: Thunder of Gigantic Serpent (1988)#cs_scientist]] |  | "Dr. T!"
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
-one ringy dingy | [Vampire Raiders v Ninja Queen at 33:07](https://youtu.be/6k2RuOPeqoA?t=1987) | TITLE DROP and "Mr. Ho!"
+|  | [[Common Sources: Vampire Raiders vs. Ninja Queen (1988)#Conspiracy]] | | TITLE DROP
 |  | [[Common Sources: Tiger Fighting (1977)#TOO SMALL]]
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
 |  | [[Common Sources: Zombie vs. Ninja (1989)#Piece of the action]]
 |  | [[Common Sources: Thunder of Gigantic Serpent (1988)#Roller Skiing]] |  | "They're sore losers", "Do you like fish"
 |  | [[Common Sources: Battle Wizard (1977)#Snake]]
 |  | [[Common Sources: Thunder of Gigantic Serpent (1988)#Mosler Sneak]] |  | "don't be like that now"
-push car go boom, lady ninja intervenes | [Vampire Raiders v Ninja Queen at 42:07](https://youtu.be/6k2RuOPeqoA?t=2527) | "We'll see what happens"
+|  | [[Common Sources: Vampire Raiders vs. Ninja Queen (1988)#Car go boom]]
 |  | [[Common Sources: Zombie vs. Ninja (1989)#Kirby ambushed]] 
 |  | [[Common Sources: Thunder of Gigantic Serpent (1988)#Kirby Nightclub]] |  | "That snake must be connected to the formula somehow" Kirby skidood from the other movie!
 |  | [[Common Sources: Haunted House Elf (1990)#Cows are dull to music]]
