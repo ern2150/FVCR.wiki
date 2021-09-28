@@ -50,7 +50,7 @@ say hello to my little friend | [Legend of the Fist of the North Star 40:24](htt
 space gravity robots | [Space Thunder Kids at 40:57](https://youtu.be/nW7rsQbxujc?t=2457)
 jetpacks and mini-tanks | [Cobra Thunderbolt at 80:20](https://youtu.be/Oc5ipVlJrfk?t=4820) | "select ten volunteers... it's Michael Jam"
 dual jetpacks | [Iron Angels 3 at 77:59](https://youtu.be/vR1xZXVSWR0?t=4679)
-Venom Rangers credits | [Venom Rangers ep 3 at 1:47](https://youtu.be/2c6YzK4RP6o?t=107) | “yongsa” | Taiwan “太空战士”, Korea “태양용사”
+|  | [[Common Sources: Venom Rangers (1984)#Credits]] 
 |  | [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Resurrection]]
 | [Projector room review](https://www.instagram.com/p/CKKxOZzB2Ro) | ? | ? | Cut off before she speaks unlike [Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751476906) |
 hector and the kick loop | [Enter the Victory at 82:10](https://archive.org/details/night-of-the-ninja.-1988.-drz?start=4930)
