@@ -13,3 +13,9 @@ Beach Jiangshi Attack | [Vampire Raiders v Ninja Queen at 24:08](https://youtu.b
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 Columns Fountain Meeting | [Vampire Raiders v Ninja Queen at 28:40](https://youtu.be/ROj2xOiyUSY?t=1720) |  | "I have confidence. I can destroy them all."
+
+### Conspiracy
+#### Vampire Raiders Ninja Queen 00:29:47
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+one ringy dingy | [Vampire Raiders v Ninja Queen at 29:47](https://youtu.be/ROj2xOiyUSY?t=1787) |  | "Mr. Ho!"
