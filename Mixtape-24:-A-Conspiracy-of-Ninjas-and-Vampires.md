@@ -64,7 +64,7 @@ kirby ambush | [Zombie v Ninja ~ 60:14](https://youtu.be/R-z5JCB7GZg?t=3614) | "
 |  | [[Vortex#MY HERT]]
 |  | [[Common Sources: Haunted House Elf (1990)#Dont forget your wife]]
 |  | [[Common Sources: Venom Rangers (1984)#Smallest Human Pyramid]] 
-3 Head v Ginseng | [Three Head King at 76:32](https://youtu.be/Z9mhIyV3JQE?t=4592) | 
+|  | [[Common Sources: Three Headed Monster (1988)#Monster v Ginseng]]
 stay in frame kirby | [Zombie v Ninja ~ 87:40](https://youtu.be/R-z5JCB7GZg?t=5260) | 
 killer threads | [Swordsman II at 88:53](https://youtu.be/S_GB4lE01Gs?t=5333) | 
 | [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  [in all mixtapes including 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759873793) |
