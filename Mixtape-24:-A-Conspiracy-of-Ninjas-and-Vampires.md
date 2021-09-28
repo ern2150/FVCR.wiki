@@ -34,7 +34,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 | [EZ Movie](https://www.instagram.com/p/CKKZeSmhBZD) | [National EZ Movie til 0:30](https://www.youtube.com/watch?v=_bZYsYmowdQ) | ? | [It even plays pre-recorded tapes!](https://github.com/ern2150/FVCR/issues/6#issuecomment-758881472) |
 | [Ninja Hill](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=xvot8t4p17kw), [Please Rise](https://www.instagram.com/p/CKcgifdB-L_/?igshid=1psryebf4tl5i) | [Ninja Kill at 83:56](https://youtu.be/_WN2sK0Jhz8?t=5036) | [Windham Hill Artists - Epilogue and Hymn](https://www.youtube.com/watch?v=mOa6Xl4Ep4I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=31) |
 |  | [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#SHADDAP]]
-Ribbon Slap Queen | [Battle Wizard at 26:37](https://vimeo.com/314919481#t=26m37s) | "Why are you so violent?"
+|  | [[Common Sources: Battle Wizard (1977)#Ribbons]]
 Exposition Gazebo | [Zombie v Ninja ~ 20:17](https://youtu.be/R-z5JCB7GZg?t=1217) | "The Dragon's Fire Burns Hot" | This movie has many titles
 Pearl Flashbacks | [[Common Sources: Wolfen Ninja (1982)#RUDEE]]
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
@@ -55,7 +55,7 @@ random punching near office breakables, letter reading, lakeside kill | [Tiger F
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
 Exposition practice | [Zombie v Ninja ~ 51:54](https://youtu.be/R-z5JCB7GZg?t=3114) | "A piece of the action" | 
 |  | [[Common Sources: Thunder of Gigantic Serpent (1988)#Roller Skiing]] |  | "They're sore losers", "Do you like fish"
-slap queen v snake | [Battle Wizard at 38:00](https://vimeo.com/314919481#t=38m) | "bite its neck"
+|  | [[Common Sources: Battle Wizard (1977)#Snake]]
 |  | [[Common Sources: Thunder of Gigantic Serpent (1988)#Mosler Sneak]] |  | "don't be like that now"
 push car go boom, lady ninja intervenes | [Vampire Raiders v Ninja Queen at 42:07](https://youtu.be/6k2RuOPeqoA?t=2527) | "We'll see what happens"
 kirby ambush | [Zombie v Ninja ~ 60:14](https://youtu.be/R-z5JCB7GZg?t=3614) | "You're pretty confident yourself" | 
