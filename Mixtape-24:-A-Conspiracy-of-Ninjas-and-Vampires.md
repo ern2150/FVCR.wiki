@@ -35,15 +35,15 @@ Screenshot | Video Source | Music Source(s) | Notes
 | [Ninja Hill](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=xvot8t4p17kw), [Please Rise](https://www.instagram.com/p/CKcgifdB-L_/?igshid=1psryebf4tl5i) | [Ninja Kill at 83:56](https://youtu.be/_WN2sK0Jhz8?t=5036) | [Windham Hill Artists - Epilogue and Hymn](https://www.youtube.com/watch?v=mOa6Xl4Ep4I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=31) |
 |  | [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#SHADDAP]]
 |  | [[Common Sources: Battle Wizard (1977)#Ribbons]]
-Exposition Gazebo | [Zombie v Ninja ~ 20:17](https://youtu.be/R-z5JCB7GZg?t=1217) | "The Dragon's Fire Burns Hot" | This movie has many titles
+|  | [[Common Sources: Zombie vs. Ninja (1989)#Dragons fire burns hot]]
 Pearl Flashbacks | [[Common Sources: Wolfen Ninja (1982)#RUDEE]]
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
-Kirby v Yellow Jackets | [Zombie v Ninja ~ 25:16](https://youtu.be/R-z5JCB7GZg?t=1516) 
+|  | [[Common Sources: Zombie vs. Ninja (1989)#Kirby v Yellow Jackets]]
 |  | [[Common Sources: Noble War (1984)#Red Hanuman]]
 Sleepy Jeepy Tiger, Gambling Fights | [Tiger Fighting opening](https://youtu.be/SE3uBNZmm9c) | [Hawkwind - Master of the Universe](https://youtu.be/rFKhj5UUfJs), "I'm a praFASHional" | Several AKAs for this too
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 Purple v Black & Yellow | [Vampire Raiders v Ninja Queen at 52:49](https://youtu.be/6k2RuOPeqoA?t=3169) | | None of these movies have just one name 
-Exposition Shadow Shelter | [Zombie v Ninja ~ 31:44](https://youtu.be/R-z5JCB7GZg?t=1904) | "I can TASTE the power" | 
+|  | [[Common Sources: Zombie vs. Ninja (1989)#Taste the power]] 
 | [Longer Seaside Intro](https://www.instagram.com/p/CKKnpw1h7il/?igshid=15twgjjfxqvfw) | [JOAX Signoff at 9:16](https://archive.org/details/JOAX-TV_SignOff_1982?start=556) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | Cuts off before sails |
 Beach Jiangshi Attack | [Vampire Raiders v Ninja Queen at 25:05](https://youtu.be/6k2RuOPeqoA?t=1505) |
 | [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | [NICE BOATS in Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759111613) |
@@ -53,19 +53,19 @@ Columns Fountain Meeting | [Vampire Raiders v Ninja Queen at 29:46](https://yout
 one ringy dingy | [Vampire Raiders v Ninja Queen at 33:07](https://youtu.be/6k2RuOPeqoA?t=1987) | TITLE DROP and "Mr. Ho!"
 random punching near office breakables, letter reading, lakeside kill | [Tiger Fighting ~ 15:20](https://youtu.be/SE3uBNZmm9c?t=920) | "TOOSMALL", "herezhurmuny"
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
-Exposition practice | [Zombie v Ninja ~ 51:54](https://youtu.be/R-z5JCB7GZg?t=3114) | "A piece of the action" | 
+|  | [[Common Sources: Zombie vs. Ninja (1989)#Piece of the action]]
 |  | [[Common Sources: Thunder of Gigantic Serpent (1988)#Roller Skiing]] |  | "They're sore losers", "Do you like fish"
 |  | [[Common Sources: Battle Wizard (1977)#Snake]]
 |  | [[Common Sources: Thunder of Gigantic Serpent (1988)#Mosler Sneak]] |  | "don't be like that now"
 push car go boom, lady ninja intervenes | [Vampire Raiders v Ninja Queen at 42:07](https://youtu.be/6k2RuOPeqoA?t=2527) | "We'll see what happens"
-kirby ambush | [Zombie v Ninja ~ 60:14](https://youtu.be/R-z5JCB7GZg?t=3614) | "You're pretty confident yourself" | 
+|  | [[Common Sources: Zombie vs. Ninja (1989)#Kirby ambushed]] 
 |  | [[Common Sources: Thunder of Gigantic Serpent (1988)#Kirby Nightclub]] |  | "That snake must be connected to the formula somehow" Kirby skidood from the other movie!
 |  | [[Common Sources: Haunted House Elf (1990)#Cows are dull to music]]
 |  | [[Vortex#MY HERT]]
 |  | [[Common Sources: Haunted House Elf (1990)#Dont forget your wife]]
 |  | [[Common Sources: Venom Rangers (1984)#Smallest Human Pyramid]] 
 |  | [[Common Sources: Three Headed Monster (1988)#Monster v Ginseng]]
-stay in frame kirby | [Zombie v Ninja ~ 87:40](https://youtu.be/R-z5JCB7GZg?t=5260) | 
+|  | [[Common Sources: Zombie vs. Ninja (1989)#Stay in frame]] 
 killer threads | [Swordsman II at 88:53](https://youtu.be/S_GB4lE01Gs?t=5333) | 
 | [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  [in all mixtapes including 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759873793) |
 
