@@ -19,3 +19,10 @@ Columns Fountain Meeting | [Vampire Raiders v Ninja Queen at 28:40](https://yout
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 one ringy dingy | [Vampire Raiders v Ninja Queen at 29:47](https://youtu.be/ROj2xOiyUSY?t=1787) |  | "Mr. Ho!"
+
+
+### Car go boom
+#### Vampire Raiders Ninja Queen 00:40:33
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+push car go boom, lady ninja intervenes | [Vampire Raiders v Ninja Queen at 40:33](https://youtu.be/ROj2xOiyUSY?t=2433) |  | "We'll see what happens"
