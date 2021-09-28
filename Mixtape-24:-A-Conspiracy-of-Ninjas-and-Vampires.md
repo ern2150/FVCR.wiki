@@ -40,7 +40,7 @@ Pearl Flashbacks | [[Common Sources: Wolfen Ninja (1982)#RUDEE]]
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
 |  | [[Common Sources: Zombie vs. Ninja (1989)#Kirby v Yellow Jackets]]
 |  | [[Common Sources: Noble War (1984)#Red Hanuman]]
-Sleepy Jeepy Tiger, Gambling Fights | [Tiger Fighting opening](https://youtu.be/SE3uBNZmm9c) | [Hawkwind - Master of the Universe](https://youtu.be/rFKhj5UUfJs), "I'm a praFASHional" | Several AKAs for this too
+|  | [[Common Sources: Tiger Fighting (1977)#Credits]]
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 Purple v Black & Yellow | [Vampire Raiders v Ninja Queen at 52:49](https://youtu.be/6k2RuOPeqoA?t=3169) | | None of these movies have just one name 
 |  | [[Common Sources: Zombie vs. Ninja (1989)#Taste the power]] 
@@ -51,7 +51,7 @@ Columns Fountain Meeting | [Vampire Raiders v Ninja Queen at 29:46](https://yout
 |  | [[Common Sources: Thunder of Gigantic Serpent (1988)#cs_scientist]] |  | "Dr. T!"
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 one ringy dingy | [Vampire Raiders v Ninja Queen at 33:07](https://youtu.be/6k2RuOPeqoA?t=1987) | TITLE DROP and "Mr. Ho!"
-random punching near office breakables, letter reading, lakeside kill | [Tiger Fighting ~ 15:20](https://youtu.be/SE3uBNZmm9c?t=920) | "TOOSMALL", "herezhurmuny"
+|  | [[Common Sources: Tiger Fighting (1977)#TOO SMALL]]
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
 |  | [[Common Sources: Zombie vs. Ninja (1989)#Piece of the action]]
 |  | [[Common Sources: Thunder of Gigantic Serpent (1988)#Roller Skiing]] |  | "They're sore losers", "Do you like fish"
