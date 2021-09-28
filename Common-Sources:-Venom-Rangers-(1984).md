@@ -1,4 +1,4 @@
-aka in Taiwan “太空战士”, Korea “태양용사”
+aka in Taiwan “太空战士”, Korea “태양용사”, some translations read "Taegong Warrior"
 
 ### Credits
 ### Ep 3
