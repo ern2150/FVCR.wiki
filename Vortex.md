@@ -59,6 +59,12 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 |-------------|--------------|--------------|-------|
 | [Bhanu](https://www.instagram.com/p/CKcboPMBK_p/?igshid=1zlz5018opdn) | [Bhanu Art Creations video logo](https://youtu.be/MWB2s8nqkDs) |
 
+### Astral
+### Astral Video Logo 00:00:00
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [Astral ad](https://www.instagram.com/p/CMNdgiPB8u0/?igshid=23m35pvtx3nd) | [Astral Video Logo](https://www.youtube.com/watch?v=o-Rix9qK2Qs) | 
+
 ### Goodtimes
 #### Goodtimes Video Logo History 00:01:17
 | Screenshots | Video Source | Music Source | Notes |
