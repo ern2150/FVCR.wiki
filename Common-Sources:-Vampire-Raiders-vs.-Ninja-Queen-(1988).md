@@ -5,7 +5,7 @@ aka [Vampire Raiders](https://www.imdb.com/title/tt0202052/releaseinfo?ref_=tt_d
 #### Vampire Raiders Ninja Queen 00:24:08
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-Beach Jiangshi Attack | [Vampire Raiders v Ninja Queen at 24:08](https://youtu.be/ROj2xOiyUSY?t=1448  
+Beach Jiangshi Attack | [Vampire Raiders v Ninja Queen at 24:08](https://youtu.be/ROj2xOiyUSY?t=1448)  
 
 ### Columns
 ### Confidence
