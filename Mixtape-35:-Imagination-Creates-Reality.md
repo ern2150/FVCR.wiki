@@ -25,7 +25,7 @@ Screenshots | Video Source | Music Source | Notes
 |  | [[Vortex#Noel]] | 
 | [Funky Toei](https://www.instagram.com/p/CLWvOvYBD5U/?igshid=deesmrtyzfqh) | [Doberman Cop 1977 til 0:17](https://youtu.be/A3D18qEvrl8) | 
 | [GOLDEN HARVEST](https://www.instagram.com/p/CKcbfpOBvoG/?igshid=16a1nxsn55ip0) | [Golden Harvest video logo](https://youtu.be/r22oFniTuQ0?t=97) | Joseph Koo - Golden Harvest | Artist: [Joseph Koo](https://en.wikipedia.org/wiki/Joseph_Koo) |
-| [Bhanu](https://www.instagram.com/p/CKcboPMBK_p/?igshid=1zlz5018opdn) | [Bhanu Art Creations video logo](https://youtu.be/MWB2s8nqkDs) |
+|  | [[Vortex#Bhanu]]
 | [Olympic](https://www.instagram.com/p/CKcb1XuBu6m/?igshid=3ihwo31tkxe6) | [Olympic video logo](https://youtu.be/fKASB65a1As) | [Jean-Michel Jarre - Orient Express](https://www.youtube.com/watch?v=urwcXKY91y0&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=61) |
 [Hi, Laurie](https://www.instagram.com/p/CMxPiDvBlC0/) | [Laurie Anderson - O Superman video](https://youtu.be/Vkfpi2H8tOE) | [Laurie Anderson - O Superman (spotify)](https://open.spotify.com/track/421Gp1eSmOIcD6alTWowFR?si=7a87d7e067eb46fd)
 | [Hi I'm Gong Shin](https://www.instagram.com/p/CKcb89GB4dU/?igshid=w1uk2lvbsa2j) | [Ocean Shores video logo serpent at 0:16](https://youtu.be/ETMZBuCew0o?t=16) |
