@@ -26,3 +26,12 @@ one ringy dingy | [Vampire Raiders v Ninja Queen at 29:47](https://youtu.be/ROj2
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 push car go boom, lady ninja intervenes | [Vampire Raiders v Ninja Queen at 40:33](https://youtu.be/ROj2xOiyUSY?t=2433) |  | "We'll see what happens"
+
+
+### Colorful Ninjas
+### Purple v Black
+### Purple v Yellow
+#### Vampire Raiders Ninja Queen 00:50:50
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+Purple v Black & Yellow | [Vampire Raiders v Ninja Queen at 50:50](https://youtu.be/ROj2xOiyUSY?t=3050) 
