@@ -1,4 +1,4 @@
-aka in Taiwan “太空战士”, Korea “태양용사”, some translations read "Taegong Warrior"
+aka in Taiwan “太空战士”, Korea “태양용사”, some translations read "Taegong (Solar) Warrior".  Some translate it as "Final Fantasy" which is understandably ambiguous.
 
 ### Credits
 ### Ep 3
