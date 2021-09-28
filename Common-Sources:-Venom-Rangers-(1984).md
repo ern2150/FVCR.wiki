@@ -13,6 +13,6 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 Amazing effects on the dusty trail | [Venom Rangers ep 3 at 33:46](https://youtu.be/2c6YzK4RP6o?t=2026) | | Loud outdoor footsteps
 
-
-
+Still looking for a good way to point to a translated version of this:
+https://zh.wikipedia.org/wiki/%E5%A4%AA%E7%A9%BA%E6%88%B0%E5%A3%AB_(%E7%89%B9%E6%94%9D)
 
