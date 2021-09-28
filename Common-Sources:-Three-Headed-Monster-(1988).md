@@ -10,3 +10,10 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Monks hunt ginseng](https://www.instagram.com/p/CMR77YJhhoX/) | [Three Headed Monster at 6:50](https://youtu.be/Z9mhIyV3JQE?t=410) 
+
+
+### Monster v Ginseng
+#### Three Headed Monster 01:16:32
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+3 Head v Ginseng | [Three Head King at 76:32](https://youtu.be/Z9mhIyV3JQE?t=4592) 
