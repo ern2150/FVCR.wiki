@@ -53,6 +53,12 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 |-------------|--------------|--------------|-------|
 | [AIP](https://www.instagram.com/p/CLWv5nshKFA/?igshid=1jswly61wmbyk) | [AIP video logo](https://youtu.be/Zk8yfcVoVGI) |
 
+### Bhanu
+### Bhanu Art Creations 00:00:00
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [Bhanu](https://www.instagram.com/p/CKcboPMBK_p/?igshid=1zlz5018opdn) | [Bhanu Art Creations video logo](https://youtu.be/MWB2s8nqkDs) |
+
 ### Goodtimes
 #### Goodtimes Video Logo History 00:01:17
 | Screenshots | Video Source | Music Source | Notes |
@@ -85,6 +91,12 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 | [JM Chair](https://www.instagram.com/p/CKccU6bhk5n/?igshid=e366z5odmkqt) | [Johnny Mak video logo](https://youtu.be/2-zVMuj9yRU?t=19) |
 
 ### Chaiyo
+#### Chaiyo Video Logo 00:00:00
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [LSD Thai](https://www.instagram.com/p/CKccdwqhtsa/?igshid=1pfrqrnpga15m) | [Chaiyo video logo](https://www.youtube.com/watch?v=YSEqk5rEVkY) | | TaTe |
+
+### 
 #### Chaiyo Video Logo 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
