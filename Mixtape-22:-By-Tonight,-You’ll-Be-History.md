@@ -52,9 +52,9 @@ Nerd [storms gate](https://www.instagram.com/p/CMOprAaBy6S/), [kicks butt](https
 |  | [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Eagle]]
 |  | [[Common Sources: Ninja Strike Force (1988)#Vortex ZOO]]
 |  | [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Rogues Gallery]]
-[Boy seeks ginseng, gets hurt](https://www.instagram.com/p/CMR7ko9BDg4/) | [Three Headed Monster at 2:08](https://youtu.be/Z9mhIyV3JQE?t=128) |
+|  | [[Common Sources: Three Headed Monster (1988)#Boy Hunts Ginseng]]
 | [doot doot 22 bamboo](https://www.instagram.com/p/CKKqJMGhVfc) | [Science Show ep 22](https://archive.org/details/ScienceShow22) | ? | we sourced the bamboo! |
-[Monks hunt ginseng](https://www.instagram.com/p/CMR77YJhhoX/) | [Three Headed Monster at 6:50](https://youtu.be/Z9mhIyV3JQE?t=410) |
+|  | [[Common Sources: Three Headed Monster (1988)#Monks Hunt Ginseng]]
 | [OH lady again](https://www.instagram.com/p/CKKp8eVhIAY) | (ibid) | (ibid) |
 [A bridge too far](https://www.instagram.com/p/CMSWrqeB0lV/) for [Gucci Ninja vs redband](https://www.instagram.com/p/CMSXAjfBGAB/) outdoors, then [indoors](https://www.instagram.com/p/CMSXQj7hgK6/) | [Ninja in the USA at 68:48](https://youtu.be/sbsIuwWd0O8?t=4127) |
 | [EMERGENCY again](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | (ibid) | (ibid) | Chorus |
