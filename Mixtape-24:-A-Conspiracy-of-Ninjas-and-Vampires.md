@@ -78,11 +78,14 @@ Contents:
 
 [[Common Sources: Zombie vs. Ninja (1989)#Taste the power]] 40
 
+[[Vortex#Hanabi]] 52s
+
+[[Common Sources: Vampire Raiders vs. Ninja Queen (1988)#Beach vampire]] 1:58
+
+[[Vortex#Seaside]] 1:01
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [Longer Seaside Intro](https://www.instagram.com/p/CKKnpw1h7il/?igshid=15twgjjfxqvfw) | [JOAX Signoff at 9:16](https://archive.org/details/JOAX-TV_SignOff_1982?start=556) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | Cuts off before sails |
-|  | [[Common Sources: Vampire Raiders vs. Ninja Queen (1988)#Beach vampire]]
-| [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | [NICE BOATS in Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759111613) |
 |  | [[Common Sources: Vampire Raiders vs. Ninja Queen (1988)#Columns]]
 |  | [[Common Sources: Thunder of Gigantic Serpent (1988)#cs_scientist]] |  | "Dr. T!"
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
