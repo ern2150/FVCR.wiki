@@ -130,15 +130,3 @@ bye-bye daddy [Diamond Ninja Force at 34:00](https://archive.org/details/godfrey
 
 [[Vortex#BERL]] 31s
 
-Research
---------
-
-_Tiger Fighting_
- - Codex has "Tiger Fighting / Magnum Killers" 
- - Mixtape titles it "Tiger Fighting", starring SOMBAT METHANEE, which may be:
-   - [Magnum Killers (1977)](https://www.imdb.com/title/tt0198695/releaseinfo)
-   - [Tiger Fightin](https://www.thaiworldview.com/tv/thaihk3.htm) / [พยัคฆ์พันลาย (1973)](https://www.thaiworldview.com/tv/movie.php?choix=Crime&page=2&nb1=1&nb2=16)
-   - [พยัคฆ์พันลาย (2516)](https://youtu.be/SE3uBNZmm9c)
-
-_Battle Wizard_
-  - Hat tip to Fl3tch a Sk3tch and DPalmz for recognizing this movie and providing the [vimeo link](vimeo.com/314919481#t=26m37s), respectively.  It's cool that vimeo also has timecode linking.
