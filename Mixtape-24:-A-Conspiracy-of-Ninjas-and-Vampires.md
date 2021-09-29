@@ -96,16 +96,24 @@ Contents:
 
 [[Vortex#OH]] 3s
 
+[[Common Sources: Zombie vs. Ninja (1989)#Piece of the action]] 1:07
+
+[[Common Sources: Thunder of Gigantic Serpent (1988)#Roller Skiing]] 2:49
+
+[[Common Sources: Battle Wizard (1977)#Snake]] 58s
+
+[[Common Sources: Thunder of Gigantic Serpent (1988)#Mosler Sneak]] 7s
+
+[[Common Sources: Vampire Raiders vs. Ninja Queen (1988)#Car go boom]] 2:18
+
+[[Common Sources: Zombie vs. Ninja (1989)#Kirby ambushed]] 1:02
+
+[[Common Sources: Thunder of Gigantic Serpent (1988)#Kirby Nightclub]] 1:38  Kirby skidood from the other movie!
+
+[[Common Sources: Haunted House Elf (1990)#Cows are dull to music]] 2:16
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [[Common Sources: Zombie vs. Ninja (1989)#Piece of the action]]
-|  | [[Common Sources: Thunder of Gigantic Serpent (1988)#Roller Skiing]] |  | "They're sore losers", "Do you like fish"
-|  | [[Common Sources: Battle Wizard (1977)#Snake]]
-|  | [[Common Sources: Thunder of Gigantic Serpent (1988)#Mosler Sneak]] |  | "don't be like that now"
-|  | [[Common Sources: Vampire Raiders vs. Ninja Queen (1988)#Car go boom]]
-|  | [[Common Sources: Zombie vs. Ninja (1989)#Kirby ambushed]] 
-|  | [[Common Sources: Thunder of Gigantic Serpent (1988)#Kirby Nightclub]] |  | "That snake must be connected to the formula somehow" Kirby skidood from the other movie!
-|  | [[Common Sources: Haunted House Elf (1990)#Cows are dull to music]]
 |  | [[Vortex#MY HERT]]
 |  | [[Common Sources: Haunted House Elf (1990)#Dont forget your wife]]
 |  | [[Common Sources: Venom Rangers (1984)#Smallest Human Pyramid]] 
