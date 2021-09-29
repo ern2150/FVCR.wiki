@@ -67,7 +67,8 @@ Pearl Flashbacks | [[Common Sources: Wolfen Ninja (1982)#RUDEE]]
 |  | [[Common Sources: Three Headed Monster (1988)#Monster v Ginseng]]
 |  | [[Common Sources: Zombie vs. Ninja (1989)#Stay in frame]] 
 killer threads | [Swordsman II at 88:53](https://youtu.be/S_GB4lE01Gs?t=5333) | 
-| [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  [in all mixtapes including 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759873793) |
+| [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  INTERRUPTED |
+
 
 
 Research
