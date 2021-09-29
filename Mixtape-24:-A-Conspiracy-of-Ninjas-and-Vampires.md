@@ -64,12 +64,16 @@ Contents:
 
 [[Common Sources: Wolfen Ninja (1982)#RUDEE]] 1:30
 
+[[Vortex#OH]] 3s
+
+[[Common Sources: Zombie vs. Ninja (1989)#Kirby v Yellow Jackets]] 1:59
+
+[[Common Sources: Noble War (1984)#Red Hanuman]] 2:25
+
+[[Common Sources: Tiger Fighting (1977)#Credits]] 3:29
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
-|  | [[Common Sources: Zombie vs. Ninja (1989)#Kirby v Yellow Jackets]]
-|  | [[Common Sources: Noble War (1984)#Red Hanuman]]
-|  | [[Common Sources: Tiger Fighting (1977)#Credits]]
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 |  | [[Common Sources: Vampire Raiders vs. Ninja Queen (1988)#Colorful Ninjas]] 
 |  | [[Common Sources: Zombie vs. Ninja (1989)#Taste the power]] 
