@@ -30,7 +30,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Thunder of Gigantic Serpent 00:27:19
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Thunder of Gigantic Serpent at 27:19](https://youtu.be/_gjI5SkNOB4?t=1639) 
+|  | [Thunder of Gigantic Serpent at 27:19](https://youtu.be/_gjI5SkNOB4?t=1639) |  | "That snake must be connected to the formula somehow"
 
 ### Finish him off
 #### Thunder of Gigantic Serpent 00:33:15
