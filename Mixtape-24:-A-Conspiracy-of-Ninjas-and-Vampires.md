@@ -68,7 +68,8 @@ Pearl Flashbacks | [[Common Sources: Wolfen Ninja (1982)#RUDEE]]
 |  | [[Common Sources: Zombie vs. Ninja (1989)#Stay in frame]] 
 killer threads | [Swordsman II at 88:53](https://youtu.be/S_GB4lE01Gs?t=5333) | 
 | [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  INTERRUPTED |
-
+|  | [Diamond Ninja Force at 34:00](https://archive.org/details/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.avi?start=2040), [34:52](https://archive.org/details/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.avi?start=2092)
+| [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  resumes |
 
 
 Research
