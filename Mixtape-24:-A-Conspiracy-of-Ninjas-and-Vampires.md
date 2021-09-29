@@ -88,13 +88,16 @@ Contents:
 
 [[Common Sources: Thunder of Gigantic Serpent (1988)#cs_scientist]] 3:48
 
-[[Common Sources: Jerry Harris#Vortex EMERGENCY]] 33s
+[[Common Sources: Jerry Harris#Vortex EMERGENCY]] 21s
+
+[[Common Sources: Vampire Raiders vs. Ninja Queen (1988)#Conspiracy]] 1:18 TITLE DROP
+
+[[Common Sources: Tiger Fighting (1977)#TOO SMALL]] 4:12
+
+[[Vortex#OH]] 3s
 
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [[Common Sources: Vampire Raiders vs. Ninja Queen (1988)#Conspiracy]] | | TITLE DROP
-|  | [[Common Sources: Tiger Fighting (1977)#TOO SMALL]]
-| [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
 |  | [[Common Sources: Zombie vs. Ninja (1989)#Piece of the action]]
 |  | [[Common Sources: Thunder of Gigantic Serpent (1988)#Roller Skiing]] |  | "They're sore losers", "Do you like fish"
 |  | [[Common Sources: Battle Wizard (1977)#Snake]]
