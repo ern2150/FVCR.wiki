@@ -122,13 +122,13 @@ Contents:
 
 [[Common Sources: Zombie vs. Ninja (1989)#Stay in frame]] 2:02
 
-Screenshot | Video Source | Music Source(s) | Notes
--|-|-|- 
-killer threads | [Swordsman II at 88:53](https://youtu.be/S_GB4lE01Gs?t=5333) | 
-| [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  INTERRUPTED |
-|  | [Diamond Ninja Force at 34:00](https://archive.org/details/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.avi?start=2040), [34:52](https://archive.org/details/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.avi?start=2092)
-| [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  resumes |
+Killer threads [Swordsman II at 88:53](https://youtu.be/S_GB4lE01Gs?t=5333) 6:55
 
+[[Vortex#BERL]] 14s INTERRUPTED
+
+bye-bye daddy [Diamond Ninja Force at 34:00](https://archive.org/details/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.avi?start=2040), [34:52](https://archive.org/details/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.avi?start=2092) 1:47 (cumulative)
+
+[[Vortex#BERL]] 31s
 
 Research
 --------
