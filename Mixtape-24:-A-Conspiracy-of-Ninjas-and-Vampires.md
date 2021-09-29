@@ -56,12 +56,16 @@ Contents:
 
 [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
 
+[[Common Sources: Hanuman and the 5 Kamen Riders (1975)#SHADDAP]] 2:05
+
+[[Common Sources: Battle Wizard (1977)#Ribbons]] 1:53
+
+[[Common Sources: Zombie vs. Ninja (1989)#Dragons fire burns hot]] 1:33
+
+[[Common Sources: Wolfen Ninja (1982)#RUDEE]] 1:30
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#SHADDAP]]
-|  | [[Common Sources: Battle Wizard (1977)#Ribbons]]
-|  | [[Common Sources: Zombie vs. Ninja (1989)#Dragons fire burns hot]]
-Pearl Flashbacks | [[Common Sources: Wolfen Ninja (1982)#RUDEE]]
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
 |  | [[Common Sources: Zombie vs. Ninja (1989)#Kirby v Yellow Jackets]]
 |  | [[Common Sources: Noble War (1984)#Red Hanuman]]
