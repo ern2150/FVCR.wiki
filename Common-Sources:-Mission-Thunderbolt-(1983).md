@@ -23,3 +23,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [roadside assassin](https://www.instagram.com/p/CMxo3nfhZUG/) | [Mission Thunderbolt at 43:16](https://youtu.be/sUXROY85Cqw?t=2595)
+
+### Start immediately
+#### Mission Thunderbolt 01:14:14
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Mission Thunderbolt at 1:14:14](https://youtu.be/sUXROY85Cqw?t=4454) | [Heldon - Stand By at 8:56](https://youtu.be/in1NaS-_Cwk?t=536)
