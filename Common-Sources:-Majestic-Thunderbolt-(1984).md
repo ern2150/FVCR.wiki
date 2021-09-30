@@ -1,0 +1,8 @@
+video source includes trailer, other sources might have earlier timecodes.
+
+### Credits
+#### Majestic Thunderbolt 00:03:54
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Majestic Thunderbolt at +3:54](https://archive.org/details/godfreyhoninjacollectionpart2/Majestic+Thunderbolt.1985.Richard.Harisson+%5BJP+VHS+Rip+UNCUT.avi?start=234) | [Xabungle opening theme](https://www.youtube.com/watch?v=TFtxRRi3ewI&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=123)
+
