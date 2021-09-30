@@ -18,6 +18,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Seaside Office Park Credits Junque](https://www.instagram.com/p/CKzAhfchKGi/) | [Mission Thunderbolt Credits](https://www.youtube.com/watch?v=Ak8vNGhkJpc?t=129) | [Jean-Michel Jarre - Orient Express](https://www.youtube.com/watch?v=QMV2lvwPXhs&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=7) | 
 
+### Masked Maniac
+#### Mission Thunderbolt 00:21:29
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Mission Thunderbolt at 21:29](https://youtu.be/Ak8vNGhkJpc?t=1289)
+
 ### Roadside Assassin
 #### Mission Thunderbolt 00:43:16
 Screenshot | Video Source | Music Source(s) | Notes
