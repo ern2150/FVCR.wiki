@@ -47,6 +47,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Dk Strat Eyepatch turns tables](https://www.instagram.com/p/CL0XOrKh2Lt/?igshid=kgpaz612zz8a) | [Soldier Terminators at 56:16](https://youtu.be/JoUH3apz5RE?t=3376)
 
+
+### Hill to die on
+#### Soldier Terminators 01:14:27
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Soldier Terminators at 1:14:27](https://youtu.be/JoUH3apz5RE?t=4467)
+
 ### Sneak up
 #### Soldier Terminators 01:22:16
 Screenshot | Video Source | Music Source(s) | Notes
