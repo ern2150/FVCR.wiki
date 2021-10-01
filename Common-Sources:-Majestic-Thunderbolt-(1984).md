@@ -6,3 +6,8 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Majestic Thunderbolt at +3:54](https://archive.org/details/godfreyhoninjacollectionpart2/Majestic+Thunderbolt.1985.Richard.Harisson+%5BJP+VHS+Rip+UNCUT.avi?start=234) | [Xabungle opening theme](https://www.youtube.com/watch?v=TFtxRRi3ewI&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=123)
 
+### Parking garage fight
+#### Majestic Thunderbolt 00:06:49
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Majestic Thunderbolt at +6:49](https://archive.org/details/godfreyhoninjacollectionpart2/Majestic+Thunderbolt.1985.Richard.Harisson+%5BJP+VHS+Rip+UNCUT.avi?start=409) |  | axes out
