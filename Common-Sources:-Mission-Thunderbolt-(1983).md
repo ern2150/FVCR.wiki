@@ -18,6 +18,14 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Seaside Office Park Credits Junque](https://www.instagram.com/p/CKzAhfchKGi/) | [Mission Thunderbolt Credits](https://www.youtube.com/watch?v=Ak8vNGhkJpc?t=129) | [Jean-Michel Jarre - Orient Express](https://www.youtube.com/watch?v=QMV2lvwPXhs&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=7) | 
 
+### Reps
+### Steve Daw
+### Leg Day
+#### Mission Thunderbolt 00:07:40
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Mission Thunderbolt at 7:40](https://youtu.be/sUXROY85Cqw?t=460) | 
+
 ### Masked Maniac
 #### Mission Thunderbolt 00:21:29
 Screenshot | Video Source | Music Source(s) | Notes
@@ -35,3 +43,4 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Mission Thunderbolt at 1:14:14](https://youtu.be/sUXROY85Cqw?t=4454) | [Heldon - Stand By at 8:56](https://youtu.be/in1NaS-_Cwk?t=536)
+
