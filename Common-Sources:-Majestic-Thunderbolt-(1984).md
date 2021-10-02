@@ -11,3 +11,6 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Majestic Thunderbolt at +6:49](https://archive.org/details/godfreyhoninjacollectionpart2/Majestic+Thunderbolt.1985.Richard.Harisson+%5BJP+VHS+Rip+UNCUT.avi?start=409) |  | axes out
+
+### skull and crossbones
+1:26:40
