@@ -6,6 +6,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [The Shadow Killer](https://www.youtube.com/watch?v=TFOW13U9Keo) | | 
 
+### Combustion
+#### Shadow Killer 00:48:05
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Shadow Killer at 48:05](https://youtu.be/TFOW13U9Keo?t=2885) 
+
 ### Miss in the Woods
 #### Shadow Killer 01:20:25
 Screenshot | Video Source | Music Source(s) | Notes
