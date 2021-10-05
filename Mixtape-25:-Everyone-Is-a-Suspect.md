@@ -101,3 +101,15 @@ Terry Funk and Brian Knobbs trash can each other to death 40s [screenshots](http
 [Twelve Fairies at 1:13:18](https://youtu.be/37ZCg7vj-I8?t=4398) 6:13
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 33s
+
+[Matching Escort at 9:08](https://youtu.be/uSC_Cs8cXDU?t=548) (again, shorter) 6s
+
+sunset credits and spooky skeletons from ? 2:00 [screen](https://www.instagram.com/p/CUgr3kmNEZl/) [shot](https://www.instagram.com/p/CUgtIcWtNUr/) [s](https://www.instagram.com/p/CUocSgjtSWE/)
+
+[[Common Sources: Shadow Killer (1986)#Combustion]] 1:15
+
+[Challenge of the Lady Ninja at 1:13:42](https://youtu.be/-xuRjvuwZ6c?t=4422) 3:42
+
+[[Common Sources: Majestic Thunderbolt (1984)#skull and crossbones]] 3:20
+
+[[Vortex#BERL]] 45s
