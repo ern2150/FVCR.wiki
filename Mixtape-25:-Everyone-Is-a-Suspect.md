@@ -94,3 +94,10 @@ destroy your losings from _Winning Lotto: Lottery Strategies by Fran and David W
 
 shooting lottery tickets again by Wilhite 6s
 
+Terry Funk and Brian Knobbs trash can each other to death 40s [screenshots](https://www.instagram.com/p/CUpjvpeAQey/)
+
+[[Common Sources: Mission Thunderbolt (1983)#Reps]] 3:30
+
+[Twelve Fairies at 1:13:18](https://youtu.be/37ZCg7vj-I8?t=4398) 6:13
+
+[[Common Sources: Jerry Harris#Vortex EMERGENCY]] 33s
