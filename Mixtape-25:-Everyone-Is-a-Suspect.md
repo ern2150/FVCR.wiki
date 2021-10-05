@@ -94,7 +94,7 @@ destroy your losings from _Winning Lotto: Lottery Strategies by Fran and David W
 
 shooting lottery tickets again by Wilhite 6s
 
-Terry Funk and Brian Knobbs trash can each other to death 40s [screenshots](https://www.instagram.com/p/CUpjvpeAQey/)
+[Terry Funk and Brian Knobbs trash can each other to death](https://www.dailymotion.com/video/xr0ci1) 40s
 
 [[Common Sources: Mission Thunderbolt (1983)#Reps]] 3:30
 
