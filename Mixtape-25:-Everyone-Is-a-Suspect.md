@@ -89,3 +89,8 @@ destroy your losings from _Winning Lotto: Lottery Strategies by Fran and David W
 [[Common Sources: American Force 4 - Soldier Terminators (1988)#Hill to die on]] 6:23
 
 [[Vortex#Seaside]] (starts a little early) 1:06
+
+[[Common Sources: Majestic Thunderbolt (1984)#Parking garage fight]] 3:09 +...Gong Shin interrupts this sequence in the update
+
+shooting lottery tickets again by Wilhite 6s
+
