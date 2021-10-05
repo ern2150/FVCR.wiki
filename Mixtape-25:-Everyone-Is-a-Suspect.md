@@ -110,6 +110,6 @@ sunset credits and spooky skeletons from ? 2:00 [screen](https://www.instagram.c
 
 [Challenge of the Lady Ninja at 1:13:42](https://youtu.be/-xuRjvuwZ6c?t=4422) 3:42
 
-[[Common Sources: Majestic Thunderbolt (1984)#skull and crossbones]] 3:20
+[[Common Sources: Majestic Thunderbolt (1984)#skull and crossbones]] 3:20 +update edits out 20 plus seconds of exploding chickens
 
 [[Vortex#BERL]] 45s
