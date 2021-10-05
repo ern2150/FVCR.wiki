@@ -63,3 +63,11 @@ Contents*
 [[Common Sources: National#Vortex EZ Movie]] 29s
 
 [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
+
+[[Common Sources: Mission Thunderbolt (1983)#Start immediately]] 2:13
+
+[Twelve Fairies at 1:11:03](https://youtu.be/37ZCg7vj-I8?t=4263) 4:33
+
+[[Common Sources: Mission Thunderbolt (1983)#Masked Maniac]] 1:21
+
+[[Vortex#My Hert]] 45s
