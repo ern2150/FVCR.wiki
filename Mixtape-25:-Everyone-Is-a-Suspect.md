@@ -71,3 +71,9 @@ Contents*
 [[Common Sources: Mission Thunderbolt (1983)#Masked Maniac]] 1:21
 
 [[Vortex#My Hert]] 45s
+
+[[Common Sources: Majestic Thunderbolt (1984)#Credits]] 1:53
+
+[Matching Escort at 9:08](https://youtu.be/uSC_Cs8cXDU?t=548) 3:51
+
+[[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Warp]] 17s
