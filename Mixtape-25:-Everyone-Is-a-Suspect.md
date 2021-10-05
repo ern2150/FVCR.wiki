@@ -77,3 +77,8 @@ Contents*
 [Matching Escort at 9:08](https://youtu.be/uSC_Cs8cXDU?t=548) 3:51
 
 [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Warp]] 17s
+
+[Challenge of the Lady Ninja at 4:03](https://youtu.be/-xuRjvuwZ6c?t=243) 2:37
+
+[[Vortex#OH]] 2s
+
