@@ -86,6 +86,6 @@ Contents*
 
 destroy your losings from _Winning Lotto: Lottery Strategies by Fran and David Wilhite_ 26s [screenshots](https://www.instagram.com/p/CUpeNeZgP-b/) [more info](https://letterboxd.com/film/winning-lotto-lottery-strategies/)
 
-[[Common Sources: American Force 4 Soldier Terminators (1988)#Hill to die on]] 6:23
+[[Common Sources: American Force 4 - Soldier Terminators (1988)#Hill to die on]] 6:23
 
 [[Vortex#Seaside]] (starts a little early) 1:06
