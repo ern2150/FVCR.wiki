@@ -82,3 +82,5 @@ Contents*
 
 [[Vortex#OH]] 2s
 
+[Battle Fever J Ep 3 at 13:38](https://archive.org/details/01BattleFeverJ03_201702/01+-+Battle+Fever+J+03.mp4?start=818) 2:01
+
