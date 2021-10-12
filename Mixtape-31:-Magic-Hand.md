@@ -2,7 +2,7 @@ Title (since first repeat): Magic Hand
 
 Original title (when new on 20200412): Winning's the Easy Part
 
-Summary: Birth of Evil Mary!
+Summary: Birth of Evil Mary (who is neither evil nor Mary)!
 
 Broadcasts
 ----------
