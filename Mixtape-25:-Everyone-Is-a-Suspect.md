@@ -104,7 +104,7 @@ shooting lottery tickets again by Wilhite 6s
 
 [Matching Escort at 9:08](https://youtu.be/uSC_Cs8cXDU?t=548) (again, shorter) 6s
 
-sunset credits and spooky skeletons from [Loyal Hero opening credits](https://youtu.be/5ZVNaCaygnA?t=23) 2:00 [screen](https://www.instagram.com/p/CUgr3kmNEZl/) [shot](https://www.instagram.com/p/CUgtIcWtNUr/) [s](https://www.instagram.com/p/CUocSgjtSWE/)
+sunset credits and spooky skeletons from [Loyal Hero opening credits](https://www.youtube.com/watch?v=2yJRlAK3ywA) 2:00 [screen](https://www.instagram.com/p/CUgr3kmNEZl/) [shot](https://www.instagram.com/p/CUgtIcWtNUr/) [s](https://www.instagram.com/p/CUocSgjtSWE/)
 
 [[Common Sources: Shadow Killer (1986)#Combustion]] 1:15
 
