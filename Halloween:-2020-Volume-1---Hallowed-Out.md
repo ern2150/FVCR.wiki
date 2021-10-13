@@ -27,7 +27,7 @@ Contents*:
 
 [1-900-909-FRED](https://youtu.be/2P175IOQEjg)  0:00:28
 
-Aliens Japan CM  0:00:30 [screenshots](https://www.instagram.com/p/CTFEG3cLTiu/)
+[Aliens Japan CM](https://youtu.be/SvNiq09oqHg)  0:00:30 [screenshots](https://www.instagram.com/p/CTFEG3cLTiu/)
 
 [13 Eyewitness News Halloween End Credits at +0:00:18](https://youtu.be/vR83IQSHs38?t=18)  0:00:47
 
