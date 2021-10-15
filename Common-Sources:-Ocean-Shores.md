@@ -6,6 +6,9 @@ Ocean Shores Copyright Notice
 |-------------|--------------|--------------|-------|
 | [FOR-BIDDEN](https://www.instagram.com/p/CKcZ4CVhr6R/?igshid=vwh89jlxfuq7) | [Ocean Shores Copyright from FVCR Sampler](https://youtu.be/E7R11S-LjlM?t=88) | Voiceover description | 
 
+(Clean up later):
+https://youtu.be/yvgCGJ6vfkY?t=5098
+
 Ocean Shores Logo Ribbon, Spoken
 
 ### Vortex Gong Shin
