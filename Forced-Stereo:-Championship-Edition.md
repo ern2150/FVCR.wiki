@@ -20,7 +20,7 @@ Contents
 28:26.0 | [Little Red Cynthia Hood vs Pit Fighter (Lady Dragon)](https://youtu.be/9QkoF0itfZ4?t=97) | [Edwards Generation - That's How Much I Love Her](https://www.youtube.com/watch?v=YIXkCSfha3I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=364) |  
 31:59.0 | [Legend of the Fist of the North Star](https://www.youtube.com/watch?v=fVy92jfoIHE) [compilation](https://youtu.be/lzcjFGqs7ic) | [Tom Cat - Tough Boy 90s](https://www.youtube.com/watch?v=Mdju-W_ZAnw&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=39) |  
 35:41.0 | [Naoko Kawai - Control](https://www.youtube.com/watch?v=rvCPnMwGeOg&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=125) | (same as video) |  
-38:07.0 | Vaporwave Beach (School Wars “You Need a Hero”) | [AHero - Slow Summer](https://firstclasscollective.bandcamp.com/track/slow-summer) | from Forced Stereo Deluxe
+38:07.0 | Vaporwave Beach (School Wars [“You Need a Hero”](https://youtu.be/R7OwQt4vfIk?t=33)) | [AHero - Slow Summer](https://firstclasscollective.bandcamp.com/track/slow-summer) | from Forced Stereo Deluxe
 42:18.0 | [Yattodetaman Opener](https://youtu.be/IR-1SX7vh7c) | (same as video) |  
 43:35.0 | [[Common Sources: Ultraman 80 (1980)#Credits]] | (same as video) |  
 44:59.0 | Anime Tokyo Explosion Plastic Little | [Caribou - Odessa](https://youtu.be/Yq_tDOFU5tY) |  
