@@ -25,7 +25,7 @@ Contents
 43:35.0 | [[Common Sources: Ultraman 80 (1980)#Credits]] | (same as video) |  
 44:59.0 | Anime Tokyo Explosion Plastic Little | [Caribou - Odessa](https://youtu.be/Yq_tDOFU5tY) |  
 47:26.0 | [[Common Sources: Thunder of Gigantic Serpent (1988)#Credits]] | [Azul y Negra - Isadora](https://www.youtube.com/watch?v=BLSMJnrXKDQ&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=246) |  
-48:54.0 | Hot Yachts Cold Water | [Jan Akkerman - She's So Divine](https://www.youtube.com/watch?v=XLPxo7bvfVk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=319) |  
+48:54.0 | [Hot Yachts Cold Water](https://youtu.be/7dBg1ZHdGeA) | [Jan Akkerman - She's So Divine](https://www.youtube.com/watch?v=XLPxo7bvfVk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=319) |  
 50:05.0 | [Saint Seiya Opener](https://youtu.be/Bu533OKYHyc) | (same as video) |  
 51:28.0 | FMW Opener | FMW Closing music |  
 52:13.0 | [Ninja Condors fight scene](https://youtu.be/nt9W-ZDiAw0?t=5053) that never ENDs | [Vanilla - The People](https://youtu.be/j_K9d5VdrYw) |  
