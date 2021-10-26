@@ -16,6 +16,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Space Sheriff Shaider Ep 1 at 7:15](https://archive.org/details/mf-uchuu-keiji-shaider-blu-ray-27/%5BMF%5D+Uchuu+Keiji+Shaider+Blu-ray+01.mkv?start=435) | | 
 
+### Stop Stoning Dog
+#### Space Sheriff Shaider Ep 1 00:11:32
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Space Sheriff Shaider Ep 1 at 11:32](https://archive.org/details/mf-uchuu-keiji-shaider-blu-ray-27/%5BMF%5D+Uchuu+Keiji+Shaider+Blu-ray+01.mkv?start=692) | | 
+
 ### Vortex Video Beam
 #### Space Sheriff Shaider Ep 1 00:16:22
 Screenshot | Video Source | Music Source(s) | Notes
