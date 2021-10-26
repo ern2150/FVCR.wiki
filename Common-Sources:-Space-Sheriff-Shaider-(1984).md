@@ -52,6 +52,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Space Sheriff Shaider Ep 2 at 6:43](https://ia904502.us.archive.org/27/items/mf-uchuu-keiji-shaider-blu-ray-27/%5BMF%5D%20Uchuu%20Keiji%20Shaider%20Blu-ray%2002.mp4?start=403) | | 
 
+### DOOT
+#### Space Sheriff Shaider Ep 2 00:14:15
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Space Sheriff Shaider Ep 2 at 14:15](https://ia904502.us.archive.org/27/items/mf-uchuu-keiji-shaider-blu-ray-27/%5BMF%5D%20Uchuu%20Keiji%20Shaider%20Blu-ray%2002.mp4?start=855) | | 
+
 ### Vavilos
 #### Space Sheriff Shaider Ep 2 00:21:20
 Screenshot | Video Source | Music Source(s) | Notes
