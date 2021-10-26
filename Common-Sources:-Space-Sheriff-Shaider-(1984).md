@@ -28,6 +28,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Space Sheriff Shaider Ep 1 at 18:22](https://archive.org/details/mf-uchuu-keiji-shaider-blu-ray-27/%5BMF%5D+Uchuu+Keiji+Shaider+Blu-ray+01.mkv?start=1102) | | 
 
+### Stronger in the Strange Realm
+#### Space Sheriff Shaider Ep 1 00:19:20
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Space Sheriff Shaider Ep 1 at 19:20](https://archive.org/details/mf-uchuu-keiji-shaider-blu-ray-27/%5BMF%5D+Uchuu+Keiji+Shaider+Blu-ray+01.mkv?start=1160) | | 
+
 ### Moon dance
 #### Space Sheriff Shaider Ep 2 00:06:43
 Screenshot | Video Source | Music Source(s) | Notes
