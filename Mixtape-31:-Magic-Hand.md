@@ -105,7 +105,7 @@ Contents*
 
 [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 32s
 
-Shaider ep ?? / [Vavilos Theme](https://www.youtube.com/watch?v=Jhx7Dvi44co) 1:23
+[[Common Sources: Space Sheriff Shaider (1984)#Vavilos]] / [Vavilos Theme](https://www.youtube.com/watch?v=Jhx7Dvi44co) 1:23
 
 [Ultracop 2000 (1992) at 10:40](https://youtu.be/k7x4-5Lgxvs?t=640) (wrong dub wrong sub) 1:23
 
