@@ -35,7 +35,7 @@ Version 20200501* (Archive) Length: 01:04:43, contents:
 | [TWE](https://www.instagram.com/p/CKcdQgrBN3B/?igshid=1dphrpkusk240) | [TransWorldEntertainment video logo](https://youtu.be/v2VXgdAvVi4) |
 | [EMOTION](https://www.instagram.com/p/CKcdWdXBL97/?igshid=6z6ev9pm0byo) | [Emotion video logo](https://www.youtube.com/watch?v=CqasQ2W-0Iw) |
 Brews and Satellite Views | [Terrorvision at 6:55](https://youtu.be/F_5TUg9GOCo?t=415)
-Open the Strange Realm | [Space Sheriff Shaider ep 1 at 18:22](https://youtu.be/Nf8IrBtD6S4?t=1102)
+Open the Strange Realm | [[Common Sources: Space Sheriff Shaider (1984)#Vortex Open the Strange Realm]]
 Terror from above | [Terrorvision at 7:34](https://youtu.be/F_5TUg9GOCo?t=454)
 | [2y l8r HK](https://www.instagram.com/p/CKeGNCAhLcy/?igshid=l4xhzojgz1pl) |
 | [Harry Look](https://www.instagram.com/p/CKKZUo7B6iw) | [Ninja Terminator at 73:08](https://youtu.be/wQW0_rBq5RQ?t=4388) | [Steve Hillage - Crystal City](https://www.youtube.com/watch?v=WwSfPSoubIE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=34) | [Notes from Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-758284119) 1. |
@@ -61,12 +61,12 @@ Camo Stu surprised by frog | [Ninja in the Killing Fields at 89:19](https://yout
 See the world through Amber glasses | ?? | "My boss doesn't like nosey guys"
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 Purple Ninjas report back | [Ninja Showdown at 30:22](https://youtu.be/FmKn_V25XKc?t=1822)
-Sheriff on the Beach | [Space Sheriff Shaider ep 1 at 6:54](https://youtu.be/Nf8IrBtD6S4?t=414)
+Sheriff on the Beach | [[Common Sources: Space Sheriff Shaider (1984)#Sheriff in the Twilight]]
 | [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | [NICE BOATS in Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759111613) |
-Gettin Shiggy widdit, egg | [Space Sheriff Shaider ep 1 at 7:15](https://youtu.be/Nf8IrBtD6S4?t=435)
+Gettin Shiggy widdit, egg | [[Common Sources: Space Sheriff Shaider (1984)#Shiggy]]
 Egg goes POP | [Invasion of the Robot Dinosaurs at 1:35](https://youtu.be/Xuj5v1bpCO4?t=95)
 T-Rex v Triceratops | [The Last Dinosaur 1977 at 49:09](https://archive.org/details/TheLastDinosaur_201701?start=2949)
-They got Yoko? | [Space Sheriff Shaider ep 5 at ~8:04](https://ia800903.us.archive.org/6/items/Shaider_201903/Shaider5.ogv)
+They got Yoko? | [[Common Sources: Space Sheriff Shaider (1984)#Yoko]]
 Target Practice interrupted by ninja | [Ninja American Warrior at 13:45](https://youtu.be/qJw7meWUEDU?t=825)
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [reacts](https://youtu.be/0wuMrjnLMdE?t=6) | ibid | Y'know from the billiards thing earlier |
 White Ninja Black Boots defeats human and ninja guards | [Ninja American Warrior at 46:02](https://youtu.be/qJw7meWUEDU?t=2762)
@@ -76,6 +76,6 @@ Bridge semaphore | [Ninja Champion at 52:00](https://youtu.be/BeA8taFIA6I?t=3120
 Dance moves and Toyotas | [Ninja Operation: Knight and Warrior at 34:23](https://youtu.be/JNgfixFG6zY?t=2063) | "WHACH WRONG WIDDEM FUGGIN CARZH MAN"
 Roof Knife Tape Fight ... Splat | [Ninja vs Ninja at 59:20](https://youtu.be/4u98ydab7-c?t=3560)
 Pearl vs Trigger Boss | [[Common Sources: Wolfen Ninja (1982)#NO WONDER YOURE SO BRAVE]] | | He said the thing
-Grandma's a secret Fushigirl | [Space Sheriff Shaider ep 7 at ~13:33](https://ia800903.us.archive.org/6/items/Shaider_201903/Shaider7.ogv)
+Grandma's a secret Fushigirl | [[Common Sources: Space Sheriff Shaider (1984)#Wheres The Data]]
 |  | [[Common Sources: Full Metal Ninja (1989)#Invention of Guns]]
 | [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  [in all mixtapes including 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759873793) |
