@@ -39,3 +39,10 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Space Sheriff Shaider Ep 5 at 8:04](https://ia802308.us.archive.org/15/items/uchuu-keiji-shaider-collection-02/%5BMf%5D%20Uchuu%20Keiji%20Shaider%20Blu-Ray%2005.mp4?start=484) | | 
+
+### Where's the Data
+#### Space Sheriff Shaider Ep 7 00:15:33
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Space Sheriff Shaider Ep 7 at 15:33](https://archive.org/details/uchuu-keiji-shaider-collection-03/%5BMf%5D+Uchuu+Keiji+Shaider+Blu-Ray+07.m4v?start=933) | | 
+
