@@ -10,6 +10,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Space Sheriff Shaider Ep 1 at 6:54](https://archive.org/details/mf-uchuu-keiji-shaider-blu-ray-27/%5BMF%5D+Uchuu+Keiji+Shaider+Blu-ray+01.mkv?start=414) | | 
 
+### Shiggy
+#### Space Sheriff Shaider Ep 1 00:07:15
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Space Sheriff Shaider Ep 1 at 7:15](https://archive.org/details/mf-uchuu-keiji-shaider-blu-ray-27/%5BMF%5D+Uchuu+Keiji+Shaider+Blu-ray+01.mkv?start=435) | | 
+
 ### Vortex Video Beam
 #### Space Sheriff Shaider Ep 1 00:16:22
 Screenshot | Video Source | Music Source(s) | Notes
