@@ -4,10 +4,7 @@ Ocean Shores Copyright Notice
 ### FVCR Sampler 00:01:28
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [FOR-BIDDEN](https://www.instagram.com/p/CKcZ4CVhr6R/?igshid=vwh89jlxfuq7) | [Ocean Shores Copyright from FVCR Sampler](https://youtu.be/E7R11S-LjlM?t=88) | Voiceover description | 
-
-(Clean up later):
-https://youtu.be/yvgCGJ6vfkY?t=5098
+| [FOR-BIDDEN](https://www.instagram.com/p/CKcZ4CVhr6R/?igshid=vwh89jlxfuq7) | [Ocean Shores Copyright from FVCR Sampler](https://youtu.be/E7R11S-LjlM?t=88) (alternate)[Young Bruce Lee at 1:24:58](https://youtu.be/yvgCGJ6vfkY?t=5098) | Voiceover description | 
 
 Ocean Shores Logo Ribbon, Spoken
 
