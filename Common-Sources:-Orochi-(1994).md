@@ -1,3 +1,9 @@
+### Lower the Gate
+#### Orochi, the Eight-headed Dragon 00:42:34
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Orochi the Eight Headed Dragon at 42:34](https://archive.org/details/orochitheeightheadeddragon1994japaneseversion?start=2554) |
+
 ### Vortex Chikara
 #### Orochi, the Eight-headed Dragon 01:11:55
 Screenshot | Video Source | Music Source(s) | Notes
