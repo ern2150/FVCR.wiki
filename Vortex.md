@@ -114,6 +114,18 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 |-------------|--------------|--------------|-------|
 | [Atlas](https://www.instagram.com/p/CKccp84Bq6B/?igshid=1sxzd5ns4zivr) | [atlas video logo](https://youtu.be/XXBxgg9C0AA) | [Space...Face?](https://youtu.be/S_btO0kAs8I?t=98) | Dr. Who Howlaround |
 
+### Hollywood Electric
+#### Hollywood Electric Video Logo 00:00:00
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [Hollywood Electric](https://www.instagram.com/p/CKcc0owhJvn/?igshid=1i6wvtwzposkd) | ? | ? | high pitched buzzy skips tips style music |
+
+### 5th Channel
+#### 5th Channel Video Logo 00:00:00
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [5th Channel](https://www.instagram.com/p/CKeFlu6hO6j/?igshid=yxl7dgcqmg8) | ? | ? | high pitched rapid overlapping bleeps |
+
 ### Rapi
 #### Rapi Films Logo 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
