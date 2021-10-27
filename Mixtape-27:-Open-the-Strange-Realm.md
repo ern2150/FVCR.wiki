@@ -98,24 +98,40 @@ VHD fair? 55s [screenshots](https://www.instagram.com/p/CVi1oOzP9w8/)
 
 [[Vortex#Seaside]] 1:10
 
+[[Common Sources: Orochi (1994)#Hot tub]] 22s
+
+[superBeta at 25s](https://youtu.be/M-YHVk7FWFE?t=25) 41s 
+
+[Last Dinosaur at 40:17](https://archive.org/details/TheLastDinosaur_201701?start=2417) 4:11 "the GUN is JAMMED" 
+
+[[Common Sources: Space Sheriff Shaider (1984)#Stop Stoning Dog]] 13s
+
+[War of the Robots at 11:29](https://youtu.be/CSYJlSVFIxI?t=689) 45s 
+
+[[Common Sources: Space Sheriff Shaider (1984)#Peto Peto]] 2:04
+
+[Freestyle's Raddest Tricks at 21:41](https://youtu.be/L9-KhUSCQQE?t=1301) 1:32 "it's RAD" 
+
+[Ninja in the Dragon's Den at 36:02](https://youtu.be/uhn7fGCwzB0?t=2162) 3:58  
+
+[[Common Sources: Space Sheriff Shaider (1984)#Moon dance]] 41s DOOT begins
+
+[[Common Sources: Orochi (1994)#Castle collapse]] 4:39
+
+[War of the Robots at 1:38:00](https://youtu.be/CSYJlSVFIxI?t=5880) 2:06 "When I think of all that's happened..."
+
+[[Common Sources: Space Sheriff Shaider (1984)#DOOT]] 41s DOOT continues
+
+[American Commando 4 - Dressed to Fire at 1:21:13](https://youtu.be/QcvSROB-7YE?t=4873) 3:31 
+
+[Animal and Hawk blue/red mat, red ref at 4:02?](https://youtu.be/rp4Bri7uH80?t=1922) 44s (Iron Man) 
+
+[[Common Sources: Orochi (1994)#Out of this world]] 7:26 (!)
+
+[[Vortex#MY HERT]] 1:26
+
 notes | dur | screenshot / url if no wiki
 -- | -- | --
-Orochi hot tub | 0:00:22 |  
-superBeta? | 0:00:41 | https://youtu.be/M-YHVk7FWFE?t=25
-Last Dinosaur? | 0:04:11 | https://archive.org/details/TheLastDinosaur_201701?start=2417
-Space Sherriff Shaider stop stoning dog | 0:00:13 |  
-War of the Robots airlock? | 0:00:45 | https://youtu.be/CSYJlSVFIxI?t=689
-Space Sherriff Shaider Peto Peto | 0:02:04 |  
-Freestyle's Raddest Tricks Eye of the Tiger? | 0:01:32 | https://youtu.be/L9-KhUSCQQE?t=1301
-Uncle Lee (ninja in the dragon's den)? | 0:03:58 | https://youtu.be/uhn7fGCwzB0?t=2162
-Space Sherriff Shaider moon dance | 0:00:41 |  
-orochi castle collapse | 0:04:39 |  
-(out of sync with thumb) War of the Robots Philosophy? | 0:02:06 | https://www.youtube.com/watch?v=CSYJlSVFIxI&t=5880s
-Space Sherriff Shaider doot | 0:02:50 |  
-Forest fight (Dressed to Fire)? | 0:03:31 | https://youtu.be/QcvSROB-7YE?t=4873
-Animal and Hawk blue/red mat 4:02? | 0:00:44 | https://youtu.be/rp4Bri7uH80?t=1922
-Orochi out of this world | 0:07:26 |  
-MY HERT | 0:01:26 |  
 Paddleboat ninjas (empire of the spiritual ninja)? | 0:01:35 | https://youtu.be/kePQtU3BiuI?t=2136
 What's a ninja the protector | 0:00:11 |  
 Licensed to Terminate asshole | 0:00:02 |  
