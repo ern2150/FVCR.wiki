@@ -1,3 +1,5 @@
+aka Yamato Takeru / Orochi, the Eight-headed Dragon
+
 ### Lower the Gate
 #### Orochi, the Eight-headed Dragon 00:42:34
 Screenshot | Video Source | Music Source(s) | Notes
