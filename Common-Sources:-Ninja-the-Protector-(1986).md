@@ -25,3 +25,10 @@
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 [brickin 4 Gordon](https://www.instagram.com/p/CMxpT0TB_SU/) | [Ninja the Protector at 31:11](https://youtu.be/EEhsUOTodYg?t=1871)
+
+### Blow gun
+### Rainbow feather dart
+#### Ninja the Protector 00:32:38
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+[ninja muppet blowgun at Gordon](https://www.instagram.com/p/CMxpgrZBydJ/) | [Ninja the Protector at 32:38](https://youtu.be/EEhsUOTodYg?t=1958)
