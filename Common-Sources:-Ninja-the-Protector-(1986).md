@@ -46,3 +46,9 @@
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 [Dining Room Fight 1](https://www.instagram.com/p/CL7Xo4ihN-R/?igshid=upcdgs7aeupw) | [Ninja The Protector at 75:57](https://youtu.be/YT2yIPj0jhs?t=4557) | 
+
+### Floating Gun
+#### Ninja the Protector 01:18:20
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+[Dining Room Fight 2](https://www.instagram.com/p/CL7X5HNBMNj/?igshid=kfod0b859klf) | [Ninja The Protector at 78:20](https://youtu.be/YT2yIPj0jhs?t=4700) |  [Herbie Hancock - Death Wish Soundtrack at ?](https://youtu.be/918PitSYsOI?t=462) | 00:42:54.299
