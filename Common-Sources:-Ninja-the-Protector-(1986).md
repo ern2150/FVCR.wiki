@@ -40,3 +40,9 @@
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 [Cuffed Fancy Dress "Ninja"](https://www.instagram.com/p/CL7bjFgBALE/?igshid=s8i08aqtmacy) | [Ninja The Protector at 46:59](https://youtu.be/YT2yIPj0jhs?t=2819) | | "only a ninja can defeat another ninja, see?" "have you heard that line before somewhere?"
+
+### Dining Room Fight
+#### Ninja the Protector 01:15:57
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+[Dining Room Fight 1](https://www.instagram.com/p/CL7Xo4ihN-R/?igshid=upcdgs7aeupw) | [Ninja The Protector at 75:57](https://youtu.be/YT2yIPj0jhs?t=4557) | 
