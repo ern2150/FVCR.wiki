@@ -1,5 +1,12 @@
 aka Ninja il padrino
 
+### Engineer Death
+### Blue Collar vs Red Ninja
+#### Ninja Operation 3 - Licensed to Terminate 00:19:34
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+[Innocent Engineer](https://www.instagram.com/p/CLHiPTqh97L/?igshid=mho38harqunu) | [Ninja Operation 3: Licensed to Terminate at 19:34](https://youtu.be/7J7Ge73C4DE?t=1174) | [Clan of Xymox - Michelle song](https://youtu.be/oH57pBRZsaQ) | [Clan of Xymox - Michelle music video](https://www.youtube.com/watch?v=HFD42b7gdcg&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=269)
+
 ### THEY REALLY EXIST
 ### Asshole
 #### Ninja Operation 3 - Licensed to Terminate 00:46:30
