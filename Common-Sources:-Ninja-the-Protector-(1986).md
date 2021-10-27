@@ -1,3 +1,11 @@
+### Philip Ko Hallway
+### Ninjas Assemble
+### Gnome Boss
+#### Ninja the Protector 00:01:55
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Ninja the Protector at 1:55](https://youtu.be/EEhsUOTodYg?t=115) |
+
 ### Money Changer
 #### Ninja the Protector 00:10:31
 | Screenshots | Video Source | Music Source | Notes |
