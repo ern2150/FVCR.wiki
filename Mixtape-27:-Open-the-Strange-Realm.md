@@ -1,3 +1,19 @@
+Summary: Shaider, Orochi, Boiler Suits
+
+Broadcasts
+----------
+Date | Version | Length (min)
+--|--|--
+20200308 | new | ?
+20200310 | repeat | 72
+20200406 | archive | "
+20200512 | repeat | "
+20200618 | repeat | (tape jammed / restarted)
+20200719 | repeat | 72
+20201004 | repeat | "
+20201222 | repeat | "
+20210425 | update | 59
+
 Contents
 --------
 notes | dur | screenshot / url if no wiki
