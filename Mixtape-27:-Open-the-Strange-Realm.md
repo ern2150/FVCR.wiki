@@ -58,11 +58,14 @@ Contents*
 
 [[Vortex#EMOTION]] 19s
 
+[[Common Sources: Space Sheriff Shaider (1984)#Credits]] 1:19
+
+VHD fair? 55s [screenshots](https://www.instagram.com/p/CVi1oOzP9w8/)
+
+[[Common Sources: Space Sheriff Shaider (1984)#Open the Strange Realm]] 21s TITLE DROP
+
 notes | dur | screenshot / url if no wiki
 -- | -- | --
-Space Sherriff Shaider | 0:01:19 |  
-VHD fair? | 0:00:55 | screenshots https://www.instagram.com/p/CVi1oOzP9w8/
-Space Sherriff Shaider Open the Strange Realm TITLE DROP | 0:00:17 |  
 (out of sync with thumb) 2YL8RHK | 0:00:07 |  
 HARRY LOOK | 0:01:04 |  
 MAN IN A ROBOT SUIT | 0:00:12 |  
