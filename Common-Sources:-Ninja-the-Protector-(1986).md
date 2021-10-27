@@ -39,4 +39,4 @@
 #### Ninja the Protector 00:46:59
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[Cuffed Fancy Dress "Ninja"](https://www.instagram.com/p/CL7bjFgBALE/?igshid=s8i08aqtmacy) | [Ninja The Protector at 46:59](https://youtu.be/YT2yIPj0jhs?t=2819) |
+[Cuffed Fancy Dress "Ninja"](https://www.instagram.com/p/CL7bjFgBALE/?igshid=s8i08aqtmacy) | [Ninja The Protector at 46:59](https://youtu.be/YT2yIPj0jhs?t=2819) | | "only a ninja can defeat another ninja, see?" "have you heard that line before somewhere?"
