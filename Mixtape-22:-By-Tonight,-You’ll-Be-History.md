@@ -39,7 +39,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 Nerd [storms gate](https://www.instagram.com/p/CMOprAaBy6S/), [kicks butt](https://www.instagram.com/p/CMOp-rkBXi_/), [splits](https://www.instagram.com/p/CMOqQh5B4X6/) | [Golden Ninja Warrior at 68:41](https://youtu.be/NY05mY0Bxz4?t=4121), [70:28](https://youtu.be/NY05mY0Bxz4?t=4228), [71:00](https://youtu.be/NY05mY0Bxz4?t=4260) |
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 [Tron-nubis](https://www.instagram.com/p/CMPy_RNBE3I/) | [Cyber Ninja at 37:29](https://archive.org/details/CYBERNINJA_201812/CYBER+NINJA.ISO?start=2249) | 
-[Money for ninjas and your calls for free](https://www.instagram.com/p/CMQD0_UBKvs/) | [Ninja the Protector at 10:31](https://youtu.be/EEhsUOTodYg?t=631) |
+| | [[Common Sources: Ninja the Protector (1986)#Money Changer]] |
 [SONY CCD-TRV](https://www.instagram.com/p/CMQD_ySBMPx/) | [Sony 1998 Handycam Camcoder demo tape at 8:55](https://youtu.be/JDy4p57nUGk?t=535) |
 | [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | [NICE BOATS in Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759111613) |
 [Gym Rats](https://www.instagram.com/p/CMQGq0fhj8k/) | [Ninja in the USA at 55:50](https://youtu.be/sbsIuwWd0O8?t=3350) |
@@ -59,7 +59,7 @@ Nerd [storms gate](https://www.instagram.com/p/CMOprAaBy6S/), [kicks butt](https
 [A bridge too far](https://www.instagram.com/p/CMSWrqeB0lV/) for [Gucci Ninja vs redband](https://www.instagram.com/p/CMSXAjfBGAB/) outdoors, then [indoors](https://www.instagram.com/p/CMSXQj7hgK6/) | [Ninja in the USA at 68:48](https://youtu.be/sbsIuwWd0O8?t=4127) |
 | [EMERGENCY again](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | (ibid) | (ibid) | Chorus |
 [Chasing, waterfalls](https://www.instagram.com/p/CMSX-cTBtso/) | [Ninja in the USA at 77:17](https://youtu.be/sbsIuwWd0O8?t=4637) |
-[What's a Ninja?](https://www.instagram.com/p/CMSYlZTBNTG/) | [Ninja the Protector at 14:06](https://youtu.be/EEhsUOTodYg?t=846) | | I'll tell ya later
+| | [[Common Sources: Ninja the Protector (1986)#Whats a ninja]] |
 | [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  [in all mixtapes including 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759873793) |
 
 
