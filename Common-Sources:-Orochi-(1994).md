@@ -21,3 +21,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Orochi the Eight Headed Dragon at 1:24:01](https://archive.org/details/orochitheeightheadeddragon1994japaneseversion?start=5041) |
+
+### Out of this world
+#### Orochi, the Eight-headed Dragon 01:30:12
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Orochi the Eight Headed Dragon at 1:30:12](https://archive.org/details/orochitheeightheadeddragon1994japaneseversion?start=5412) |
