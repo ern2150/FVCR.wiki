@@ -60,14 +60,13 @@ Screenshots | Video Source | Music Source | Notes
 [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | 00:34:47.000
 [Nature Confrontation](https://www.instagram.com/p/CL7XCc_B3ab/?igshid=18j4bjjxn6156) | [Super Power at 32:05](https://youtu.be/zxqrSmkKkUk?t=1925) |   | 00:36:04.899
 |  | [[Vortex#CHAMP]] |  | 00:39:45.200
-[Dining Room Fight 1](https://www.instagram.com/p/CL7Xo4ihN-R/?igshid=upcdgs7aeupw) | [Ninja The Protector at 75:57](https://youtu.be/YT2yIPj0jhs?t=4557) |   | 00:40:00.166
+|  | [[Common Sources: Ninja the Protector (1986)#Dining Room Fight]] |  | 00:40:00.166
 |  | [[Vortex#Goodtimes]] |   | 00:42:24.200
-[Dining Room Fight 2](https://www.instagram.com/p/CL7X5HNBMNj/?igshid=kfod0b859klf) | [Ninja The Protector at 78:20](https://youtu.be/YT2yIPj0jhs?t=4700) |   | 00:42:54.299
-[Dining Room Fight 2]() | [Herbie Hancock - Death Wish Soundtrack at ?](https://youtu.be/918PitSYsOI?t=462) |   | 00:44:19.533
+|  | [[Common Sources: Ninja the Protector (1986)#Floating Gun]] |  | 00:42:54.299
 [EMOTION](https://www.instagram.com/p/CKcdWdXBL97/?igshid=6z6ev9pm0byo) | [Emotion video logo](https://www.youtube.com/watch?v=CqasQ2W-0Iw) |   | 00:44:20.099
 [Providus](https://www.instagram.com/p/CL7Yao8hkGx/?igshid=1a5v1kr9ad738) | [TimeRangers Episode 2 at ?](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) |   | 00:44:39.966
 [YE-](https://www.instagram.com/p/CLWxIN-BzYa/?igshid=1fiquje6ykx5u) | [Ninja Kids (and the Samurai Sword)](https://www.youtube.com/watch?v=wbWXIPadaY0) |   | 00:46:15.366
-[Cuffed Fancy Dress "Ninja"](https://www.instagram.com/p/CL7bjFgBALE/?igshid=s8i08aqtmacy) | [Ninja The Protector at 46:59](https://youtu.be/YT2yIPj0jhs?t=2819) |   | 00:46:53.699
+| | [[Common Sources: Ninja the Protector (1986)#Fancy Dress]] |  | 00:46:53.699
 [2 YR L8R HK](https://www.instagram.com/p/CKeGNCAhLcy/?igshid=1ot8ltp324yzh) | [(recurring)]() |   | 00:47:32.699
 |  | [[Vortex#HONG KONG]] |   | 00:47:35.133
 [Harry Look](https://www.instagram.com/p/CKKZUo7B6iw) | [Ninja Terminator at 73:08](https://youtu.be/wQW0_rBq5RQ?t=4388) | [Steve Hillage - Crystal City](https://www.youtube.com/watch?v=WwSfPSoubIE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=34) | 00:47:41.233
