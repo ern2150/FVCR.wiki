@@ -1,3 +1,8 @@
+### Money Changer
+#### Ninja the Protector 00:10:31
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+[Money for ninjas and your calls for free](https://www.instagram.com/p/CMQD0_UBKvs/) | [Ninja the Protector at 10:31](https://youtu.be/EEhsUOTodYg?t=631) |
 
 ### What's a Ninja?
 ### I'll tell ya later
