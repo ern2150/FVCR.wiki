@@ -1,3 +1,9 @@
+### Credits
+#### Ninja the Protector 00:00:15
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Ninja the Protector at 0:15](https://youtu.be/EEhsUOTodYg?t=15) | [DANDY COLOGNE](https://www.youtube.com/watch?v=vxfY0AlgM5U&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=325)
+
 ### Philip Ko Hallway
 ### Ninjas Assemble
 ### Gnome Boss
