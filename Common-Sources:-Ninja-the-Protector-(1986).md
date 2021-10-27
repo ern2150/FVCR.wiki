@@ -32,3 +32,11 @@
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 [ninja muppet blowgun at Gordon](https://www.instagram.com/p/CMxpgrZBydJ/) | [Ninja the Protector at 32:38](https://youtu.be/EEhsUOTodYg?t=1958)
+
+### Fancy Dress
+### Treehugger
+### Arboreal Arrest
+#### Ninja the Protector 00:46:59
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+[Cuffed Fancy Dress "Ninja"](https://www.instagram.com/p/CL7bjFgBALE/?igshid=s8i08aqtmacy) | [Ninja The Protector at 46:59](https://youtu.be/YT2yIPj0jhs?t=2819) |
