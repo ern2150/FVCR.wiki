@@ -71,4 +71,4 @@
 #### Ninja the Protector 01:20:35
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| | [Ninja the Protector at 1:20:35](https://youtu.be/YT2yIPj0jhs?t=4835) | | "say those are some good looking swords"
+| | [Ninja the Protector at 1:20:35](https://youtu.be/YT2yIPj0jhs?t=4835) | | "say those are some good looking swords", "you are a ninja, aren't you?"
