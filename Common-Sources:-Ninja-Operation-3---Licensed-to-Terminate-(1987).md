@@ -20,6 +20,13 @@ aka Ninja il padrino
 |-------------|--------------|--------------|-------|
 Gordon lets Red Blue Ninja escape | [Ninja Operation 3: Licensed to Terminate at 31:49](https://youtu.be/7J7Ge73C4DE?t=1909)
 
+### Engineer Death 2
+### White Collar vs Red Ninja
+#### Ninja Operation 3 - Licensed to Terminate 00:44:56
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+White Collar Engineer Merc'd | [Ninja Operation 3: Licensed to Terminate at 44:56](https://youtu.be/7J7Ge73C4DE?t=2696) 
+
 ### THEY REALLY EXIST
 ### Asshole
 #### Ninja Operation 3 - Licensed to Terminate 00:46:30
