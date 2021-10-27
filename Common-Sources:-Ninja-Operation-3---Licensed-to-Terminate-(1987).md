@@ -13,6 +13,13 @@ aka Ninja il padrino
 |-------------|--------------|--------------|-------|
 [Innocent Engineer](https://www.instagram.com/p/CLHiPTqh97L/?igshid=mho38harqunu) | [Ninja Operation 3: Licensed to Terminate at 19:34](https://youtu.be/7J7Ge73C4DE?t=1174) | [Clan of Xymox - Michelle song](https://youtu.be/oH57pBRZsaQ) | [Clan of Xymox - Michelle music video](https://www.youtube.com/watch?v=HFD42b7gdcg&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=269)
 
+### Gordon chases Red Ninja
+### Ear to the ground
+#### Ninja Operation 3 - Licensed to Terminate 00:31:49
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+Gordon lets Red Blue Ninja escape | [Ninja Operation 3: Licensed to Terminate at 31:49](https://youtu.be/7J7Ge73C4DE?t=1909)
+
 ### THEY REALLY EXIST
 ### Asshole
 #### Ninja Operation 3 - Licensed to Terminate 00:46:30
