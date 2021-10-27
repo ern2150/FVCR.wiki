@@ -78,9 +78,9 @@ Screenshots | Video Source | Music Source | Notes
 [shadowy title](https://www.instagram.com/p/CMxpBlYhGvr/) | [Shadow Ninja intro](https://www.youtube.com/watch?v=5WZbabatWtI)
 [massage boss](https://www.instagram.com/p/CMxpJB2hfBK/) | [Ninja's Extreme Weapons at 47:01](https://youtu.be/-s-9PsXwsaI?t=2821)
 [some musicians, an atari st](https://www.instagram.com/p/CMxpNLYBDAH/) | [Musicians and the Atari ST at 5:09](https://youtu.be/3jsU_C8eraE?t=309)
-[brickin 4 Gordon](https://www.instagram.com/p/CMxpT0TB_SU/) | [Ninja the Protector at 31:11](https://youtu.be/EEhsUOTodYg?t=1871)
+| | [[Common Sources: Ninja the Protector (1986)#Blue blocks]] |
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) |
-[ninja muppet blowgun at Gordon](https://www.instagram.com/p/CMxpgrZBydJ/) | [Ninja the Protector at 32:38](https://youtu.be/EEhsUOTodYg?t=1958)
+| | [[Common Sources: Ninja the Protector (1986)#Blow gun]] |
 | [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  [in all mixtapes including 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759873793) |
 
 
