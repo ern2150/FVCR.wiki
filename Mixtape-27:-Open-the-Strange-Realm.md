@@ -64,17 +64,26 @@ VHD fair? 55s [screenshots](https://www.instagram.com/p/CVi1oOzP9w8/)
 
 [[Common Sources: Space Sheriff Shaider (1984)#Open the Strange Realm]] 21s TITLE DROP
 
+[[Vortex#2YL8RHK]] 3s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]] 1:05
+
+[[Common Sources: Asimov Robots#Vortex Man in a robot suit]] 11s
+
+[[Common Sources: National#Vortex THEN]] 9s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex Let's find out]] 24s
+
+[[Common Sources: National#Vortex EZ Movie]] 29s
+
+[[Common Sources: Marshall Sylver#Vortex Scam Lord]] 12s
+
+[[Common Sources: Orochi (1994)#Vortex Chikara]] 20s
+
+[[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
+
 notes | dur | screenshot / url if no wiki
 -- | -- | --
-(out of sync with thumb) 2YL8RHK | 0:00:07 |  
-HARRY LOOK | 0:01:04 |  
-MAN IN A ROBOT SUIT | 0:00:12 |  
-THEN | 0:00:15 |  
-LET'S FIND OUT | 0:00:27 |  
-EZ MOVIE | 0:00:24 |  
-SCAM LORD | 0:00:12 |  
-CHIKARA | 0:00:20 |  
-NINJA KILL HILL | 0:00:50 |  
 VIDEO BEAM GUN | 0:00:19 |  
 Video Beam Gun continued | 0:01:53 |  
 Orochi lower the gate | 0:04:21 |  
