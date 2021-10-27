@@ -94,10 +94,12 @@ VHD fair? 55s [screenshots](https://www.instagram.com/p/CVi1oOzP9w8/)
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 20s
 
+[Goranger ep 7 at 20:00](https://archive.org/details/goranger-hd-english-dub-episode-07?start=1200) 1:54 "IT'S DA MOON, STUPID!"
+
+[[Vortex#Seaside]] 1:10
+
 notes | dur | screenshot / url if no wiki
 -- | -- | --
-Gorenger? | 0:01:54 | https://archive.org/details/goranger-hd-english-dub-episode-07?start=1200
-(out of sync with thumb) SEASIDE | 0:02:55 |  
 Orochi hot tub | 0:00:22 |  
 superBeta? | 0:00:41 | https://youtu.be/M-YHVk7FWFE?t=25
 Last Dinosaur? | 0:04:11 | https://archive.org/details/TheLastDinosaur_201701?start=2417
