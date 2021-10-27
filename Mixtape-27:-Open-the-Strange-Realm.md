@@ -48,13 +48,18 @@ Contents*
 
 [[Vortex#Atlas]] 17s
 
+[[Vortex#Hollywood Electric]] 10s
+
+[[Vortex#5th Channel]] 10s
+
+[[Vortex#Caution]] 11s
+
+[[Vortex#A B Collection]] 44s
+
+[[Vortex#EMOTION]] 19s
+
 notes | dur | screenshot / url if no wiki
 -- | -- | --
-Hollywood Electric | 0:00:05 |  
-(out of sync with thumb) 5th channel | 0:00:15 |  
-CAUTION | 0:00:11 |  
-AB COLLECTION | 0:00:53 |  
-EMOTION | 0:00:11 |  
 Space Sherriff Shaider | 0:01:19 |  
 VHD fair? | 0:00:55 | screenshots https://www.instagram.com/p/CVi1oOzP9w8/
 Space Sherriff Shaider Open the Strange Realm TITLE DROP | 0:00:17 |  
