@@ -11,3 +11,11 @@
 |-------------|--------------|--------------|-------|
 [What's a Ninja?](https://www.instagram.com/p/CMSYlZTBNTG/) | [Ninja the Protector at 14:06](https://youtu.be/EEhsUOTodYg?t=846) | | I'll tell ya later
 
+### Phone Pleasantries
+### Gordon Shorts
+### Ninja the Perpetrator
+### Cuffed to the Playground 
+#### Ninja the Protector 00:22:24
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+[only a ninja can arrest another](https://www.instagram.com/p/CMdOthQBFm2/) | [Ninja the Protector at 22:24](https://youtu.be/EEhsUOTodYg?t=1344)
