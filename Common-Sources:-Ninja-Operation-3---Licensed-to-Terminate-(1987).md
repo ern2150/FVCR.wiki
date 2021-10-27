@@ -1,5 +1,11 @@
 aka Ninja il padrino
 
+### Burt Reynolds Ninja
+#### Ninja Operation 3 - Licensed to Terminate 00:00:25
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+[Ninja Master Burt Reynolds](https://www.instagram.com/p/CLHjS0Rh-yA/?igshid=8nlutjclhdtm) | [Ninja Operation 3: Licensed to Terminate at 0:25](https://youtu.be/7J7Ge73C4DE?t=23) | [Dead Can Dance - The Fatal Impact](https://www.youtube.com/watch?v=STuikZ7yg8Y&list=PLlW6-KX5Nzeo9WnW27O1n2cQ4uHqQRkUJ&index=390)
+
 ### Engineer Death
 ### Blue Collar vs Red Ninja
 #### Ninja Operation 3 - Licensed to Terminate 00:19:34
