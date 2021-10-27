@@ -82,15 +82,20 @@ VHD fair? 55s [screenshots](https://www.instagram.com/p/CVi1oOzP9w8/)
 
 [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
 
+[[Common Sources: Space Sheriff Shaider (1984)#Video Beam gun]] 2:12 (continues beyond normal Video Beam cutoff)
+
+[[Common Sources: Orochi (1994)#Lower the Gate]] 4:21
+
+[[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]] 1:01 (continues beyond normal cutoff)
+
+[Slim Suit](https://www.youtube.com/watch?v=Pij33oHFyT0) 1:21
+
+[Vindicator at 1:20:37](https://youtu.be/KwGH1KIErG4?t=4837) 3:54 "Karl"
+
+[[Common Sources: Jerry Harris#Vortex EMERGENCY]] 20s
+
 notes | dur | screenshot / url if no wiki
 -- | -- | --
-VIDEO BEAM GUN | 0:00:19 |  
-Video Beam Gun continued | 0:01:53 |  
-Orochi lower the gate | 0:04:21 |  
-10 YR L8R (extended) | 0:01:01 |  
-Slim Suit? | 0:01:21 | https://www.youtube.com/watch?v=Pij33oHFyT0
-Slim Suit Gone Wrong? (Vindicator) | 0:03:54 | https://youtu.be/KwGH1KIErG4?t=4837
-(out of sync with thumb) EMERGENCY flash | 0:00:25 |  
 Gorenger? | 0:01:54 | https://archive.org/details/goranger-hd-english-dub-episode-07?start=1200
 (out of sync with thumb) SEASIDE | 0:02:55 |  
 Orochi hot tub | 0:00:22 |  
