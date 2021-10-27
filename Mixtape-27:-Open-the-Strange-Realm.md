@@ -1,4 +1,4 @@
-Summary: Shaider, Orochi, Boiler Suits
+Summary: Shaider, Orochi, Boiler Suits, BIRTH OF MADBALLS WARNING!
 
 Broadcasts
 ----------
@@ -6,7 +6,7 @@ Date | Version | Length (min)
 --|--|--
 20200308 | new | ?
 20200310 | repeat | 72
-20200406 | archive | "
+20200406 | archive* | "
 20200512 | repeat | "
 20200618 | repeat | (tape jammed / restarted)
 20200719 | repeat | 72
@@ -14,26 +14,42 @@ Date | Version | Length (min)
 20201222 | repeat | "
 20210425 | update | 59
 
-Contents
+Contents*
 --------
+[[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 23s
+
+[[Common Sources: Madballs#Vortex Lawn Ornaments]] 35s
+
+[[Vortex#Original]] 24s
+
+[[Common Sources: MegaKidsTV#Vortex VIDEWO]] 11s
+
+[[Vortex#Zodiac]] 49s
+
+[[Vortex#Samwon]] 24s
+
+[[Vortex#ARPA]] 20s
+
+[[Common Sources: Golden Harvest#Vortex Big G]] 17s
+
+[[Vortex#Bhanu]] 19s
+
+[[Vortex#Olympic]] 10s
+
+[[Common Sources: Ocean Shores#Vortex Gong Shin]] 4s
+
+[[Common Sources: Ocean Shores#Vortex Ocean Wave]] 31s
+
+[[Vortex#IFD]] 19s
+
+[[Vortex#JM Chair]] 20s
+
+[[Vortex#Chaiyo]] 31s
+
+[[Vortex#Atlas]] 17s
+
 notes | dur | screenshot / url if no wiki
 -- | -- | --
-FOR-BIDDEN | 0:00:24 |  
-MADBALLS | 0:00:35 |  
-ORIGINAL | 0:00:25 |  
-VIDEWO | 0:00:14 |  
-ZODIAC | 0:00:50 |  
-SAMWON | 0:00:25 |  
-ARPA | 0:00:27 |  
-BIG G | 0:00:09 |  
-BHANU | 0:00:18 |  
-OLYMPIC | 0:00:09 |  
-GONG SHIN | 0:00:11 |  
-OCEAN WAVE | 0:00:26 |  
-IFD WARS | 0:00:29 |  
-JM CHAIR | 0:00:09 |  
-CHAIYO | 0:00:33 |  
-ATLAS | 0:00:19 |  
 Hollywood Electric | 0:00:05 |  
 (out of sync with thumb) 5th channel | 0:00:15 |  
 CAUTION | 0:00:11 |  
