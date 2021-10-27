@@ -130,11 +130,14 @@ VHD fair? 55s [screenshots](https://www.instagram.com/p/CVi1oOzP9w8/)
 
 [[Vortex#MY HERT]] 1:26
 
-notes | dur | screenshot / url if no wiki
--- | -- | --
-Paddleboat ninjas (empire of the spiritual ninja)? | 0:01:35 | https://youtu.be/kePQtU3BiuI?t=2136
-What's a ninja the protector | 0:00:11 |  
-Licensed to Terminate asshole | 0:00:02 |  
-10 YR L8R | 0:00:16 |  
-LATE STEVE | 0:00:45 |  
-BERL | 0:00:18 |  
+[Empire of the spiritual ninja at 35:36](https://youtu.be/kePQtU3BiuI?t=2136) 1:35 "Someone's killed him!" "...Ninjas."
+
+[[Common Sources: Ninja the Protector (1986)#Whats a ninja]] 11s
+
+[[Common Sources: Ninja Operation 3 - Licensed to Terminate (1987)#THEY REALLY EXIST]] 8s
+
+[[Vortex#10 YEARS LATER]] 3s
+
+[[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 32s
+
+[[Vortex#BERL]] 45s
