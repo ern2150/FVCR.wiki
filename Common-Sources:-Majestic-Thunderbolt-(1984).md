@@ -16,4 +16,4 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Majestic Thunderbolt 1:26:40
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Majestic Thunderbolt at +1:26:40](https://archive.org/details/godfreyhoninjacollectionpart2/Majestic+Thunderbolt.1985.Richard.Harisson+%5BJP+VHS+Rip+UNCUT.avi?start=5200) |  | 
+|  | [Majestic Thunderbolt at +1:26:40](https://ia903105.us.archive.org/2/items/godfreyhoninjacollectionpart2/Majestic%20Thunderbolt.1985.Richard.Harisson%20%5BJP%20VHS%20Rip%20UNCUT.mp4?start=5144) |  | 
