@@ -53,7 +53,7 @@ FUN |   | 0:00:20
 Comet Butterfly and Sword superpowerarmor | https://youtu.be/ASUSvujxB44?t=4398 | 0:02:17
 (golf course master vs rifle vests) | https://youtu.be/GhPmA6XbpsY?t=4222 | 0:01:45
 Kickboxer from Hell | https://youtu.be/YGEA7NSCij0?t=1808 | 0:00:11
-(inflatable gold guy eats it) | https://youtu.be/DoYn-1ABSaM?t=4379 | 0:02:46
+(inflatable gold guy eats it) | https://youtu.be/MfsBAx2N30I?t=4379 | 0:02:46  
 (grando fair) | https://archive.org/details/jpcm_69_TNN_85?start=212 | 0:00:18
 (coffin death) | www.dailymotion.com/video/x7mrfkl?start=2420 | 0:00:50
 Hangman end credits (all eps) | https://www.youtube.com/watch?v=wAG3nZ-C-lQ | 0:01:38
