@@ -1,6 +1,17 @@
 End of 2020
-1609466304
-1620003657
+
+Broadcasts
+----------
+
+Date | Version | Length (min)
+--|--|--
+12/31/2020 | New* | 76
+1/3/2021 | Repeat | 78
+1/16/2021 | Archive | 76
+5/2/2021 | Repeat | 77
+
+Contents*
+--------
 
 notes | url
 -- | --
