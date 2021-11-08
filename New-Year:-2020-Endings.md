@@ -13,12 +13,16 @@ Date | Version | Length (min)
 Contents*
 --------
 
+[[Common Sources: Ninja Kill (1987)#Credits]] 1:27
+
+[[Common Sources: Ninja Operation 3 - Licensed to Terminate (1987)#White Collar vs Red Ninja]] 1:27
+
+[[Common Sources: Ninja Strike Force (1988)#Vortex Zoo]] 1:20
+
+[[Common Sources: Ninja USA (1985)#to the bridge]] 3:55
+
 notes | url | trudur
 -- | -- | --
-Ninja Kill titles | https://youtu.be/_WN2sK0Jhz8 | 0:01:27
-(white collar engineer mercd, asshole) | https://youtu.be/7J7Ge73C4DE?t=2696 | 0:01:27
-ZOO | vortex | 0:01:20
-Ninja USA gucci ninja waterfall fight | https://youtu.be/sbsIuwWd0O8?t=4637 | 0:03:55
 Pink Commando IFD Wars lady shot | vortex, then https://youtu.be/YqJs9yAlVxk?t=2752 | 0:00:18
 (oreo vs mustard without death of gordon) | https://youtu.be/EJfAcG_n0oI?t=5346 | 0:00:43
 (garphone hello, gordon tired DEATH LIST) | https://ia801006.us.archive.org/30/items/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.mp4?start=2040 | 0:01:52
