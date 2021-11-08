@@ -49,9 +49,10 @@ Contents*
 
 [[Common Sources: Ninja Warriors (1985)#Peel out]] 2:24
 
+[Future Cops at 1:29:57](https://youtu.be/gJF76IqE3ec?t=5397) 1:22
+
 notes | url | trudur
 -- | -- | --
-Future Cops battle then Goku kiss | https://youtu.be/gJF76IqE3ec?t=5397 | 0:01:22
 Ninja Kill gordon v stu discussion | https://youtu.be/_WN2sK0Jhz8?t=5089 | 0:02:06
 TOMATO TOWER | vortex | 0:00:34
 Ninja's Extreme Weapons boss explodes | https://youtu.be/bAQCL3QRfcM?t=5339 | 0:01:37
