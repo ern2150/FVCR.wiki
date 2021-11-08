@@ -35,9 +35,10 @@ Contents*
 
 [[Vortex#SEASIDE]] 29s
 
+[[Common Sources: Robowar (1988)#End]] 2:12
+
 notes | url | trudur
 -- | -- | --
-Robowar end | https://youtu.be/n973Nxqb5Ts?t=5153 | 0:02:12
 (ninja paddleboats) | https://youtu.be/kePQtU3BiuI?t=2136 | 0:01:35
 (what's a ninja) | https://youtu.be/EEhsUOTodYg?t=846 | 0:00:09
 (i don't like him redjacket FU Ahole) | https://youtu.be/KXruELjgpZQ?t=2478 | 0:04:41
