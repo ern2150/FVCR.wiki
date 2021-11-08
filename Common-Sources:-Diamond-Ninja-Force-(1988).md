@@ -5,6 +5,12 @@
 |-------------|--------------|--------------|-------|
 | [GARPHONE HELLO](https://www.instagram.com/p/CK2MVcmBQ_v/) | [Diamond Ninja Force at 34:00](https://youtu.be/WUcr2l4zwSk?t=2040) |
 
+### Bye-bye Daddy
+#### Diamond Ninja Force 00:34:52
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+bye-bye daddy | [Diamond Ninja Force at 34:52](https://archive.org/details/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.avi?start=2092)
+
 ### Tai Chi vs Red Blur
 #### Diamond Ninja Force 01:13:11
 | Screenshots | Video Source | Music Source | Notes |
