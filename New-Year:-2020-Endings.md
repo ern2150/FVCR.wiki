@@ -43,11 +43,14 @@ Contents*
 
 [[Common Sources: Official Exterminator 4 - Goddess Mission (1988)#Fila Fight]] 4:41
 
+[[Common Sources: Wolfen Ninja (1982)#NO WONDER YOURE SO BRAVE]] 2:03
+
+[Bloodfight at 1:30:01](https://youtu.be/3FwbjYzgvQc?t=5401) 3:26
+
+[[Common Sources: Ninja Warriors (1985)#Peel out]] 2:24
+
 notes | url | trudur
 -- | -- | --
-Wolfen Ninja boss death | https://youtu.be/-e8RWvA3nAI?t=5258 | 0:02:03
-Bloodfight death champ | https://youtu.be/3FwbjYzgvQc?t=5401 | 0:03:26
-(guy gets sword through back of head) | https://youtu.be/Sr4QHGPQ178?t=3428 | 0:02:24
 Future Cops battle then Goku kiss | https://youtu.be/gJF76IqE3ec?t=5397 | 0:01:22
 Ninja Kill gordon v stu discussion | https://youtu.be/_WN2sK0Jhz8?t=5089 | 0:02:06
 TOMATO TOWER | vortex | 0:00:34
