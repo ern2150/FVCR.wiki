@@ -37,11 +37,14 @@ Contents*
 
 [[Common Sources: Robowar (1988)#End]] 2:12
 
+[Empire of the spiritual ninja at 35:36](https://youtu.be/kePQtU3BiuI?t=2136) 1:35 "Someone's killed him!" "...Ninjas."
+
+[[Common Sources: Ninja the Protector (1986)#Whats a ninja]] 9s
+
+[[Common Sources: Official Exterminator 4 - Goddess Mission (1988)#Fila Fight]] 4:41
+
 notes | url | trudur
 -- | -- | --
-(ninja paddleboats) | https://youtu.be/kePQtU3BiuI?t=2136 | 0:01:35
-(what's a ninja) | https://youtu.be/EEhsUOTodYg?t=846 | 0:00:09
-(i don't like him redjacket FU Ahole) | https://youtu.be/KXruELjgpZQ?t=2478 | 0:04:41
 Wolfen Ninja boss death | https://youtu.be/-e8RWvA3nAI?t=5258 | 0:02:03
 Bloodfight death champ | https://youtu.be/3FwbjYzgvQc?t=5401 | 0:03:26
 (guy gets sword through back of head) | https://youtu.be/Sr4QHGPQ178?t=3428 | 0:02:24
