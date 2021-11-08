@@ -32,3 +32,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Chasing, waterfalls](https://www.instagram.com/p/CMSX-cTBtso/) | [Ninja in the USA at 77:17](https://youtu.be/sbsIuwWd0O8?t=4637) |
+
+### To the bridge
+#### Ninja USA 01:21:16
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Ninja USA at 1:21:16](https://youtu.be/sbsIuwWd0O8?t=4876) | | (included in above sequence, just starts later)
