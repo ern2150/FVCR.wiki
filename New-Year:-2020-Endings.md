@@ -27,9 +27,10 @@ Contents*
 
 [[Common Sources: Power of Ninjitsu (1988)#Mustard vs Oreo]] 43s
 
+[[Common Sources: Diamond Ninja Force (1988)#GARPHONE]], [[Common Sources: Diamond Ninja Force (1988)#Bye-Bye Daddy]] 1:52
+ 
 notes | url | trudur
 -- | -- | --
-(garphone hello, gordon tired DEATH LIST) | https://ia801006.us.archive.org/30/items/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.mp4?start=2040 | 0:01:52
 IFD vs chickens | [archive](https://ia903105.us.archive.org/2/items/godfreyhoninjacollectionpart2/Majestic%20Thunderbolt.1985.Richard.Harisson%20%5BJP%20VHS%20Rip%20UNCUT.mp4?start=5144) | 0:03:25
 (rage boats WOW) | https://youtu.be/cyGJ5_janc0?t=27 | 0:00:55
 SEASIDE | vortex | 0:00:29
