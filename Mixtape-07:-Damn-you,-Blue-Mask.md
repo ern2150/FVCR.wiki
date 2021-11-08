@@ -25,7 +25,7 @@ Version 20191105 (Archive) Length: 01:32:44, contents:
 | [Throw me the rope](https://www.instagram.com/p/CKKcL9-hMtF) | [American Commando Ninja at 1:15](https://youtu.be/b9_4BBa6vj4?t=75) | ? | "Hocus Pocus" [different parts in Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759247178) |
 | [Affable news crew](https://www.instagram.com/p/CKKccbABjR1) | [News station preview](https://archive.org/details/JPCM19_JOEXTV_1985?start=1162) | ? | More JOEX content |
 | [Superman III preview](https://www.instagram.com/p/CKKct-NB2dk) | [Corner seat mini](https://archive.org/details/JPCM19_JOEXTV_1985?start=1220) | ? | JOEX, star of non-superman thing introduces a promo |
-| [Cruel White Ninja](https://www.instagram.com/p/CKKc1eyhJwd) | [Ninja American Warrior at 54:01](https://youtu.be/qJw7meWUEDU?t=3241) | ? | This clip has the ring of something but I can't quite put my finger on it |
+|  | [[Common Sources: Ninja American Warrior (1987)#Cruel White Ninja]]
 |[Quick bluescreen id](https://www.instagram.com/p/CKKdSpPBwvP) | [Opening promotional card for science show](https://archive.org/details/ScienceShow22) | ? | "bamboo" is in a later clip |
 | [Title card and Fist of the North Star S2 Intro](https://www.instagram.com/p/CKKmWvWhQGZ) | [FotNS S2 Intro](https://www.youtube.com/watch?v=PnRuhAc8GAc) | [Tom Cat - Tough Boy](https://www.youtube.com/watch?v=Mdju-W_ZAnw&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=38) | We still fight! Fightin in 90s! |
 | [Couple rips seaweed strip with mouths](https://www.instagram.com/p/CKKmjKYBKNv) | ? | ? | OCR "Sea vegetables, I give it to you, Saga Ariake Sun Li" Brand "SAN" |
@@ -64,7 +64,7 @@ Version 20191105 (Archive) Length: 01:32:44, contents:
 | [Grease the rails](https://www.instagram.com/p/CKKv9_2hGnt) | [Gou Miyagi Overground](https://youtu.be/JVGgqvsz3qA) | [Moochy - Snake Head Koza](https://youtu.be/G_lS2-Z0Els) | |
 | [Stuart v stuck car](https://www.instagram.com/p/CKKwu2GB5HZ), [Stu tills and battles red ninja](https://www.instagram.com/p/CKKw2GaB4gw) | [Ninja in the Killing Fields at 84:05](https://youtu.be/WRSCb8tn6_c?t=5045) | ? | |
 |  | [[Vortex#INDY 500]]
-| [not-Catman and cronies aren't dummy proof](https://www.instagram.com/p/CKKxFj7BdBu) | [Ninja American Warrior at 80:45](https://youtu.be/qJw7meWUEDU?t=4845) | ? | |
+|  | [[Common Sources: Ninja American Warrior (1987)#Colorful Forest Search Party]]
 | [Projector room review](https://www.instagram.com/p/CKKxOZzB2Ro) | ? | ? | Cut off before she speaks unlike [Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751476906) |
 | [Blessed Missile](https://www.instagram.com/p/CKKxXTkhjc3) | [[Common Sources: Shadow Killer (1986)#Miss in the Woods]], [[Common Sources: Shadow Killer (1986)#Blessed Missile]] | | [also in Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-752767399) |
 | [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  [in all mixtapes including 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759873793) |
