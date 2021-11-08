@@ -9,3 +9,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Croc Wrasslin](https://www.instagram.com/p/CL0VLGUhVXk/?igshid=1u44t7w8i1vwq) | [Crocodile Fury at 71:11](https://youtu.be/z8U2VB5sX_U?t=4271)
+
+### Witch Death
+#### Crocodile Fury 01:25:33
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+witch death | [Crocodile Fury at 1:25:33](https://youtu.be/z8U2VB5sX_U?t=5133)
