@@ -87,11 +87,11 @@ HiFi Video 1:08 ([screenshots](https://www.instagram.com/p/CKzowkwBphf/))
 
 All Japan Wrestling ‘89 Excite Series Promo 2:27 ([screen](https://www.instagram.com/p/CR4jTDcN3lH/) [shots](https://www.instagram.com/p/CR4jd8KNmPk/))
 
-[Warning White on Blue](https://archive.org/details/ninja.-of.-the.-magnificence.-vhs-rip.-xvid) 7s
+[[Common Sources: Ninja of the Magnificence (1988)#Vortex INTERPOL WARNING]] 7s
 
-[IFD WARS](https://archive.org/details/ninja.-of.-the.-magnificence.-vhs-rip.-xvid?start=7) 20s (follows on from previous clip's source)
+[[Vortex#IFD]] 20s (also follows on from previous clip's source)
 
-[Ninja of the Magnificence Credits](https://archive.org/details/ninja.-of.-the.-magnificence.-vhs-rip.-xvid?start=27) 2:51 ("Why, Ross?" follows on from previous clip's source)
+[[Common Sources: Ninja of the Magnificence (1988)#Why Ross]] 2:51 
 
 [Ultraman Leo Episode 29 Credits](https://www.youtube.com/watch?v=V6tVygF-9hw) 1:32
 
