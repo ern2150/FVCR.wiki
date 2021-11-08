@@ -126,7 +126,7 @@ Killer threads [Swordsman II at 88:53](https://youtu.be/S_GB4lE01Gs?t=5333) 6:55
 
 [[Vortex#BERL]] 14s INTERRUPTED
 
-bye-bye daddy [Diamond Ninja Force at 34:00](https://archive.org/details/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.avi?start=2040), [34:52](https://archive.org/details/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.avi?start=2092) 1:47 (cumulative)
+[[Common Sources: Diamond Ninja Force (1988)#GARPHONE]], [[Common Sources: Diamond Ninja Force (1988)#Bye-Bye Daddy]] 1:47 (cumulative)
 
 [[Vortex#BERL]] 31s
 
