@@ -51,11 +51,14 @@ Contents*
 
 [Future Cops at 1:29:57](https://youtu.be/gJF76IqE3ec?t=5397) 1:22
 
+[[Common Sources: Ninja Kill (1987)#Gordon v Stuart]] 2:06
+
+[[Vortex#Projector]] 34s
+
+[[Common-Sources: Ninja's Extreme Weapons (1988)#boss leap]] 1:37
+
 notes | url | trudur
 -- | -- | --
-Ninja Kill gordon v stu discussion | https://youtu.be/_WN2sK0Jhz8?t=5089 | 0:02:06
-TOMATO TOWER | vortex | 0:00:34
-Ninja's Extreme Weapons boss explodes | https://youtu.be/bAQCL3QRfcM?t=5339 | 0:01:37
 (mismatch from screenshot) EMERGENCY | vortex | 0:00:33
 Ninja the Protector Dart Attack | https://youtu.be/EEhsUOTodYg?t=1958 | 0:01:27
 (dummy grenade beanbag) | https://youtu.be/qJw7meWUEDU?t=4935 | 0:01:17
