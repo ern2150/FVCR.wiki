@@ -65,9 +65,10 @@ Contents*
 
 [Billiards Commercial full](https://youtu.be/0wuMrjnLMdE) 13s
 
+[[Common Sources: Crocodile Fury (1988)#Witch death]] 1:18
+
 notes | url | trudur
 -- | -- | --
-Crocodile Fury witch death | https://youtu.be/z8U2VB5sX_U?t=5133 | 0:01:18
 ULTRAMAN BALLS DEATH | https://youtu.be/VmQWWcf9mHY?t=1285 | 0:00:29
 (out of sync with screenshot) Berl interrupted | vortex | 0:00:12
 ULTRAMAN BALLS resumes | https://youtu.be/VmQWWcf9mHY?t=1315 | 0:00:07
