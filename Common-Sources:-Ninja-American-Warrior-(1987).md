@@ -39,3 +39,9 @@ White Ninja Black Boots defeats human and ninja guards | [Ninja American Warrior
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 | [Cap Trap, Airshaft, Cap Chap](https://www.instagram.com/p/CKzFaxHhh38/) | [Ninja American Warrior from 54:50](https://youtu.be/qJw7meWUEDU?t=3290) | [A-Ha - Sun Always Shines on TV](https://www.youtube.com/watch?v=a3ir9HC9vYg&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=57), [Tangerine Dream - Airshaft](https://www.youtube.com/watch?v=bSPvnJptyQU&list=PLlW6-KX5Nzeo9WnW27O1n2cQ4uHqQRkUJ&index=185) |
+
+### Colorful Forest Search Party
+#### Ninja American Warrior 01:20:45
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [not-Catman and cronies aren't dummy proof](https://www.instagram.com/p/CKKxFj7BdBu) | [Ninja American Warrior at 80:45](https://youtu.be/qJw7meWUEDU?t=4845) | ? | |
