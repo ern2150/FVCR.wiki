@@ -16,6 +16,18 @@ Canoe Catman Cardiac | [Ninja American Warrior at 7:24](https://youtu.be/qJw7meW
 |-------------|--------------|--------------|-------|
 Attack Faked | [Ninja American Warrior at 9:05](https://youtu.be/qJw7meWUEDU?t=545)
 
+### Target Practice
+#### Ninja American Warrior 00:13:45
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+Target Practice interrupted by ninja | [Ninja American Warrior at 13:45](https://youtu.be/qJw7meWUEDU?t=825)
+
+### White Ninja v Guards
+#### Ninja American Warrior 00:46:02
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+White Ninja Black Boots defeats human and ninja guards | [Ninja American Warrior at 46:02](https://youtu.be/qJw7meWUEDU?t=2762)
+
 ### Car Bomb
 #### Ninja American Warrior 00:54:50
 | Screenshots | Video Source | Music Source | Notes |
