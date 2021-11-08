@@ -21,10 +21,14 @@ Contents*
 
 [[Common Sources: Ninja USA (1985)#to the bridge]] 3:55
 
+[[Vortex#IFD]] 10s
+
+[Pink Force Commando at 45:54](https://youtu.be/YqJs9yAlVxk?t=2752) 8s
+
+[[Common Sources: Power of Ninjitsu (1988)#Mustard vs Oreo]] 43s
+
 notes | url | trudur
 -- | -- | --
-Pink Commando IFD Wars lady shot | vortex, then https://youtu.be/YqJs9yAlVxk?t=2752 | 0:00:18
-(oreo vs mustard without death of gordon) | https://youtu.be/EJfAcG_n0oI?t=5346 | 0:00:43
 (garphone hello, gordon tired DEATH LIST) | https://ia801006.us.archive.org/30/items/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.mp4?start=2040 | 0:01:52
 IFD vs chickens | [archive](https://ia903105.us.archive.org/2/items/godfreyhoninjacollectionpart2/Majestic%20Thunderbolt.1985.Richard.Harisson%20%5BJP%20VHS%20Rip%20UNCUT.mp4?start=5144) | 0:03:25
 (rage boats WOW) | https://youtu.be/cyGJ5_janc0?t=27 | 0:00:55
