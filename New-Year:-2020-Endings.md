@@ -29,11 +29,14 @@ Contents*
 
 [[Common Sources: Diamond Ninja Force (1988)#GARPHONE]], [[Common Sources: Diamond Ninja Force (1988)#Bye-Bye Daddy]] 1:52
  
+[[Common Sources: Majestic Thunderbolt (1984)#Skull and crossbones]] 3:25
+
+[Fatal Fury at 0:00:27](https://youtu.be/cyGJ5_janc0?t=27) 55s "WOW"
+
+[[Vortex#SEASIDE]] 29s
+
 notes | url | trudur
 -- | -- | --
-IFD vs chickens | [archive](https://ia903105.us.archive.org/2/items/godfreyhoninjacollectionpart2/Majestic%20Thunderbolt.1985.Richard.Harisson%20%5BJP%20VHS%20Rip%20UNCUT.mp4?start=5144) | 0:03:25
-(rage boats WOW) | https://youtu.be/cyGJ5_janc0?t=27 | 0:00:55
-SEASIDE | vortex | 0:00:29
 Robowar end | https://youtu.be/n973Nxqb5Ts?t=5153 | 0:02:12
 (ninja paddleboats) | https://youtu.be/kePQtU3BiuI?t=2136 | 0:01:35
 (what's a ninja) | https://youtu.be/EEhsUOTodYg?t=846 | 0:00:09
