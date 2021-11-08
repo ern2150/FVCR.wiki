@@ -45,3 +45,9 @@ White Ninja Black Boots defeats human and ninja guards | [Ninja American Warrior
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 | [not-Catman and cronies aren't dummy proof](https://www.instagram.com/p/CKKxFj7BdBu) | [Ninja American Warrior at 80:45](https://youtu.be/qJw7meWUEDU?t=4845) | ? | |
+
+### Dummy Death
+#### Ninja American Warrior 01:22:15
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+(dummy grenade beanbag) | [Ninja American Warrior at 1:22:15](https://youtu.be/qJw7meWUEDU?t=4935)
