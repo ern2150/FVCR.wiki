@@ -67,13 +67,18 @@ Contents*
 
 [[Common Sources: Crocodile Fury (1988)#Witch death]] 1:18
 
+[[Common Sources: Ultraman 80 (1980)#Ball monster]] 29s
+
+[[Vortex#BERL]] 12s Interrupted once
+
+[[Common Sources: Ultraman 80 (1980)#Lone ball]] 7s
+
+[[Vortex#BERL]] 9s Interrupted twice
+
+[[Common Sources: Ultraman 80 (1980)#Space ball]] 23s
+
 notes | url | trudur
 -- | -- | --
-ULTRAMAN BALLS DEATH | https://youtu.be/VmQWWcf9mHY?t=1285 | 0:00:29
-(out of sync with screenshot) Berl interrupted | vortex | 0:00:12
-ULTRAMAN BALLS resumes | https://youtu.be/VmQWWcf9mHY?t=1315 | 0:00:07
-(out of sync with screenshot) Berl interrupted | vortex | 0:00:09
-ULTRAMAN BALLS finishes | https://youtu.be/VmQWWcf9mHY?t=1321 | 0:00:23
 (arrow guy kills white ninja) | https://m.youtube.com/watch?v=ZiF9ZWU6P1k?start=3780 | 0:00:21
 Golden Queen's Commando shoots horsemen | https://youtu.be/JMQxaN2ZMHA?t=4332 | 0:00:05
 FUN |   | 0:00:20
