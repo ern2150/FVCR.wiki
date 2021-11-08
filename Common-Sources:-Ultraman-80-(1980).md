@@ -10,6 +10,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ultraman 80 Episode 20 at 21:25](https://youtu.be/VmQWWcf9mHY?t=1285) | | 
 
+### Lone Ball
+#### Ultraman 80 Ep 20 00:21:55
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ultraman 80 Episode 20 at 21:25](https://youtu.be/VmQWWcf9mHY?t=1315) | | 
+
 ### GET MAD
 #### Ultraman 80 Ep 45 00:00:40
 Screenshot | Video Source | Music Source(s) | Notes
