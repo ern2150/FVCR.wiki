@@ -28,6 +28,12 @@ Target Practice interrupted by ninja | [Ninja American Warrior at 13:45](https:/
 |-------------|--------------|--------------|-------|
 White Ninja Black Boots defeats human and ninja guards | [Ninja American Warrior at 46:02](https://youtu.be/qJw7meWUEDU?t=2762)
 
+### Cruel White Ninja
+#### Ninja American Warrior 00:54:01
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [Cruel White Ninja](https://www.instagram.com/p/CKKc1eyhJwd) | [Ninja American Warrior at 54:01](https://youtu.be/qJw7meWUEDU?t=3241) | ? | This clip has the ring of something but I can't quite put my finger on it |
+
 ### Car Bomb
 #### Ninja American Warrior 00:54:50
 | Screenshots | Video Source | Music Source | Notes |
