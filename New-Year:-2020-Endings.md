@@ -77,9 +77,10 @@ Contents*
 
 [[Common Sources: Ultraman 80 (1980)#Space ball]] 23s
 
+[[Common Sources: Ninja of the Magnificence (1988)#Tarkov v White Ninja]] 21s
+
 notes | url | trudur
 -- | -- | --
-(arrow guy kills white ninja) | https://m.youtube.com/watch?v=ZiF9ZWU6P1k?start=3780 | 0:00:21
 Golden Queen's Commando shoots horsemen | https://youtu.be/JMQxaN2ZMHA?t=4332 | 0:00:05
 FUN |   | 0:00:20
 (is there no end of it) | https://youtu.be/uSC_Cs8cXDU?t=5060 | 0:01:09
