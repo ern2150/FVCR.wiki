@@ -4,6 +4,18 @@
 |-------------|--------------|--------------|-------|
 | [Napoleon Ninjamite is Michael Myers in](https://www.instagram.com/p/CKzFON4BTPT/) | [Ninja American Warrior til 3:40](https://youtu.be/qJw7meWUEDU) | ? |
 
+### Cardiac
+#### Ninja American Warrior 00:07:24
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+Canoe Catman Cardiac | [Ninja American Warrior at 7:24](https://youtu.be/qJw7meWUEDU?t=444)
+
+### Faker
+#### Ninja American Warrior 00:09:05
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+Attack Faked | [Ninja American Warrior at 9:05](https://youtu.be/qJw7meWUEDU?t=545)
+
 ### Car Bomb
 #### Ninja American Warrior 00:54:50
 | Screenshots | Video Source | Music Source | Notes |
