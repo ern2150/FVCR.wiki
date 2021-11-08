@@ -11,3 +11,24 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Undercover interrupts Mustache's meeting](https://www.instagram.com/p/CMOno-SB9IJ/) | [Ninja in the USA at 16:23](https://youtu.be/sbsIuwWd0O8?t=983) | 
+
+
+### Gym Rats
+#### Ninja USA 00:55:50
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[Gym Rats](https://www.instagram.com/p/CMQGq0fhj8k/) | [Ninja in the USA at 55:50](https://youtu.be/sbsIuwWd0O8?t=3350) |
+
+
+### Bridge too far
+#### Ninja USA 01:08:48
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[A bridge too far](https://www.instagram.com/p/CMSWrqeB0lV/) for [Gucci Ninja vs redband](https://www.instagram.com/p/CMSXAjfBGAB/) outdoors, then [indoors](https://www.instagram.com/p/CMSXQj7hgK6/) | [Ninja in the USA at 68:48](https://youtu.be/sbsIuwWd0O8?t=4127) |
+
+
+### Chasing Waterfalls
+#### Ninja USA 01:17:17
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[Chasing, waterfalls](https://www.instagram.com/p/CMSX-cTBtso/) | [Ninja in the USA at 77:17](https://youtu.be/sbsIuwWd0O8?t=4637) |
