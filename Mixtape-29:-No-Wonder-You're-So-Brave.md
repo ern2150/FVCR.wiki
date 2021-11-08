@@ -49,9 +49,9 @@ Terror Vortex | [Terrorvision at 15:31](https://youtu.be/F_5TUg9GOCo?t=931)
 | | [[Common Sources: Orochi (1994)#Vortex Chikara]] |
 | [Ninja Hill](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=xvot8t4p17kw), [Please Rise](https://www.instagram.com/p/CKcgifdB-L_/?igshid=1psryebf4tl5i) | [Ninja Kill at 83:56](https://youtu.be/_WN2sK0Jhz8?t=5036) | [Windham Hill Artists - Epilogue and Hymn](https://www.youtube.com/watch?v=mOa6Xl4Ep4I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=31) | 
 | [LATE STEVE](https://www.instagram.com/p/CKfZ2--hl9B/?igshid=133o80u5nsgqx) | [Ninja Commandments at 45:47](https://youtu.be/gaT6a9p5eFk?t=2747) |
-Canoe Catman Cardiac | [Ninja American Warrior at 7:24](https://youtu.be/qJw7meWUEDU?t=444)
+|  | [[Common Sources: Ninja American Warrior (1987)#Cardiac]]
 |  | [[Vortex#MY HERT]] |  | Interrupted...
-Attack Faked | [Ninja American Warrior at 9:05](https://youtu.be/qJw7meWUEDU?t=545)
+|  | [[Common Sources: Ninja American Warrior (1987)#Faker]]
 Pool Humans | [Ninja in the Killing Fields at 50:46](https://youtu.be/jkgc4Q0pM9A?t=3046)
 | [Your Hert](https://www.instagram.com/p/CKzE3n9h871/) CONTINUES | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26&t=59) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
 Blunt Dance Entertainment | [Ninja Champion at 50:32](https://youtu.be/BeA8taFIA6I?t=3032)
@@ -67,9 +67,9 @@ Gettin Shiggy widdit, egg | [[Common Sources: Space Sheriff Shaider (1984)#Shigg
 Egg goes POP | [Invasion of the Robot Dinosaurs at 1:35](https://youtu.be/Xuj5v1bpCO4?t=95)
 T-Rex v Triceratops | [The Last Dinosaur 1977 at 49:09](https://archive.org/details/TheLastDinosaur_201701?start=2949)
 They got Yoko? | [[Common Sources: Space Sheriff Shaider (1984)#Yoko]]
-Target Practice interrupted by ninja | [Ninja American Warrior at 13:45](https://youtu.be/qJw7meWUEDU?t=825)
+|  | [[Common Sources: Ninja American Warrior (1987)#Target practice]]
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [reacts](https://youtu.be/0wuMrjnLMdE?t=6) | ibid | Y'know from the billiards thing earlier |
-White Ninja Black Boots defeats human and ninja guards | [Ninja American Warrior at 46:02](https://youtu.be/qJw7meWUEDU?t=2762)
+|  | [[Common Sources: Ninja American Warrior (1987)#White Ninja v guards]]
 Bridge semaphore | [Ninja Champion at 52:00](https://youtu.be/BeA8taFIA6I?t=3120)
 | | [[Common Sources: Ninja Masters of Death (1985)#Shiatsu]]
 | | [[Common Sources: Ninja Squad (1986)#Everyone starts shooting]]
