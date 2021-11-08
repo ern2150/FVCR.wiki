@@ -44,19 +44,19 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [Jerry Pastel Pony](https://www.instagram.com/p/CK9Ke8vBrQm/) | [Jerry Harris - Show You How I Care](https://youtu.be/to0rEIsKsaY?t=848) | | You Got You Got You Got What I Need cos I’m Your Teddy Bear |
 | [Gazebo Roof Ninja White v Purple Showdown](https://www.instagram.com/p/CK7mJeZBVej/) | [Ninja Showdown opener](https://youtu.be/FmKn_V25XKc) |
 | [Icing Werewolf Pottymouth](https://www.instagram.com/p/CK7mzwFh3Fa/) | Kamen Rider ep ? |
-| [Tai Chi vs Red Blur](https://www.instagram.com/p/CK7m888hAgE/) | [Diamond Ninja Force at 73:11](https://youtu.be/WUcr2l4zwSk?t=4391) | 
+|  | [[Common Sources: Diamond Ninja Force (1988)#Tai Chi vs Red Blur]]
 | [Paul Bearer video game](https://www.instagram.com/p/CK7nMRpBdIK/) | [Wrestlemania the arcade game at 7:26](https://youtu.be/zcQF4T41Ptc?t=446) |
 | [Pink Lady and Jeff Hot Tub](https://www.instagram.com/p/CK7nS_mBWrp/) | [Pink Lady and Jeff promo 1980 NBC](https://youtu.be/DcJGGRyeLuQ) |
 |  | [[Common Sources: Ninja Dragon (1985)#Shot through the hat]]
 | [Women in Prison](https://www.instagram.com/p/CK7nvjQhw8i/) | [Women in Prison opener](https://youtu.be/jwoCmnGkB1o) |
-| [Die? Sure I can](https://www.instagram.com/p/CK7n6Y9BKYh/) | [Diamond Ninja Force at 89:07](https://youtu.be/WUcr2l4zwSk?t=5347) |
+|  | [[Common Sources: Diamond Ninja Force (1988)#Shuriken Death]]
 | [Sling in the Ring](https://www.instagram.com/p/CK7oCqeB692/) | [All-Japan highlights feat Funk](https://youtu.be/-W6-mB_sifI) |
 | [Quick elbow to the gut](https://www.instagram.com/p/CK7oKcQh4qq/) | [Defend Yourself at 10:55](https://www.youtube.com/watch?v=k2gyZ6ZFtuM?t=655) |
 | [Bear! Tupperwear!](https://www.instagram.com/p/CK7oiNWhzDu/) | [Undefeatable at 30:45](https://youtu.be/JCf4dDCqGPM?t=1845) |
 | [That boy needs therapy](https://www.instagram.com/p/CK7ooxphsuG/) | [Avalanches - Frontier Psychiatry](https://www.youtube.com/watch?v=qLrnkK2YEcE&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=80) | [Avalanches - Frontier Psychiatrist](https://open.spotify.com/track/0E2UdlzNQP9I70MYumYlFo) |
 | [Pants Pistol](https://www.instagram.com/p/CK7pHZrhFg9/) | [Rivals of the Dragon at 40:47](https://youtu.be/GhPmA6XbpsY?t=2447) |
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
-| [GARPHONE HELLO](https://www.instagram.com/p/CK2MVcmBQ_v/) | [Diamond Ninja Force at 34:00](https://youtu.be/WUcr2l4zwSk?t=2040) |
+|  | [[Common Sources: Diamond Ninja Force (1988)#GARPHONE]]
 | [Road Warriors 86](https://www.instagram.com/p/CK7pnMfBzof/) [All-Japan](https://www.instagram.com/p/CK7p4GbBBRq/) [Special](https://www.instagram.com/p/CK7qYzeB56O/) | [All-Japan Road Warriors Special](https://www.youtube.com/watch?v=7QxSZSc0OuI) |
 | [Pin-Pon](https://www.instagram.com/p/CK7fWtDBLy_/) | [S.TAC](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=973) |
 |  | [[Common Sources: Ninja Dragon (1985)#IT WAS GORDON ALL THE TIME]]
