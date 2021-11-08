@@ -55,11 +55,12 @@ Contents*
 
 [[Vortex#Projector]] 34s
 
-[[Common-Sources: Ninja's Extreme Weapons (1988)#boss leap]] 1:37
+[[Common Sources: Ninja's Extreme Weapons (1988)#boss leap]] 1:37
+
+[[Vortex#EMERGENCY]] 33s
 
 notes | url | trudur
 -- | -- | --
-(mismatch from screenshot) EMERGENCY | vortex | 0:00:33
 Ninja the Protector Dart Attack | https://youtu.be/EEhsUOTodYg?t=1958 | 0:01:27
 (dummy grenade beanbag) | https://youtu.be/qJw7meWUEDU?t=4935 | 0:01:17
 Full OH commercial | vortex | 0:00:13
