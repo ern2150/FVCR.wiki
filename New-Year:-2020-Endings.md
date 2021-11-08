@@ -23,7 +23,7 @@ Contents*
 
 [[Vortex#IFD]] 10s
 
-[Pink Force Commando at 45:54](https://youtu.be/YqJs9yAlVxk?t=2752) 8s
+[Pink Force Commando at 45:54](https://youtu.be/YqJs9yAlVxk?t=2752) 8s (Bang)
 
 [[Common Sources: Power of Ninjitsu (1988)#Mustard vs Oreo]] 43s
 
