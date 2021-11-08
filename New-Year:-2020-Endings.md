@@ -59,11 +59,14 @@ Contents*
 
 [[Vortex#EMERGENCY]] 33s
 
+[[Common Sources: Ninja the Protector (1986)#Blow gun]] 1:27
+
+[[Common Sources: Ninja American Warrior (1987)#Dummy death]] 1:17
+
+[Billiards Commercial full](https://youtu.be/0wuMrjnLMdE) 13s
+
 notes | url | trudur
 -- | -- | --
-Ninja the Protector Dart Attack | https://youtu.be/EEhsUOTodYg?t=1958 | 0:01:27
-(dummy grenade beanbag) | https://youtu.be/qJw7meWUEDU?t=4935 | 0:01:17
-Full OH commercial | vortex | 0:00:13
 Crocodile Fury witch death | https://youtu.be/z8U2VB5sX_U?t=5133 | 0:01:18
 ULTRAMAN BALLS DEATH | https://youtu.be/VmQWWcf9mHY?t=1285 | 0:00:29
 (out of sync with screenshot) Berl interrupted | vortex | 0:00:12
