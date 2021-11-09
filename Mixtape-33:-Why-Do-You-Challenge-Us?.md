@@ -108,7 +108,7 @@ Floor stereo guy finds a friend ?? 34s [screenshots](https://www.instagram.com/p
 
 [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
 
-[Hanuman and the 7 Ultra-Brothers at 00:38:27](https://youtu.be/ujP7DICUu20?t=2307) 1:16
+[[Common Sources: Hanuman vs 7 Ultramen (1974)#Hanuman stomps criminals]] 1:16
 
 [Masked Rider Shin at 00:30:27](https://youtu.be/uL2XWMFUFvg?t=1827) 57s
 
