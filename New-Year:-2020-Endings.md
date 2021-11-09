@@ -93,9 +93,10 @@ Contents*
 
 [[Common Sources: Heavenly Legend (1999)#Deflated]] 2:46
 
+[[Vortex#GRANDO FAIR]] 18s
+
 notes | url | trudur
 -- | -- | --
-(grando fair) | https://archive.org/details/jpcm_69_TNN_85?start=212 | 0:00:18
 (coffin death) | www.dailymotion.com/video/x7mrfkl?start=2420 | 0:00:50
 Hangman end credits (all eps) | https://www.youtube.com/watch?v=wAG3nZ-C-lQ | 0:01:38
 (helicopter lucky shot) | https://youtu.be/dVGpseShI_U?t=5074 | 0:01:21
