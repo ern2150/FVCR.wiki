@@ -67,7 +67,7 @@ Contents*
 
 [[Common Sources: Crocodile Fury (1988)#Witch death]] 1:18
 
-[[Common Sources: Ultraman 80 (1980)#Ball monster]] 29s
+[[Common Sources: Ultraman 80 (1980)#Ball monster]] 29s Ball Drop
 
 [[Vortex#BERL]] 12s Interrupted once
 
@@ -79,10 +79,12 @@ Contents*
 
 [[Common Sources: Ninja of the Magnificence (1988)#Tarkov v White Ninja]] 21s
 
+[[Common Sources: Golden Queen's Commando (1984)#Parting shots]] 15s
+
+[[Vortex#FUN]] 16s
+
 notes | url | trudur
 -- | -- | --
-Golden Queen's Commando shoots horsemen | https://youtu.be/JMQxaN2ZMHA?t=4332 | 0:00:05
-FUN |   | 0:00:20
 (is there no end of it) | https://youtu.be/uSC_Cs8cXDU?t=5060 | 0:01:09
 Comet Butterfly and Sword superpowerarmor | https://youtu.be/ASUSvujxB44?t=4398 | 0:02:17
 (golf course master vs rifle vests) | https://youtu.be/GhPmA6XbpsY?t=4222 | 0:01:45
