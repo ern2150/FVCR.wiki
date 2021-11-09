@@ -116,7 +116,7 @@ Floor stereo guy finds a friend ?? 34s [screenshots](https://www.instagram.com/p
 
 [Minutemen - King of the Hill at 00:00:25](https://youtu.be/D2BtgmawhCw?t=25) 2:34
 
-[Hanuman and the 7 Ultra-Brothers at 00:39:39](https://youtu.be/ujP7DICUu20?t=2379) 2:55
+[[Common Sources: Hanuman vs 7 Ultramen (1974)#Hanuman pinball]] 2:55
 
 [ASICS Tiger ad at 3s](https://youtu.be/xar3EDtgvG4?t=3) 13s
 
@@ -130,7 +130,7 @@ Floor Stereo guy roots for cycles ?? 30s [screen](https://www.instagram.com/p/CL
 
 Julio Iglesias concert commercials at [00:00:48](https://archive.org/details/TBSJulioIglesiasConcertJP?start=48) (TBS write-in), [00:02:09](https://archive.org/details/TBSJulioIglesiasConcertJP?start=129) (eye polish), [00:02:39](https://archive.org/details/TBSJulioIglesiasConcertJP?start=159) (Turbo), [00:08:57](https://archive.org/details/TBSJulioIglesiasConcertJP?start=537) (Technics slate), [00:48:31](https://archive.org/details/TBSJulioIglesiasConcertJP?start=2911) (Technics Sunset), [00:54:13](https://archive.org/details/TBSJulioIglesiasConcertJP?start=3253) (sponsors) 3:08 (cumulative)
 
-[Hanuman and the 7 Ultra-Brothers at 00:42:31](https://youtu.be/ujP7DICUu20?t=2551) 25s
+[[Common Sources: Hanuman vs 7 Ultramen (1974)#Restore buddha statue]] 25s
 
 [[Vortex#Seaside]] (a second early) 1:05
 
