@@ -85,10 +85,12 @@ Contents*
 
 [[Common Sources: Matching Escort (1982)#Is there no end of it]] 1:09
 
+[(Comet) Butterfly and Sword at 1:13:18](https://youtu.be/ASUSvujxB44?t=4398) 2:17
+
+[[Common Sources: Rivals of the Dragon (1980)#Golf Rifles]] 1:45
+
 notes | url | trudur
 -- | -- | --
-Comet Butterfly and Sword superpowerarmor | https://youtu.be/ASUSvujxB44?t=4398 | 0:02:17
-(golf course master vs rifle vests) | https://youtu.be/GhPmA6XbpsY?t=4222 | 0:01:45
 Kickboxer from Hell | https://youtu.be/YGEA7NSCij0?t=1808 | 0:00:11
 (inflatable gold guy eats it) | https://youtu.be/MfsBAx2N30I?t=4379 | 0:02:46  
 (grando fair) | https://archive.org/details/jpcm_69_TNN_85?start=212 | 0:00:18
