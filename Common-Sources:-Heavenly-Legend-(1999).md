@@ -9,3 +9,9 @@ Mermaid v Headscratcher | [Heavenly Legend 1999 at 28:37](https://youtu.be/DoYn-
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 Come fly with me | [Heavenly Legend 1999 at 49:06](https://youtu.be/DoYn-1ABSaM?t=2946)
+
+### Inflate for battle
+#### Heavenly Legend 01:12:18
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+inflate for battle | [Heavenly Legend 1999 at 72:18](https://youtu.be/DoYn-1ABSaM?t=4338)
