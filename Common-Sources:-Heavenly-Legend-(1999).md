@@ -15,3 +15,9 @@ Come fly with me | [Heavenly Legend 1999 at 49:06](https://youtu.be/DoYn-1ABSaM?
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 inflate for battle | [Heavenly Legend 1999 at 72:18](https://youtu.be/DoYn-1ABSaM?t=4338)
+
+### Deflated
+#### Heavenly Legend 01:12:59
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+inflated sense of self | [Heavenly Legend 1999 at 72:59](https://youtu.be/DoYn-1ABSaM?t=4379)
