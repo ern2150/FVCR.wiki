@@ -101,10 +101,12 @@ Contents*
 
 [[Common Sources: Maximum Force (1992)#Lucky shot]] 1:21
 
+[Moonlight Cutter 1980 at 1:26:32](https://youtu.be/y8T8r8B-XLg?t=5192) 1:45
+
+[[Common Sources: Voltes V (1977)#Rage]] 2:31
+
 notes | url | trudur
 -- | -- | --
-(sandwriters face off) | https://youtu.be/y8T8r8B-XLg?t=5192 | 0:01:45
-Voltes V Ep 2 at 19:33 | [archive](https://ia803106.us.archive.org/24/items/ChdenjiMachineVoltesVEpisode01InvasionFromOuterSpace06041977_201808/Chōdenji%20Machine%20Voltes%20V%20-%20Episode%2002%20-%20The%20Fate%20of%20Planet%20Earth%20%2806-11-1977%29.mp4?start=1170) | 0:02:31
 Heroic Trio skele-takeover | https://youtu.be/Fk2Rie0qwYc?t=4643 | 0:04:03
 (mike v mark red jacket forest battle) | https://youtu.be/d5cC7BvvxVY?t=4972 | 0:01:48
 (hanuman says goodbye to kids) | https://youtu.be/0m8Y97ilsNg?t=1808 | 0:01:24
