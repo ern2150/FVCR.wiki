@@ -12,7 +12,13 @@
 
 
 ### Hanuman pinball
-#### Hanuman vs 7 Ultramen 00:38:27
+#### Hanuman vs 7 Ultramen 00:39:39
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 [pinball](https://www.instagram.com/p/CLWyBboBT1j/) | [Hanuman and the 7 Ultra-Brothers at 00:39:39](https://youtu.be/ujP7DICUu20?t=2379)
+
+### Restore buddha statue
+#### Hanuman vs 7 Ultramen 00:42:31
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+[restore buddha statue](https://www.instagram.com/p/CLWzTvchd5o/) | [Hanuman and the 7 Ultra-Brothers at 00:42:31](https://youtu.be/ujP7DICUu20?t=2551)
