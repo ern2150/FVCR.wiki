@@ -11,3 +11,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Pants Pistol](https://www.instagram.com/p/CK7pHZrhFg9/) | [Rivals of the Dragon at 40:47](https://youtu.be/GhPmA6XbpsY?t=2447) |
+
+### Golf Rifles
+#### Rivals of the Dragon 01:10:22
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Rivals of the Dragon at 1:10:22](https://youtu.be/GhPmA6XbpsY?t=4222)
