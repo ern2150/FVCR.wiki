@@ -1,5 +1,12 @@
 aka Zodiac Power 3 aka Zodiac America 3: Kickboxer from Hell
 
+### Devil wore aviators
+### We've got the girl
+#### Kickboxer from Hell 00:30:08
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Kickboxer from Hell at 30:08](https://youtu.be/YGEA7NSCij0?t=1808)
+
 ### EVIL MARY
 ### Lied-to Lisa
 #### Kickboxer from Hell 00:42:11
