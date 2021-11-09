@@ -89,9 +89,10 @@ Contents*
 
 [[Common Sources: Rivals of the Dragon (1980)#Golf Rifles]] 1:45
 
+[[Common Sources: Kickboxer from Hell (1990)#Devil wore aviators]] 1:04
+
 notes | url | trudur
 -- | -- | --
-Kickboxer from Hell | https://youtu.be/YGEA7NSCij0?t=1808 | 0:00:11
 (inflatable gold guy eats it) | https://youtu.be/MfsBAx2N30I?t=4379 | 0:02:46  
 (grando fair) | https://archive.org/details/jpcm_69_TNN_85?start=212 | 0:00:18
 (coffin death) | www.dailymotion.com/video/x7mrfkl?start=2420 | 0:00:50
