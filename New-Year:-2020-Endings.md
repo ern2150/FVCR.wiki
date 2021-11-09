@@ -119,7 +119,7 @@ Contents*
 
 [[Common Sources: Marshall Sylver#Live Forever]] 17s
 
-notes | url | trudur
--- | -- | --
-(out of sync with screenshots) fake Kamen Rider Polar bear attack | https://youtu.be/WkRNfQ0sje4?t=3855 | 0:00:29
-BERL | vortex | 0:00:46
+[Invincible Space Streaker 1977 at 1:04:15](https://youtu.be/WkRNfQ0sje4?t=3855) 29s Polar? Bear goes boom
+
+[[Vortex#BERL]] 46s
+
