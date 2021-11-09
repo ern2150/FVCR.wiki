@@ -111,9 +111,10 @@ Contents*
 
 [[Common Sources: Hanuman vs 7 Ultramen (1974)#Kids spot Hanuman]] 1:24
 
+[Challenge 1991 at 1:17:20](https://youtu.be/2JJVUJXEldg?t=4640) 2:56 [Thai movie](https://www.thaiworldview.com/tv/movie.php?choix=Action&page=4&nb1=3&nb2=11)
+
 notes | url | trudur
 -- | -- | --
-( 99.99 % ) | https://youtu.be/2JJVUJXEldg?t=4640 | 0:02:56
 (big boi crushes guy through stage floor) | https://youtu.be/KrEDqDiyZ6A?t=3441 | 0:01:07
 (pearl stabs guy through head with his own heart) | https://youtu.be/uSC_Cs8cXDU?t=4107 | 0:03:06
 (out of sync with screenshots) Marshall Sylver wants to live forever | https://youtu.be/SGdpvqLNYfI?t=2479 | 0:00:17
