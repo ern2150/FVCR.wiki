@@ -9,3 +9,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Voltes V Formation](https://www.instagram.com/p/CL7cZKWBDcn/?igshid=17fx0m23f63k0) | [Voltes V Episode 1 at +2:01](https://youtu.be/qvjf4ejEVg0?t=121) | 
+
+### Rage
+#### Voltes V Ep 2 00:19:33
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Voltes V Ep 2 at 19:33](https://ia803106.us.archive.org/24/items/ChdenjiMachineVoltesVEpisode01InvasionFromOuterSpace06041977_201808/Chōdenji%20Machine%20Voltes%20V%20-%20Episode%2002%20-%20The%20Fate%20of%20Planet%20Earth%20%2806-11-1977%29.mp4?start=1170)
