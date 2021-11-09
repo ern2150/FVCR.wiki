@@ -1,3 +1,5 @@
+aka Zodiac Power 3 aka Zodiac America 3: Kickboxer from Hell
+
 ### EVIL MARY
 ### Lied-to Lisa
 #### Kickboxer from Hell 00:42:11
