@@ -222,6 +222,12 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 |-------------|--------------|--------------|-------|
 | [PROJECTOR DISCUSSION TOMATO TOWER](https://www.instagram.com/p/CKKxOZzB2Ro/) | ??
 
+### FUN
+#### VIDEO ZINE MILK
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [FUN](https://www.instagram.com/p/CL7VFBXh0BY/) | ??
+
 ### CHAMP
 ### ASACO
 #### JOAX-TV 1982-08-08 +00:00:05
