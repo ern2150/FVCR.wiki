@@ -105,9 +105,10 @@ Contents*
 
 [[Common Sources: Voltes V (1977)#Rage]] 2:31
 
+[Heroic Trio 1993 at 1:17:23](https://youtu.be/Fk2Rie0qwYc?t=4643) 4:03
+
 notes | url | trudur
 -- | -- | --
-Heroic Trio skele-takeover | https://youtu.be/Fk2Rie0qwYc?t=4643 | 0:04:03
 (mike v mark red jacket forest battle) | https://youtu.be/d5cC7BvvxVY?t=4972 | 0:01:48
 (hanuman says goodbye to kids) | https://youtu.be/0m8Y97ilsNg?t=1808 | 0:01:24
 ( 99.99 % ) | https://youtu.be/2JJVUJXEldg?t=4640 | 0:02:56
