@@ -9,3 +9,10 @@
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 [Hanuman stomps criminals](https://www.instagram.com/p/CLWxY7tBWLb/) | [Hanuman and the 7 Ultra-Brothers at 00:38:27](https://youtu.be/ujP7DICUu20?t=2307)
+
+
+### Hanuman pinball
+#### Hanuman vs 7 Ultramen 00:38:27
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+[pinball](https://www.instagram.com/p/CLWyBboBT1j/) | [Hanuman and the 7 Ultra-Brothers at 00:39:39](https://youtu.be/ujP7DICUu20?t=2379)
