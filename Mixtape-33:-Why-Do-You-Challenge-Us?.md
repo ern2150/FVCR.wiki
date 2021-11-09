@@ -164,7 +164,7 @@ Elegance on [Shougeki Gouraigan ep 7 at 00:03:27](https://www.dailymotion.com/vi
 
 [[Common Sources: Ninja Kill (1987)#Credits]] 1:13
 
-[Hanuman and the 7 Ultra-Brothers at 00:28:49](https://youtu.be/ujP7DICUu20?t=1729) 1:13
+[[Common Sources: Hanuman vs 7 Ultramen (1974)#Kids spot Hanuman]]  1:13
 
 [[Vortex#BERL]] INTERRUPTED 13s
 
