@@ -83,9 +83,10 @@ Contents*
 
 [[Vortex#FUN]] 16s
 
+[[Common Sources: Matching Escort (1982)#Is there no end of it]] 1:09
+
 notes | url | trudur
 -- | -- | --
-(is there no end of it) | https://youtu.be/uSC_Cs8cXDU?t=5060 | 0:01:09
 Comet Butterfly and Sword superpowerarmor | https://youtu.be/ASUSvujxB44?t=4398 | 0:02:17
 (golf course master vs rifle vests) | https://youtu.be/GhPmA6XbpsY?t=4222 | 0:01:45
 Kickboxer from Hell | https://youtu.be/YGEA7NSCij0?t=1808 | 0:00:11
