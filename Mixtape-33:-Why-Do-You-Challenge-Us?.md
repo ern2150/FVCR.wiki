@@ -26,7 +26,7 @@ Floor Stereo begins ?? [screenshots](https://www.instagram.com/p/CLWsfgqBUvl/) 2
 
 [[Vortex#Samwon]] 24s
 
-[Hanuman and the 7 Ultra-Brothers at 00:00:37](https://youtu.be/ujP7DICUu20?t=31) 5:20
+[[Common Sources: Hanuman vs 7 Ultramen (1974)#Hanuman vs Sun]] 5:20
 
 [[Vortex#ARPA]] 20s
 
