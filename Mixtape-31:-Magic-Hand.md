@@ -123,7 +123,7 @@ Contents*
 
 [Beach Couple splash and workout](https://www.instagram.com/p/CPMLC-jNIGy/) from Interpol at ?? / [Bill Wyman - Si Si](https://youtu.be/JmgFrIFtIAc) 54s
 
-EVIL MARY [Kickboxer from Hell (1990) at 42:11](https://youtu.be/YGEA7NSCij0?t=2531) 1:54
+[[Common Sources: Kickboxer from Hell (1990)#EVIL MARY]]  1:54
 
 [[Vortex#Seaside]] 1:10
 
@@ -163,16 +163,3 @@ Ninja Avengers (1987) continues 50s
 
 [[Vortex#BERL]] 45s
 
-Notes
------
-From IFD's [Kickboxer from Hell](http://ifdfilms.com/kickboxer-from-hell/) description:
-```
-Sean is an American kickboxing champion in Hong Kong preparing for the big tournament. 
-Sophia is a British run who has been working undercover with her friend, Eileen to learn how to defeat Satan in his latest incarnation as a sadistic master of an Evil crew of kickboxers. 
-Sean and Sophia meet when he is practicing with his brother, Vince and Sophia is being pursued by Satan’s disciples. 
-Sean fights them off, and he reluctantly agrees to help Sophia after Vince is later murdered by Scorpion, Satan’s chief destroyer. Sophia is in danger because her cover was blown when her partner, Eileen decided to leave religious life and marry Robert. 
-Satan manages to reach out from the dark side by possessing Eileen and then George through the tormented ghost of Lisa, George’s first wife whom he murdered. 
-That chain of possession is finally broken by parapsychologist, Jimmy before it can reach Sophia and Sean who have gone after Satan himself having learned Satan’s weak point from Jimmy. 
-Sophia is captured but Sean comes to the rescue. 
-After battling his way through the ranks of Satan’s disciples, killing them all including the dreaded Scorpion, Sean finally comes face to face with Satan whom he finally destroys with the secret knowledge imparted to him by Jimmy.
-```
