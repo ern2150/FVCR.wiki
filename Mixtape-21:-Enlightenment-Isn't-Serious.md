@@ -37,7 +37,7 @@ Kodak scatter | [Kodak Video logo](https://youtu.be/v3L_D0l-o3s)
 Rings training | [Super Power credits](https://youtu.be/zxqrSmkKkUk)
 Bruce the Red witnesses his master's death | [The Ultimate Ninja at 0:52](https://youtu.be/B3QnctevLPk?t=52) | "Be a good ninja"
 Hey what's that behind you | [Ninja Demon's Massacre at 37:16](https://youtu.be/BsXrzeYJlic?t=2236) | "I like to listen... to the NEWS"
-Machine gun bum | [Maximum Force at 00:15](https://youtu.be/dVGpseShI_U?t=15) | “hey buddy”
+|  | [[Common Sources: Maximum Force (1992)#Hey buddy]]
 |  | [[Common Sources: Haunted House Elf (1990)#I want to eat their meat]]
 Red target practice | [Fatal Command opening](https://youtu.be/5BqfqczQ8Vc) | “seemple”
 Trippy poses | [Yoga Moves with Alan Finger at 00:56](https://youtu.be/mZOJ2SMPovk?t=56) | | TITLE DROP
