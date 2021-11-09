@@ -115,9 +115,10 @@ Contents*
 
 [Blood on the Sun 1972 at 57:21](https://youtu.be/KrEDqDiyZ6A?t=3441) 1:07
 
+[[Common Sources: Matching Escort (1982)#Heart flower]] 3:06
+
 notes | url | trudur
 -- | -- | --
-(pearl stabs guy through head with his own heart) | https://youtu.be/uSC_Cs8cXDU?t=4107 | 0:03:06
 (out of sync with screenshots) Marshall Sylver wants to live forever | https://youtu.be/SGdpvqLNYfI?t=2479 | 0:00:17
 (out of sync with screenshots) fake Kamen Rider Polar bear attack | https://youtu.be/WkRNfQ0sje4?t=3855 | 0:00:29
 BERL | vortex | 0:00:46
