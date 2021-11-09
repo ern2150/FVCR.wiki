@@ -107,9 +107,10 @@ Contents*
 
 [Heroic Trio 1993 at 1:17:23](https://youtu.be/Fk2Rie0qwYc?t=4643) 4:03
 
+[Ninja Knight Brothers of Blood 1988 at 1:22:52](https://youtu.be/d5cC7BvvxVY?t=4972) 1:48
+
 notes | url | trudur
 -- | -- | --
-(mike v mark red jacket forest battle) | https://youtu.be/d5cC7BvvxVY?t=4972 | 0:01:48
 (hanuman says goodbye to kids) | https://youtu.be/0m8Y97ilsNg?t=1808 | 0:01:24
 ( 99.99 % ) | https://youtu.be/2JJVUJXEldg?t=4640 | 0:02:56
 (big boi crushes guy through stage floor) | https://youtu.be/KrEDqDiyZ6A?t=3441 | 0:01:07
