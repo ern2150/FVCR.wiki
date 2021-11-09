@@ -4,6 +4,13 @@
 |-------------|--------------|--------------|-------|
 [Hanuman](https://www.instagram.com/p/CLWuu3hBj6p/) vs the [Sun](https://www.instagram.com/p/CLWu6VwBBp-/) | [Hanuman vs the 7 Ultramen at 00:00:31](https://youtu.be/ujP7DICUu20?t=31)
 
+
+### Kids spot Hanuman
+#### Hanuman vs 7 Ultramen 00:28:49
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+[kids spot hanuman](https://www.instagram.com/p/CLW_BY1hERq/) | [Hanuman and the 7 Ultra-Brothers at 00:28:49](https://youtu.be/ujP7DICUu20?t=1729)
+
 ### Hanuman stomps criminals
 #### Hanuman vs 7 Ultramen 00:38:27
 | Screenshots | Video Source | Music Source | Notes |
