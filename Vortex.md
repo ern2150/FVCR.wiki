@@ -126,6 +126,12 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 |-------------|--------------|--------------|-------|
 | [5th Channel](https://www.instagram.com/p/CKeFlu6hO6j/?igshid=yxl7dgcqmg8) | ? | ? | high pitched rapid overlapping bleeps |
 
+### GRANDO FAIR
+#### JONH January 1985 Commercials 00:03:32
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+Grando Fair | [JONH January 1985 Commercials ~3:32](https://archive.org/details/jpcm_69_TNN_85?start=212)
+
 ### Rapi
 #### Rapi Films Logo 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
