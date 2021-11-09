@@ -74,7 +74,7 @@ Contents*
 
 [[Common Sources: Majestic Thunderbolt (1984)#Credits]] 1:53
 
-[Matching Escort at 9:08](https://youtu.be/uSC_Cs8cXDU?t=548) 3:51
+[[Common Sources: Matching Escort (1982)#Who these men are]] 3:51
 
 [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Warp]] 17s
 
@@ -102,7 +102,7 @@ shooting lottery tickets again by Wilhite 6s
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 33s
 
-[Matching Escort at 9:08](https://youtu.be/uSC_Cs8cXDU?t=548) (again, shorter) 6s
+[[Common Sources: Matching Escort (1982)#Who these men are]] (again, shorter) 6s
 
 sunset credits and spooky skeletons from [Loyal Hero opening credits](https://www.youtube.com/watch?v=2yJRlAK3ywA) 2:00 [screen](https://www.instagram.com/p/CUgr3kmNEZl/) [shot](https://www.instagram.com/p/CUgtIcWtNUr/) [s](https://www.instagram.com/p/CUocSgjtSWE/)
 
