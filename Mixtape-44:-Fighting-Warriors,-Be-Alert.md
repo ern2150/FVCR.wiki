@@ -34,10 +34,10 @@ Painful Disco | [Angry Ranger ~10:15](https://ok.ru/video/1768313653895)
 |  | [[Vortex#Goodtimes]] |
 Palatial Pipe | [China Dragon 1995 at 27:56](https://youtu.be/OtGvBcuRUa4?t=1676)
 | [GONG SHIN](https://www.instagram.com/p/CKcb89GB4dU/?igshid=1wbmtedbncwto) | [Ocean Shores video logo serpent](https://youtu.be/ETMZBuCew0o?t=16) |
-Mermaid v Headscratcher | [Heavenly Legend 1999 at 28:37](https://youtu.be/DoYn-1ABSaM?t=1717)
+|  | [[Common Sources: Heavenly Legend (1999)#Headscratcher]]
 | [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) |
 Grando Fair | [JONH January 1985 Commercials ~3:32](https://archive.org/details/jpcm_69_TNN_85?start=212)
-Come fly with me | [Heavenly Legend 1999 at 49:06](https://youtu.be/DoYn-1ABSaM?t=2946)
+|  | [[Common Sources: Heavenly Legend (1999)#Come fly with me]]
 | [Hang Lung wave](https://www.instagram.com/p/CKccGpLBsjg/?igshid=1t8n4vk639u6m) |[Ocean Shores video logo wave](https://youtu.be/2jueU05oleU) |
 Green swirly becomes Sand Sinkhole | [Saga of the Phoenix at 26:19](https://youtu.be/nDPOYV-wSII?t=1579)
 | [Atlas](https://www.instagram.com/p/CKccp84Bq6B/?igshid=1sxzd5ns4zivr) | [atlas video logo](https://youtu.be/XXBxgg9C0AA) | [Space...Face?](https://youtu.be/S_btO0kAs8I?t=98) |
@@ -63,13 +63,13 @@ I'll just hide in this haunted museum | [Unforgettable Fantasy at 43:34](https:/
 | [EZ Movie](https://www.instagram.com/p/CKKZeSmhBZD) | [National EZ Movie til 0:30](https://www.youtube.com/watch?v=_bZYsYmowdQ) |
 | [FROM NATional.](https://www.instagram.com/p/CKcfUSmB-6Z/?igshid=h5p2hcvtd5m3) | [National VCRs Peter Allen commercial at 0:25](https://archive.org/details/National_VCRs_1983?start=25) |
 | [Scamlord Sylver](https://www.instagram.com/p/CKcfbOShgA1/?igshid=1wzp1xt2eld84) | [Marshall Sylver's Self Hypnosis at 0:20](https://youtu.be/SGdpvqLNYfI?t=20) |
-inflate for battle | [Heavenly Legend 1999 at 72:18](https://youtu.be/DoYn-1ABSaM?t=4338)
-| | [[Common Sources: Orochi (1994)#Vortex Chikara]] |
+|  | [[Common Sources: Heavenly Legend (1999)#Inflate for battle]]
+|  | [[Common Sources: Orochi (1994)#Vortex Chikara]] |
 | [Ninja Hill](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=xvot8t4p17kw), [Please Rise](https://www.instagram.com/p/CKcgifdB-L_/?igshid=1psryebf4tl5i) | [Ninja Kill at 83:56](https://youtu.be/_WN2sK0Jhz8?t=5036) | [Windham Hill Artists - Epilogue and Hymn](https://www.youtube.com/watch?v=mOa6Xl4Ep4I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=31) |
 Ninja PTSD | [Ninja Showdown at 40:18](https://youtu.be/FmKn_V25XKc?t=2418)
 |  | [[Common Sources: Cobra against Ninja (1987)#Alfred Pears]]
 [LATE STEVE](https://www.instagram.com/p/CKfZ2--hl9B/?igshid=133o80u5nsgqx) | [Ninja Commandments at 45:47](https://youtu.be/gaT6a9p5eFk?t=2747)
-inflated sense of self | [Heavenly Legend 1999 at 72:59](https://youtu.be/DoYn-1ABSaM?t=4379)
+|  | [[Common Sources: Heavenly Legend (1999)#Deflated]]
 | [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  [in all mixtapes including 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759873793) |
 
 
