@@ -1,0 +1,5 @@
+### Hanuman vs Sun
+#### Hanuman vs 7 Ultramen 00:00:00
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+[Hanuman](https://www.instagram.com/p/CLWuu3hBj6p/) vs the [Sun](https://www.instagram.com/p/CLWu6VwBBp-/) | [Hanuman and the 7 Ultra-Brothers til 5:44](https://youtu.be/ujP7DICUu20)
