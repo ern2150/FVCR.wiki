@@ -102,6 +102,10 @@ shooting lottery tickets again by Wilhite 6s
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 33s
 
+[[Common Sources: Mission Thunderbolt (1983)#Everyone is a Suspect]] 4:44 TITLE DROP 
+
+[Twelve Fairies at 1:23:32](https://youtu.be/37ZCg7vj-I8?t=5012) 7:25 (!)
+
 [[Common Sources: Matching Escort (1982)#Who these men are]] (again, shorter) 6s
 
 sunset credits and spooky skeletons from [Loyal Hero opening credits](https://www.youtube.com/watch?v=2yJRlAK3ywA) 2:00 [screen](https://www.instagram.com/p/CUgr3kmNEZl/) [shot](https://www.instagram.com/p/CUgtIcWtNUr/) [s](https://www.instagram.com/p/CUocSgjtSWE/)
