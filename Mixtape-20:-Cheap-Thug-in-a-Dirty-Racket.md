@@ -36,7 +36,7 @@ Come fly with me | [Legend of the Fist of the North Star at 11:00](https://youtu
 |  | [[Vortex#MY HERT]]
 Always a bridesmaim | [Legend of the Fist of the North Star at 12:16](https://youtu.be/Z4CcFJ40d8I?t=738)
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
-shaolin soccer prequel | ?? | | from 19:00 to 23:00
+shaolin soccer prequel | ?? | | TITLE DROP 
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
 |  | [[Common Sources: Haunted House Elf (1990)#credits]]
 epaulettes and knives | [Iron Angels 3 at 27:45](https://youtu.be/vR1xZXVSWR0?t=1665)
