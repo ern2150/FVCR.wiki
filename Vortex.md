@@ -118,7 +118,7 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 #### Hollywood Electric Video Logo 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Hollywood Electric](https://www.instagram.com/p/CKcc0owhJvn/?igshid=1i6wvtwzposkd) | [Hollywood Electric Video Logo](https://www.youtube.com/watch?v=uRLWJlf9mh8) | ? | high pitched buzzy skips tips style music, hat tip to redcomet |
+| [Hollywood Electric](https://www.instagram.com/p/CKcc0owhJvn/?igshid=1i6wvtwzposkd) | [Hollywood Electric Video Logo](https://www.youtube.com/watch?v=uRLWJlf9mh8), [alternate source in Empire of the Spiritual Ninja VHS rip](https://ia801006.us.archive.org/30/items/godfreyhoninjacollectionpart4/Empire.Of.The.Spiritual.Ninja.1987.NL-VHSRiP.XviD.szd.mp4) | ? | high pitched buzzy skips tips style music, hat tip to redcomet |
 
 ### 5th Channel
 #### 5th Channel Video Logo 00:00:00
