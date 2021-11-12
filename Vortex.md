@@ -27,7 +27,7 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 #### Samwon Video Logo 00:00:52
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Purple Q?6? (Samwon)](https://www.instagram.com/p/CKcbR9Vhh9E/?igshid=12mjhwpbo9h9n) | [Samwon video logo](https://youtu.be/nXDboCSSQes?t=52) [Alternate source](https://youtu.be/ZEsdSAv8Eb0?t=1537) | Music also in [D&S International Logo](https://www.youtube.com/watch?v=nlZkIFosZhg) | [more...](https://github.com/ern2150/FVCR/issues/5#issuecomment-753680937) | 
+| [Purple Q?6? (Samwon)](https://www.instagram.com/p/CKcbR9Vhh9E/?igshid=12mjhwpbo9h9n) | [Samwon video logo](https://youtu.be/nXDboCSSQes?t=52) [Alternate source](https://youtu.be/ZEsdSAv8Eb0?t=1537) | [Franck Pourcel - Amor Amor](https://youtu.be/pyRT127sAP8) | hat tip to redcomet for finding the song | 
 
 ### ARPA
 #### ARPA Video Logo 00:00:00
