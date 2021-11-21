@@ -124,7 +124,7 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 #### 5th Channel Video Logo 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [5th Channel](https://www.instagram.com/p/CKeFlu6hO6j/?igshid=yxl7dgcqmg8) | ? | ? | high pitched rapid overlapping bleeps |
+| [5th Channel](https://www.instagram.com/p/CKeFlu6hO6j/?igshid=yxl7dgcqmg8) | [arcade attack](https://www.youtube.com/watch?v=5cWbG4ovfzw) | ? | high pitched rapid overlapping bleeps |
 
 ### GRANDO FAIR
 #### JONH January 1985 Commercials 00:03:32
