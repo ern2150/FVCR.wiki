@@ -11,4 +11,10 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Silent Assassin 00:53:13
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [ridin durty, leapin low](https://www.instagram.com/p/CK2M6XTBHej/) | [Ninja Operation: Knight and Warrior at 53:13](https://www.youtube.com/watch?t=3193&v=JNgfixFG6zY) | | Tattoo pervert rides on back of dirtbike to sand shack https://github.com/ern2150/FVCR/issues/6#issuecomment-759627351 1-2. |
+| [ridin durty, leapin low](https://www.instagram.com/p/CK2M6XTBHej/) | [Ninja Operation: Knight and Warrior at 53:13](https://www.youtube.com/watch?t=3193&v=JNgfixFG6zY) | | Tattoo pervert rides on back of dirtbike to sand shack 
+
+### Jun Ko
+#### Silent Assassin 01:05:49
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [jun ko](https://www.instagram.com/p/CK2NCgkBJfD/) | [Ninja Operation: Knight and Warrior at 65:49](https://youtu.be/JNgfixFG6zY?t=3949) | [Genesis - Tonight, Tonight, Tonight (Instrumental)](https://www.youtube.com/watch?v=dGYz2E7kTFo&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=35), ? | Jun-car pulls up and brawl ensues til sunglasses buys it
