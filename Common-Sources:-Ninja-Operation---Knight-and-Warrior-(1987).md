@@ -18,3 +18,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [jun ko](https://www.instagram.com/p/CK2NCgkBJfD/) | [Ninja Operation: Knight and Warrior at 65:49](https://youtu.be/JNgfixFG6zY?t=3949) | [Genesis - Tonight, Tonight, Tonight (Instrumental)](https://www.youtube.com/watch?v=dGYz2E7kTFo&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=35), ? | Jun-car pulls up and brawl ensues til sunglasses buys it
+
+### Darts
+### Ninja Vice
+### NinJan Hammer
+### Sparring
+#### Silent Assassin 01:10:10
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [Ninja darts and sparring](https://www.instagram.com/p/CK2NbB2B3B5/) | [Ninja Operation: Knight and Warrior at 70:10](https://youtu.be/JNgfixFG6zY?t=4210) | ?, [Jan Hammer - Miami Vice Theme (Extended)](https://www.youtube.com/watch?v=PZIA5GJ26IE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=38) | Gordon almost darts friend, practices fight 
