@@ -1,5 +1,11 @@
 AKA Black Ninja, aka Silent Assassin
 
+### Credits
+#### Silent Assassin 00:00:00
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[Ninja Silent Assassin Credits](https://www.instagram.com/p/CL7S4IcB6_Q/?igshid=62foghzm0a5r) | [Ninja: Silent Assassin til 1:46](https://www.youtube.com/watch?v=JNgfixFG6zY) | [Jan Hammer - Miami Vice Theme](https://www.youtube.com/watch?v=PZIA5GJ26IE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=38)
+
 ### FUN
 ### Flips
 ### What's wrong with
