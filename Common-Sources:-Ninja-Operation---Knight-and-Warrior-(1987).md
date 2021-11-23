@@ -41,3 +41,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Boots](https://www.instagram.com/p/CL7H4SdB-re/?igshid=16r224cosktwa) | [Ninja: Silent Assassin at 71:40](https://youtu.be/JNgfixFG6zY?t=4300)
+
+### Gordon v Blue Suit
+#### Silent Assassin 01:13:27
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[Gordon v Blue Suit](https://www.instagram.com/p/CL7IQ_OBVRz/?igshid=upxte7qh4au8) | [Ninja: Silent Assassin at 73:27](https://youtu.be/JNgfixFG6zY?t=4407)
