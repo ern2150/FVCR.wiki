@@ -12,3 +12,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ninja Avengers (1987) at 1:09:39](https://youtu.be/crKne1uUO_I?t=4179) | | Antonio, no
+
+### Gordon v Stu
+#### Ninja Avengers 01:23:27
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja Avengers / Operation 6 Champion on Fire 83:27 til 86:22](https://youtu.be/crKne1uUO_I?t=5007)
