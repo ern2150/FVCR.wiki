@@ -1,0 +1,7 @@
+[breakdown of Raiders of Galaxy](http://spectrumofmadness.blogspot.com/2012/08/raiders-of-galaxy.html)
+
+### Most powerful robot
+#### Raiders of Galaxy 00:09:36
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [Space Robot Bucket Robot](https://www.instagram.com/p/CK7k1tHB_7T/) | [Raiders of Galaxy at 9:36](https://youtu.be/HYyX2WQLbHc?t=576)
