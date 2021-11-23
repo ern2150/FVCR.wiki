@@ -15,9 +15,9 @@ Screenshots | Video Source | Music Source | Notes
 [Original](https://www.instagram.com/p/CKcadHmh51-/?igshid=1mflwrolapnmu) |[Original video logo](https://youtu.be/Y4f0n_kZar4) | [Space - Just Blue](https://www.youtube.com/watch?v=kLbU6sEm9iE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=68) | 00:02:17.267
 [Meaningful Zooms](https://www.instagram.com/p/CL6zBgJBpTo/?igshid=1tsgseo1ljxuf) | [Ninja Warriors from Beyond at 78:03](https://youtu.be/teJ48iWUO48?t=4683) |   | 00:02:45.866
 [VIDEWO](https://www.instagram.com/p/CKcat7dhMaT/?igshid=1iz8s2dzgwbgw) | [MegaKidsTV episode 19900805 at 4:13](https://youtu.be/1sySLj8MTg8?t=253) | [LINDBERG - Rush Life](https://open.spotify.com/track/2Dn1N4ZXHjrH5mVOS5EHCS?si=LfiNkhuuR7W3g4ndA6Lx5A) | 00:02:56.533
-[Boots](https://www.instagram.com/p/CL7H4SdB-re/?igshid=16r224cosktwa) | [Ninja: Silent Assassin at 71:40](https://youtu.be/JNgfixFG6zY?t=4300) |   | 00:03:18.600
+|  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#boots]] | | 00:03:18.600
 [ZODIAC](https://www.instagram.com/p/CKca-ZDhEL7/?igshid=1gfzbk6bx2xuz) | [Zodiac video logo](https://youtu.be/r3TTGFfBV2E) | [War of the Worlds Musical - Eve of the War](https://www.youtube.com/watch?v=WsPoCMDEWeE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=70) | 00:03:41.000
-[Gordon v Blue Suit](https://www.instagram.com/p/CL7IQ_OBVRz/?igshid=upxte7qh4au8) | [Ninja: Silent Assassin at 73:27](https://youtu.be/JNgfixFG6zY?t=4407) |   | 00:04:24.800
+|  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#Gordon v Blue Suit]] | 00:04:24.800
 [SAMWON](https://www.instagram.com/p/CKcbR9Vhh9E/?igshid=1t0ie5r08o7e2) | [Samwon video logo](https://youtu.be/nXDboCSSQes?t=52) |   | 00:04:52.933
 [Kamen Amazon End Credits](https://www.instagram.com/p/CL7IpTFht6P/?igshid=ebg15xujf3qd) | [Kamen Amazon End Credits](https://youtu.be/lUIq-FIQ0oA?t=1411) | [Kamen Rider Amazon Theme](https://youtu.be/wYHDAf6xidA) | 00:05:14.600
 [Time Gauntlet](https://www.instagram.com/p/CL7I0ZXhu1t/?igshid=1n8rkl0j043kb) | [TimeRangers Episode 2 after opening credits](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) |   | 00:06:02.600
@@ -34,17 +34,17 @@ Screenshots | Video Source | Music Source | Notes
 |  | [[Vortex#MY HERT]] |  | 00:17:37.800
 [Wat doe jij hier](https://www.instagram.com/p/CL7SEXSh0j0/?igshid=94k9mn3m50yb) | [Ninja Warriors from Beyond at 35:41](https://youtu.be/teJ48iWUO48?t=2141) |   | 00:19:00.800
 [GONG SHIN](https://www.instagram.com/p/CKcb89GB4dU/?igshid=1wbmtedbncwto) | [Ocean Shores video logo serpent](https://youtu.be/ETMZBuCew0o?t=16) |   | 00:19:19.433
-| | [[Common Sources: Ultraman 80 (1980)#GET MAD]] |   | 00:19:23.899
-[Ninja Silent Assassin Credits](https://www.instagram.com/p/CL7S4IcB6_Q/?igshid=62foghzm0a5r) | [Ninja: Silent Assassin til 1:46](https://www.youtube.com/watch?v=JNgfixFG6zY) | [Jan Hammer - Miami Vice Theme](https://www.youtube.com/watch?v=PZIA5GJ26IE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=38) | 00:20:53.733
+|  | [[Common Sources: Ultraman 80 (1980)#GET MAD]] |   | 00:19:23.899
+|  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#credits]] | | 00:20:53.733
 [Hang Lung wave](https://www.instagram.com/p/CKccGpLBsjg/?igshid=1t8n4vk639u6m) |[Ocean Shores video logo wave](https://youtu.be/2jueU05oleU) |   | 00:22:42.499
-[Bus Window Stunt](https://www.instagram.com/p/CL7TVCqBelp/?igshid=1tdhqiglkd0xh) | [Ninja: Silent Assassin at 63:08](https://youtu.be/JNgfixFG6zY?t=3788) | [Genesis - Tonight Tonight Tonight](https://www.youtube.com/watch?v=dGYz2E7kTFo&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=35) | 00:23:10.000
+|  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#bus window stunt]] | | 00:23:10.000
 [George Joseph Lai Lucas](https://www.instagram.com/p/CKccNEAhrmS/?igshid=1sosetkr7eaxv) | [IFD Films and Arts logo](https://youtu.be/XZJ7GwmVTfk) |   | 00:24:30.666
 [Ninja Teleports Clothes](https://www.instagram.com/p/CL7TjPPBvYF/?igshid=28rvk2nbgbry) | [Ninja Warriors from Beyond at 29:03 (featuring Danny Raisebeck)](https://youtu.be/teJ48iWUO48?t=1743) |   | 00:24:48.266
 [LSD Thai](https://www.instagram.com/p/CKccdwqhtsa/?igshid=1pfrqrnpga15m) | [Chaiyo video logo](https://www.youtube.com/watch?v=YSEqk5rEVkY) |   | 00:26:04.366
 [Title Drop](https://www.instagram.com/p/CL7Usi6h3i8/?igshid=16tq3wokofan0) | [Timeranger ep 2 at ?](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) |   | 00:26:28.533
 [Atlas](https://www.instagram.com/p/CKccp84Bq6B/?igshid=1sxzd5ns4zivr) | [atlas video logo](https://youtu.be/XXBxgg9C0AA) | [Space...Face?](https://youtu.be/S_btO0kAs8I?t=98) | 00:27:16.433
 [Golgom plot](https://www.instagram.com/p/CL7U1uEhdpg/?igshid=kkkiexdsxwd) | [Kamen Rider Black ep 39 at 7:07](https://archive.org/details/699FPJPSIVW6PFIIQUUAD?start=427) |   | 00:27:34.166
-[R Harrison Jr vs Alphonse](https://www.instagram.com/p/CL7U8o1hN8X/?igshid=rgzc9z1kj422) | [Ninja: Silent Assassin at 72:08](https://youtu.be/JNgfixFG6zY?t=4328) |   | 00:27:49.533
+|  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#Alphonse v Ho Van punks]] |   | 00:27:49.533
 [FUN](https://www.instagram.com/p/CL7VFBXh0BY/?igshid=1qp734rgy847c) | [Troll, McPhee, Mr. Harvey from Video Zine Milk by Barr]() |   | 00:28:20.266
 [Spider Melancholy Machine](https://www.instagram.com/p/CL7VLnvBAY9/?igshid=1rdpdpbwo0n9t) | [Spider-Man Japan End Credits](https://youtu.be/15MsMjKn_hI) |   | 00:28:39.133
 [A B Collection](https://www.instagram.com/p/CKcdKjkBjQ9/?igshid=lu3zaobhz3hb) | [A B Collection copyright and video logo](https://youtu.be/TVZ3yECTwT0) | [Buckaroo Banzai end titles](https://www.youtube.com/watch?v=8MqJ3iGBdOo&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=10) | 00:29:32.899
