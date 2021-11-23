@@ -35,3 +35,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Ninja darts and sparring](https://www.instagram.com/p/CK2NbB2B3B5/) | [Ninja Operation: Knight and Warrior at 70:10](https://youtu.be/JNgfixFG6zY?t=4210) | ?, [Jan Hammer - Miami Vice Theme (Extended)](https://www.youtube.com/watch?v=PZIA5GJ26IE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=38) | Gordon almost darts friend, practices fight 
+
+### Boots
+#### Silent Assassin 01:11:40
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[Boots](https://www.instagram.com/p/CL7H4SdB-re/?igshid=16r224cosktwa) | [Ninja: Silent Assassin at 71:40](https://youtu.be/JNgfixFG6zY?t=4300)
