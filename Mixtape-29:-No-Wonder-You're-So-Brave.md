@@ -73,7 +73,7 @@ They got Yoko? | [[Common Sources: Space Sheriff Shaider (1984)#Yoko]]
 Bridge semaphore | [Ninja Champion at 52:00](https://youtu.be/BeA8taFIA6I?t=3120)
 | | [[Common Sources: Ninja Masters of Death (1985)#Shiatsu]]
 | | [[Common Sources: Ninja Squad (1986)#Everyone starts shooting]]
-Dance moves and Toyotas | [Ninja Operation: Knight and Warrior at 34:23](https://youtu.be/JNgfixFG6zY?t=2063) | "WHACH WRONG WIDDEM FUGGIN CARZH MAN"
+| | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#them fuckin cars man]]
 Roof Knife Tape Fight ... Splat | [Ninja vs Ninja at 59:20](https://youtu.be/4u98ydab7-c?t=3560)
 Pearl vs Trigger Boss | [[Common Sources: Wolfen Ninja (1982)#NO WONDER YOURE SO BRAVE]] | | He said the thing
 Grandma's a secret Fushigirl | [[Common Sources: Space Sheriff Shaider (1984)#Wheres The Data]]
