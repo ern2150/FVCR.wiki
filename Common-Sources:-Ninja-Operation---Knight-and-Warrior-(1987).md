@@ -27,6 +27,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [ridin durty, leapin low](https://www.instagram.com/p/CK2M6XTBHej/) | [Ninja Operation: Knight and Warrior at 53:13](https://www.youtube.com/watch?t=3193&v=JNgfixFG6zY) | | Tattoo pervert rides on back of dirtbike to sand shack 
 
+### Bus window stunt
+#### Silent Assassin 01:03:08
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[Bus Window Stunt](https://www.instagram.com/p/CL7TVCqBelp/?igshid=1tdhqiglkd0xh) | [Ninja: Silent Assassin at 63:08](https://youtu.be/JNgfixFG6zY?t=3788) | [Genesis - Tonight Tonight Tonight](https://www.youtube.com/watch?v=dGYz2E7kTFo&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=35) |
+
 ### Jun Ko
 #### Silent Assassin 01:05:49
 Screenshot | Video Source | Music Source(s) | Notes
@@ -47,6 +53,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Boots](https://www.instagram.com/p/CL7H4SdB-re/?igshid=16r224cosktwa) | [Ninja: Silent Assassin at 71:40](https://youtu.be/JNgfixFG6zY?t=4300)
+
+### Alphonse v Ho van punks
+#### Silent Assassin 01:11:40
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[R Harrison Jr vs Alphonse](https://www.instagram.com/p/CL7U8o1hN8X/?igshid=rgzc9z1kj422) | [Ninja: Silent Assassin at 72:08](https://youtu.be/JNgfixFG6zY?t=4328)
 
 ### Gordon v Blue Suit
 #### Silent Assassin 01:13:27
