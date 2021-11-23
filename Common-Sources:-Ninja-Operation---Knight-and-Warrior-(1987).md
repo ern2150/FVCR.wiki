@@ -1,5 +1,13 @@
 AKA Black Ninja, aka Silent Assassin
 
+### FUN
+### Flips
+### What's wrong with
+### them fuckin cars man
+#### Silent Assassin 00:34:23
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+Dance moves and Toyotas | [Ninja Operation: Knight and Warrior at 34:23](https://youtu.be/JNgfixFG6zY?t=2063) | "WHACH WRONG WIDDEM FUGGIN CARZH MAN"
 
 ### Alphonse watch the trees
 #### Silent Assassin 00:51:37
