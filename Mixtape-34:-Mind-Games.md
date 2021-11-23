@@ -78,7 +78,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 [oxford assassins](https://www.instagram.com/p/CMdMT_MhdWX/) | [Ninja, Force of Assassins at 0:10](https://youtu.be/LuFh3cvOdgg?t=10) | [Azul y Negra - Isadora](https://www.youtube.com/watch?v=BLSMJnrXKDQ&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=246)
 [big wrestlers in Japan](https://www.instagram.com/p/CMdMdd1Bjcx/) | [1985 Super Power Wars promo](https://youtu.be/-HHR5e1s9_o) | [Meco - Star Wars Disco](https://www.youtube.com/watch?v=a3w6j-jOOXU&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=56) | missing from "New"
 [Jeep sponsored by Mama Cats](https://www.instagram.com/p/CMdMklchziL/) | Japan Good Trip ep ?
-[Hillbilly challenges Master Gordon](https://www.instagram.com/p/CMdMuFwhngY/) | [Ninja Operation 6 Champion on Fire at 42:57](https://youtu.be/crKne1uUO_I?t=2577) | [Joy Division - Wilderness](https://www.youtube.com/watch?v=tZhKV32Vf7U)
+|  | [[Common Sources: Ninja Avengers (1987)#Gordons hill meditations]]
 [Yamato, KURE, et catera](https://www.instagram.com/p/CMdMz_8ho6l/) | [JOTX airing of Good Trip ep ? at +12:18](https://archive.org/details/JPCM_52_1988?start=738)
 [Toyota rental, Pepsi](https://www.instagram.com/p/CMdOaRzBcNY/) | (follows from previous source, skips one commercial to bepis) | | You are da fish!
 [Wrestlers post-game, freeze frame, who’s to blame?](https://www.instagram.com/p/CMdOieBBuoa/) | [MACW 19830122 at 46:57](https://youtu.be/u9EJlXbFVyQ?t=2817) | (ibid) | TITLE DROP
