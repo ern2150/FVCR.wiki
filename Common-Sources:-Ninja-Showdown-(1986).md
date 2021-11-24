@@ -10,6 +10,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 Gordon hike turns deadly | [Ninja Showdown at 27:52](https://youtu.be/FmKn_V25XKc?t=1672)
 
+### Purple ninjas spot Gordon
+#### Ninja Showdown 00:30:23
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+Purple Ninjas report back | [Ninja Showdown at 30:23](https://youtu.be/FmKn_V25XKc?t=1823)
+
+
 ### Gordon v Purple Boss
 #### Ninja Showdown 01:21:39
 Screenshot | Video Source | Music Source(s) | Notes
