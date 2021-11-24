@@ -54,7 +54,7 @@ Stuart v Bulldog, wall shooter, run over | [Ninja Demon's Massacre at 81:07](htt
 Hanging Ninja, Conehead Wizard | [[Common Sources: Wolfen Ninja (1982)#Wolf Trigger Boss]]
 Trigger Boss | [Yes I Can! An Asthma ... Program at 9:29](https://youtu.be/YSwdKsGYUlw?t=569)
 |  | [[Common Sources: Thundering Ninja (1986)#Stu escapes down stairs]]
-Gordon hike turns deadly | [Ninja Showdown at 27:52](https://youtu.be/FmKn_V25XKc?t=1672)
+|  | [[Common Sources: Ninja Showdown (1986)#Gordon hike]]
 |  | [[Common Sources: Haunted House Elf (1990)#Magic chainsaw]]
 From Hillside Gophers to Perforated Tunnels | [Fatal Command at 28:17](https://youtu.be/5BqfqczQ8Vc?t=1697) | "capitalist pig"
 |  | [[Common Sources: Thundering Ninja (1986)#Stu vs shuriken headband]]
