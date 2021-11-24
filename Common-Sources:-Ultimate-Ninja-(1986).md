@@ -1,3 +1,11 @@
+
+### Be a good ninja
+#### Ultimate Ninja 00:00:52
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+Bruce the Red witnesses his master's death | [The Ultimate Ninja at 0:52](https://youtu.be/B3QnctevLPk?t=52) | "Be a good ninja"
+
+
 ### Stuart Doll
 ### Action figure
 #### Ultimate Ninja 01:18:34
