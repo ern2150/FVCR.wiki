@@ -35,7 +35,7 @@ Kodak scatter | [Kodak Video logo](https://youtu.be/v3L_D0l-o3s)
 | [EZ Movie](https://www.instagram.com/p/CKKZeSmhBZD) | [National EZ Movie til 0:30](https://www.youtube.com/watch?v=_bZYsYmowdQ) | ? | [It even plays pre-recorded tapes!](https://github.com/ern2150/FVCR/issues/6#issuecomment-758881472) |
 | [Ninja Hill](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=xvot8t4p17kw), [Please Rise](https://www.instagram.com/p/CKcgifdB-L_/?igshid=1psryebf4tl5i) | [Ninja Kill at 83:56](https://youtu.be/_WN2sK0Jhz8?t=5036) | [Windham Hill Artists - Epilogue and Hymn](https://www.youtube.com/watch?v=mOa6Xl4Ep4I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=31) | 
 Rings training | [Super Power credits](https://youtu.be/zxqrSmkKkUk)
-Bruce the Red witnesses his master's death | [The Ultimate Ninja at 0:52](https://youtu.be/B3QnctevLPk?t=52) | "Be a good ninja"
+|  | [[Common Sources: Ultimate Ninja (1986)#Be a good ninja]]
 Hey what's that behind you | [Ninja Demon's Massacre at 37:16](https://youtu.be/BsXrzeYJlic?t=2236) | "I like to listen... to the NEWS"
 |  | [[Common Sources: Maximum Force (1992)#Hey buddy]]
 |  | [[Common Sources: Haunted House Elf (1990)#I want to eat their meat]]
