@@ -4,6 +4,11 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Gazebo Roof Ninja White v Purple Showdown](https://www.instagram.com/p/CK7mJeZBVej/) | [Ninja Showdown opener](https://youtu.be/FmKn_V25XKc) |
 
+### Gordon hike
+#### Ninja Showdown 00:27:52
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+Gordon hike turns deadly | [Ninja Showdown at 27:52](https://youtu.be/FmKn_V25XKc?t=1672)
 
 ### Gordon v Purple Boss
 #### Ninja Showdown 01:21:39
