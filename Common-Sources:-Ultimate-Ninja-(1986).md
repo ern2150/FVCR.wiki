@@ -3,7 +3,7 @@
 #### Ultimate Ninja 00:00:52
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-Bruce the Red witnesses his master's death | [The Ultimate Ninja at 0:52](https://youtu.be/B3QnctevLPk?t=52) | "Be a good ninja"
+|  | [The Ultimate Ninja at 0:52](https://youtu.be/B3QnctevLPk?t=52) | | "Be a good ninja" Bruce the red ninja witnesses (younger?) master's death
 
 
 ### Stuart Doll
