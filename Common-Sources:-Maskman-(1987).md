@@ -15,3 +15,10 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Maskman Ep 1 at 3:49](https://archive.org/details/HikariSentaiMaskmanEpisode001?start=229) 
+
+### Burn it
+### Darkness shall be born from that hell
+#### Maskman Ep 1 00:09:50
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Maskman Ep 1 at 9:50](https://archive.org/details/HikariSentaiMaskmanEpisode001?start=590) 
