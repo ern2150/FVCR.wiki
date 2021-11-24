@@ -42,7 +42,7 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [Letterman bloodmouth coverup](https://www.instagram.com/p/CK7lB5vBTeB/) | [Savini on Letterman 1985](https://youtu.be/d_F_m0YlxG0?t=1906) |
 | [Ninja sandcastles](https://www.instagram.com/p/CK7lV7AhBDX/) | [Ninja in the Dragon’s Den opener](https://youtu.be/uhn7fGCwzB0) | [Casey Rankin - Legend of the Ninja](https://www.youtube.com/watch?v=NLmDcZM7L44) | Shaka Ninja |
 | [Jerry Pastel Pony](https://www.instagram.com/p/CK9Ke8vBrQm/) | [Jerry Harris - Show You How I Care](https://youtu.be/to0rEIsKsaY?t=848) | | You Got You Got You Got What I Need cos I’m Your Teddy Bear |
-| [Gazebo Roof Ninja White v Purple Showdown](https://www.instagram.com/p/CK7mJeZBVej/) | [Ninja Showdown opener](https://youtu.be/FmKn_V25XKc) |
+|  | [[Common Sources: Ninja Showdown (1986)#Credits]]
 | [Icing Werewolf Pottymouth](https://www.instagram.com/p/CK7mzwFh3Fa/) | Kamen Rider ep ? |
 |  | [[Common Sources: Diamond Ninja Force (1988)#Tai Chi vs Red Blur]]
 | [Paul Bearer video game](https://www.instagram.com/p/CK7nMRpBdIK/) | [Wrestlemania the arcade game at 7:26](https://youtu.be/zcQF4T41Ptc?t=446) |
