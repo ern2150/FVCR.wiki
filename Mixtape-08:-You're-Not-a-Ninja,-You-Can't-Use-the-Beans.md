@@ -46,7 +46,7 @@ Version studied: 20200531 (Archive), Length: 01:27:09, Contents:
 |  | [[Common Sources: Maskman (1987)#Introducing Red Mask]]  
 [yellow ninja exploding rainbow beans](https://www.instagram.com/p/CLPiykkhQU9/?igshid=10byihq7j1ydb) | [Ninja Demon Massacre at 51:22](https://youtu.be/BsXrzeYJlic?t=3082) | | ends up with distressingly wet mask  
 |  | [[Vortex#INDY 500]]
-[Stuart's doll](https://www.instagram.com/p/CLJGYExBn3q/?igshid=1olx6wk1iorp7) | [The Ultimate Ninja at 78:34](https://youtu.be/B3QnctevLPk?t=4714) |  
+|  | [[Common Sources: Ultimate Ninja (1986)#Stuart doll]]
 [Lady forces nerd into sideways splits](https://www.instagram.com/p/CLFsCKShhmN/?igshid=1fztki22dv4sp) | [Golden Ninja Warrior at 71:23](https://archive.org/details/godfreyhoninjacollectionpart4/Golden.Ninja.Warrior.1986.DVDRIP.XViD%5Bdrguildo%5D-CG.avi?start=4283) |  
 | [Buncha no-good shitheads](https://www.instagram.com/p/CKzATLMBASS/) | [Golden Ninja Warrior at 72:55](https://archive.org/details/godfreyhoninjacollectionpart4/Golden.Ninja.Warrior.1986.DVDRIP.XViD%5Bdrguildo%5D-CG.avi?start=4375) |
 |  | [[Common Sources: Mission Thunderbolt (1983)#Credits]]
