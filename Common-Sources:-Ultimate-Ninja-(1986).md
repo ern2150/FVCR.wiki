@@ -5,6 +5,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [The Ultimate Ninja at 0:52](https://youtu.be/B3QnctevLPk?t=52) | | "Be a good ninja" Bruce the red ninja witnesses (younger?) master's death
 
+### Victor asks Roger for help
+### Me quit smoking why
+#### Ultimate Ninja 00:11:10
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [The Ultimate Ninja at 11:10](https://youtu.be/B3QnctevLPk?t=670)
 
 ### Stuart Doll
 ### Action figure
