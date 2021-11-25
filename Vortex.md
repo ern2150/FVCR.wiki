@@ -102,11 +102,23 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 |-------------|--------------|--------------|-------|
 | [LSD Thai](https://www.instagram.com/p/CKccdwqhtsa/?igshid=1pfrqrnpga15m) | [Chaiyo video logo](https://www.youtube.com/watch?v=YSEqk5rEVkY) | | TaTe |
 
-### 
-#### Chaiyo Video Logo 00:00:00
+### Colobars
+#### FVCR Sampler 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [LSD Thai](https://www.instagram.com/p/CKccdwqhtsa/?igshid=1pfrqrnpga15m) | [Chaiyo video logo](https://www.youtube.com/watch?v=YSEqk5rEVkY) | | TaTe |
+| Colorbars | [FVCR Sampler](https://www.youtube.com/watch?v=E7R11S-LjlM) | | ...still looking for this...
+
+### Countdown
+#### FVCR Sampler 00:00:01
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| Countdown | [FVCR Sampler at 1s](https://youtu.be/E7R11S-LjlM?t=1) | | ...still looking for this... 
+
+### Jack Ready
+#### FVCR Sampler 00:00:10
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| Jack Ready | [FVCR Sampler at 10s](https://youtu.be/E7R11S-LjlM?t=1) | | ...still looking for this... 
 
 ### Atlas
 #### Atlas Video Logo 00:00:00
