@@ -14,7 +14,7 @@ Screenshots | Video Source | Music Source | Notes
 |  | [[Common Sources: Toshiba#Vortex Mary]] |
 |  | [[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 
 |  | [[Common Sources: Madballs#Vortex Lawn Ornaments]]
-| [Original](https://www.instagram.com/p/CKcadHmh51-/?igshid=1mflwrolapnmu) |[Original video logo](https://youtu.be/Y4f0n_kZar4) | [Space - Just Blue](https://www.youtube.com/watch?v=kLbU6sEm9iE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=68) |
+|  | [[Vortex#Original]] 
 | [VIDEWO](https://www.instagram.com/p/CKcat7dhMaT/?igshid=1iz8s2dzgwbgw) | [MegaKidsTV episode 19900805 at 4:13](https://youtu.be/1sySLj8MTg8?t=253) | [LINDBERG - Rush Life](https://open.spotify.com/track/2Dn1N4ZXHjrH5mVOS5EHCS?si=LfiNkhuuR7W3g4ndA6Lx5A) |
 Sesame Street Goons | [Skinny Tiger, Fatty Dragon at 10:59](https://youtu.be/-MZPUTyqJ-Y?t=659)
 | [ZODIAC](https://www.instagram.com/p/CKca-ZDhEL7/?igshid=1gfzbk6bx2xuz) | [Zodiac video logo](https://youtu.be/r3TTGFfBV2E) | [War of the Worlds Musical - Eve of the War](https://www.youtube.com/watch?v=WsPoCMDEWeE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=70) | 
