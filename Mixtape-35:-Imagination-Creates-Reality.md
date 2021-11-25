@@ -10,7 +10,9 @@ Version 20200804 (Archive) Length: 00:57:15, contents:
 
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-| [JACK](https://www.instagram.com/p/CL6u-JKhTtm/?igshid=mhha9nhz7l4g) [READY](https://www.instagram.com/p/CL6wVkrhJ81/?igshid=1742hz0d9lmsm) | [(recurring)](https://www.youtube.com/watch?v=E7R11S-LjlM) |
+|  | [[Vortex#Colorbars]]
+|  | [[Vortex#Countdown]]
+|  | [[Vortex#Jack Ready]]
 |  | [[Common Sources: Toshiba#Vortex Mary]] |
 | [FOR-BIDDEN](https://www.instagram.com/p/CKcZ4CVhr6R/?igshid=vwh89jlxfuq7) | [Ocean Shores Copyright](https://youtu.be/E7R11S-LjlM?t=88) | Voiceover description | 
 | [Lawn ornaments unite!](https://www.instagram.com/p/CKcaHP4h5eL/?igshid=126ged6raiqph) | [Madballs Gross Jokes](https://www.youtube.com/watch?v=RSX88VHDCs0) | Voiceover reading | WURNING |
