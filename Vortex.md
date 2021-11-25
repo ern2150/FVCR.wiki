@@ -118,7 +118,7 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 #### FVCR Sampler 00:00:10
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| Jack Ready | [FVCR Sampler at 10s](https://youtu.be/E7R11S-LjlM?t=1) | | ...still looking for this... 
+| [JACK](https://www.instagram.com/p/CL6u-JKhTtm/?igshid=mhha9nhz7l4g) [READY](https://www.instagram.com/p/CL6wVkrhJ81/?igshid=1742hz0d9lmsm) | [FVCR Sampler at 10s](https://youtu.be/E7R11S-LjlM?t=1) | | ...still looking for this... 
 
 ### Atlas
 #### Atlas Video Logo 00:00:00
