@@ -9,7 +9,7 @@ Version studied: 20200531 (Archive), Length: 01:27:09, Contents:
 
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [FOR-BIDDEN](https://www.instagram.com/p/CKcZ4CVhr6R/?igshid=vwh89jlxfuq7) | [Ocean Shores Copyright](https://youtu.be/E7R11S-LjlM?t=88) | Voiceover description | 
+|  | [[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 
 | [Harry Look](https://www.instagram.com/p/CKKZUo7B6iw) | [Ninja Terminator at 73:08](https://youtu.be/wQW0_rBq5RQ?t=4388) | [Steve Hillage - Crystal City](https://www.youtube.com/watch?v=WwSfPSoubIE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=34) | [Notes from Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-758284119) 1. |
 | [EZ Movie](https://www.instagram.com/p/CKKZeSmhBZD) | [National EZ Movie til 0:30](https://www.youtube.com/watch?v=_bZYsYmowdQ) | ? | [It even plays pre-recorded tapes!](https://github.com/ern2150/FVCR/issues/6#issuecomment-758881472) |
 [train robot](https://www.instagram.com/p/CLCG9ZRh4rF/?igshid=hjbc2y4pazve) [toy](https://www.instagram.com/p/CLCHRWzBh6D/?igshid=10fx0mmsuhx3i) | [Bandai DX Chogokin Grandliner ad](https://vimeo.com/455771737) |  
