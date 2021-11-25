@@ -9,7 +9,7 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 |  | [[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 
-| [Original](https://www.instagram.com/p/CKcadHmh51-/?igshid=1mflwrolapnmu) |[Original video logo](https://youtu.be/Y4f0n_kZar4) | [Space - Just Blue](https://www.youtube.com/watch?v=kLbU6sEm9iE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=68) |  
+|  | [[Vortex#Original]] 
 | [VIDEWO](https://www.instagram.com/p/CKcat7dhMaT/?igshid=1iz8s2dzgwbgw) | [MegaKidsTV episode 19900805 at 4:13](https://youtu.be/1sySLj8MTg8?t=253) | [LINDBERG - Rush Life](https://open.spotify.com/track/2Dn1N4ZXHjrH5mVOS5EHCS?si=LfiNkhuuR7W3g4ndA6Lx5A) | 
 | [Olympic](https://www.instagram.com/p/CKcb1XuBu6m/?igshid=3ihwo31tkxe6) | [Olympic video logo](https://youtu.be/fKASB65a1As) | [Jean-Michel Jarre - Orient Express](https://www.youtube.com/watch?v=urwcXKY91y0&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=61) | 
 | [Hang Lung wave](https://www.instagram.com/p/CKccGpLBsjg/?igshid=1t8n4vk639u6m) |[Ocean Shores video logo wave](https://youtu.be/2jueU05oleU) | | [This is an Ocean Shores presentation.](https://github.com/ern2150/FVCR/issues/6#issuecomment-758707177) |
