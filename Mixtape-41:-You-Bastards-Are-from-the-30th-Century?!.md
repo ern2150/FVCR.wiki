@@ -35,7 +35,7 @@ Screenshots | Video Source | Music Source | Notes
 [Shadow Car Assassin](https://www.instagram.com/p/CL7K9laBVtY/?igshid=18i6unkrt3m9b) | [Unknown IFD?](?) |   | 00:16:53.699
 |  | [[Vortex#MY HERT]] |  | 00:17:37.800
 [Wat doe jij hier](https://www.instagram.com/p/CL7SEXSh0j0/?igshid=94k9mn3m50yb) | [Ninja Warriors from Beyond at 35:41](https://youtu.be/teJ48iWUO48?t=2141) |   | 00:19:00.800
-[GONG SHIN](https://www.instagram.com/p/CKcb89GB4dU/?igshid=1wbmtedbncwto) | [Ocean Shores video logo serpent](https://youtu.be/ETMZBuCew0o?t=16) |   | 00:19:19.433
+|  | [[Common Sources: Ocean Shores#Vortex GONG SHIN]] |   | 00:19:19.433
 |  | [[Common Sources: Ultraman 80 (1980)#GET MAD]] |   | 00:19:23.899
 |  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#credits]] | | 00:20:53.733
 [Hang Lung wave](https://www.instagram.com/p/CKccGpLBsjg/?igshid=1t8n4vk639u6m) |[Ocean Shores video logo wave](https://youtu.be/2jueU05oleU) |   | 00:22:42.499
