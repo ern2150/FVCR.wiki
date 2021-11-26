@@ -20,7 +20,7 @@ Sesame Street Goons | [Skinny Tiger, Fatty Dragon at 10:59](https://youtu.be/-MZ
 |  | [[Vortex#Zodiac]] 
 Cupid or Killer | Evil Cat at ?? 
 |  | [[Vortex#MY HERT]]
-| [SAMWON](https://www.instagram.com/p/CKcbR9Vhh9E/?igshid=1t0ie5r08o7e2) | [Samwon video logo](https://youtu.be/nXDboCSSQes?t=52) |
+|  | [[Vortex#Samwon]] 
 Angry Title | [Angry Ranger Credits](https://ok.ru/video/1768313653895)
 Always Good | [Always Good Film logo](https://youtu.be/bTTDqX1FxxM) | [Kiss - Fanfare](https://www.youtube.com/watch?v=CLghcXJWSGw&t=45s)
 Broad Strokes | [Three Swordsmen Credits](https://www.youtube.com/watch?v=Txw_22dxc70)
