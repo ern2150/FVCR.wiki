@@ -11,7 +11,7 @@ Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
 |  | [[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 
 |  | [[Vortex#Original]] 
-| [Olympic](https://www.instagram.com/p/CKcb1XuBu6m/?igshid=3ihwo31tkxe6) | [Olympic video logo](https://youtu.be/fKASB65a1As) | [Jean-Michel Jarre - Orient Express](https://www.youtube.com/watch?v=urwcXKY91y0&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=61) |
+|  | [[Vortex#Olympic]]
 | [Ocean Shores Wave](https://www.instagram.com/p/CKccGpLBsjg/?igshid=34il5p8u9s5x) | [Ocean Shores video logo wave](https://youtu.be/2jueU05oleU) |
 | [George Joseph Lai Lucas](https://www.instagram.com/p/CKccNEAhrmS/?igshid=1sosetkr7eaxv) | [IFD Films and Arts logo](https://youtu.be/XZJ7GwmVTfk) | | [Star Wars song?](https://github.com/ern2150/FVCR/issues/6#issuecomment-758762250) |
 | [Owwoooooo](https://www.instagram.com/p/CKcc67BBx6U/?igshid=dh8nx2kbi2i9) | [Caution video logo](https://www.youtube.com/watch?v=5jIHPATiziY) |
