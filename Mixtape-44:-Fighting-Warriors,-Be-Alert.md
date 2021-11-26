@@ -31,7 +31,7 @@ Super Class | [Super Class Production logo](https://www.youtube.com/watch?v=FPFL
 Beam me up | [Saga of the Phoenix at 7:36](https://youtu.be/nDPOYV-wSII?t=456)
 |  | [[Common Sources: Golden Harvest#Vortex Big G]]
 Big Fan | [China Dragon 1995 at 14:06](https://youtu.be/OtGvBcuRUa4?t=846) | | [中國龍](http://hkmdb.org/db/movies/view.mhtml?id=7969&display_set=eng)
-| [Olympic](https://www.instagram.com/p/CKcb1XuBu6m/?igshid=3ihwo31tkxe6) | [Olympic video logo](https://youtu.be/fKASB65a1As) | [Jean-Michel Jarre - Orient Express](https://www.youtube.com/watch?v=urwcXKY91y0&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=61) |
+|  | [[Vortex#Olympic]]
 Painful Disco | [Angry Ranger ~10:15](https://ok.ru/video/1768313653895)
 |  | [[Vortex#Goodtimes]] |
 Palatial Pipe | [China Dragon 1995 at 27:56](https://youtu.be/OtGvBcuRUa4?t=1676)
