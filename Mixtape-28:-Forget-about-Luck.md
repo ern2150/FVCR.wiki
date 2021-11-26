@@ -70,6 +70,6 @@ Version 20200423 (Archive) Length: 01:08:50, contents:
 | [Bottom Gap (Mike Abbott) storms the gate](https://www.instagram.com/p/CKkRjI9hrpp/?igshid=4xt32o28cur7) | [Rage of a Ninja at 83:55](https://archive.org/details/godfreyhoninjacollectionpart6/rage+of+the+ninja.avi?start=5035) |
 | 10y l8r |
 |  | [[Common Sources: Official Exterminator 4 - Goddess Mission (1988)#Mike Scream Floats]]
-| [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | [NICE BOATS in Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759111613) |
+|  | [[Vortex#Seaside]]
 |  | [[Common Sources: Official Exterminator 4 - Goddess Mission (1988)#Fila Fight]]
 | [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  [in all mixtapes including 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759873793) |
