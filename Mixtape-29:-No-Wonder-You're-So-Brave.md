@@ -62,7 +62,7 @@ See the world through Amber glasses | ?? | "My boss doesn't like nosey guys"
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 |  | [[Common Sources: Ninja Showdown (1986)#Purple ninjas spot Gordon]]
 Sheriff on the Beach | [[Common Sources: Space Sheriff Shaider (1984)#Sheriff in the Twilight]]
-| [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | [NICE BOATS in Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759111613) |
+|  | [[Vortex#Seaside]]
 Gettin Shiggy widdit, egg | [[Common Sources: Space Sheriff Shaider (1984)#Shiggy]]
 Egg goes POP | [Invasion of the Robot Dinosaurs at 1:35](https://youtu.be/Xuj5v1bpCO4?t=95)
 T-Rex v Triceratops | [The Last Dinosaur 1977 at 49:09](https://archive.org/details/TheLastDinosaur_201701?start=2949)
