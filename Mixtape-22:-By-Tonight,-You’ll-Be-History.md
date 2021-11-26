@@ -14,7 +14,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 |  | [[Vortex#Zodiac]] 
 |  | [[Vortex#Samwon]] 
 [VISAO Check](https://www.instagram.com/p/CMNb8NTBm9e/?igshid=14sj20lw3daw2) | [VISÃO VIDEO apresenta](https://youtu.be/we3K4KtmQzw) | 
-| [PRESENTEERT](https://www.instagram.com/p/CKcbYxfhfNz/?igshid=apz90e198emj) | [ARPA video logo](https://youtu.be/o4bV5mC1QTU) | [Network Music Ensemble - Determination](https://www.youtube.com/watch?v=OfBR2Z3cggk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=5) |
+|  | [[Vortex#ARPA]] 
 |  | [[Vortex#Astral]]
 | [GOLDEN HARVEST](https://www.instagram.com/p/CKcbfpOBvoG/?igshid=16a1nxsn55ip0) | [Golden Harvest video logo](https://youtu.be/r22oFniTuQ0?t=97) | Joseph Koo - Golden Harvest | Artist: [Joseph Koo](https://en.wikipedia.org/wiki/Joseph_Koo) |
 |  | [[Vortex#Bhanu]]
