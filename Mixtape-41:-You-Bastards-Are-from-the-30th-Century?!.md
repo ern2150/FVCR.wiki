@@ -59,7 +59,7 @@ Screenshots | Video Source | Music Source | Notes
 [CM Satellite Dish](https://www.instagram.com/p/CL7WE_tBKY7/?igshid=1uc63mwhjvpok) | [JOTX Commercial block Satellite, Weather Slate, Cruise](https://archive.org/details/JPCM_51_1988?start=907) |   | 00:33:19.633
 [CM Slate](https://www.instagram.com/p/CL7WOApBZsR/?igshid=4adyhqe16uzf) | [Slate]() |   | 00:33:49.533
 [CM Cruise](https://www.instagram.com/p/CL7WV8lh6wK/?igshid=vt87w0vojatu) | [Cruise]() |   | 00:33:54.499
-[Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | 00:34:47.000
+|  | [[Vortex#Seaside]] | | 00:34:47.000
 [Nature Confrontation](https://www.instagram.com/p/CL7XCc_B3ab/?igshid=18j4bjjxn6156) | [Super Power at 32:05](https://youtu.be/zxqrSmkKkUk?t=1925) |   | 00:36:04.899
 |  | [[Vortex#CHAMP]] |  | 00:39:45.200
 |  | [[Common Sources: Ninja the Protector (1986)#Dining Room Fight]] |  | 00:40:00.166
