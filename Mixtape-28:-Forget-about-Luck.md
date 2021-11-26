@@ -18,7 +18,7 @@ Version 20200423 (Archive) Length: 01:08:50, contents:
 |  | [[Vortex#ARPA]] 
 |  | [[Common Sources: Golden Harvest#Vortex Big G]]
 |  | [[Vortex#Bhanu]]
-| [Olympic](https://www.instagram.com/p/CKcb1XuBu6m/?igshid=3ihwo31tkxe6) | [Olympic video logo](https://youtu.be/fKASB65a1As) | [Jean-Michel Jarre - Orient Express](https://www.youtube.com/watch?v=urwcXKY91y0&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=61) | 
+|  | [[Vortex#Olympic]]
 | [Sea serpent (Gong Shin)](https://www.instagram.com/p/CKcb89GB4dU/?igshid=1xzhj4qd2nodj) | [Ocean Shores video logo serpent](https://youtu.be/ETMZBuCew0o?t=16) | | Hi, I’m Gong Shin |
 | [Hang Lung wave](https://www.instagram.com/p/CKccGpLBsjg/?igshid=1t8n4vk639u6m) |[Ocean Shores video logo wave](https://youtu.be/2jueU05oleU) | | [This is an Ocean Shores presentation.](https://github.com/ern2150/FVCR/issues/6#issuecomment-758707177) |
 | [George Joseph Lai Lucas](https://www.instagram.com/p/CKccNEAhrmS/?igshid=1sosetkr7eaxv) | [IFD Films and Arts logo](https://youtu.be/XZJ7GwmVTfk) | | [Star Wars song?](https://github.com/ern2150/FVCR/issues/6#issuecomment-758762250) |
