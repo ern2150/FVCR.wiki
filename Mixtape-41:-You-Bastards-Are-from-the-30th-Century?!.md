@@ -38,7 +38,7 @@ Screenshots | Video Source | Music Source | Notes
 |  | [[Common Sources: Ocean Shores#Vortex GONG SHIN]] |   | 00:19:19.433
 |  | [[Common Sources: Ultraman 80 (1980)#GET MAD]] |   | 00:19:23.899
 |  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#credits]] | | 00:20:53.733
-[Hang Lung wave](https://www.instagram.com/p/CKccGpLBsjg/?igshid=1t8n4vk639u6m) |[Ocean Shores video logo wave](https://youtu.be/2jueU05oleU) |   | 00:22:42.499
+|  | [[Common Sources: Ocean Shores#Vortex Ocean Wave]] |   | 00:22:42.499
 |  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#bus window stunt]] | | 00:23:10.000
 [George Joseph Lai Lucas](https://www.instagram.com/p/CKccNEAhrmS/?igshid=1sosetkr7eaxv) | [IFD Films and Arts logo](https://youtu.be/XZJ7GwmVTfk) |   | 00:24:30.666
 [Ninja Teleports Clothes](https://www.instagram.com/p/CL7TjPPBvYF/?igshid=28rvk2nbgbry) | [Ninja Warriors from Beyond at 29:03 (featuring Danny Raisebeck)](https://youtu.be/teJ48iWUO48?t=1743) |   | 00:24:48.266
