@@ -40,7 +40,7 @@ Screenshots | Video Source | Music Source | Notes
 |  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#credits]] | | 00:20:53.733
 |  | [[Common Sources: Ocean Shores#Vortex Ocean Wave]] |   | 00:22:42.499
 |  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#bus window stunt]] | | 00:23:10.000
-[George Joseph Lai Lucas](https://www.instagram.com/p/CKccNEAhrmS/?igshid=1sosetkr7eaxv) | [IFD Films and Arts logo](https://youtu.be/XZJ7GwmVTfk) |   | 00:24:30.666
+|  | [[Vortex#IFD]] |   | 00:24:30.666
 [Ninja Teleports Clothes](https://www.instagram.com/p/CL7TjPPBvYF/?igshid=28rvk2nbgbry) | [Ninja Warriors from Beyond at 29:03 (featuring Danny Raisebeck)](https://youtu.be/teJ48iWUO48?t=1743) |   | 00:24:48.266
 [LSD Thai](https://www.instagram.com/p/CKccdwqhtsa/?igshid=1pfrqrnpga15m) | [Chaiyo video logo](https://www.youtube.com/watch?v=YSEqk5rEVkY) |   | 00:26:04.366
 [Title Drop](https://www.instagram.com/p/CL7Usi6h3i8/?igshid=16tq3wokofan0) | [Timeranger ep 2 at ?](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) |   | 00:26:28.533
