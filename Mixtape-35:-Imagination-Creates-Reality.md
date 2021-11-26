@@ -31,7 +31,7 @@ Screenshots | Video Source | Music Source | Notes
 |  | [[Vortex#Olympic]]
 [Hi, Laurie](https://www.instagram.com/p/CMxPiDvBlC0/) | [Laurie Anderson - O Superman video](https://youtu.be/Vkfpi2H8tOE) | [Laurie Anderson - O Superman (spotify)](https://open.spotify.com/track/421Gp1eSmOIcD6alTWowFR?si=7a87d7e067eb46fd)
 |  | [[Common Sources: Ocean Shores#Vortex GONG SHIN]]
-| [Ocean Shores Wave](https://www.instagram.com/p/CKccGpLBsjg/?igshid=34il5p8u9s5x) | [Ocean Shores video logo wave](https://youtu.be/2jueU05oleU) |
+|  | [[Common Sources: Ocean Shores#Vortex Ocean Wave]]
 | [George Joseph Lai Lucas](https://www.instagram.com/p/CKccNEAhrmS/?igshid=1sosetkr7eaxv) | [IFD Films and Arts logo](https://youtu.be/XZJ7GwmVTfk) | | [Star Wars song?](https://github.com/ern2150/FVCR/issues/6#issuecomment-758762250) |
 | [JM Chair](https://www.instagram.com/p/CKccU6bhk5n/?igshid=e366z5odmkqt) | [Johnny Mak video logo](https://youtu.be/2-zVMuj9yRU?t=19) |
 | [LSD Thai](https://www.instagram.com/p/CKccdwqhtsa/?igshid=1pfrqrnpga15m) | [Chaiyo video logo](https://www.youtube.com/watch?v=YSEqk5rEVkY) | | TaTe |
