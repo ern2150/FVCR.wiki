@@ -244,7 +244,7 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 #### VIDEO ZINE MILK
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [FUN](https://www.instagram.com/p/CL7VFBXh0BY/) | ??
+| [FUN](https://www.instagram.com/p/CL7VFBXh0BY/) | ?? | ?? | Troll, McPhee, Mr. Harvey from Video Zine Milk by Barr |
 
 ### CHAMP
 ### ASACO
