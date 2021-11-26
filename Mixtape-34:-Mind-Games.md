@@ -44,9 +44,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 | [SCF](https://www.instagram.com/p/CLWwM-Hh8fj/?igshid=1rh8qhhyecrgr) | [Shochiku CBS Fox video logo](https://youtu.be/jvhAUcVUNpg) |
 | [Owwoooooo](https://www.instagram.com/p/CKcc67BBx6U/?igshid=dh8nx2kbi2i9) | [Caution video logo](https://www.youtube.com/watch?v=5jIHPATiziY) |
 [Mid-Atlantic Championship Wrestling](https://www.instagram.com/p/CMc4co_BnLx/) | [MACW 19831105 intro](https://youtu.be/djTefR_iZgE?t=12) | [Seymour Milton - Manila Skies](https://www.youtube.com/watch?v=dy7yX2gA2_g&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=281)
-| [A B Collection](https://www.instagram.com/p/CKcdKjkBjQ9/?igshid=lu3zaobhz3hb) | [A B Collection copyright and video logo](https://youtu.be/TVZ3yECTwT0) | [Buckaroo Banzai end titles](https://www.youtube.com/watch?v=8MqJ3iGBdOo&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=10) |
-| [TWE](https://www.instagram.com/p/CKcdQgrBN3B/?igshid=1dphrpkusk240) | [TransWorldEntertainment video logo](https://youtu.be/v2VXgdAvVi4) |
-| [EMOTION](https://www.instagram.com/p/CKcdWdXBL97/?igshid=6z6ev9pm0byo) | [Emotion video logo](https://www.youtube.com/watch?v=CqasQ2W-0Iw) |
+|  | [[Vortex#A B Collection]]
+|  | [[Vortex#TWE]]
+|  | [[Vortex#EMOTION]]
 |  | [[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]] |  
 |  | [[Vortex#2YL8RHK]] ​|  
 |  | [[Vortex#HONG KONG]] ​|  
