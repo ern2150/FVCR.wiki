@@ -30,7 +30,7 @@ Screenshots | Video Source | Music Source | Notes
 [Nature Practice](https://www.instagram.com/p/CL7J4P4Bk9r/?igshid=8kfxg06gen6b) | [Super Power at 43:46](https://youtu.be/zxqrSmkKkUk?t=2626) |   | 00:09:00.633
 |  | [[Vortex#Bhanu]] |   | 00:09:11.667
 [Nature Full](https://www.instagram.com/p/CL7KLRCBeRw/?igshid=u8y7xyiemv1v) | [Super Power at 43:46](https://youtu.be/zxqrSmkKkUk?t=2626) | [Ten Commandments Theme](https://youtu.be/1lPCFW-LNMQ) | 00:09:48.800
-[Olympic](https://www.instagram.com/p/CKcb1XuBu6m/?igshid=3ihwo31tkxe6) | [Olympic video logo](https://youtu.be/fKASB65a1As) | [Jean-Michel Jarre - Orient Express](https://www.youtube.com/watch?v=urwcXKY91y0&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=61) | 00:12:51.966
+|  | [[Vortex#Olympic]] | | 00:12:51.966
 [Cemetery Hostage Corridor](https://www.instagram.com/p/CL7KzQPhM1I/?igshid=1qvgn36tnns4o) | [Ninja Warriors from Beyond at 25:15](https://youtu.be/teJ48iWUO48?t=1515) | [Tangerine Dream - Horizon](https://youtu.be/I5x7wK7GDUs?t=910) | 00:13:02.099
 [Shadow Car Assassin](https://www.instagram.com/p/CL7K9laBVtY/?igshid=18i6unkrt3m9b) | [Unknown IFD?](?) |   | 00:16:53.699
 |  | [[Vortex#MY HERT]] |  | 00:17:37.800
