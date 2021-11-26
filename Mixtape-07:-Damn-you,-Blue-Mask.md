@@ -8,7 +8,7 @@ Version 20191105 (Archive) Length: 01:32:44, contents:
 
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Harry Look](https://www.instagram.com/p/CKKZUo7B6iw) | [Ninja Terminator at 73:08](https://youtu.be/wQW0_rBq5RQ?t=4388) | [Steve Hillage - Crystal City](https://www.youtube.com/watch?v=WwSfPSoubIE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=34) | [Notes from Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-758284119) 1. |
+|  | [[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]]
 | [EZ Movie](https://www.instagram.com/p/CKKZeSmhBZD) | [National EZ Movie til 0:30](https://www.youtube.com/watch?v=_bZYsYmowdQ) | ? | [It even plays pre-recorded tapes!](https://github.com/ern2150/FVCR/issues/6#issuecomment-758881472) |
 | [Modular VCR](https://www.instagram.com/p/CKKZlr2hfyq) | [Hitachi Portable](https://archive.org/details/CM_Hitachi_Portable_VCR_1983) | ? | Instrumental Song is kinda GoLion-y |
 | [Boombox commercial brief](https://www.instagram.com/p/CKKZ3U4BUvz) | [Vibration](https://youtu.be/hYB-uumFAnE?t=955) | [Timothy B. Schmit - So in Love](https://www.youtube.com/watch?v=Q-TRYvuQz-g&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=71) | |
