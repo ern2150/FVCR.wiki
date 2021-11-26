@@ -14,7 +14,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 |  | [[Common Sources: Madballs#Vortex Lawn Ornaments]]
 |  | [[Vortex#Original]] 
 |  | [[Common Sources: MegaKidsTV#Vortex VIDEWO]]
-| [ZODIAC](https://www.instagram.com/p/CKca-ZDhEL7/?igshid=1gfzbk6bx2xuz) | [Zodiac video logo](https://youtu.be/r3TTGFfBV2E) | [War of the Worlds Musical - Eve of the War](https://www.youtube.com/watch?v=WsPoCMDEWeE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=70) | ME TO NOMO | 
+|  | [[Vortex#Zodiac]] 
 [World Wide Wrestling](https://www.instagram.com/p/CMc3UpjBFxm) | [NWA WWW 19860802 (first use of this theme)](https://www.youtube.com/watch?v=GVFIslTQjlc&list=PL8nGDVt1GoAST_Nfvwsj3cXYR6M-cJUbu&index=36) | [World Wide Wrestling 1986 Theme Full](https://www.youtube.com/watch?v=tTDmHN-_ytc) | 
 |  | [[Common Sources: Dr. Slump Arale Chan (1981)#Lariato]],[[Common Sources: Dr. Slump Arale Chan (1981)#Intro]]
 | [Purple Q?6? (Samwon)](https://www.instagram.com/p/CKcbR9Vhh9E/?igshid=12mjhwpbo9h9n) | [Samwon video logo](https://youtu.be/nXDboCSSQes?t=52) [Alternate source](https://youtu.be/ZEsdSAv8Eb0?t=1537) | Music also in [D&S International Logo](https://www.youtube.com/watch?v=nlZkIFosZhg) | [Mixtape 17 notes](https://github.com/ern2150/FVCR/issues/5#issuecomment-753680937) | 
