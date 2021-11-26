@@ -43,7 +43,7 @@ Screenshots | Video Source | Music Source | Notes
 [Kiseki](https://www.instagram.com/p/CMxSeUdBIzb/) [KiSSy](https://www.instagram.com/p/CMxSiM_BBd7/) | [Kiseki Films, KSS Films](https://youtu.be/Usl8Gzhxqis)
 | [Rapi Films](https://www.instagram.com/p/CLWvnc6B-J4/) | [Rapi Films logo](https://youtu.be/Q0MMgzEwoKY) |
 [BIGFOOT](https://www.instagram.com/p/CMzV91UhpV7/) | [Monster Trucks in Action at 26:48](archive.org/details/MonsterTrucksInAction?start=1608) (Thanks, FlemishDog!) [Bigfoot in Action (alt title) at 25:22](https://youtu.be/XJ87MnsP5bY?t=1522) (Has music ID)
-| [FUN](https://www.instagram.com/p/CL7VFBXh0BY/) | [(recurring)]() | | Troll, McPhee, Mr. Harvey from Video Zine Milk by Barr |
+|  | [[Vortex#FUN]] 
 |  | [[Vortex#Goodtimes]] |
 | [SCF](https://www.instagram.com/p/CLWwM-Hh8fj/?igshid=1rh8qhhyecrgr) | [Shochiku CBS Fox video logo](https://youtu.be/jvhAUcVUNpg) |
 | [Owwoooooo](https://www.instagram.com/p/CKcc67BBx6U/?igshid=dh8nx2kbi2i9) | [Caution video logo](https://www.youtube.com/watch?v=5jIHPATiziY) |
