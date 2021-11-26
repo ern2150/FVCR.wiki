@@ -67,7 +67,7 @@ Screenshots | Video Source | Music Source | Notes
 |  | [[Common Sources: Ninja the Protector (1986)#Floating Gun]] |  | 00:42:54.299
 |  | [[Vortex#EMOTION]] |   | 00:44:20.099
 [Providus](https://www.instagram.com/p/CL7Yao8hkGx/?igshid=1a5v1kr9ad738) | [TimeRangers Episode 2 at ?](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) |   | 00:44:39.966
-[YE-](https://www.instagram.com/p/CLWxIN-BzYa/?igshid=1fiquje6ykx5u) | [Ninja Kids (and the Samurai Sword)](https://www.youtube.com/watch?v=wbWXIPadaY0) |   | 00:46:15.366
+|  | [[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]] |   | 00:46:15.366
 |  | [[Common Sources: Ninja the Protector (1986)#Fancy Dress]] |  | 00:46:53.699
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]] |   | 00:47:32.699
 |  | [[Vortex#HONG KONG]] |   | 00:47:35.133
