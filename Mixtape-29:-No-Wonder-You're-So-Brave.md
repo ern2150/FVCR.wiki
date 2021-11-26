@@ -37,7 +37,7 @@ Version 20200501* (Archive) Length: 01:04:43, contents:
 Brews and Satellite Views | [Terrorvision at 6:55](https://youtu.be/F_5TUg9GOCo?t=415)
 Open the Strange Realm | [[Common Sources: Space Sheriff Shaider (1984)#Vortex Open the Strange Realm]]
 Terror from above | [Terrorvision at 7:34](https://youtu.be/F_5TUg9GOCo?t=454)
-| [2y l8r HK](https://www.instagram.com/p/CKeGNCAhLcy/?igshid=l4xhzojgz1pl) |
+|  | [[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]]
 | [Harry Look](https://www.instagram.com/p/CKKZUo7B6iw) | [Ninja Terminator at 73:08](https://youtu.be/wQW0_rBq5RQ?t=4388) | [Steve Hillage - Crystal City](https://www.youtube.com/watch?v=WwSfPSoubIE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=34) | [Notes from Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-758284119) 1. |
 | [Man in a Robot Suit?](https://www.instagram.com/p/CKcei9RBvIo/?igshid=1vszp5cyg3akl) | [Asimov’s Robots VHS commercial](https://youtu.be/z6r5o8csocE) |
 | [THEN](https://www.instagram.com/p/CKcep5vBR2X/?igshid=1v1ifmh08su17) | [National Video Recorder demonstration at 2:06](https://youtu.be/MJAUqovXhTA?t=126) | | [press the play button music?](https://github.com/ern2150/FVCR/issues/6#issuecomment-758286284) |
@@ -48,7 +48,8 @@ Terror Vortex | [Terrorvision at 15:31](https://youtu.be/F_5TUg9GOCo?t=931)
 | [Scamlord Sylver](https://www.instagram.com/p/CKcfbOShgA1/?igshid=1wzp1xt2eld84) | [Marshall Sylver's Self Hypnosis at 0:20](https://youtu.be/SGdpvqLNYfI?t=20) | 
 | | [[Common Sources: Orochi (1994)#Vortex Chikara]] |
 | [Ninja Hill](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=xvot8t4p17kw), [Please Rise](https://www.instagram.com/p/CKcgifdB-L_/?igshid=1psryebf4tl5i) | [Ninja Kill at 83:56](https://youtu.be/_WN2sK0Jhz8?t=5036) | [Windham Hill Artists - Epilogue and Hymn](https://www.youtube.com/watch?v=mOa6Xl4Ep4I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=31) | 
-| [LATE STEVE](https://www.instagram.com/p/CKfZ2--hl9B/?igshid=133o80u5nsgqx) | [Ninja Commandments at 45:47](https://youtu.be/gaT6a9p5eFk?t=2747) |
+|  | [[Common Sources: Ninja Squad (1986)#Vortex 10 YEARS LATER]]
+|  | [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]]
 |  | [[Common Sources: Ninja American Warrior (1987)#Cardiac]]
 |  | [[Vortex#MY HERT]] |  | Interrupted...
 |  | [[Common Sources: Ninja American Warrior (1987)#Faker]]
