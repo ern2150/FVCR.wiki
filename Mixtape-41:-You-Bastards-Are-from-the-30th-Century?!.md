@@ -18,7 +18,7 @@ Screenshots | Video Source | Music Source | Notes
 [Meaningful Zooms](https://www.instagram.com/p/CL6zBgJBpTo/?igshid=1tsgseo1ljxuf) | [Ninja Warriors from Beyond at 78:03](https://youtu.be/teJ48iWUO48?t=4683) |   | 00:02:45.866
 |  | [[Common Sources: MegaKidsTV#Vortex VIDEWO]] | | 00:02:56.533
 |  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#boots]] | | 00:03:18.600
-[ZODIAC](https://www.instagram.com/p/CKca-ZDhEL7/?igshid=1gfzbk6bx2xuz) | [Zodiac video logo](https://youtu.be/r3TTGFfBV2E) | [War of the Worlds Musical - Eve of the War](https://www.youtube.com/watch?v=WsPoCMDEWeE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=70) | 00:03:41.000
+|  | [[Vortex#Zodiac]] | | 00:03:41.000
 |  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#Gordon v Blue Suit]] | 00:04:24.800
 [SAMWON](https://www.instagram.com/p/CKcbR9Vhh9E/?igshid=1t0ie5r08o7e2) | [Samwon video logo](https://youtu.be/nXDboCSSQes?t=52) |   | 00:04:52.933
 [Kamen Amazon End Credits](https://www.instagram.com/p/CL7IpTFht6P/?igshid=ebg15xujf3qd) | [Kamen Amazon End Credits](https://youtu.be/lUIq-FIQ0oA?t=1411) | [Kamen Rider Amazon Theme](https://youtu.be/wYHDAf6xidA) | 00:05:14.600
