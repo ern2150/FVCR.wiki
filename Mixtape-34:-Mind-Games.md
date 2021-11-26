@@ -26,7 +26,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 |  | [[Common Sources: Golden Harvest#Vortex Big G]]
 |  | [[Vortex#Bhanu]]
 |  | [[Vortex#Olympic]]
-| [Hi I'm Gong Shin](https://www.instagram.com/p/CKcb89GB4dU/?igshid=w1uk2lvbsa2j) | [Ocean Shores video logo serpent at 0:16](https://youtu.be/ETMZBuCew0o?t=16) |
+|  | [[Common Sources: Ocean Shores#Vortex GONG SHIN]]
 | [Ocean Shores Wave](https://www.instagram.com/p/CKccGpLBsjg/?igshid=34il5p8u9s5x) | [Ocean Shores video logo wave](https://youtu.be/2jueU05oleU) |
 | [George Joseph Lai Lucas](https://www.instagram.com/p/CKccNEAhrmS/?igshid=1sosetkr7eaxv) | [IFD Films and Arts logo](https://youtu.be/XZJ7GwmVTfk) | | [Star Wars song?](https://github.com/ern2150/FVCR/issues/6#issuecomment-758762250) |
 [Golden Ninja Warrior](https://www.instagram.com/p/CMc3xJohoQ9/) | [Golden Ninja Warrior titles](https://youtu.be/lOTmB9E127c) | [LOUDNESS - ERUPTION](https://youtu.be/mfp5BekJ9FE) 
