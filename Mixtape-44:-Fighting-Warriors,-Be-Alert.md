@@ -42,7 +42,7 @@ Palatial Pipe | [China Dragon 1995 at 27:56](https://youtu.be/OtGvBcuRUa4?t=1676
 |  | [[Common Sources: Heavenly Legend (1999)#Come fly with me]]
 |  | [[Common Sources: Ocean Shores#Vortex Ocean Wave]]
 Green swirly becomes Sand Sinkhole | [Saga of the Phoenix at 26:19](https://youtu.be/nDPOYV-wSII?t=1579)
-| [Atlas](https://www.instagram.com/p/CKccp84Bq6B/?igshid=1sxzd5ns4zivr) | [atlas video logo](https://youtu.be/XXBxgg9C0AA) | [Space...Face?](https://youtu.be/S_btO0kAs8I?t=98) |
+|  | [[Vortex#atlas]]
 Follow Genie into Hell, freeze over | [Saga of the Phoenix at 28:04](https://youtu.be/nDPOYV-wSII?t=1684)
 |  | [[Vortex#Bhanu]]
 Sammo Freeze | [Skinny Tiger Fatty Dragon at 99:13](https://youtu.be/-MZPUTyqJ-Y?t=5953)
