@@ -19,7 +19,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 |  | [[Common Sources: Dr. Slump Arale Chan (1981)#Lariato]],[[Common Sources: Dr. Slump Arale Chan (1981)#Intro]]
 |  | [[Vortex#Samwon]] 
 [Spectrum Wrestling](https://www.instagram.com/p/CMc3mR6ByJd/) | [WWF Spectrum 19830219](https://www.youtube.com/watch?v=xLIl2pNHdIM) | [David Arnold & Simon Chamberlain - Afternoon TV](https://www.youtube.com/watch?v=g5UMj0rc-OY) | [Spectrum has had several themes...](https://xylotthemes.com/#!/themes/wwe/atthespectrum)
-| [PRESENTEERT](https://www.instagram.com/p/CKcbYxfhfNz/?igshid=apz90e198emj) | [ARPA video logo](https://youtu.be/o4bV5mC1QTU) | [Network Music Ensemble - Determination](https://www.youtube.com/watch?v=OfBR2Z3cggk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=5) |
+|  | [[Vortex#ARPA]] 
 | [Media Asia](https://www.instagram.com/p/CLWvDGkBFRB/?igshid=szpecng1k8c5) | [Media Asia Group video logo](https://youtu.be/p6Ol9qyDpBY) | 
 |  | [[Vortex#Noel]] | 
 | [Funky Toei](https://www.instagram.com/p/CLWvOvYBD5U/?igshid=deesmrtyzfqh) | [Doberman Cop 1977 til 0:17](https://youtu.be/A3D18qEvrl8) | 
