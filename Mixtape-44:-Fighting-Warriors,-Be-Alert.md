@@ -56,7 +56,7 @@ look back on this movie you didn't watch | [The Contract at 94:10](https://www.d
 exploding Rubik's cube | [Viz Video logo](https://youtu.be/fNfwaga0vWw)
 split this sword into titles | [Three Swordsmen 83:58](https://youtu.be/Txw_22dxc70?t=5038)
 I'll just hide in this haunted museum | [Unforgettable Fantasy at 43:34](https://youtu.be/aJBX77-CKBA?t=2614)
-| [YE-](https://www.instagram.com/p/CLWxIN-BzYa/?igshid=1fiquje6ykx5u) | [Ninja Kids (and the Samurai Sword)](https://www.youtube.com/watch?v=wbWXIPadaY0) |
+|  | [[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]]   
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]]
 |  | [[Vortex#HONG KONG]] |
 | [Harry Look](https://www.instagram.com/p/CKKZUo7B6iw) | [Ninja Terminator at 73:08](https://youtu.be/wQW0_rBq5RQ?t=4388) | [Steve Hillage - Crystal City](https://www.youtube.com/watch?v=WwSfPSoubIE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=34) | 
