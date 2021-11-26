@@ -47,7 +47,7 @@ Screenshots | Video Source | Music Source | Notes
 |  | [[Vortex#atlas]] | | 00:27:16.433
 [Golgom plot](https://www.instagram.com/p/CL7U1uEhdpg/?igshid=kkkiexdsxwd) | [Kamen Rider Black ep 39 at 7:07](https://archive.org/details/699FPJPSIVW6PFIIQUUAD?start=427) |   | 00:27:34.166
 |  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#Alphonse v Ho Van punks]] |   | 00:27:49.533
-[FUN](https://www.instagram.com/p/CL7VFBXh0BY/?igshid=1qp734rgy847c) | [Troll, McPhee, Mr. Harvey from Video Zine Milk by Barr]() |   | 00:28:20.266
+|  | [[Vortex#FUN]] |   | 00:28:20.266
 [Spider Melancholy Machine](https://www.instagram.com/p/CL7VLnvBAY9/?igshid=1rdpdpbwo0n9t) | [Spider-Man Japan End Credits](https://youtu.be/15MsMjKn_hI) |   | 00:28:39.133
 [A B Collection](https://www.instagram.com/p/CKcdKjkBjQ9/?igshid=lu3zaobhz3hb) | [A B Collection copyright and video logo](https://youtu.be/TVZ3yECTwT0) | [Buckaroo Banzai end titles](https://www.youtube.com/watch?v=8MqJ3iGBdOo&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=10) | 00:29:32.899
 [TWE](https://www.instagram.com/p/CKcdQgrBN3B/?igshid=1dphrpkusk240) | [TransWorldEntertainment video logo](https://youtu.be/v2VXgdAvVi4) |   | 00:30:23.066
