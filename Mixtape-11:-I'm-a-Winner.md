@@ -14,7 +14,7 @@ Version studied: 20191120 (Archive), Length: 01:30:47, contents:
 |  | [[Vortex#Original]] 
 |  | [[Common Sources: MegaKidsTV#Vortex VIDEWO]]
 |  | [[Vortex#Olympic]]
-| [Hang Lung wave](https://www.instagram.com/p/CKccGpLBsjg/?igshid=1t8n4vk639u6m) |[Ocean Shores video logo wave](https://youtu.be/2jueU05oleU) | | [This is an Ocean Shores presentation.](https://github.com/ern2150/FVCR/issues/6#issuecomment-758707177) |
+|  | [[Common Sources: Ocean Shores#Vortex Ocean Wave]]
 | [George Joseph Lai Lucas](https://www.instagram.com/p/CKccNEAhrmS/?igshid=1sosetkr7eaxv) | [IFD Films and Arts logo](https://youtu.be/XZJ7GwmVTfk) | | [Star Wars song?](https://github.com/ern2150/FVCR/issues/6#issuecomment-758762250) |
 | [Karaoke Penguin!](https://www.instagram.com/p/CKzm2Y3B0vV/) | [Panasonic J27 Demonstration at 0:21](https://youtu.be/BZbwQ_XYJLk?t=21) | [C MUSIC - Hallelujah Chorus](https://cmusic.jp/sounds/AL00541011/item_detail) | https://github.com/ern2150/FVCR/issues/6#issuecomment-757382973 1. |
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]]
