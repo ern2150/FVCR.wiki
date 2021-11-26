@@ -16,7 +16,7 @@ Version 20200501* (Archive) Length: 01:04:43, contents:
 |  | [[Vortex#Original]] 
 |  | [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 
 |  | [[Vortex#Zodiac]] 
-| [Purple Q?6? (Samwon)](https://www.instagram.com/p/CKcbR9Vhh9E/?igshid=12mjhwpbo9h9n) | [Samwon video logo](https://youtu.be/nXDboCSSQes?t=52) | | [Mixtape 17 notes](https://github.com/ern2150/FVCR/issues/5#issuecomment-753680937) |
+|  | [[Vortex#Samwon]] 
 | [PRESENTEERT](https://www.instagram.com/p/CKcbYxfhfNz/?igshid=apz90e198emj) | [ARPA video logo](https://youtu.be/o4bV5mC1QTU) | [Network Music Ensemble - Determination](https://www.youtube.com/watch?v=OfBR2Z3cggk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=5) |
 | [GOLDEN HARVEST](https://www.instagram.com/p/CKcbfpOBvoG/?igshid=16a1nxsn55ip0) | [Golden Harvest video logo](https://youtu.be/r22oFniTuQ0?t=97) | Joseph Koo - Golden Harvest | Artist: [Joseph Koo](https://en.wikipedia.org/wiki/Joseph_Koo) |
 |  | [[Vortex#Bhanu]]
