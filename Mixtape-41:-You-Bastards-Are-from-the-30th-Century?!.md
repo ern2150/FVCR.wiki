@@ -26,7 +26,7 @@ Screenshots | Video Source | Music Source | Notes
 |  | [[Vortex#ARPA]] | | 00:06:21.633
 |  | [[Common Sources: Voltes V (1977)#Opening]] | | 00:06:42.099
 [Cops Kill Time](https://www.instagram.com/p/CL7JZHwB2UJ/?igshid=14x0zk2o5tbh6) | [Timeranger episode 2 at ?](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) |   | 00:08:02.566
-[GOLDEN HARVEST](https://www.instagram.com/p/CKcbfpOBvoG/?igshid=16a1nxsn55ip0) | [Golden Harvest video logo](https://youtu.be/r22oFniTuQ0?t=97) | Joseph Koo - Golden Harvest | 00:08:35.366
+|  | [[Common Sources: Golden Harvest#Vortex Big G]] | | 00:08:35.366
 [Nature Practice](https://www.instagram.com/p/CL7J4P4Bk9r/?igshid=8kfxg06gen6b) | [Super Power at 43:46](https://youtu.be/zxqrSmkKkUk?t=2626) |   | 00:09:00.633
 |  | [[Vortex#Bhanu]] |   | 00:09:11.667
 [Nature Full](https://www.instagram.com/p/CL7KLRCBeRw/?igshid=u8y7xyiemv1v) | [Super Power at 43:46](https://youtu.be/zxqrSmkKkUk?t=2626) | [Ten Commandments Theme](https://youtu.be/1lPCFW-LNMQ) | 00:09:48.800
