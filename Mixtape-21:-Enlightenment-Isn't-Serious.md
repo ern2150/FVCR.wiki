@@ -25,8 +25,8 @@ Kodak scatter | [Kodak Video logo](https://youtu.be/v3L_D0l-o3s)
 [Domo allegro](https://www.instagram.com/p/CMNfSkzhT3-/?igshid=v4c6xqr0lq6x) | [DOMOVIDEO warning and logo](https://youtu.be/xexqAX2ZSEc) | [Isao Tomita - Allegro Marcato](https://youtu.be/ahpVVwF9QC8?t=15), [Isao Tomita - Close Encounters at 0:45](https://youtu.be/JMhnLWthfDY?t=45) |
 |  | [[Vortex#atlas]]
 | [Owwoooooo](https://www.instagram.com/p/CKcc67BBx6U/?igshid=dh8nx2kbi2i9) | [Caution video logo](https://www.youtube.com/watch?v=5jIHPATiziY) |
-| [A B Collection](https://www.instagram.com/p/CKcdKjkBjQ9/?igshid=lu3zaobhz3hb) | [A B Collection copyright and video logo](https://youtu.be/TVZ3yECTwT0) | [Buckaroo Banzai end titles](https://www.youtube.com/watch?v=8MqJ3iGBdOo&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=10) |
-| [EMOTION](https://www.instagram.com/p/CKcdWdXBL97/?igshid=6z6ev9pm0byo) | [Emotion video logo](https://www.youtube.com/watch?v=CqasQ2W-0Iw) |
+|  | [[Vortex#A B Collection]]
+|  | [[Vortex#EMOTION]]
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]]
 | [Harry Look](https://www.instagram.com/p/CKKZUo7B6iw) | [Ninja Terminator at 73:08](https://youtu.be/wQW0_rBq5RQ?t=4388) | [Steve Hillage - Crystal City](https://www.youtube.com/watch?v=WwSfPSoubIE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=34) | [Notes from Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-758284119) 1. |
 | [THEN](https://www.instagram.com/p/CKcep5vBR2X/?igshid=1v1ifmh08su17) | [National Video Recorder demonstration at 2:06](https://youtu.be/MJAUqovXhTA?t=126) | | [press the play button music?](https://github.com/ern2150/FVCR/issues/6#issuecomment-758286284) |
