@@ -31,9 +31,9 @@ Version 20200501* (Archive) Length: 01:04:43, contents:
 |  | [[Vortex#Hollywood Electric]] |
 |  | [[Vortex#5th Channel]] |
 | [Owwoooooo](https://www.instagram.com/p/CKcc67BBx6U/?igshid=dh8nx2kbi2i9) | [Caution video logo](https://www.youtube.com/watch?v=5jIHPATiziY) |
-| [A B Collection](https://www.instagram.com/p/CKcdKjkBjQ9/?igshid=lu3zaobhz3hb) | [A B Collection copyright and video logo](https://youtu.be/TVZ3yECTwT0) | [Buckaroo Banzai end titles](https://www.youtube.com/watch?v=8MqJ3iGBdOo&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=10) |
-| [TWE](https://www.instagram.com/p/CKcdQgrBN3B/?igshid=1dphrpkusk240) | [TransWorldEntertainment video logo](https://youtu.be/v2VXgdAvVi4) |
-| [EMOTION](https://www.instagram.com/p/CKcdWdXBL97/?igshid=6z6ev9pm0byo) | [Emotion video logo](https://www.youtube.com/watch?v=CqasQ2W-0Iw) |
+|  | [[Vortex#A B Collection]]
+|  | [[Vortex#TWE]]
+|  | [[Vortex#EMOTION]]
 Brews and Satellite Views | [Terrorvision at 6:55](https://youtu.be/F_5TUg9GOCo?t=415)
 Open the Strange Realm | [[Common Sources: Space Sheriff Shaider (1984)#Vortex Open the Strange Realm]]
 Terror from above | [Terrorvision at 7:34](https://youtu.be/F_5TUg9GOCo?t=454)
