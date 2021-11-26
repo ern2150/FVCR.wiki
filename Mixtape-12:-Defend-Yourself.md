@@ -13,7 +13,7 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 |  | [[Common Sources: MegaKidsTV#Vortex VIDEWO]]
 |  | [[Vortex#Olympic]]
 |  | [[Common Sources: Ocean Shores#Vortex Ocean Wave]]
-| [George Joseph Lai Lucas](https://www.instagram.com/p/CKccNEAhrmS/?igshid=1sosetkr7eaxv) | [IFD Films and Arts logo](https://youtu.be/XZJ7GwmVTfk) | | [Star Wars song?](https://github.com/ern2150/FVCR/issues/6#issuecomment-758762250) |
+|  | [[Vortex#IFD]]
 | [Karaoke Penguin!](https://www.instagram.com/p/CKzm2Y3B0vV/) | [Panasonic J27 Demonstration at 0:21](https://youtu.be/BZbwQ_XYJLk?t=21) | [C MUSIC - Hallelujah Chorus](https://cmusic.jp/sounds/AL00541011/item_detail) | https://github.com/ern2150/FVCR/issues/6#issuecomment-757382973 1. |
 | [KPLC NBC 7](https://www.instagram.com/p/CK7Twh_B3vH/) | [signoff id](https://youtu.be/UFrPUjgagEs?t=266) | [vangelis - spiral](https://youtu.be/I-0Z5D7eRh8) | How many watts oral? |
 | [Harry Look](https://www.instagram.com/p/CKKZUo7B6iw) | [Ninja Terminator at 73:08](https://youtu.be/wQW0_rBq5RQ?t=4388) | [Steve Hillage - Crystal City](https://www.youtube.com/watch?v=WwSfPSoubIE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=34) | [Notes from Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-758284119) 1. |
