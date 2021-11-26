@@ -35,7 +35,7 @@ Big Fan | [China Dragon 1995 at 14:06](https://youtu.be/OtGvBcuRUa4?t=846) | | [
 Painful Disco | [Angry Ranger ~10:15](https://ok.ru/video/1768313653895)
 |  | [[Vortex#Goodtimes]] |
 Palatial Pipe | [China Dragon 1995 at 27:56](https://youtu.be/OtGvBcuRUa4?t=1676)
-| [GONG SHIN](https://www.instagram.com/p/CKcb89GB4dU/?igshid=1wbmtedbncwto) | [Ocean Shores video logo serpent](https://youtu.be/ETMZBuCew0o?t=16) |
+|  | [[Common Sources: Ocean Shores#Vortex GONG SHIN]]
 |  | [[Common Sources: Heavenly Legend (1999)#Headscratcher]]
 |  | [[Vortex#Seaside]]
 |  | [[Vortex#GRANDO FAIR]]
