@@ -19,7 +19,7 @@ Screenshots | Video Source | Music Source | Notes
 |  | [[Common Sources: MegaKidsTV#Vortex VIDEWO]] | | 00:02:56.533
 |  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#boots]] | | 00:03:18.600
 |  | [[Vortex#Zodiac]] | | 00:03:41.000
-|  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#Gordon v Blue Suit]] | 00:04:24.800
+|  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#Gordon v Blue Suit]] | | 00:04:24.800
 [SAMWON](https://www.instagram.com/p/CKcbR9Vhh9E/?igshid=1t0ie5r08o7e2) | [Samwon video logo](https://youtu.be/nXDboCSSQes?t=52) |   | 00:04:52.933
 [Kamen Amazon End Credits](https://www.instagram.com/p/CL7IpTFht6P/?igshid=ebg15xujf3qd) | [Kamen Amazon End Credits](https://youtu.be/lUIq-FIQ0oA?t=1411) | [Kamen Rider Amazon Theme](https://youtu.be/wYHDAf6xidA) | 00:05:14.600
 [Time Gauntlet](https://www.instagram.com/p/CL7I0ZXhu1t/?igshid=1n8rkl0j043kb) | [TimeRangers Episode 2 after opening credits](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) |   | 00:06:02.600
