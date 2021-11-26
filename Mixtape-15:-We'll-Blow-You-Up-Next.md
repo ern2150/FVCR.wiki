@@ -22,7 +22,7 @@ Screenshots | Video Source | Music Source | Notes
 | [EZ Movie](https://www.instagram.com/p/CKKZeSmhBZD) | [National EZ Movie til 0:30](https://www.youtube.com/watch?v=_bZYsYmowdQ) | ? | [It even plays pre-recorded tapes!](https://github.com/ern2150/FVCR/issues/6#issuecomment-758881472) |
 | [Ninja Hill](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=xvot8t4p17kw), [Please Rise](https://www.instagram.com/p/CKcgifdB-L_/?igshid=1psryebf4tl5i) | [Ninja Kill at 83:56](https://youtu.be/_WN2sK0Jhz8?t=5036) | [Windham Hill Artists - Epilogue and Hymn](https://www.youtube.com/watch?v=mOa6Xl4Ep4I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=31) |
 [Gardening Kills](https://www.instagram.com/p/CNK07PhhpbZ/) | [Hard Justice at 45:31](https://youtu.be/yk7lE2HPA9A?t=2731) | | same guy as Ivan the Terrible Accent from ?
-| [VIDEWO](https://www.instagram.com/p/CKcat7dhMaT/?igshid=1iz8s2dzgwbgw) | [MegaKidsTV episode 19900805 at 4:13](https://youtu.be/1sySLj8MTg8?t=253) | [LINDBERG - Rush Life](https://open.spotify.com/track/2Dn1N4ZXHjrH5mVOS5EHCS?si=LfiNkhuuR7W3g4ndA6Lx5A) | 
+|  | [[Common Sources: MegaKidsTV#Vortex VIDEWO]]
 [...extended videwo to 8:35!](https://www.instagram.com/p/CNK1SAGBL-l/) | (continues from normal videwo clip) |
 [ninjas arrive at shipping](https://www.instagram.com/p/CNK1ofPhoaY/) | [Bionic Ninja at 81:30](https://youtu.be/-xatX3MsHAY?t=4890) |
 [karaoke 8:30-1](https://www.instagram.com/p/CNK1zbrB6g8/) | [MegaKidsTV ep 19900415 at 0:09](https://youtu.be/UbGXUP15Q-I?t=9) | [Seiko Matsuda - Angel’s Wink](https://youtu.be/izVEEL9Oxus) | 
