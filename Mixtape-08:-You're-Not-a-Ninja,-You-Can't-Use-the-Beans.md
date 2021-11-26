@@ -36,7 +36,7 @@ Version studied: 20200531 (Archive), Length: 01:27:09, Contents:
 [tokyo dome sentai shows look bonkers](https://www.instagram.com/p/CLM9wJoB87S/?igshid=b1f6j9b17xjh) | [Tokyo Dome Sentai Show Winter Vacation at 2:30](https://youtu.be/P_if4LolQGA?t=150) |  
 [White v black ninjas w polearms hostage rescue](https://www.instagram.com/p/CLPildXB1YI/?igshid=59tnzn84iryd) | [Ninja 8 Warriors of Fire at 45:20](https://youtu.be/-HKai6ycVHg?t=2719) |  
 [Evolved Crab!](https://www.instagram.com/p/CLIvqJtBbvz/?igshid=1ovl9k1ax8u91) | [Dynaman Ep 1 at 1:20](https://archive.org/details/KagakuSentaiDynaman01?start=80) |  
-| [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | [NICE BOATS in Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759111613) |
+|  | [[Vortex#Seaside]]
 [Dark to garage axe biker](https://www.instagram.com/p/CLFr7FChxqx/?igshid=v2qs6vo2ipyi) | [Ninja USA at 46:35](https://youtu.be/sbsIuwWd0O8?t=2795) |  
 [Kamen Rider Super One Closer](https://www.instagram.com/p/CLHiJM0hD0B/?igshid=3gaur1szi8cq) | [Kamen Rider Super One Ep 1 at 22:56](https://archive.org/details/01KamenRiderSuper104/01+-+Kamen+Rider+Super-1+04.mp4?start=1376) |  
 | | [[Common Sources: Ninja Operation 3 - Licensed to Terminate (1987)#Engineer Death]] |
