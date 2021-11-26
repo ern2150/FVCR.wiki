@@ -16,7 +16,7 @@ Version 20200423 (Archive) Length: 01:08:50, contents:
 |  | [[Vortex#Zodiac]] 
 |  | [[Vortex#Samwon]] 
 |  | [[Vortex#ARPA]] 
-| [GOLDEN HARVEST](https://www.instagram.com/p/CKcbfpOBvoG/?igshid=16a1nxsn55ip0) | [Golden Harvest video logo](https://youtu.be/r22oFniTuQ0?t=97) | Joseph Koo - Golden Harvest | Artist: [Joseph Koo](https://en.wikipedia.org/wiki/Joseph_Koo) |
+|  | [[Common Sources: Golden Harvest#Vortex Big G]]
 |  | [[Vortex#Bhanu]]
 | [Olympic](https://www.instagram.com/p/CKcb1XuBu6m/?igshid=3ihwo31tkxe6) | [Olympic video logo](https://youtu.be/fKASB65a1As) | [Jean-Michel Jarre - Orient Express](https://www.youtube.com/watch?v=urwcXKY91y0&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=61) | 
 | [Sea serpent (Gong Shin)](https://www.instagram.com/p/CKcb89GB4dU/?igshid=1xzhj4qd2nodj) | [Ocean Shores video logo serpent](https://youtu.be/ETMZBuCew0o?t=16) | | Hi, I’m Gong Shin |
