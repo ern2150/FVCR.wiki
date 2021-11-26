@@ -53,7 +53,7 @@ Version studied: 20200102 (Archive), Length: 01:21:30, contents:
 | [Anyone for tennis](https://www.instagram.com/p/CKzD_ltBylF/) | [The Cat (see previous) at 22:55](https://www.dailymotion.com/video/xs1fzf) | ? | don't watch the rest of this movie if squeamish |
 | [Low Poly Man](https://www.instagram.com/p/CKzEDk0BiXc/) | [Changeman episode 5 at 6:00](https://youtu.be/6t6YE6N5xZE?t=360) | ? | Space Beast Warrior Pickara attacks Changeman til “He’s gone?” |
 | [CAD-3D National](https://www.instagram.com/p/CKzEMpIB4IM/) | [National Panasonic Video Demonstration at 2:00](https://youtu.be/JWy5qHjSJQE?t=120) | ? | different than "THEN press the play button" |
-| [Sails, Surfers, Sunset](https://www.instagram.com/p/CKKnpw1h7il) | [JOAX Sign off at 10:10](https://archive.org/details/JOAX-TV_SignOff_1982?start=610) | [Air Suspension Club Band - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | [NICE BOATS in Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759111613) |
+|  | [[Vortex#Seaside]]
 | [Suitcase bombs, flaming arrows, ninja Stu](https://www.instagram.com/p/CKzEWIRBsc8/) | [Ninja in the Killing Fields at 30:22](https://youtu.be/WRSCb8tn6_c?t=1822) | ?,[Stop - Wake Up](https://www.youtube.com/watch?v=QuOQkvTgX1U&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=50) |
 |  | [[Common Sources: Toshiba#Set It and Forget It]] |
 | [Shirtless Stu](https://www.instagram.com/p/CKzEhKmhAjk/) | [Ninja in the Killing Fields at 34:39](https://youtu.be/WRSCb8tn6_c?t=2079) | ? | YESCHIEF |
