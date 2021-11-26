@@ -19,7 +19,7 @@ Version 20200423 (Archive) Length: 01:08:50, contents:
 |  | [[Common Sources: Golden Harvest#Vortex Big G]]
 |  | [[Vortex#Bhanu]]
 |  | [[Vortex#Olympic]]
-| [Sea serpent (Gong Shin)](https://www.instagram.com/p/CKcb89GB4dU/?igshid=1xzhj4qd2nodj) | [Ocean Shores video logo serpent](https://youtu.be/ETMZBuCew0o?t=16) | | Hi, I’m Gong Shin |
+|  | [[Common Sources: Ocean Shores#Vortex GONG SHIN]]
 | [Hang Lung wave](https://www.instagram.com/p/CKccGpLBsjg/?igshid=1t8n4vk639u6m) |[Ocean Shores video logo wave](https://youtu.be/2jueU05oleU) | | [This is an Ocean Shores presentation.](https://github.com/ern2150/FVCR/issues/6#issuecomment-758707177) |
 | [George Joseph Lai Lucas](https://www.instagram.com/p/CKccNEAhrmS/?igshid=1sosetkr7eaxv) | [IFD Films and Arts logo](https://youtu.be/XZJ7GwmVTfk) | | [Star Wars song?](https://github.com/ern2150/FVCR/issues/6#issuecomment-758762250) |
 | [JM Chair](https://www.instagram.com/p/CKccU6bhk5n/?igshid=e366z5odmkqt) | [Johnny Mak video logo](https://youtu.be/2-zVMuj9yRU?t=19) |
