@@ -24,7 +24,7 @@ Screenshots | Video Source | Music Source | Notes
 [Kamen Amazon End Credits](https://www.instagram.com/p/CL7IpTFht6P/?igshid=ebg15xujf3qd) | [Kamen Amazon End Credits](https://youtu.be/lUIq-FIQ0oA?t=1411) | [Kamen Rider Amazon Theme](https://youtu.be/wYHDAf6xidA) | 00:05:14.600
 [Time Gauntlet](https://www.instagram.com/p/CL7I0ZXhu1t/?igshid=1n8rkl0j043kb) | [TimeRangers Episode 2 after opening credits](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) |   | 00:06:02.600
 |  | [[Vortex#ARPA]] | | 00:06:21.633
-|  | [[Common Sources: Voltes V (1977)#Opening]] | 00:06:42.099
+|  | [[Common Sources: Voltes V (1977)#Opening]] | | 00:06:42.099
 [Cops Kill Time](https://www.instagram.com/p/CL7JZHwB2UJ/?igshid=14x0zk2o5tbh6) | [Timeranger episode 2 at ?](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) |   | 00:08:02.566
 [GOLDEN HARVEST](https://www.instagram.com/p/CKcbfpOBvoG/?igshid=16a1nxsn55ip0) | [Golden Harvest video logo](https://youtu.be/r22oFniTuQ0?t=97) | Joseph Koo - Golden Harvest | 00:08:35.366
 [Nature Practice](https://www.instagram.com/p/CL7J4P4Bk9r/?igshid=8kfxg06gen6b) | [Super Power at 43:46](https://youtu.be/zxqrSmkKkUk?t=2626) |   | 00:09:00.633
@@ -77,7 +77,7 @@ Screenshots | Video Source | Music Source | Notes
 [EZ Movie](https://www.instagram.com/p/CKKZeSmhBZD) | [National EZ Movie til 0:30](https://www.youtube.com/watch?v=_bZYsYmowdQ) |   | 00:49:25.866
 [FROM NATional.](https://www.instagram.com/p/CKcfUSmB-6Z/?igshid=h5p2hcvtd5m3) | [National VCRs Peter Allen commercial at 0:25](https://archive.org/details/National_VCRs_1983?start=25) |   | 00:49:52.533
 [Scamlord Sylver](https://www.instagram.com/p/CKcfbOShgA1/?igshid=1wzp1xt2eld84) | [Marshall Sylver's Self Hypnosis at 0:20](https://youtu.be/SGdpvqLNYfI?t=20) |   | 00:49:54.699
-|  | [[Common Sources: Voltes V (1977)#V Formation]]  | 00:50:07.800
+|  | [[Common Sources: Voltes V (1977)#V Formation]] | | 00:50:07.800
 | | [[Common Sources: Orochi (1994)#Vortex Chikara]] |  | 00:52:02.233
 [Ninja Hill](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=xvot8t4p17kw), [Please Rise](https://www.instagram.com/p/CKcgifdB-L_/?igshid=1psryebf4tl5i) | [Ninja Kill at 83:56](https://youtu.be/_WN2sK0Jhz8?t=5036) | [Windham Hill Artists - Epilogue and Hymn](https://www.youtube.com/watch?v=mOa6Xl4Ep4I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=31) | 00:52:35.200
 [LATE STEVE](https://www.instagram.com/p/CKfZ2--hl9B/?igshid=133o80u5nsgqx) | [(recurring)]() |   | 00:53:38.666
