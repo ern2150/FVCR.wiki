@@ -16,7 +16,7 @@ Screenshots | Video Source | Music Source | Notes
 |  | [[Common Sources: Madballs#Vortex Lawn Ornaments]] | | 00:01:52.299
 |  | [[Vortex#Original]] | | 00:02:17.267
 [Meaningful Zooms](https://www.instagram.com/p/CL6zBgJBpTo/?igshid=1tsgseo1ljxuf) | [Ninja Warriors from Beyond at 78:03](https://youtu.be/teJ48iWUO48?t=4683) |   | 00:02:45.866
-[VIDEWO](https://www.instagram.com/p/CKcat7dhMaT/?igshid=1iz8s2dzgwbgw) | [MegaKidsTV episode 19900805 at 4:13](https://youtu.be/1sySLj8MTg8?t=253) | [LINDBERG - Rush Life](https://open.spotify.com/track/2Dn1N4ZXHjrH5mVOS5EHCS?si=LfiNkhuuR7W3g4ndA6Lx5A) | 00:02:56.533
+|  | [[Common Sources: MegaKidsTV#Vortex VIDEWO]] | | 00:02:56.533
 |  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#boots]] | | 00:03:18.600
 [ZODIAC](https://www.instagram.com/p/CKca-ZDhEL7/?igshid=1gfzbk6bx2xuz) | [Zodiac video logo](https://youtu.be/r3TTGFfBV2E) | [War of the Worlds Musical - Eve of the War](https://www.youtube.com/watch?v=WsPoCMDEWeE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=70) | 00:03:41.000
 |  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#Gordon v Blue Suit]] | 00:04:24.800
