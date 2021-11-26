@@ -23,7 +23,7 @@ Version 20200501* (Archive) Length: 01:04:43, contents:
 |  | [[Vortex#Olympic]]
 |  | [[Common Sources: Ocean Shores#Vortex GONG SHIN]]
 |  | [[Common Sources: Ocean Shores#Vortex Ocean Wave]]
-| [George Joseph Lai Lucas](https://www.instagram.com/p/CKccNEAhrmS/?igshid=1sosetkr7eaxv) | [IFD Films and Arts logo](https://youtu.be/XZJ7GwmVTfk) | | [Star Wars song?](https://github.com/ern2150/FVCR/issues/6#issuecomment-758762250) |
+|  | [[Vortex#IFD]]
 | [JM Chair](https://www.instagram.com/p/CKccU6bhk5n/?igshid=e366z5odmkqt) | [Johnny Mak video logo](https://youtu.be/2-zVMuj9yRU?t=19) |
 | [LSD Thai](https://www.instagram.com/p/CKccdwqhtsa/?igshid=1pfrqrnpga15m) | [Chaiyo video logo](https://www.youtube.com/watch?v=YSEqk5rEVkY) | | TaTe |
 | [Atlas](https://www.instagram.com/p/CKccp84Bq6B/?igshid=1sxzd5ns4zivr) | [atlas video logo](https://youtu.be/XXBxgg9C0AA) | [Space...Face?](https://youtu.be/S_btO0kAs8I?t=98) | Dr. Who Howlaround |
