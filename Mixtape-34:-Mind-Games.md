@@ -32,7 +32,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 [Golden Ninja Warrior](https://www.instagram.com/p/CMc3xJohoQ9/) | [Golden Ninja Warrior titles](https://youtu.be/lOTmB9E127c) | [LOUDNESS - ERUPTION](https://youtu.be/mfp5BekJ9FE) 
 | [JM Chair](https://www.instagram.com/p/CKccU6bhk5n/?igshid=e366z5odmkqt) | [Johnny Mak video logo](https://youtu.be/2-zVMuj9yRU?t=19) |
 | [LSD Thai](https://www.instagram.com/p/CKccdwqhtsa/?igshid=1pfrqrnpga15m) | [Chaiyo video logo](https://www.youtube.com/watch?v=YSEqk5rEVkY) | | TaTe |
-| [Atlas](https://www.instagram.com/p/CKccp84Bq6B/?igshid=1sxzd5ns4zivr) | [atlas video logo](https://youtu.be/XXBxgg9C0AA) | [Space...Face?](https://youtu.be/S_btO0kAs8I?t=98) | Dr. Who Howlaround |
+|  | [[Vortex#atlas]]
 [Bug Eyed Rider](https://www.instagram.com/p/CMc37P6hA6W/) | [Kamen Rider Amazon Opener (ep 2+) at 0:15](https://youtu.be/JmnWxJgPibc?t=15) | [Kamen Rider Amazon Theme](https://youtu.be/wYHDAf6xidA)
 | [Rapi Films](https://www.instagram.com/p/CLWvnc6B-J4/) | [Rapi Films logo](https://youtu.be/Q0MMgzEwoKY) |
 [wc I cw](https://www.instagram.com/p/CMc4BoAhih9/) | [International World Class Championship Wrestling logo](https://youtu.be/5OE1sGbXyA4)
