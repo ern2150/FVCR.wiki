@@ -16,7 +16,7 @@ Version studied: 20200102 (Archive), Length: 01:21:30, contents:
 |  | [[Vortex#Samwon]] 
 |  | [[Common Sources: Golden Harvest#Vortex Big G]]
 |  | [[Vortex#Olympic]]
-| [Hang Lung wave](https://www.instagram.com/p/CKccGpLBsjg/?igshid=1t8n4vk639u6m) |[Ocean Shores video logo wave](https://youtu.be/2jueU05oleU) | | [This is an Ocean Shores presentation.](https://github.com/ern2150/FVCR/issues/6#issuecomment-758707177) |
+|  | [[Common Sources: Ocean Shores#Vortex Ocean Wave]]
 | [George Joseph Lai Lucas](https://www.instagram.com/p/CKccNEAhrmS/?igshid=1sosetkr7eaxv) | [IFD Films and Arts logo](https://youtu.be/XZJ7GwmVTfk) | | [Star Wars song?](https://github.com/ern2150/FVCR/issues/6#issuecomment-758762250) |
 | [Owwoooooo](https://www.instagram.com/p/CKcc67BBx6U/?igshid=dh8nx2kbi2i9) | [Caution video logo](https://www.youtube.com/watch?v=5jIHPATiziY) |
 | [A B Collection](https://www.instagram.com/p/CKcdKjkBjQ9/?igshid=lu3zaobhz3hb) | [A B Collection copyright and video logo](https://youtu.be/TVZ3yECTwT0) | [Buckaroo Banzai end titles](https://www.youtube.com/watch?v=8MqJ3iGBdOo&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=10) |
