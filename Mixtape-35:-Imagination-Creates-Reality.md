@@ -22,7 +22,7 @@ Screenshots | Video Source | Music Source | Notes
 [Jack, thou Art Wise](https://www.instagram.com/p/CMw4DfOhqeh/) | | [David Sancious - Suite Cassandra](https://youtu.be/uQfuUag74g8)
 |  | [[Vortex#Samwon]] 
 [It's a series of Tubes](https://www.instagram.com/p/CMw41vuhBgh/) | [Tubes - Completion Backwards Principle til ](https://youtu.be/Rbrprqzz0IU) | [Tubes - Think about Me](https://youtu.be/8biM3mlDFAI) | TITLE DROP
-| [PRESENTEERT](https://www.instagram.com/p/CKcbYxfhfNz/?igshid=apz90e198emj) | [ARPA video logo](https://youtu.be/o4bV5mC1QTU) | [Network Music Ensemble - Determination](https://www.youtube.com/watch?v=OfBR2Z3cggk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=5) |
+|  | [[Vortex#ARPA]] 
 | [Media Asia](https://www.instagram.com/p/CLWvDGkBFRB/?igshid=szpecng1k8c5) | [Media Asia Group video logo](https://youtu.be/p6Ol9qyDpBY) | 
 |  | [[Vortex#Noel]] | 
 | [Funky Toei](https://www.instagram.com/p/CLWvOvYBD5U/?igshid=deesmrtyzfqh) | [Doberman Cop 1977 til 0:17](https://youtu.be/A3D18qEvrl8) | 
