@@ -49,8 +49,8 @@ Screenshots | Video Source | Music Source | Notes
 |  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#Alphonse v Ho Van punks]] |   | 00:27:49.533
 |  | [[Vortex#FUN]] |   | 00:28:20.266
 [Spider Melancholy Machine](https://www.instagram.com/p/CL7VLnvBAY9/?igshid=1rdpdpbwo0n9t) | [Spider-Man Japan End Credits](https://youtu.be/15MsMjKn_hI) |   | 00:28:39.133
-[A B Collection](https://www.instagram.com/p/CKcdKjkBjQ9/?igshid=lu3zaobhz3hb) | [A B Collection copyright and video logo](https://youtu.be/TVZ3yECTwT0) | [Buckaroo Banzai end titles](https://www.youtube.com/watch?v=8MqJ3iGBdOo&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=10) | 00:29:32.899
-[TWE](https://www.instagram.com/p/CKcdQgrBN3B/?igshid=1dphrpkusk240) | [TransWorldEntertainment video logo](https://youtu.be/v2VXgdAvVi4) |   | 00:30:23.066
+|  | [[Vortex#A B Collection]] | | 00:29:32.899
+|  | [[Vortex#TWE]]  |   | 00:30:23.066
 [The Gaman](https://www.instagram.com/p/CL7VoZ6hqdH/?igshid=1ln7f5a0uw72h) | [60 Minutes: The Gaman](https://www.youtube.com/watch?v=CXetSUG3KfI) |   | 00:30:27.066
 [Commercials 1](https://www.instagram.com/p/CL7V4nQBTki/?igshid=lyu7r5k1lylv) | [Monkey Walkman ad](https://youtu.be/VX9chxWn6cU) |   | 00:32:53.267
 [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) | 00:33:04
@@ -65,7 +65,7 @@ Screenshots | Video Source | Music Source | Notes
 |  | [[Common Sources: Ninja the Protector (1986)#Dining Room Fight]] |  | 00:40:00.166
 |  | [[Vortex#Goodtimes]] |   | 00:42:24.200
 |  | [[Common Sources: Ninja the Protector (1986)#Floating Gun]] |  | 00:42:54.299
-[EMOTION](https://www.instagram.com/p/CKcdWdXBL97/?igshid=6z6ev9pm0byo) | [Emotion video logo](https://www.youtube.com/watch?v=CqasQ2W-0Iw) |   | 00:44:20.099
+|  | [[Vortex#EMOTION]] |   | 00:44:20.099
 [Providus](https://www.instagram.com/p/CL7Yao8hkGx/?igshid=1a5v1kr9ad738) | [TimeRangers Episode 2 at ?](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) |   | 00:44:39.966
 [YE-](https://www.instagram.com/p/CLWxIN-BzYa/?igshid=1fiquje6ykx5u) | [Ninja Kids (and the Samurai Sword)](https://www.youtube.com/watch?v=wbWXIPadaY0) |   | 00:46:15.366
 |  | [[Common Sources: Ninja the Protector (1986)#Fancy Dress]] |  | 00:46:53.699
