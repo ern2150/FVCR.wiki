@@ -17,7 +17,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 |  | [[Vortex#Zodiac]] 
 [World Wide Wrestling](https://www.instagram.com/p/CMc3UpjBFxm) | [NWA WWW 19860802 (first use of this theme)](https://www.youtube.com/watch?v=GVFIslTQjlc&list=PL8nGDVt1GoAST_Nfvwsj3cXYR6M-cJUbu&index=36) | [World Wide Wrestling 1986 Theme Full](https://www.youtube.com/watch?v=tTDmHN-_ytc) | 
 |  | [[Common Sources: Dr. Slump Arale Chan (1981)#Lariato]],[[Common Sources: Dr. Slump Arale Chan (1981)#Intro]]
-| [Purple Q?6? (Samwon)](https://www.instagram.com/p/CKcbR9Vhh9E/?igshid=12mjhwpbo9h9n) | [Samwon video logo](https://youtu.be/nXDboCSSQes?t=52) [Alternate source](https://youtu.be/ZEsdSAv8Eb0?t=1537) | Music also in [D&S International Logo](https://www.youtube.com/watch?v=nlZkIFosZhg) | [Mixtape 17 notes](https://github.com/ern2150/FVCR/issues/5#issuecomment-753680937) | 
+|  | [[Vortex#Samwon]] 
 [Spectrum Wrestling](https://www.instagram.com/p/CMc3mR6ByJd/) | [WWF Spectrum 19830219](https://www.youtube.com/watch?v=xLIl2pNHdIM) | [David Arnold & Simon Chamberlain - Afternoon TV](https://www.youtube.com/watch?v=g5UMj0rc-OY) | [Spectrum has had several themes...](https://xylotthemes.com/#!/themes/wwe/atthespectrum)
 | [PRESENTEERT](https://www.instagram.com/p/CKcbYxfhfNz/?igshid=apz90e198emj) | [ARPA video logo](https://youtu.be/o4bV5mC1QTU) | [Network Music Ensemble - Determination](https://www.youtube.com/watch?v=OfBR2Z3cggk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=5) |
 | [Media Asia](https://www.instagram.com/p/CLWvDGkBFRB/?igshid=szpecng1k8c5) | [Media Asia Group video logo](https://youtu.be/p6Ol9qyDpBY) | 
