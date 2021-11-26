@@ -68,8 +68,8 @@ Screenshots | Video Source | Music Source | Notes
 [EMOTION](https://www.instagram.com/p/CKcdWdXBL97/?igshid=6z6ev9pm0byo) | [Emotion video logo](https://www.youtube.com/watch?v=CqasQ2W-0Iw) |   | 00:44:20.099
 [Providus](https://www.instagram.com/p/CL7Yao8hkGx/?igshid=1a5v1kr9ad738) | [TimeRangers Episode 2 at ?](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) |   | 00:44:39.966
 [YE-](https://www.instagram.com/p/CLWxIN-BzYa/?igshid=1fiquje6ykx5u) | [Ninja Kids (and the Samurai Sword)](https://www.youtube.com/watch?v=wbWXIPadaY0) |   | 00:46:15.366
-| | [[Common Sources: Ninja the Protector (1986)#Fancy Dress]] |  | 00:46:53.699
-[2 YR L8R HK](https://www.instagram.com/p/CKeGNCAhLcy/?igshid=1ot8ltp324yzh) | [(recurring)]() |   | 00:47:32.699
+|  | [[Common Sources: Ninja the Protector (1986)#Fancy Dress]] |  | 00:46:53.699
+|  | [[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]] |   | 00:47:32.699
 |  | [[Vortex#HONG KONG]] |   | 00:47:35.133
 [Harry Look](https://www.instagram.com/p/CKKZUo7B6iw) | [Ninja Terminator at 73:08](https://youtu.be/wQW0_rBq5RQ?t=4388) | [Steve Hillage - Crystal City](https://www.youtube.com/watch?v=WwSfPSoubIE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=34) | 00:47:41.233
 [THEN](https://www.instagram.com/p/CKcep5vBR2X/?igshid=1v1ifmh08su17) | [National Video Recorder demonstration at 2:06](https://youtu.be/MJAUqovXhTA?t=126) |   | 00:48:44.733
