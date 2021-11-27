@@ -19,6 +19,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  |  [Ultimate Ninja at 16:44](https://youtu.be/B3QnctevLPk?t=1004)
 
+### Bruce Baron Golden Ninja
+#### Ultimate Ninja 00:17:24
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ultimate Ninja at 17:24](https://youtu.be/B3QnctevLPk?t=1044)
+
 ### Training gauntlets
 #### Ultimate Ninja 00:19:45
 Screenshot | Video Source | Music Source(s) | Notes
