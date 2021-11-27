@@ -4,6 +4,15 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Gazebo Roof Ninja White v Purple Showdown](https://www.instagram.com/p/CK7mJeZBVej/) | [Ninja Showdown opener](https://youtu.be/FmKn_V25XKc) |
 
+### Chonky Gordon
+### Beefy Gordon
+### Gordon Shirtless w headband
+### Daffodil Dojo
+#### Ninja Showdown 00:09:15
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | Ninja Showdown at 9:15](https://youtu.be/FmKn_V25XKc?t=555)
+
 ### Gordon hike
 #### Ninja Showdown 00:27:52
 Screenshot | Video Source | Music Source(s) | Notes
