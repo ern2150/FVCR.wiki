@@ -9,7 +9,7 @@ Version 20191105 (Archive) Length: 01:32:44, contents:
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]]
-| [EZ Movie](https://www.instagram.com/p/CKKZeSmhBZD) | [National EZ Movie til 0:30](https://www.youtube.com/watch?v=_bZYsYmowdQ) | ? | [It even plays pre-recorded tapes!](https://github.com/ern2150/FVCR/issues/6#issuecomment-758881472) |
+|  | [[Common Sources: National#Vortex EZ Movie]] 
 | [Modular VCR](https://www.instagram.com/p/CKKZlr2hfyq) | [Hitachi Portable](https://archive.org/details/CM_Hitachi_Portable_VCR_1983) | ? | Instrumental Song is kinda GoLion-y |
 | [Boombox commercial brief](https://www.instagram.com/p/CKKZ3U4BUvz) | [Vibration](https://youtu.be/hYB-uumFAnE?t=955) | [Timothy B. Schmit - So in Love](https://www.youtube.com/watch?v=Q-TRYvuQz-g&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=71) | |
 | [Colorful boomboxes](https://www.instagram.com/p/CKKaPxvBfNL) | [National Technics Commercial](https://archive.org/details/CM_National_Technics_1983) | ? | National hand bell ringers of Japan [alternate video source](https://youtu.be/fQt_9Bgw2kg?t=4647) |
