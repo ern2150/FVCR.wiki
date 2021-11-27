@@ -63,7 +63,7 @@ Screenshots | Video Source | Music Source | Notes
 [shipping ninjas face off](https://www.instagram.com/p/CNLaQdChBhP/) | [Bionic Ninja at 86:00](https://youtu.be/-xatX3MsHAY?t=5160)  
 [sega kids 8:57](https://www.instagram.com/p/CNLaW2YhQS2/) | [MegaKidsTV ep 19940415 at 27:15](https://youtu.be/UbGXUP15Q-I?t=1635) |
 [ref white v black denim ninja](https://www.instagram.com/p/CNLauUzBCAs/), [hay, no fair](https://www.instagram.com/p/CNLa98dBs2M) | ? unknown IFD ?
-| [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  [in all mixtapes including 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759873793) |
+| | [[Vortex#BERL]] |
  
 
 
