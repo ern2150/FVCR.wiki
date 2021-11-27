@@ -92,7 +92,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 |  | [[Common-Sources: Ninja's Extreme Weapons (1988)#ninja drugs]]
 | [PROJECTOR DISCUSSION TOMATO TOWER](https://www.instagram.com/p/CKKxOZzB2Ro/) | ?
 |  | [[Common-Sources: Ninja's Extreme Weapons (1988)#boss leap]]
-| [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  [in all mixtapes including 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759873793) |
+| | [[Vortex#BERL]] |
 
 
 Research notes  
