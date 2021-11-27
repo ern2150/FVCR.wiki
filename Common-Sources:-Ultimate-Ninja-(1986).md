@@ -12,6 +12,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [The Ultimate Ninja at 11:10](https://youtu.be/B3QnctevLPk?t=670)
 
+### Training gauntlets
+#### Ultimate Ninja 00:19:45
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  |  [Ultimate Ninja at 19:45](https://youtu.be/B3QnctevLPk?t=1185)
+
+
 ### Stuart Doll
 ### Action figure
 #### Ultimate Ninja 01:18:34
