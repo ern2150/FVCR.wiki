@@ -73,4 +73,4 @@ Version 20200423 (Archive) Length: 01:08:50, contents:
 |  | [[Common Sources: Official Exterminator 4 - Goddess Mission (1988)#Mike Scream Floats]]
 |  | [[Vortex#Seaside]]
 |  | [[Common Sources: Official Exterminator 4 - Goddess Mission (1988)#Fila Fight]]
-| [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  [in all mixtapes including 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759873793) |
+| | [[Vortex#BERL]] |
