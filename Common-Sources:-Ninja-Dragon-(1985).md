@@ -12,6 +12,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ninja Dragon at 26:44](https://youtu.be/GgGlCymWbLQ?t=1604)
 
+### Tocha Target
+### Belt Buckle Bang
+#### Ninja Dragon 00:31:04
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja Dragon at 31:04](https://youtu.be/GgGlCymWbLQ?t=1864)
+
 ### Photo Dart
 #### Ninja Dragon 00:39:18
 Screenshot | Video Source | Music Source(s) | Notes
