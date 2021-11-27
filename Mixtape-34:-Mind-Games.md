@@ -55,7 +55,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 |  | [[Common Sources: National#Vortex THEN]]
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
 |  | [[Common Sources: National#Vortex EZ Movie]]
-| [FROM NATional.](https://www.instagram.com/p/CKcfUSmB-6Z/?igshid=h5p2hcvtd5m3) | [National VCRs Peter Allen commercial at 0:25](https://archive.org/details/National_VCRs_1983?start=25) | | Jingle goes down in notes instead of usual up |
+|  | [[Common Sources: National#Vortex National Grid]]
 |  | [[Common Sources: Marshall Sylver#Vortex Scam Lord]]
 |  | [[Common Sources: Orochi (1994)#Vortex Chikara]] |
 [Helluva tattoo parlor](https://www.instagram.com/p/CMdAWadBOoo/?igshid=5tgbd4mew8q3) | [Boxer’s Omen at 36:27](https://youtu.be/XDCRBrogB2Q?t=2186) 
