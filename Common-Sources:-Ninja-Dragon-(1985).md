@@ -42,3 +42,10 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ninja Dragon at 1:00:18](https://youtu.be/GgGlCymWbLQ?t=3618)
+
+### Roadside assassin
+### Damsel Distress Trap
+#### Ninja Dragon 01:09:53
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja Dragon at 1:09:53](https://youtu.be/GgGlCymWbLQ?t=4133)
