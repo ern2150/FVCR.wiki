@@ -72,9 +72,9 @@ Screenshots | Video Source | Music Source | Notes
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]] |   | 00:47:32.699
 |  | [[Vortex#HONG KONG]] |   | 00:47:35.133
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]] | | 00:47:41.233
-[THEN](https://www.instagram.com/p/CKcep5vBR2X/?igshid=1v1ifmh08su17) | [National Video Recorder demonstration at 2:06](https://youtu.be/MJAUqovXhTA?t=126) |   | 00:48:44.733
-[Let’s Find Out](https://www.instagram.com/p/CKcewh2hr7H/?igshid=sy6egagnbnz0) | [Ninja Terminator at 61:47](https://www.youtube.com/watch?t=3707&v=wQW0_rBq5RQ) | [Isiao Tomita - Round Spaceship... Emitting Signal](https://www.youtube.com/watch?v=_NPMCu_5RD4&feature=youtu.be&t=50) | 00:48:59.200
-[EZ Movie](https://www.instagram.com/p/CKKZeSmhBZD) | [National EZ Movie til 0:30](https://www.youtube.com/watch?v=_bZYsYmowdQ) |   | 00:49:25.866
+|  | [[Common Sources: National#THEN]] |   | 00:48:44.733
+|  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] | | 00:48:59.200
+|  | [[Common Sources: National#Vortex EZ Movie]] |   | 00:49:25.866
 [FROM NATional.](https://www.instagram.com/p/CKcfUSmB-6Z/?igshid=h5p2hcvtd5m3) | [National VCRs Peter Allen commercial at 0:25](https://archive.org/details/National_VCRs_1983?start=25) |   | 00:49:52.533
 [Scamlord Sylver](https://www.instagram.com/p/CKcfbOShgA1/?igshid=1wzp1xt2eld84) | [Marshall Sylver's Self Hypnosis at 0:20](https://youtu.be/SGdpvqLNYfI?t=20) |   | 00:49:54.699
 |  | [[Common Sources: Voltes V (1977)#V Formation]] | | 00:50:07.800
