@@ -25,6 +25,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  |  [Ultimate Ninja at 19:45](https://youtu.be/B3QnctevLPk?t=1185)
 
+### Go and destroy the enemy forever
+### nervous horses
+#### Ultimate Ninja 00:21:26
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  |  [Ultimate Ninja at 21:26](https://youtu.be/B3QnctevLPk?t=1286)
 
 ### Stuart Doll
 ### Action figure
