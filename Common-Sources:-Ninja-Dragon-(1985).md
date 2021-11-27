@@ -5,6 +5,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Red Weapon Inventory](https://www.instagram.com/p/CK7VG3WhIkW/) | [Ninja Dragon Credits](https://youtu.be/GgGlCymWbLQ?t=19) | [Kamui no Ken OST 01. Kamui Densetsu](https://www.youtube.com/watch?v=DcIMEnoyOrY&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=32) | "Cheers."
 
+### Gordon Darts Towel
+### Marlboro umbrella
+#### Ninja Dragon 00:26:44
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja Dragon at 26:44](https://youtu.be/GgGlCymWbLQ?t=1604)
+
 ### Photo Dart
 #### Ninja Dragon 00:39:18
 Screenshot | Video Source | Music Source(s) | Notes
