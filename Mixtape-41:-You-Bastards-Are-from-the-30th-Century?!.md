@@ -72,7 +72,7 @@ Screenshots | Video Source | Music Source | Notes
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]] |   | 00:47:32.699
 |  | [[Vortex#HONG KONG]] |   | 00:47:35.133
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]] | | 00:47:41.233
-|  | [[Common Sources: National#THEN]] |   | 00:48:44.733
+|  | [[Common Sources: National#Vortex THEN]] |   | 00:48:44.733
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] | | 00:48:59.200
 |  | [[Common Sources: National#Vortex EZ Movie]] |   | 00:49:25.866
 [FROM NATional.](https://www.instagram.com/p/CKcfUSmB-6Z/?igshid=h5p2hcvtd5m3) | [National VCRs Peter Allen commercial at 0:25](https://archive.org/details/National_VCRs_1983?start=25) |   | 00:49:52.533
