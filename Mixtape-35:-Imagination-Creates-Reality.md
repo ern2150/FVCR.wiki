@@ -84,7 +84,7 @@ Screenshots | Video Source | Music Source | Notes
 | | [[Common Sources: Ninja the Protector (1986)#Blue blocks]] |
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) |
 | | [[Common Sources: Ninja the Protector (1986)#Blow gun]] |
-| [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  [in all mixtapes including 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759873793) |
+| | [[Vortex#BERL]] |
 
 
 
