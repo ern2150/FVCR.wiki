@@ -61,7 +61,7 @@ Nerd [storms gate](https://www.instagram.com/p/CMOprAaBy6S/), [kicks butt](https
 | [EMERGENCY again](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | (ibid) | (ibid) | Chorus |
 |  | [[Common Sources: Ninja USA (1985)#Chasing Waterfalls]]
 | | [[Common Sources: Ninja the Protector (1986)#Whats a ninja]] |
-| [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  [in all mixtapes including 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759873793) |
+| | [[Vortex#BERL]] |
 
 
 Research notes  
