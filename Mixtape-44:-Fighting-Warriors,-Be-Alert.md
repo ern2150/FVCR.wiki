@@ -60,7 +60,7 @@ I'll just hide in this haunted museum | [Unforgettable Fantasy at 43:34](https:/
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]]
 |  | [[Vortex#HONG KONG]] |
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]]
-|  | [[Common Sources: National#THEN]]
+|  | [[Common Sources: National#Vortex THEN]]
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
 |  | [[Common Sources: National#Vortex EZ Movie]]
 | [FROM NATional.](https://www.instagram.com/p/CKcfUSmB-6Z/?igshid=h5p2hcvtd5m3) | [National VCRs Peter Allen commercial at 0:25](https://archive.org/details/National_VCRs_1983?start=25) |
