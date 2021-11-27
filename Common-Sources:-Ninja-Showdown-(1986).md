@@ -25,6 +25,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 Purple Ninjas report back | [Ninja Showdown at 30:23](https://youtu.be/FmKn_V25XKc?t=1823)
 
+### Gordon sparkle v Purple Ninja
+#### Ninja Showdown 00:36:57
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja Showdown at 36:57](https://youtu.be/FmKn_V25XKc?t=2217)
+
 ### Vortex PTSD
 #### Ninja Showdown 00:40:18
 Screenshot | Video Source | Music Source(s) | Notes
