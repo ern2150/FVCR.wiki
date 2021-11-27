@@ -28,7 +28,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 | [VCpeRv](https://www.instagram.com/p/CKy_4O1BnJ2/) | [Philips 2000 VCR Demonstration til 4:14](https://youtu.be/ZmdffoiW-GI) | | eventually presses the play button |
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
 |  | [[Common Sources: National#Vortex EZ Movie]]
-| [Ninja Hill](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=xvot8t4p17kw), [Please Rise](https://www.instagram.com/p/CKcgifdB-L_/?igshid=1psryebf4tl5i) | [Ninja Kill at 83:56](https://youtu.be/_WN2sK0Jhz8?t=5036) | [Windham Hill Artists - Epilogue and Hymn](https://www.youtube.com/watch?v=mOa6Xl4Ep4I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=31) | 
+|  | [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]]
 Fright Wig v Dragon v Monkey | [Fairy and the Devil at 0:08](https://youtu.be/6Ea7VAw5Cr0?t=8) 
 |  | [[Vortex#Seaside]]
 Agitated Dragon Disaster | [Fairy and the Devil at 15:56](https://youtu.be/6Ea7VAw5Cr0?t=956)
