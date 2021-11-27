@@ -20,7 +20,7 @@ Screenshots | Video Source | Music Source | Notes
 |  | [[Common Sources: National#Vortex THEN]]
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
 |  | [[Common Sources: National#Vortex EZ Movie]]
-| [Ninja Hill](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=xvot8t4p17kw), [Please Rise](https://www.instagram.com/p/CKcgifdB-L_/?igshid=1psryebf4tl5i) | [Ninja Kill at 83:56](https://youtu.be/_WN2sK0Jhz8?t=5036) | [Windham Hill Artists - Epilogue and Hymn](https://www.youtube.com/watch?v=mOa6Xl4Ep4I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=31) |
+|  | [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]]
 [Gardening Kills](https://www.instagram.com/p/CNK07PhhpbZ/) | [Hard Justice at 45:31](https://youtu.be/yk7lE2HPA9A?t=2731) | | same guy as Ivan the Terrible Accent from ?
 |  | [[Common Sources: MegaKidsTV#Vortex VIDEWO]]
 [...extended videwo to 8:35!](https://www.instagram.com/p/CNK1SAGBL-l/) | (continues from normal videwo clip) |
