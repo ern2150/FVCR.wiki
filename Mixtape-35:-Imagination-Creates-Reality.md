@@ -67,7 +67,8 @@ Screenshots | Video Source | Music Source | Notes
 |  | [[Common Sources: Marshall Sylver#Vortex Scam Lord]]
 [o7](https://www.instagram.com/p/CMxiOODB_wE/) | [Devo Corporate Anthem](https://youtu.be/k1OLla3_hnM)
 |  | [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]]
-| [10 YEARS LATER, STEVE](https://www.instagram.com/p/CKfZ2--hl9B/?igshid=asubmfkt6tvk) | [(recurring)]() |
+|  | [[Vortex#10 YEARS LATER]]
+|  | [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]]
 [cars n hair](https://www.instagram.com/p/CMxnMuAhzZr/) | [Gone in 60 Seconds garage scene](https://youtu.be/rkurZWm52Uc) | [Phil Kachaturian - Lois Lane Blues](https://youtu.be/wFF1xBweMno)
 |  | [[Vortex#MY HERT]]
 [Baron faceoff](https://www.instagram.com/p/CMxnmhAB62A/) | [Ninja Champion at 81:28](https://youtu.be/BeA8taFIA6I?t=4888)
