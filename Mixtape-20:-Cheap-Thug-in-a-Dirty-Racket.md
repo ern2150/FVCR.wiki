@@ -24,7 +24,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 |  | [[Vortex#EMOTION]]
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]]
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]]
-|  | [[Common Sources: National#THEN]]
+|  | [[Common Sources: National#Vortex THEN]]
 | [VCpeRv](https://www.instagram.com/p/CKy_4O1BnJ2/) | [Philips 2000 VCR Demonstration til 4:14](https://youtu.be/ZmdffoiW-GI) | | eventually presses the play button |
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
 |  | [[Common Sources: National#Vortex EZ Movie]]
