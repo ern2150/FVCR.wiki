@@ -33,7 +33,7 @@ Kodak scatter | [Kodak Video logo](https://youtu.be/v3L_D0l-o3s)
 | [VCpeRv](https://www.instagram.com/p/CKy_4O1BnJ2/) | [Philips 2000 VCR Demonstration at ??](https://youtu.be/ZmdffoiW-GI) | | points at and presses the play button |
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
 |  | [[Common Sources: National#Vortex EZ Movie]]
-| [Ninja Hill](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=xvot8t4p17kw), [Please Rise](https://www.instagram.com/p/CKcgifdB-L_/?igshid=1psryebf4tl5i) | [Ninja Kill at 83:56](https://youtu.be/_WN2sK0Jhz8?t=5036) | [Windham Hill Artists - Epilogue and Hymn](https://www.youtube.com/watch?v=mOa6Xl4Ep4I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=31) | 
+|  | [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]]
 Rings training | [Super Power credits](https://youtu.be/zxqrSmkKkUk)
 |  | [[Common Sources: Ultimate Ninja (1986)#Be a good ninja]]
 Hey what's that behind you | [Ninja Demon's Massacre at 37:16](https://youtu.be/BsXrzeYJlic?t=2236) | "I like to listen... to the NEWS"
