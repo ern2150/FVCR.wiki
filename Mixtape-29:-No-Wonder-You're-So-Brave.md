@@ -46,7 +46,7 @@ Terror from above | [Terrorvision at 7:34](https://youtu.be/F_5TUg9GOCo?t=454)
 |  | [[Common Sources: National#Vortex National Grid]]
 |  | [[Common Sources: Marshall Sylver#Vortex Scam Lord]]
 |  | [[Common Sources: Orochi (1994)#Vortex Chikara]] |
-| [Ninja Hill](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=xvot8t4p17kw), [Please Rise](https://www.instagram.com/p/CKcgifdB-L_/?igshid=1psryebf4tl5i) | [Ninja Kill at 83:56](https://youtu.be/_WN2sK0Jhz8?t=5036) | [Windham Hill Artists - Epilogue and Hymn](https://www.youtube.com/watch?v=mOa6Xl4Ep4I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=31) | 
+|  | [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]]
 |  | [[Common Sources: Ninja Squad (1986)#Vortex 10 YEARS LATER]]
 |  | [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]]
 |  | [[Common Sources: Ninja American Warrior (1987)#Cardiac]]
