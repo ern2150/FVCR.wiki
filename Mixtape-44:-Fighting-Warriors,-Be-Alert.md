@@ -72,7 +72,7 @@ I'll just hide in this haunted museum | [Unforgettable Fantasy at 43:34](https:/
 |  | [[Common Sources: Cobra against Ninja (1987)#Alfred Pears]]
 |  | [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] | | is he late or not
 |  | [[Common Sources: Heavenly Legend (1999)#Deflated]]
-| [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  [in all mixtapes including 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759873793) |
+| | [[Vortex#BERL]] |
 
 
 
