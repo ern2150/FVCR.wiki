@@ -17,9 +17,10 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [Karaoke Penguin!](https://www.instagram.com/p/CKzm2Y3B0vV/) | [Panasonic J27 Demonstration at 0:21](https://youtu.be/BZbwQ_XYJLk?t=21) | [C MUSIC - Hallelujah Chorus](https://cmusic.jp/sounds/AL00541011/item_detail) | https://github.com/ern2150/FVCR/issues/6#issuecomment-757382973 1. |
 | [KPLC NBC 7](https://www.instagram.com/p/CK7Twh_B3vH/) | [signoff id](https://youtu.be/UFrPUjgagEs?t=266) | [vangelis - spiral](https://youtu.be/I-0Z5D7eRh8) | How many watts oral? |
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]]
-| [Exciting Video](https://www.instagram.com/p/CKzntfAh2FH/), [Then](https://www.instagram.com/p/CKcep5vBR2X/) | [National Video Recorder demonstration til 2:06](https://youtu.be/MJAUqovXhTA) | | Then, press the play button https://github.com/ern2150/FVCR/issues/6#issuecomment-758286284 |
-| [Let’s Find Out](https://www.instagram.com/p/CKcewh2hr7H/?igshid=sy6egagnbnz0) | [Ninja Terminator at 61:47](https://www.youtube.com/watch?t=3707&v=wQW0_rBq5RQ) | [Isiao Tomita - Round Spaceship... Emitting Signal](https://www.youtube.com/watch?v=_NPMCu_5RD4&feature=youtu.be&t=50) | 
-| [EZ Movie](https://www.instagram.com/p/CKKZeSmhBZD) | [National EZ Movie til 0:30](https://www.youtube.com/watch?v=_bZYsYmowdQ) | ? | [It even plays pre-recorded tapes!](https://github.com/ern2150/FVCR/issues/6#issuecomment-758881472) |
+|  | [[Common Sources: National#Exciting Video]]
+|  | [[Common Sources: National#THEN]]
+|  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
+|  | [[Common Sources: National#Vortex EZ Movie]]
 |  | [[Vortex#At Last]] 
 |  | [[Vortex#HI FI VIDEO]] 
 | | [[Common Sources: Ninja Dragon (1985)#HAH]]
