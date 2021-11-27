@@ -29,6 +29,7 @@ Kodak scatter | [Kodak Video logo](https://youtu.be/v3L_D0l-o3s)
 |  | [[Vortex#EMOTION]]
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]]
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]]
+|  | [[Common Sources: National#THEN]]
 | [VCpeRv](https://www.instagram.com/p/CKy_4O1BnJ2/) | [Philips 2000 VCR Demonstration at ??](https://youtu.be/ZmdffoiW-GI) | | points at and presses the play button |
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
 |  | [[Common Sources: National#Vortex EZ Movie]]
