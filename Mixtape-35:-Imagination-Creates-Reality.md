@@ -63,7 +63,7 @@ Screenshots | Video Source | Music Source | Notes
 |  | [[Common Sources: National#Vortex THEN]]
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
 |  | [[Common Sources: National#Vortex EZ Movie]]
-| [FROM NATional.](https://www.instagram.com/p/CKcfUSmB-6Z/?igshid=h5p2hcvtd5m3) | [National VCRs Peter Allen commercial at 0:25](https://archive.org/details/National_VCRs_1983?start=25) | | Jingle goes down in notes instead of usual up |
+|  | [[Common Sources: National#Vortex National Grid]]
 |  | [[Common Sources: Marshall Sylver#Vortex Scam Lord]]
 [o7](https://www.instagram.com/p/CMxiOODB_wE/) | [Devo Corporate Anthem](https://youtu.be/k1OLla3_hnM)
 | [Ninja Hill](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=xvot8t4p17kw), [Please Rise](https://www.instagram.com/p/CKcgifdB-L_/?igshid=1psryebf4tl5i) | [Ninja Kill at 83:56](https://youtu.be/_WN2sK0Jhz8?t=5036) | [Windham Hill Artists - Epilogue and Hymn](https://www.youtube.com/watch?v=mOa6Xl4Ep4I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=31) |
