@@ -26,7 +26,7 @@ Version studied: 20200102 (Archive), Length: 01:21:30, contents:
 | [VCpeRv](https://www.instagram.com/p/CKy_4O1BnJ2/) | [Philips 2000 VCR Demonstration til 4:14](https://youtu.be/ZmdffoiW-GI) | | eventually presses the play button |
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
 |  | [[Common Sources: National#Vortex EZ Movie]]
-| [Ninja Hill](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=xvot8t4p17kw), [Please Rise](https://www.instagram.com/p/CKcgifdB-L_/?igshid=1psryebf4tl5i) | [Ninja Kill at 83:56](https://youtu.be/_WN2sK0Jhz8?t=5036) | [Windham Hill Artists - Epilogue and Hymn](https://www.youtube.com/watch?v=mOa6Xl4Ep4I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=31) | 
+|  | [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]]
 | [Buncha no-good shitheads](https://www.instagram.com/p/CKzATLMBASS/) | [Golden Ninja Warrior at 72:55](https://archive.org/details/godfreyhoninjacollectionpart4/Golden.Ninja.Warrior.1986.DVDRIP.XViD%5Bdrguildo%5D-CG.avi?start=4375) |
 |  | [[Common Sources: Mission Thunderbolt (1983)#Credits]]
 | [Ain't Easy Bein' Green](https://www.instagram.com/p/CKzAn3GBgJj/) | [Boxer’s Omen at 12:44](https://youtu.be/XDCRBrogB2Q?t=764) | | until bat flies away |
