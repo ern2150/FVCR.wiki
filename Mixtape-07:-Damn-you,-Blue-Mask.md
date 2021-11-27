@@ -68,4 +68,4 @@ Version 20191105 (Archive) Length: 01:32:44, contents:
 |  | [[Common Sources: Ninja American Warrior (1987)#Colorful Forest Search Party]]
 | [Projector room review](https://www.instagram.com/p/CKKxOZzB2Ro) | ? | ? | Cut off before she speaks unlike [Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751476906) |
 | [Blessed Missile](https://www.instagram.com/p/CKKxXTkhjc3) | [[Common Sources: Shadow Killer (1986)#Miss in the Woods]], [[Common Sources: Shadow Killer (1986)#Blessed Missile]] | | [also in Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-752767399) |
-| [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  [in all mixtapes including 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759873793) |
+| | [[Vortex#BERL]] |
