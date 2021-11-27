@@ -18,7 +18,7 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [KPLC NBC 7](https://www.instagram.com/p/CK7Twh_B3vH/) | [signoff id](https://youtu.be/UFrPUjgagEs?t=266) | [vangelis - spiral](https://youtu.be/I-0Z5D7eRh8) | How many watts oral? |
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]]
 |  | [[Common Sources: National#Exciting Video]]
-|  | [[Common Sources: National#THEN]]
+|  | [[Common Sources: National#Vortex THEN]]
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
 |  | [[Common Sources: National#Vortex EZ Movie]]
 |  | [[Vortex#At Last]] 
