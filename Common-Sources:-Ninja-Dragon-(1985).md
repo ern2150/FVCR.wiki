@@ -30,6 +30,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Hat death](https://www.instagram.com/p/CK7ncgshaQk/) | [Ninja Dragon at 48:56](https://youtu.be/GgGlCymWbLQ?t=2936) |
 
+### Shirtless Gordon
+### Gaunt Gordon
+#### Ninja Dragon 00:52:05
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Ninja Dragon at 52:05](https://youtu.be/GgGlCymWbLQ?t=3125)
+
 ### IT WAS GORDON ALL THE TIME
 #### Ninja Dragon 00:58:03
 Screenshot | Video Source | Music Source(s) | Notes
