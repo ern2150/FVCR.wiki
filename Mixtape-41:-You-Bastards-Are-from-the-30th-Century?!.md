@@ -79,7 +79,7 @@ Screenshots | Video Source | Music Source | Notes
 |  | [[Common Sources: Marshall Sylver#Vortex Scam Lord]] |   | 00:49:54.699
 |  | [[Common Sources: Voltes V (1977)#V Formation]] |  | 00:50:07.800
 |  | [[Common Sources: Orochi (1994)#Vortex Chikara]] |  | 00:52:02.233
-[Ninja Hill](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=xvot8t4p17kw), [Please Rise](https://www.instagram.com/p/CKcgifdB-L_/?igshid=1psryebf4tl5i) | [Ninja Kill at 83:56](https://youtu.be/_WN2sK0Jhz8?t=5036) | [Windham Hill Artists - Epilogue and Hymn](https://www.youtube.com/watch?v=mOa6Xl4Ep4I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=31) | 00:52:35.200
+|  | [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] |  | 00:52:35.200
 |  | [[Common Sources: Ninja Squad (1986)#Vortex 10 YEARS LATER]]
 |  | [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] |   | 00:53:38.666
 [Yeoh Ribbons](https://www.instagram.com/p/CL7dGITBaZY/?igshid=1qohkb1r7wjc2) | [(Comet) Butterfly and Sword at 73:18](https://youtu.be/ASUSvujxB44?t=4398) |   | 00:54:00.433
