@@ -76,9 +76,9 @@ Screenshots | Video Source | Music Source | Notes
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] | | 00:48:59.200
 |  | [[Common Sources: National#Vortex EZ Movie]] |   | 00:49:25.866
 [FROM NATional.](https://www.instagram.com/p/CKcfUSmB-6Z/?igshid=h5p2hcvtd5m3) | [National VCRs Peter Allen commercial at 0:25](https://archive.org/details/National_VCRs_1983?start=25) |   | 00:49:52.533
-[Scamlord Sylver](https://www.instagram.com/p/CKcfbOShgA1/?igshid=1wzp1xt2eld84) | [Marshall Sylver's Self Hypnosis at 0:20](https://youtu.be/SGdpvqLNYfI?t=20) |   | 00:49:54.699
-|  | [[Common Sources: Voltes V (1977)#V Formation]] | | 00:50:07.800
-| | [[Common Sources: Orochi (1994)#Vortex Chikara]] |  | 00:52:02.233
+|  | [[Common Sources: Marshall Sylver#Vortex Scam Lord]] |   | 00:49:54.699
+|  | [[Common Sources: Voltes V (1977)#V Formation]] |  | 00:50:07.800
+|  | [[Common Sources: Orochi (1994)#Vortex Chikara]] |  | 00:52:02.233
 [Ninja Hill](https://www.instagram.com/p/CKcgZ5QBj7y/?igshid=xvot8t4p17kw), [Please Rise](https://www.instagram.com/p/CKcgifdB-L_/?igshid=1psryebf4tl5i) | [Ninja Kill at 83:56](https://youtu.be/_WN2sK0Jhz8?t=5036) | [Windham Hill Artists - Epilogue and Hymn](https://www.youtube.com/watch?v=mOa6Xl4Ep4I&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=31) | 00:52:35.200
 |  | [[Common Sources: Ninja Squad (1986)#Vortex 10 YEARS LATER]]
 |  | [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] |   | 00:53:38.666
