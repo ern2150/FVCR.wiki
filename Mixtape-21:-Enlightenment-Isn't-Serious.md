@@ -72,4 +72,4 @@ Wolf in Boss' Lair | [[Common Sources: Wolfen Ninja (1982)#Wolf Trigger Lair]]
 I'm Bald Jackass | [Stone Cold VHS at 61:02](https://youtu.be/Qnkun6347ps?t=3662)
 Beach Botch | Fatal Glory at ?
 | | [[Common Sources: Ninja Operation 3 - Licensed to Terminate (1987)#White collar vs Red Ninja]] | | "Asshole"
-| [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  [in all mixtapes including 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759873793) |
+| | [[Vortex#BERL]] |
