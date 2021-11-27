@@ -60,7 +60,8 @@ Screenshot | Video Source | Music Source(s) | Notes
 |  | [[Common Sources: Orochi (1994)#Vortex Chikara]] |
 [Helluva tattoo parlor](https://www.instagram.com/p/CMdAWadBOoo/?igshid=5tgbd4mew8q3) | [Boxer’s Omen at 36:27](https://youtu.be/XDCRBrogB2Q?t=2186) 
 |  | [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]]
-| [10 YEARS LATER, STEVE](https://www.instagram.com/p/CKfZ2--hl9B/?igshid=asubmfkt6tvk) | [Ninja Commandments at 45:47](https://youtu.be/gaT6a9p5eFk?t=2747) | [Tangerine Dream - Diamond Diary at ~8:45](https://youtu.be/FqEujUKoi9Q?t=525)
+|  | [[Vortex#10 YEARS LATER]]
+|  | [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]]
 [Kamen Rider sinks](https://www.instagram.com/p/CMdAeC0B4rK/) | [Kamen Rider ep 81 after intro](https://shoutfactorytv.com/kamen-rider/kamen-rider-s1-e81-kamen-rider-dies-twice/5e732c70d157bc0001d1a175)
 |  | [[Vortex#Seaside]]
 [Kamen Rider condolences](https://www.instagram.com/p/CMdAlFyh9lw/) | [Kamen Rider ep 81 at 2:09](https://shoutfactorytv.com/kamen-rider/kamen-rider-s1-e81-kamen-rider-dies-twice/5e732c70d157bc0001d1a175)
