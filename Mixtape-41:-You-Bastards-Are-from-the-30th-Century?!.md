@@ -83,5 +83,5 @@ Screenshots | Video Source | Music Source | Notes
 |  | [[Common Sources: Ninja Squad (1986)#Vortex 10 YEARS LATER]]
 |  | [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] |   | 00:53:38.666
 [Yeoh Ribbons](https://www.instagram.com/p/CL7dGITBaZY/?igshid=1qohkb1r7wjc2) | [(Comet) Butterfly and Sword at 73:18](https://youtu.be/ASUSvujxB44?t=4398) |   | 00:54:00.433
-[BERL](https://www.instagram.com/p/CKKxatiBWlr/?igshid=cy6806nypjz8) | [(known)]() |   | 00:56:45.499
+| | [[Vortex#BERL]] |   | 00:56:45.499
 
