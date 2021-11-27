@@ -35,3 +35,10 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Get Him, Camo Gordon](https://www.instagram.com/p/CK7rAJnhSeZ/) | [Ninja Dragon at 58:03](https://youtu.be/GgGlCymWbLQ?t=3483) |
+
+### Shiny pants
+### Indoors interrogation
+#### Ninja Dragon 01:00:18
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja Dragon at 1:00:18](https://youtu.be/GgGlCymWbLQ?t=3618)
