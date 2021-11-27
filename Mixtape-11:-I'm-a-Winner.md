@@ -18,9 +18,10 @@ Version studied: 20191120 (Archive), Length: 01:30:47, contents:
 |  | [[Vortex#IFD]]
 | [Karaoke Penguin!](https://www.instagram.com/p/CKzm2Y3B0vV/) | [Panasonic J27 Demonstration at 0:21](https://youtu.be/BZbwQ_XYJLk?t=21) | [C MUSIC - Hallelujah Chorus](https://cmusic.jp/sounds/AL00541011/item_detail) | https://github.com/ern2150/FVCR/issues/6#issuecomment-757382973 1. |
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]]
-| [Exciting Video](https://www.instagram.com/p/CKzntfAh2FH/), [Then](https://www.instagram.com/p/CKcep5vBR2X/) | [National Video Recorder demonstration til 2:06](https://youtu.be/MJAUqovXhTA) | | Then, press the play button https://github.com/ern2150/FVCR/issues/6#issuecomment-758286284 |
+|  | [[Common Sources: National#Exciting Video]]
+|  | [[Common Sources: National#Vortex THEN]]
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
-| [EZ Movie](https://www.instagram.com/p/CKKZeSmhBZD) | [National EZ Movie til 0:30](https://www.youtube.com/watch?v=_bZYsYmowdQ) | ? | [It even plays pre-recorded tapes!](https://github.com/ern2150/FVCR/issues/6#issuecomment-758881472) |
+|  | [[Common Sources: National#Vortex EZ Movie]]
 |  | [[Vortex#At Last]] 
 |  | [[Vortex#HI FI VIDEO]] 
 | [MUS](https://www.instagram.com/p/CKzpR-ShAPZ/)[IC](https://www.instagram.com/p/CKzpY2OhoYY/) | [Young Ones episode Bambi at 15:17](https://youtu.be/GTd1SSYYyss) | [Motörhead - The Ace of Spades](https://www.youtube.com/watch?v=J-QAKCP8ong&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=16) | https://github.com/ern2150/FVCR/issues/6#issuecomment-758281516 |
