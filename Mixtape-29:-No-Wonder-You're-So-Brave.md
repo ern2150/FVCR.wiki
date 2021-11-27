@@ -78,4 +78,4 @@ Roof Knife Tape Fight ... Splat | [Ninja vs Ninja at 59:20](https://youtu.be/4u9
 Pearl vs Trigger Boss | [[Common Sources: Wolfen Ninja (1982)#NO WONDER YOURE SO BRAVE]] | | He said the thing
 Grandma's a secret Fushigirl | [[Common Sources: Space Sheriff Shaider (1984)#Wheres The Data]]
 |  | [[Common Sources: Full Metal Ninja (1989)#Invention of Guns]]
-| [BERL](https://www.instagram.com/p/CKKxatiBWlr) | [Greatest Sports Legends end credits](https://twitter.com/i/status/1036818768461275136) | [Vic Sepanski - Starglide](https://www.youtube.com/watch?v=Uhdch7CUwsQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=74) |  [in all mixtapes including 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759873793) |
+| | [[Vortex#BERL]] |
