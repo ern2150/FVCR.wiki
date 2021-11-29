@@ -28,10 +28,10 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Maskman Ep 41 00:02:17
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[Maskman ep 41 at 2:17](https://youtu.be/RPLfUXND0QA?t=137)
+| | [Maskman ep 41 at 2:17](https://youtu.be/RPLfUXND0QA?t=137)
 
 ### Just Kidding
 #### Maskman Ep 41 00:18:04
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[Maskman ep 41 at 18:04](https://youtu.be/RPLfUXND0QA?t=1084)
+| | [Maskman ep 41 at 18:04](https://youtu.be/RPLfUXND0QA?t=1084)
