@@ -30,6 +30,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Maskman ep 41 at 2:17](https://youtu.be/RPLfUXND0QA?t=137)
 
+
+### Fake Jewels
+#### Maskman Ep 41 00:10:47
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Maskman ep 41 at 10:47](https://youtu.be/RPLfUXND0QA?t=647)
+
 ### Just Kidding
 #### Maskman Ep 41 00:18:04
 Screenshot | Video Source | Music Source(s) | Notes
