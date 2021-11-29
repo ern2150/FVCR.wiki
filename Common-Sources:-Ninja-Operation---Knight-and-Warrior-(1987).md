@@ -12,6 +12,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Silent Assassin at 1:45](https://youtu.be/JNgfixFG6zY?t=105)
 
+### Conference
+### Pass the Photos
+#### Silent Assassin 00:31:12
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Silent Assassin at 31:12](https://youtu.be/JNgfixFG6zY?t=1872)
+
 ### FUN
 ### Flips
 ### What's wrong with
