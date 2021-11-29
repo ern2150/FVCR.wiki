@@ -53,7 +53,7 @@ look back on this movie you didn't watch | [The Contract at 94:10](https://www.d
 |  | [[Vortex#A B Collection]]
 |  | [[Vortex#TWE]]
 |  | [[Vortex#EMOTION]]
-exploding Rubik's cube | [Viz Video logo](https://youtu.be/fNfwaga0vWw)
+|  | [[Vortex#Viz]]
 split this sword into titles | [Three Swordsmen 83:58](https://youtu.be/Txw_22dxc70?t=5038)
 I'll just hide in this haunted museum | [Unforgettable Fantasy at 43:34](https://youtu.be/aJBX77-CKBA?t=2614)
 |  | [[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]]   
