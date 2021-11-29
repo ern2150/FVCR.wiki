@@ -28,6 +28,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 Dance moves and Toyotas | [Ninja Operation: Knight and Warrior at 34:23](https://youtu.be/JNgfixFG6zY?t=2063) | "WHACH WRONG WIDDEM FUGGIN CARZH MAN"
 
+### Alphonse and friend v black ninjas
+#### Silent Assassin 00:48:21
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Silent Assassin at 48:21](https://youtu.be/JNgfixFG6zY?t=2901)
+
 ### Alphonse watch the trees
 #### Silent Assassin 00:51:37
 Screenshot | Video Source | Music Source(s) | Notes
