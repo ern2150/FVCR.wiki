@@ -55,7 +55,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 [Boots](https://www.instagram.com/p/CL7H4SdB-re/?igshid=16r224cosktwa) | [Ninja: Silent Assassin at 71:40](https://youtu.be/JNgfixFG6zY?t=4300)
 
 ### Alphonse v Ho van punks
-#### Silent Assassin 01:11:40
+#### Silent Assassin 01:12:08
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [R Harrison Jr vs Alphonse](https://www.instagram.com/p/CL7U8o1hN8X/?igshid=rgzc9z1kj422) | [Ninja: Silent Assassin at 72:08](https://youtu.be/JNgfixFG6zY?t=4328)
@@ -65,3 +65,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Gordon v Blue Suit](https://www.instagram.com/p/CL7IQ_OBVRz/?igshid=upxte7qh4au8) | [Ninja: Silent Assassin at 73:27](https://youtu.be/JNgfixFG6zY?t=4407)
+
+### Watermelon Haters
+#### Silent Assassin 01:17:59
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Silent Assassin at 1:17:59](https://youtu.be/JNgfixFG6zY?t=4679)
