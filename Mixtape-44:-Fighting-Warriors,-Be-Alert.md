@@ -22,7 +22,7 @@ Cupid or Killer | Evil Cat at ??
 |  | [[Vortex#MY HERT]]
 |  | [[Vortex#Samwon]] 
 Angry Title | [Angry Ranger Credits](https://ok.ru/video/1768313653895)
-Always Good | [Always Good Film logo](https://youtu.be/bTTDqX1FxxM) | [Kiss - Fanfare](https://www.youtube.com/watch?v=CLghcXJWSGw&t=45s)
+|  | [[Vortex#Always Good]] 
 Broad Strokes | [Three Swordsmen Credits](https://www.youtube.com/watch?v=Txw_22dxc70)
 Great Balls o Fire | [Saga of the Phoenix opening](https://www.youtube.com/watch?v=nDPOYV-wSII) | squee
 |  | [[Vortex#ARPA]] 
