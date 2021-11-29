@@ -71,6 +71,12 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 |-------------|--------------|--------------|-------|
 Always Good | [Always Good Film logo](https://youtu.be/bTTDqX1FxxM) | [Kiss - Fanfare](https://www.youtube.com/watch?v=CLghcXJWSGw&t=45s)
 
+### Viz
+### Viz Video Logo 00:00:00
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+exploding Rubik's cube | [Viz Video logo](https://youtu.be/fNfwaga0vWw)
+
 
 ### Goodtimes
 #### Goodtimes Video Logo History 00:01:17
