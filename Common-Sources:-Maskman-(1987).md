@@ -22,3 +22,10 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Maskman Ep 1 at 9:50](https://archive.org/details/HikariSentaiMaskmanEpisode001?start=590) 
+
+
+### Possessed Hat Gunners
+#### Maskman Ep 41 00:02:17
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[Maskman ep 41 at 2:17](https://youtu.be/RPLfUXND0QA?t=137)
