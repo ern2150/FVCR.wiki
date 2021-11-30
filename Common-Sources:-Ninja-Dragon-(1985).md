@@ -69,3 +69,11 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ninja Dragon at 1:09:53](https://youtu.be/GgGlCymWbLQ?t=4133)
+
+### Tocha Telephone
+### Fox
+### Guns arrive tomorrow
+#### Ninja Dragon 01:13:28
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja Dragon at 1:13:28](https://youtu.be/GgGlCymWbLQ?t=4408)
