@@ -1,6 +1,6 @@
 Title (as of 20210227): You Bastards Are from the 30th Century?!  
 Versions: 20200630 (New), 20210105 (Archive), 20200702 (Repeat)  
-Other Broadcasts: 20200721, 20200903, 20201115, 20210114
+Other Broadcasts: 20200721, 20200903, 20201115, 20210114, 20210311, 20210506, 20210708
 
 Summary: The Endlessly Challenging Soul
 
