@@ -4,7 +4,10 @@ Other Broadcasts: 20200721, 20200903, 20201115, 20210114, 20210311, 20210506, 20
 
 Summary: The Endlessly Challenging Soul
 
-Version 20210105 (Archive) Length: 00:57:33, contents:
+Version 20210105 (Archive) Length: 00:57:33, 
+
+Contents:
+---------
 
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
