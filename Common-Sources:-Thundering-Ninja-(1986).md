@@ -13,6 +13,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Thundering Ninja / Ninja La Conquista Del Mondo at 8:20](https://youtu.be/9nQFjyzVWdU?t=500) | [Genesis - Tonight](https://www.youtube.com/watch?v=X400gbiscbA&list=PLlW6-KX5Nzeo9WnW27O1n2cQ4uHqQRkUJ&index=665) | 
 
+### Parking Garage fight
+#### Thundering Ninja 00:30:12
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Thundering Ninja at 30:12](https://youtu.be/9nQFjyzVWdU?t=1812) | | Stu watches at post 408 410
+
 ### When the phone rings
 #### Thundering Ninja 00:43:56
 Screenshot | Video Source | Music Source(s) | Notes
