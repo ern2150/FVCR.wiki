@@ -167,3 +167,7 @@ Contents:
 [[Common Sources: Maximum Force (1992)#Lucky shot]] 00:03:19
 
 [[Vortex#BERL]] 00:00:47
+
+Notes:
+------
+Parts of this mixtape (including the title drop) are included in Mixtape 73, which is not officially a Megamix.
