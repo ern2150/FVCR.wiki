@@ -50,6 +50,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Get Him, Camo Gordon](https://www.instagram.com/p/CK7rAJnhSeZ/) | [Ninja Dragon at 58:03](https://youtu.be/GgGlCymWbLQ?t=3483) |
 
+### Gordon blowgun v Red Ninja
+#### Ninja Dragon 00:58:15
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja Dragon at 58:15](https://youtu.be/GgGlCymWbLQ?t=3495)
+
 ### Shiny pants
 ### Indoors interrogation
 #### Ninja Dragon 01:00:18
