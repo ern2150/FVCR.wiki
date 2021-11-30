@@ -31,6 +31,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Thundering Ninja at 44:27](https://youtu.be/9nQFjyzVWdU?t=2667) | "hahhahaha ... ATAKEM"
 
+### Stu garden meeting
+#### Thundering Ninja 00:58:53
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Thundering Ninja at 58:53](https://youtu.be/9nQFjyzVWdU?t=3533)
+
 ### Stu escapes down stairs
 #### Thundering Ninja 00:46:18
 Screenshot | Video Source | Music Source(s) | Notes
