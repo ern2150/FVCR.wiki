@@ -34,7 +34,7 @@ Screenshots | Video Source | Music Source | Notes
 |  | [[Common Sources: Ocean Shores#Vortex Ocean Wave]]
 |  | [[Vortex#IFD]]
 | [JM Chair](https://www.instagram.com/p/CKccU6bhk5n/?igshid=e366z5odmkqt) | [Johnny Mak video logo](https://youtu.be/2-zVMuj9yRU?t=19) |
-| [LSD Thai](https://www.instagram.com/p/CKccdwqhtsa/?igshid=1pfrqrnpga15m) | [Chaiyo video logo](https://www.youtube.com/watch?v=YSEqk5rEVkY) | | TaTe |
+|  | [[Vortex#Chaiyo]]
 [JOCX Midnight](https://www.instagram.com/p/CMxQX4_hNas/) | [Stray Sheep 3](https://youtu.be/D_c903fbjZU)
 [AJWPW](https://www.instagram.com/p/CMxQfLYBCJe/) | [All Japan Women’s 1994 10 31](https://youtu.be/6pH03IT-c3c) | | video source has MANSELL and JOCX Sheep also
 [Scratchin](https://www.instagram.com/p/CMxQ6XwhTdX/) | [Malcom McLaren - Duck Rock](https://youtu.be/0k1HCsQW028?t=13)
