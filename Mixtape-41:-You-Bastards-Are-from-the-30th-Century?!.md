@@ -79,9 +79,10 @@ Contents:
 
 [[Vortex#atlas]] 18s
 
+[[Common Sources: Kamen Rider Black (1987)#Golgom]] 15s
+
 | WIP col 1 | col 2 | col 3 | col 4 |
 |--|--|--|--|
-[Golgom plot](https://www.instagram.com/p/CL7U1uEhdpg/?igshid=kkkiexdsxwd) | [Kamen Rider Black ep 39 at 7:07](https://archive.org/details/699FPJPSIVW6PFIIQUUAD?start=427) |   | 00:27:34.166
 |  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#Alphonse v Ho Van punks]] |   | 00:27:49.533
 |  | [[Vortex#FUN]] |   | 00:28:20.266
 [Spider Melancholy Machine](https://www.instagram.com/p/CL7VLnvBAY9/?igshid=1rdpdpbwo0n9t) | [Spider-Man Japan End Credits](https://youtu.be/15MsMjKn_hI) |   | 00:28:39.133
