@@ -111,12 +111,16 @@ Contents:
 
 [[Vortex#CHAMP]] 15s
 
+[[Common Sources: Ninja the Protector (1986)#Dining Room Fight]] 2:24
+
+[[Vortex#Goodtimes]] 30s
+
+[[Common Sources: Ninja the Protector (1986)#Floating Gun]] 1:26
+
+[[Vortex#EMOTION]] 20s
+
 | WIP col 1 | col 2 | col 3 | col 4 |
 |--|--|--|--|
-|  | [[Common Sources: Ninja the Protector (1986)#Dining Room Fight]] |  | 00:40:00.166
-|  | [[Vortex#Goodtimes]] |   | 00:42:24.200
-|  | [[Common Sources: Ninja the Protector (1986)#Floating Gun]] |  | 00:42:54.299
-|  | [[Vortex#EMOTION]] |   | 00:44:20.099
 [Providus](https://www.instagram.com/p/CL7Yao8hkGx/?igshid=1a5v1kr9ad738) | [TimeRangers Episode 2 at ?](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) |   | 00:44:39.966
 |  | [[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]] |   | 00:46:15.366
 |  | [[Common Sources: Ninja the Protector (1986)#Fancy Dress]] |  | 00:46:53.699
