@@ -119,17 +119,26 @@ Contents:
 
 [[Vortex#EMOTION]] 20s
 
+[Providus](https://www.instagram.com/p/CL7Yao8hkGx/?igshid=1a5v1kr9ad738) in [TimeRangers Episode 2 at ?](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) 1:35
+
+[[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]] 38s
+
+[[Common Sources: Ninja the Protector (1986)#Fancy Dress]] 39s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]] 2s
+
+[[Vortex#HONG KONG]] 6s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]] 1:04
+
+[[Common Sources: National#Vortex THEN]] 14s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 27s
+
+[[Common Sources: National#Vortex EZ Movie]] 27s
+
 | WIP col 1 | col 2 | col 3 | col 4 |
 |--|--|--|--|
-[Providus](https://www.instagram.com/p/CL7Yao8hkGx/?igshid=1a5v1kr9ad738) | [TimeRangers Episode 2 at ?](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) |   | 00:44:39.966
-|  | [[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]] |   | 00:46:15.366
-|  | [[Common Sources: Ninja the Protector (1986)#Fancy Dress]] |  | 00:46:53.699
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]] |   | 00:47:32.699
-|  | [[Vortex#HONG KONG]] |   | 00:47:35.133
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]] | | 00:47:41.233
-|  | [[Common Sources: National#Vortex THEN]] |   | 00:48:44.733
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] | | 00:48:59.200
-|  | [[Common Sources: National#Vortex EZ Movie]] |   | 00:49:25.866
 [FROM NATional.](https://www.instagram.com/p/CKcfUSmB-6Z/?igshid=h5p2hcvtd5m3) | [National VCRs Peter Allen commercial at 0:25](https://archive.org/details/National_VCRs_1983?start=25) |   | 00:49:52.533
 |  | [[Common Sources: Marshall Sylver#Vortex Scam Lord]] |   | 00:49:54.699
 |  | [[Common Sources: Voltes V (1977)#V Formation]] |  | 00:50:07.800
