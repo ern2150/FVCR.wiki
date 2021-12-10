@@ -34,7 +34,7 @@ Kodak scatter | [Kodak Video logo](https://youtu.be/v3L_D0l-o3s)
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
 |  | [[Common Sources: National#Vortex EZ Movie]]
 |  | [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]]
-Rings training | [Super Power credits](https://youtu.be/zxqrSmkKkUk)
+|  | [[Common Sources: Super Power (1980)#Credits]]
 |  | [[Common Sources: Ultimate Ninja (1986)#Be a good ninja]]
 Hey what's that behind you | [Ninja Demon's Massacre at 37:16](https://youtu.be/BsXrzeYJlic?t=2236) | "I like to listen... to the NEWS"
 |  | [[Common Sources: Maximum Force (1992)#Hey buddy]]
