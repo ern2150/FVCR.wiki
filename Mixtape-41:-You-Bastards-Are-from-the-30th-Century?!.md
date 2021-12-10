@@ -69,12 +69,14 @@ Contents:
 
 [[Common Sources: Ninja Operation - Knight and Warrior (1987)#bus window stunt]] 1:21
 
-[[Vortex#IFD]] 18
+[[Vortex#IFD]] 18s
+
+[Ninja Teleports Clothes](https://www.instagram.com/p/CL7TjPPBvYF/?igshid=28rvk2nbgbry) in [Ninja Warriors from Beyond at 29:03 (featuring Danny Raisebeck)](https://youtu.be/teJ48iWUO48?t=1743) 1:16
+
+[[Vortex#Chaiyo]] 24s
 
 | WIP col 1 | col 2 | col 3 | col 4 |
 |--|--|--|--|
-[Ninja Teleports Clothes](https://www.instagram.com/p/CL7TjPPBvYF/?igshid=28rvk2nbgbry) | [Ninja Warriors from Beyond at 29:03 (featuring Danny Raisebeck)](https://youtu.be/teJ48iWUO48?t=1743) |   | 00:24:48.266
-[LSD Thai](https://www.instagram.com/p/CKccdwqhtsa/?igshid=1pfrqrnpga15m) | [Chaiyo video logo](https://www.youtube.com/watch?v=YSEqk5rEVkY) |   | 00:26:04.366
 [Title Drop](https://www.instagram.com/p/CL7Usi6h3i8/?igshid=16tq3wokofan0) | [Timeranger ep 2 at ?](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) |   | 00:26:28.533
 |  | [[Vortex#atlas]] | | 00:27:16.433
 [Golgom plot](https://www.instagram.com/p/CL7U1uEhdpg/?igshid=kkkiexdsxwd) | [Kamen Rider Black ep 39 at 7:07](https://archive.org/details/699FPJPSIVW6PFIIQUUAD?start=427) |   | 00:27:34.166
