@@ -137,15 +137,22 @@ Contents:
 
 [[Common Sources: National#Vortex EZ Movie]] 27s
 
+[[Common Sources: National#Vortex National Grid]] 2s
+
+[[Common Sources: Marshall Sylver#Vortex Scam Lord]] 13s
+
+[[Common Sources: Voltes V (1977)#V Formation]] 1:54
+
+[[Common Sources: Orochi (1994)#Vortex Chikara]] 33s
+
+[[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 1:01
+
+[[Common Sources: Ninja Squad (1986)#Vortex 10 YEARS LATER]] 3s
+
+[[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 22s
+
 | WIP col 1 | col 2 | col 3 | col 4 |
 |--|--|--|--|
-[FROM NATional.](https://www.instagram.com/p/CKcfUSmB-6Z/?igshid=h5p2hcvtd5m3) | [National VCRs Peter Allen commercial at 0:25](https://archive.org/details/National_VCRs_1983?start=25) |   | 00:49:52.533
-|  | [[Common Sources: Marshall Sylver#Vortex Scam Lord]] |   | 00:49:54.699
-|  | [[Common Sources: Voltes V (1977)#V Formation]] |  | 00:50:07.800
-|  | [[Common Sources: Orochi (1994)#Vortex Chikara]] |  | 00:52:02.233
-|  | [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] |  | 00:52:35.200
-|  | [[Common Sources: Ninja Squad (1986)#Vortex 10 YEARS LATER]]
-|  | [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] |   | 00:53:38.666
 [Yeoh Ribbons](https://www.instagram.com/p/CL7dGITBaZY/?igshid=1qohkb1r7wjc2) | [(Comet) Butterfly and Sword at 73:18](https://youtu.be/ASUSvujxB44?t=4398) |   | 00:54:00.433
 | | [[Vortex#BERL]] |   | 00:56:45.499
 
