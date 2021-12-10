@@ -97,13 +97,16 @@ Contents:
 
 [[Vortex#OH]] 2s
 
+[Toyota and Tomoyo](https://www.instagram.com/p/CL7V95NBKAo/?igshid=o3g9nl6p24dt) in [JOTX Commercial block at 5:45](https://archive.org/details/JPCM_52_1988?start=345) / [Tomoyo Harada](https://youtu.be/fvD5yRWau14) 14s
+
+[Satellite Dish](https://www.instagram.com/p/CL7WE_tBKY7/?igshid=1uc63mwhjvpok) in [JOTX Commercial block at 15:07](https://archive.org/details/JPCM_51_1988?start=907) 30s
+
+[Slate](https://www.instagram.com/p/CL7WOApBZsR/?igshid=4adyhqe16uzf) (continues from same source) 5s
+
+[Cruise](https://www.instagram.com/p/CL7WV8lh6wK/?igshid=vt87w0vojatu) (continues from same source) 53s
+
 | WIP col 1 | col 2 | col 3 | col 4 |
 |--|--|--|--|
-[Commercials 2](https://www.instagram.com/p/CL7V95NBKAo/?igshid=o3g9nl6p24dt) | [JOTX Commercial block Toyota](https://archive.org/details/JPCM_52_1988?start=345) |   | 00:33:05.366
-[CM Toyota]() | [Tomoyo Harada](https://youtu.be/fvD5yRWau14) |   | 00:33:06.099
-[CM Satellite Dish](https://www.instagram.com/p/CL7WE_tBKY7/?igshid=1uc63mwhjvpok) | [JOTX Commercial block Satellite, Weather Slate, Cruise](https://archive.org/details/JPCM_51_1988?start=907) |   | 00:33:19.633
-[CM Slate](https://www.instagram.com/p/CL7WOApBZsR/?igshid=4adyhqe16uzf) | [Slate]() |   | 00:33:49.533
-[CM Cruise](https://www.instagram.com/p/CL7WV8lh6wK/?igshid=vt87w0vojatu) | [Cruise]() |   | 00:33:54.499
 |  | [[Vortex#Seaside]] | | 00:34:47.000
 [Nature Confrontation](https://www.instagram.com/p/CL7XCc_B3ab/?igshid=18j4bjjxn6156) | [Super Power at 32:05](https://youtu.be/zxqrSmkKkUk?t=1925) |   | 00:36:04.899
 |  | [[Vortex#CHAMP]] |  | 00:39:45.200
