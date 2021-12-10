@@ -81,13 +81,18 @@ Contents:
 
 [[Common Sources: Kamen Rider Black (1987)#Golgom]] 15s
 
+[[Common Sources: Ninja Operation - Knight and Warrior (1987)#Alphonse v Ho Van punks]] 31s
+
+[[Vortex#FUN]] 19s
+
+[[Common Sources: Spiderman (1978)#Closer]] 54s
+
+[[Vortex#A B Collection]] 50s
+
+[[Vortex#TWE]] 4s
+
 | WIP col 1 | col 2 | col 3 | col 4 |
 |--|--|--|--|
-|  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#Alphonse v Ho Van punks]] |   | 00:27:49.533
-|  | [[Vortex#FUN]] |   | 00:28:20.266
-[Spider Melancholy Machine](https://www.instagram.com/p/CL7VLnvBAY9/?igshid=1rdpdpbwo0n9t) | [Spider-Man Japan End Credits](https://youtu.be/15MsMjKn_hI) |   | 00:28:39.133
-|  | [[Vortex#A B Collection]] | | 00:29:32.899
-|  | [[Vortex#TWE]]  |   | 00:30:23.066
 [The Gaman](https://www.instagram.com/p/CL7VoZ6hqdH/?igshid=1ln7f5a0uw72h) | [60 Minutes: The Gaman](https://www.youtube.com/watch?v=CXetSUG3KfI) |   | 00:30:27.066
 [Commercials 1](https://www.instagram.com/p/CL7V4nQBTki/?igshid=lyu7r5k1lylv) | [Monkey Walkman ad](https://youtu.be/VX9chxWn6cU) |   | 00:32:53.267
 [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) | 00:33:04
