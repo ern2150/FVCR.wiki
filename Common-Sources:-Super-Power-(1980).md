@@ -4,6 +4,11 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 Rings training | [Super Power credits](https://youtu.be/zxqrSmkKkUk?t=6)
 
+### Nature Confrontation
+#### Super Power 00:32:05
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[Nature Confrontation](https://www.instagram.com/p/CL7XCc_B3ab/?igshid=18j4bjjxn6156) | [Super Power at 32:05](https://youtu.be/zxqrSmkKkUk?t=1925) 
 
 ### Nature Practice
 #### Super Power 00:43:46
@@ -16,3 +21,4 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Nature Full](https://www.instagram.com/p/CL7KLRCBeRw/?igshid=u8y7xyiemv1v) | [Super Power at 44:14](https://youtu.be/zxqrSmkKkUk?t=2654) | [Ten Commandments Theme](https://youtu.be/1lPCFW-LNMQ) 
+
