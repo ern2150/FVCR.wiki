@@ -23,7 +23,7 @@ Version 20200423 (Archive) Length: 01:08:50, contents:
 |  | [[Common Sources: Ocean Shores#Vortex Ocean Wave]]
 |  | [[Vortex#IFD]]
 | [JM Chair](https://www.instagram.com/p/CKccU6bhk5n/?igshid=e366z5odmkqt) | [Johnny Mak video logo](https://youtu.be/2-zVMuj9yRU?t=19) |
-| [LSD Thai](https://www.instagram.com/p/CKccdwqhtsa/?igshid=1pfrqrnpga15m) | [Chaiyo video logo](https://www.youtube.com/watch?v=YSEqk5rEVkY) | | TaTe |
+|  | [[Vortex#Chaiyo]]
 |  | [[Vortex#atlas]]
 | [Embassy](https://www.instagram.com/p/CKccvaGh8Iv/?igshid=1pjs2fwqiad) | [Embassy Home Entertainment video logo](https://youtu.be/1nAd07HFPbo?t=11) |
 |  | [[Vortex#Hollywood Electric]] |
