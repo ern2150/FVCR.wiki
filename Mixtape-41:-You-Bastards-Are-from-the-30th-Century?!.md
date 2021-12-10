@@ -75,10 +75,12 @@ Contents:
 
 [[Vortex#Chaiyo]] 24s
 
+[Title Drop](https://www.instagram.com/p/CL7Usi6h3i8/?igshid=16tq3wokofan0) in [Timeranger ep 2 at ?](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) 48s
+
+[[Vortex#atlas]] 18s
+
 | WIP col 1 | col 2 | col 3 | col 4 |
 |--|--|--|--|
-[Title Drop](https://www.instagram.com/p/CL7Usi6h3i8/?igshid=16tq3wokofan0) | [Timeranger ep 2 at ?](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) |   | 00:26:28.533
-|  | [[Vortex#atlas]] | | 00:27:16.433
 [Golgom plot](https://www.instagram.com/p/CL7U1uEhdpg/?igshid=kkkiexdsxwd) | [Kamen Rider Black ep 39 at 7:07](https://archive.org/details/699FPJPSIVW6PFIIQUUAD?start=427) |   | 00:27:34.166
 |  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#Alphonse v Ho Van punks]] |   | 00:27:49.533
 |  | [[Vortex#FUN]] |   | 00:28:20.266
