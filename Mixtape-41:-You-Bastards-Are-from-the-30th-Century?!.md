@@ -91,11 +91,14 @@ Contents:
 
 [[Vortex#TWE]] 4s
 
+[Ricky](https://www.instagram.com/p/CL7VoZ6hqdH/?igshid=1ln7f5a0uw72h) in [60 Minutes: The Gaman](https://www.youtube.com/watch?v=CXetSUG3KfI) 2:26
+
+[Monkey](https://www.instagram.com/p/CL7V4nQBTki/?igshid=lyu7r5k1lylv) in [Walkman ad](https://youtu.be/VX9chxWn6cU) 11s
+
+[[Vortex#OH]] 2s
+
 | WIP col 1 | col 2 | col 3 | col 4 |
 |--|--|--|--|
-[The Gaman](https://www.instagram.com/p/CL7VoZ6hqdH/?igshid=1ln7f5a0uw72h) | [60 Minutes: The Gaman](https://www.youtube.com/watch?v=CXetSUG3KfI) |   | 00:30:27.066
-[Commercials 1](https://www.instagram.com/p/CL7V4nQBTki/?igshid=lyu7r5k1lylv) | [Monkey Walkman ad](https://youtu.be/VX9chxWn6cU) |   | 00:32:53.267
-[OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) | 00:33:04
 [Commercials 2](https://www.instagram.com/p/CL7V95NBKAo/?igshid=o3g9nl6p24dt) | [JOTX Commercial block Toyota](https://archive.org/details/JPCM_52_1988?start=345) |   | 00:33:05.366
 [CM Toyota]() | [Tomoyo Harada](https://youtu.be/fvD5yRWau14) |   | 00:33:06.099
 [CM Satellite Dish](https://www.instagram.com/p/CL7WE_tBKY7/?igshid=1uc63mwhjvpok) | [JOTX Commercial block Satellite, Weather Slate, Cruise](https://archive.org/details/JPCM_51_1988?start=907) |   | 00:33:19.633
