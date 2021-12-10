@@ -105,11 +105,14 @@ Contents:
 
 [Cruise](https://www.instagram.com/p/CL7WV8lh6wK/?igshid=vt87w0vojatu) (continues from same source) 53s
 
+[[Vortex#Seaside]] 1:18
+
+[[Common Sources: Super Power (1980)#Nature Confrontation]] 3:40
+
+[[Vortex#CHAMP]] 15s
+
 | WIP col 1 | col 2 | col 3 | col 4 |
 |--|--|--|--|
-|  | [[Vortex#Seaside]] | | 00:34:47.000
-[Nature Confrontation](https://www.instagram.com/p/CL7XCc_B3ab/?igshid=18j4bjjxn6156) | [Super Power at 32:05](https://youtu.be/zxqrSmkKkUk?t=1925) |   | 00:36:04.899
-|  | [[Vortex#CHAMP]] |  | 00:39:45.200
 |  | [[Common Sources: Ninja the Protector (1986)#Dining Room Fight]] |  | 00:40:00.166
 |  | [[Vortex#Goodtimes]] |   | 00:42:24.200
 |  | [[Common Sources: Ninja the Protector (1986)#Floating Gun]] |  | 00:42:54.299
