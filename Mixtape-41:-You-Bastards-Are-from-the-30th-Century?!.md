@@ -4,32 +4,47 @@ Other Broadcasts: 20200721, 20200903, 20201115, 20210114, 20210311, 20210506, 20
 
 Summary: The Endlessly Challenging Soul
 
-Version 20210105 (Archive) Length: 00:57:33, 
+Version 20210105 (Archive) Length: 00:57:33 
 
 Contents:
 ---------
 
-Screenshots | Video Source | Music Source | Notes
--- | -- | -- | --
-|  | [[Vortex#Colorbars]]  |   | 00:00:00.000
-|  | [[Vortex#Countdown]]
-|  | [[Vortex#Jack Ready]]
-|  | [[Common Sources: Toshiba#Vortex Mary]] |  | 00:00:17.866
-|  | [[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] | | 00:01:17.933
-|  | [[Common Sources: Madballs#Vortex Lawn Ornaments]] | | 00:01:52.299
-|  | [[Vortex#Original]] | | 00:02:17.267
-[Meaningful Zooms](https://www.instagram.com/p/CL6zBgJBpTo/?igshid=1tsgseo1ljxuf) | [Ninja Warriors from Beyond at 78:03](https://youtu.be/teJ48iWUO48?t=4683) |   | 00:02:45.866
-|  | [[Common Sources: MegaKidsTV#Vortex VIDEWO]] | | 00:02:56.533
-|  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#boots]] | | 00:03:18.600
-|  | [[Vortex#Zodiac]] | | 00:03:41.000
-|  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#Gordon v Blue Suit]] | | 00:04:24.800
-|  | [[Vortex#Samwon]]  |   | 00:04:52.933
-[Kamen Amazon End Credits](https://www.instagram.com/p/CL7IpTFht6P/?igshid=ebg15xujf3qd) | [Kamen Amazon End Credits](https://youtu.be/lUIq-FIQ0oA?t=1411) | [Kamen Rider Amazon Theme](https://youtu.be/wYHDAf6xidA) | 00:05:14.600
-[Time Gauntlet](https://www.instagram.com/p/CL7I0ZXhu1t/?igshid=1n8rkl0j043kb) | [TimeRangers Episode 2 after opening credits](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) |   | 00:06:02.600
-|  | [[Vortex#ARPA]] | | 00:06:21.633
-|  | [[Common Sources: Voltes V (1977)#Opening]] | | 00:06:42.099
-[Cops Kill Time](https://www.instagram.com/p/CL7JZHwB2UJ/?igshid=14x0zk2o5tbh6) | [Timeranger episode 2 at ?](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) |   | 00:08:02.566
-|  | [[Common Sources: Golden Harvest#Vortex Big G]] | | 00:08:35.366
+[[Vortex#Colorbars]], [[Vortex#Countdown]], [[Vortex#Jack Ready]] 17s
+
+[[Common Sources: Toshiba#Vortex Mary]] 1:00
+
+[[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 34s
+
+[[Common Sources: Madballs#Vortex Lawn Ornaments]] 25s
+
+[[Vortex#Original]] 29s
+
+[Meaningful Zooms](https://www.instagram.com/p/CL6zBgJBpTo/?igshid=1tsgseo1ljxuf) in [Ninja Warriors from Beyond at 78:03](https://youtu.be/teJ48iWUO48?t=4683) 11s
+
+[[Common Sources: MegaKidsTV#Vortex VIDEWO]] 22s
+
+[[Common Sources: Ninja Operation - Knight and Warrior (1987)#boots]] 22s
+
+[[Vortex#Zodiac]] 44s
+
+[[Common Sources: Ninja Operation - Knight and Warrior (1987)#Gordon v Blue Suit]] 28s
+
+[[Vortex#Samwon]] 22s
+
+[[Common Sources: Kamen Rider Amazon (1974)#Closer]] 48s
+
+[Time Gauntlet](https://www.instagram.com/p/CL7I0ZXhu1t/?igshid=1n8rkl0j043kb) in [TimeRangers Episode 2 after opening credits](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) 19s
+
+[[Vortex#ARPA]] 20s
+
+[[Common Sources: Voltes V (1977)#Opening]] 1:20
+
+[Cops Kill Time](https://www.instagram.com/p/CL7JZHwB2UJ/?igshid=14x0zk2o5tbh6) in [Timeranger episode 2 at ?](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) 33s
+
+[[Common Sources: Golden Harvest#Vortex Big G]] 25s
+
+| WIP col 1 | col 2 | col 3 | col 4 |
+|--|--|--|--|
 [Nature Practice](https://www.instagram.com/p/CL7J4P4Bk9r/?igshid=8kfxg06gen6b) | [Super Power at 43:46](https://youtu.be/zxqrSmkKkUk?t=2626) |   | 00:09:00.633
 |  | [[Vortex#Bhanu]] |   | 00:09:11.667
 [Nature Full](https://www.instagram.com/p/CL7KLRCBeRw/?igshid=u8y7xyiemv1v) | [Super Power at 43:46](https://youtu.be/zxqrSmkKkUk?t=2626) | [Ten Commandments Theme](https://youtu.be/1lPCFW-LNMQ) | 00:09:48.800
