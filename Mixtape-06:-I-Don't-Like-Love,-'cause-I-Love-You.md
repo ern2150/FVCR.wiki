@@ -37,9 +37,10 @@ rel time | segment tag
 00:16:04.500 | [loughrains ad](https://archive.org/details/Loughrans_1984)
 00:16:33.933 | [old sharp vcr ad](https://www.youtube.com/watch?v=gOXBsfuRTN4)
 00:17:21 | [vehicle voltron matchbox ad australia](https://archive.org/details/Voltron_1986)
-00:17:36.366 | leopard drums
-00:18:07.700 | [BeCan lake ad](https://youtu.be/tS2B12f1v7U)
-00:18:36.800 | opel ad
+00:17:36.366 | [REBECCA - Vanity Angel](https://www.nicovideo.jp/watch/sm8230458)
+00:18:04 | [[Vortex#OH]]
+00:18:07.700 | [BeCan lake ad](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=60)
+00:18:36.800 | [opel ad] (continues from previous source)
 00:44:10.833 | Lethal Panther
 00:45:55.334 | Lethal Panther
 00:50:11.933 | Golden Ninja Warrior
