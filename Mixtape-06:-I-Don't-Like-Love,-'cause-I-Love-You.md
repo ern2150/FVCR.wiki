@@ -42,7 +42,19 @@ rel time | segment tag
 00:18:04 | [[Vortex#OH]]
 00:18:07.700 | [BeCan lake ad](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=60)
 00:18:36.800 | [opel ad] (continues from previous source)
+00:19:10.867 | steve daw bridge
+00:20:57.966 | comedy sentai
+00:22:16.100 | prof rocky
+00:24:04.166 | mike headband smg
+00:25:27.633 | SEASIDE
+00:26:21.300 | camera shop ad
+00:26:30.134 | wres
+00:37:15.467 | lady surprised she was shot on hill
+00:42:02.300 | MY HERT
+00:43:32.600 | Maskman
 00:44:10.833 | Lethal Panther
+00:45:20.966 | java tea ad
+00:45:36.733 | war movie promo
 00:45:55.334 | Lethal Panther
 00:50:11.933 | Golden Ninja Warrior
 00:52:42.667 | Double Dare at Home
