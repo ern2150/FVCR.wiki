@@ -51,14 +51,14 @@ rel time | segment tag
 00:59:54.966 | OH
 00:59:56.400 | The Warrior (Prima)
 01:09:04.966 | Fist of the North Star Closing
-01:10:42.134 | [Common Sources: Ninja Powerforce (1988)#Gordon vs Red and Silver Ninja](https://github.com/ern2150/FVCR/wiki/Common-Sources:-Ninja-Powerforce-(1988)#gordon-vs-red-and-silver-ninja)
+01:10:42.134 | [[Common Sources: Ninja Powerforce (1988)#Gordon vs Red and Silver Ninja]]
 01:14:17.300 | DOOT DOOT
 01:14:29.400 | ZAR Closing
 01:15:33.900 | Changeman
 01:16:38.200 | Ninja Force of Assassins
 01:22:45.233 | ad
-01:24:20.766 | [Common Sources: Ninja Showdown (1986)#Gordon v Purple Boss](https://github.com/ern2150/FVCR/wiki/Common-Sources:-Ninja-Showdown-(1986)#gordon-v-purple-boss)
+01:24:20.766 | [[Common Sources: Ninja Showdown (1986)#Gordon v Purple Boss]]
 01:26:22.333 | ad
-01:27:11.000 | [Common Sources: Ninja Avengers (1987)#Gordon v Stu](https://github.com/ern2150/FVCR/wiki/Common-Sources:-Ninja-Avengers-(1987)#Gordon-v-Stu)
+01:27:11.000 | [[Common Sources: Ninja Avengers (1987)#Gordon v Stu]]
 01:30:16.134 | Berl
 
