@@ -1,0 +1,62 @@
+Title (as of 20210326): I Don't Like Love, Cause I Love You
+
+Summary:
+
+Versions: 
+20191027 (New), 20191029 (Repeat), 20191124 (Archive)
+
+Other broadcasts: 20191231, 20200220, 20200312, 20200423, 20200604, 20200813, 20201112
+
+Contents:
+---------
+rel time | segment tag
+-- | --
+00:00:00.000 | [EZ MOVIE](https://github.com/ern2150/FVCR/wiki/Common-Sources:-National#vortex-ez-movie)
+00:00:24.400 | back coating
+00:00:39.200 | pc mk ii
+00:01:09.166 | handicam
+00:01:24.100 | 5 component tape
+00:01:38.966 | seiko
+00:01:54.067 | julie alpha
+00:02:25.067 | OH full
+00:02:40.534 | HI-TOUCH
+00:02:53.467 | YOBODASHI
+00:03:22.566 | VIDEO RELEASING ORGANIZATION
+00:04:02.900 | CHANGEMAN OP
+00:05:23.366 | [ZAR Vertical](https://github.com/ern2150/FVCR/wiki/Common-Sources:-Rock's-Winning-Workout-Without-Weights-(1990)#zar-vertical)
+00:06:17.200 | [boy zapped](https://youtu.be/ww607cHuuWg?t=4797)
+00:06:43.233 | temptation
+00:08:22.800 | dairanger Kou
+00:10:56.700 | ninja empire
+00:12:46.534 | THE DREAM
+00:13:23.833 | gozmad changeman
+00:15:06.633 | breakdance ad
+00:15:34.833 | kmart ad
+00:16:04.500 | loughrains ad
+00:16:33.933 | old vcr
+00:17:00.667 | sharp
+00:17:01.200 | michael cera jr ad
+00:17:23.533 | matchbox santa line
+00:17:36.366 | leopard drums
+00:18:07.700 | BeCan lake ad
+00:18:36.800 | opel ad
+00:44:10.833 | Lethal Panther
+00:45:55.334 | Lethal Panther
+00:50:11.933 | Golden Ninja Warrior
+00:52:42.667 | Double Dare at Home
+00:53:07.067 | Self Defense with Master
+00:54:39.500 | Undefeatable
+00:59:54.966 | OH
+00:59:56.400 | The Warrior (Prima)
+01:09:04.966 | Fist of the North Star Closing
+01:10:42.134 | [Common Sources: Ninja Powerforce (1988)#Gordon vs Red and Silver Ninja](https://github.com/ern2150/FVCR/wiki/Common-Sources:-Ninja-Powerforce-(1988)#gordon-vs-red-and-silver-ninja)
+01:14:17.300 | DOOT DOOT
+01:14:29.400 | ZAR Closing
+01:15:33.900 | Changeman
+01:16:38.200 | Ninja Force of Assassins
+01:22:45.233 | ad
+01:24:20.766 | [Common Sources: Ninja Showdown (1986)#Gordon v Purple Boss](https://github.com/ern2150/FVCR/wiki/Common-Sources:-Ninja-Showdown-(1986)#gordon-v-purple-boss)
+01:26:22.333 | ad
+01:27:11.000 | [Common Sources: Ninja Avengers (1987)#Gordon v Stu](https://github.com/ern2150/FVCR/wiki/Common-Sources:-Ninja-Avengers-(1987)#Gordon-v-Stu)
+01:30:16.134 | Berl
+
