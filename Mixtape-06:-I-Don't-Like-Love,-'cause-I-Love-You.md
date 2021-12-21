@@ -53,7 +53,7 @@ rel time | segment tag
 00:42:02.300 | MY HERT
 00:43:32.600 | Maskman
 00:44:10.833 | Lethal Panther
-00:45:20.966 | java tea ad
+00:45:20.966 | [java tea ad](https://archive.org/details/JPCM90s_02_JOCX-TV_1991?start=190)
 00:45:36.733 | war movie promo
 00:45:55.334 | Lethal Panther
 00:50:11.933 | Golden Ninja Warrior
