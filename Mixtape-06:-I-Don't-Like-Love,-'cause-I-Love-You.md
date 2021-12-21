@@ -34,7 +34,7 @@ rel time | segment tag
 00:13:23.833 | gozmad changeman
 00:15:06.633 | [breakdance ad](https://youtu.be/qgZfH5xKWc4)
 00:15:34.833 | kmart ad
-00:16:04.500 | loughrains ad
+00:16:04.500 | [loughrains ad](https://archive.org/details/Loughrans_1984)
 00:16:33.933 | old vcr
 00:17:00.667 | sharp
 00:17:01.200 | michael cera jr ad
