@@ -13,21 +13,21 @@ Contents:
 ---------
 rel time | segment tag
 -- | --
-00:00:00.000 | [EZ MOVIE](https://github.com/ern2150/FVCR/wiki/Common-Sources:-National#vortex-ez-movie)
-00:00:24.400 | back coating
-00:00:39.200 | pc mk ii
-00:01:09.166 | handicam
-00:01:24.100 | 5 component tape
-00:01:38.966 | seiko
-00:01:54.067 | julie alpha
-00:02:25.067 | OH full
-00:02:40.534 | HI-TOUCH
-00:02:53.467 | YOBODASHI
-00:03:22.566 | VIDEO RELEASING ORGANIZATION
-00:04:02.900 | CHANGEMAN OP
-00:05:23.366 | [ZAR Vertical](https://github.com/ern2150/FVCR/wiki/Common-Sources:-Rock's-Winning-Workout-Without-Weights-(1990)#zar-vertical)
+00:00:00.000 | [[Common Sources: National#vortex ez movie]]
+00:00:24.400 | [back coating](https://archive.org/details/ScotchEG_12-31-85)
+00:00:39.200 | [pc mk ii](https://archive.org/details/PC8001mkII_1983)
+00:01:09.166 | [handicam](https://m.youtube.com/watch?v=3p7T455UoaU)
+00:01:24.100 | [5 component tape](https://archive.org/details/MaxellTape_12-31-85)
+00:01:38.966 | [seiko](https://archive.org/details/CM_Seiko_Hybrid_Watches_1982)
+00:01:54.067 | [julie alpha](https://archive.org/details/nationalalpha)
+00:02:25.067 | [[Vortex#OH]] full
+00:02:40.534 | [HI-TOUCH](https://archive.org/details/1980_CM_6_1987_1_11_80s_Japanese_commercials_Part_6_TBS_11_1_87?start=60)
+00:02:53.467 | [YOBODASHI](https://archive.org/details/YodobashiCamera85)
+00:03:22.566 | [VIDEO RELEASING ORGANIZATION](https://www.youtube.com/watch?v=T3ZjmEyV5b0&feature=youtu.be)
+00:04:02.900 | [CHANGEMAN OP](https://www.youtube.com/watch?v=d-7MzNRs4CY)
+00:05:23.366 | [[Common Sources: Rock's Winning Workout Without Weights (1990)#zar vertical]]
 00:06:17.200 | [boy zapped](https://youtu.be/ww607cHuuWg?t=4797)
-00:06:43.233 | temptation
+00:06:43.233 | [temptation](https://youtu.be/88-TzL5wMA4)
 00:08:22.800 | dairanger Kou
 00:10:56.700 | ninja empire
 00:12:46.534 | THE DREAM
