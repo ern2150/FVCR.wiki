@@ -32,7 +32,7 @@ rel time | segment tag
 00:10:56.700 | ninja empire
 00:12:46.534 | THE DREAM
 00:13:23.833 | gozmad changeman
-00:15:06.633 | breakdance ad
+00:15:06.633 | [breakdance ad](https://youtu.be/qgZfH5xKWc4)
 00:15:34.833 | kmart ad
 00:16:04.500 | loughrains ad
 00:16:33.933 | old vcr
@@ -40,7 +40,7 @@ rel time | segment tag
 00:17:01.200 | michael cera jr ad
 00:17:23.533 | matchbox santa line
 00:17:36.366 | leopard drums
-00:18:07.700 | BeCan lake ad
+00:18:07.700 | [BeCan lake ad](https://youtu.be/tS2B12f1v7U)
 00:18:36.800 | opel ad
 00:44:10.833 | Lethal Panther
 00:45:55.334 | Lethal Panther
