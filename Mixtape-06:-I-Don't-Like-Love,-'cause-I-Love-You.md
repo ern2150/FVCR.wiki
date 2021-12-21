@@ -7,6 +7,8 @@ Versions:
 
 Other broadcasts: 20191231, 20200220, 20200312, 20200423, 20200604, 20200813, 20201112
 
+Length: 1:31:21
+
 Contents:
 ---------
 rel time | segment tag
