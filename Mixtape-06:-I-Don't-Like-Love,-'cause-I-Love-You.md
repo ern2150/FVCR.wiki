@@ -30,7 +30,7 @@ rel time | segment tag
 00:06:43.233 | [temptation](https://youtu.be/88-TzL5wMA4)
 00:08:22.800 | dairanger Kou
 00:10:56.700 | ninja empire
-00:12:46.534 | THE DREAM
+00:12:46.534 | [[Vortex#INDY 500]]
 00:13:23.833 | gozmad changeman
 00:15:06.633 | [breakdance ad](https://youtu.be/qgZfH5xKWc4)
 00:15:34.833 | kmart ad
@@ -48,11 +48,11 @@ rel time | segment tag
 00:52:42.667 | Double Dare at Home
 00:53:07.067 | Self Defense with Master
 00:54:39.500 | Undefeatable
-00:59:54.966 | OH
+00:59:54.966 | [[Vortex#OH]]
 00:59:56.400 | The Warrior (Prima)
 01:09:04.966 | Fist of the North Star Closing
 01:10:42.134 | [[Common Sources: Ninja Powerforce (1988)#Gordon vs Red and Silver Ninja]]
-01:14:17.300 | DOOT DOOT
+01:14:17.300 | [[Vortex#22]]
 01:14:29.400 | ZAR Closing
 01:15:33.900 | Changeman
 01:16:38.200 | Ninja Force of Assassins
@@ -60,5 +60,5 @@ rel time | segment tag
 01:24:20.766 | [[Common Sources: Ninja Showdown (1986)#Gordon v Purple Boss]]
 01:26:22.333 | ad
 01:27:11.000 | [[Common Sources: Ninja Avengers (1987)#Gordon v Stu]]
-01:30:16.134 | Berl
+01:30:16.134 | [[Vortex#BERL]]
 
