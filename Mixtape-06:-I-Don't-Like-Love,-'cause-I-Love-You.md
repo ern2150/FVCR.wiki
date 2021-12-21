@@ -58,7 +58,7 @@ rel time | segment tag
 01:16:38.200 | Ninja Force of Assassins
 01:22:45.233 | [SAIGODA ad](https://archive.org/details/JPCM_100_1988?start=44)
 01:24:20.766 | [[Common Sources: Ninja Showdown (1986)#Gordon v Purple Boss]]
-01:26:22.333 | ad
+01:26:22.333 | [World Business Satellite ad](https://archive.org/details/JPCM_100_1988?start=105)
 01:27:11.000 | [[Common Sources: Ninja Avengers (1987)#Gordon v Stu]]
 01:30:16.134 | [[Vortex#BERL]]
 
