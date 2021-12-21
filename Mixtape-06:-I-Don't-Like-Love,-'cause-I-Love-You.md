@@ -36,7 +36,6 @@ rel time | segment tag
 00:15:34.833 | kmart ad
 00:16:04.500 | [loughrains ad](https://archive.org/details/Loughrans_1984)
 00:16:33.933 | [old sharp vcr ad](https://www.youtube.com/watch?v=gOXBsfuRTN4)
-00:17:00.667 | sharp
 00:17:01.200 | michael cera jr ad
 00:17:23.533 | matchbox santa line
 00:17:36.366 | leopard drums
