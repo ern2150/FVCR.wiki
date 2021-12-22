@@ -14,6 +14,11 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Rock's Winning Workout without Weights at 14:04](https://youtu.be/cyV-X6fP9wU?t=844) |  | 
 
+### ZAR on a bike
+#### Rock's Winning Workout Without Weights 00:17:56
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Rock's Winning Workout without Weights at 17:56](https://youtu.be/cyV-X6fP9wU?t=1076)
 
 ### ZAR Pool
 #### Rock's Winning Workout Without Weights 00:21:33
