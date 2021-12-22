@@ -73,7 +73,7 @@ rel time | segment tag
 01:09:04.966 | Fist of the North Star Closing
 01:10:42.134 | [[Common Sources: Ninja Powerforce (1988)#Gordon vs Red and Silver Ninja]]
 01:14:17.300 | [[Vortex#22]]
-01:14:29.400 | ZAR Closing
+01:14:29.400 | [[Common Sources: Rock's Winning Workout Without Weights (1990)#on the juice]]
 01:15:33.900 | Changeman
 01:16:38.200 | Ninja Force of Assassins
 01:22:45.233 | [SAIGODA ad](https://archive.org/details/JPCM_100_1988?start=44)
