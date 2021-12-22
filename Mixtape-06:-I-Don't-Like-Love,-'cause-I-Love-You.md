@@ -50,18 +50,26 @@ rel time | segment tag
 00:26:21.300 | [camera shop ad](https://archive.org/details/JPCM_98_1988?start=425)
 00:26:30.134 | [Stan Hansen v Kenta Kobashi 19910904](https://www.youtube.com/watch?v=pq25HUA9kf4)
 00:37:15.467 | lady surprised she was shot on hill
-00:42:02.300 | MY HERT
+00:42:02.300 | [[Vortex#MY HERT]]
 00:43:32.600 | Maskman
 00:44:10.833 | Lethal Panther
 00:45:20.966 | [java tea ad](https://archive.org/details/JPCM90s_02_JOCX-TV_1991?start=190)
 00:45:36.733 | [war movie promo] (continues from previous source)
 00:45:55.334 | Lethal Panther
+00:49:21 | [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI-TORQUE]]
+00:49:41 | [[Common Sources: Rock's Winning Workout Without Weights (1990)#ZAR on a bike]]
 00:50:11.933 | Golden Ninja Warrior
 00:52:42.667 | Double Dare at Home
 00:53:07.067 | Self Defense with Master
 00:54:39.500 | Undefeatable
+00:55:40 | [[Vortex#BERL]] interrupted
+00:55:53 | Battle Fever Japan ED
+00:56:33 | more fisheye skate
+00:57:19 | Devil's Sword river styx
 00:59:54.966 | [[Vortex#OH]]
 00:59:56.400 | The Warrior (Prima)
+01:04:06 | [[Vortex#PROJECTOR]]
+01:04:26 | Changeman egg
 01:09:04.966 | Fist of the North Star Closing
 01:10:42.134 | [[Common Sources: Ninja Powerforce (1988)#Gordon vs Red and Silver Ninja]]
 01:14:17.300 | [[Vortex#22]]
