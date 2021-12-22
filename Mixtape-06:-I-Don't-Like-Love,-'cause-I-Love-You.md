@@ -29,7 +29,7 @@ rel time | segment tag
 00:06:17.200 | [boy zapped](https://youtu.be/ww607cHuuWg?t=4797)
 00:06:43.233 | [temptation](https://youtu.be/88-TzL5wMA4)
 00:08:22.800 | [[Common Sources: Gosei Sentai Dairanger (1993)#Kou won't do homework]]
-00:09:00 | skate fisheye
+00:09:00 | [Toy Machine - Heavy Metal](https://youtu.be/9H-WMZitwsc?t=420) / [Jon Spencer Blues Explosion - Bellbottoms](https://www.youtube.com/watch?v=XlTqcshkmc8&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=287)
 00:10:56.700 | ninja empire
 00:12:46.534 | [[Vortex#INDY 500]]
 00:13:23.833 | gozmad changeman
