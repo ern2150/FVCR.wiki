@@ -7,8 +7,6 @@ Screenshot | Video Source | Music Source(s) | Notes
 
 ### ZAR Vertical
 ### ZAR vs Big Zaddy
-### Roided out Men
-### On the juice
 #### Rock's Winning Workout Without Weights 00:14:04
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
@@ -19,6 +17,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Rock's Winning Workout without Weights at 17:56](https://youtu.be/cyV-X6fP9wU?t=1076)
+
+### Steroided out men
+### on the juice
+#### Rock's Winning Workout Without Weights 00:18:40
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Rock's Winning Workout Without Weights at 18:40](https://youtu.be/cyV-X6fP9wU?t=1120) 
 
 ### ZAR Pool
 #### Rock's Winning Workout Without Weights 00:21:33
