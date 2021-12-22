@@ -110,7 +110,7 @@ VHD fair? 55s [screenshots](https://www.instagram.com/p/CVi1oOzP9w8/)
 
 [[Common Sources: Space Sheriff Shaider (1984)#Peto Peto]] 2:04
 
-[Freestyle's Raddest Tricks at 21:41](https://youtu.be/L9-KhUSCQQE?t=1301) 1:32 "it's RAD" 
+[[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#It's RAD]] 1:32 
 
 [Ninja in the Dragon's Den at 36:02](https://youtu.be/uhn7fGCwzB0?t=2162) 3:58  
 
