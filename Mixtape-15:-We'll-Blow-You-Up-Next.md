@@ -50,7 +50,7 @@ Screenshots | Video Source | Music Source | Notes
 [godzilla game](https://www.instagram.com/p/CNLONMwBz8D/), [JOMO](https://www.instagram.com/p/CNLOUJNBfd1/), [merch](https://www.instagram.com/p/CNLOomqBeGm/) | [Godzilla Ad Block at +0:58](https://youtu.be/H_q6TzBCtdA?t=58) | 
 [puffah](https://www.instagram.com/p/CNLOzpOBGyA) | [Agro’s Asthma Camp at 1:24](https://youtu.be/xsCZxXEswRU?t=84) | [Warner Chappell Music - Australian Frontier at 1:50](https://www.warnerchappellpm.com/track/MjYzNDgyNjctNjdmODBm/)
 [camo v abbott place bets](https://www.instagram.com/p/CNLPQ3ZBkl2/) | [Royal Warriors at 62:25](https://youtu.be/QJAoIskM0RY?t=3745) |
-[five star squad](https://www.instagram.com/p/CNLPk4IBerO/) | [Dairanger theme for ep 23](https://archive.org/details/01KamenRider28/04+-+Dairanger+23.mp4) | 
+|  | [[Common Sources: Gosei Sentai Dairanger (1993)#Five Star Squad]]
 [puppets love guitar](https://www.instagram.com/p/CNLVhWmBUhZ/) | [Tony's appearance on Pure Rock](https://www.youtube.com/watch?v=o77irg095bA) | Tony McAlpine - Tears of the Sahara 
 [abbott v gordon](https://www.instagram.com/p/CNLV9KnhdUQ/), [axe v chain](https://www.instagram.com/p/CNLWq-5BnfB/), [bomb backfires](https://www.instagram.com/p/CNLW58lBnfI/) | [Royal Warriors at 86:03](https://youtu.be/QJAoIskM0RY?t=5163) |
 |  | [[Vortex#INDY 500]]
