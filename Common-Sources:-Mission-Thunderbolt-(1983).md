@@ -50,3 +50,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Mission Thunderbolt at 1:14:14](https://youtu.be/sUXROY85Cqw?t=4454) | [Heldon - Stand By at 8:56](https://youtu.be/in1NaS-_Cwk?t=536)
 
+### Bridge
+### Daw v Ko
+#### Mission Thunderbolt 01:26:24
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Mission Thunderbolt at 1:26:24](https://youtu.be/Ak8vNGhkJpc?t=5184) | [Pink Floyd - Run Like Hell](https://www.youtube.com/watch?v=j2s8yGMEbSs)
