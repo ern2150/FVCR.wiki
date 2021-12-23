@@ -1,4 +1,4 @@
-For some reason "Thunder Score" is listed as an alternate title for this movie, but they are _not_ the same.
+For some reason "Thunder Score" is listed as an alternate title for this movie, but [they are _not_ the same](https://github.com/ern2150/FVCR/issues/16#issuecomment-1000461089).
 Both movies have scenes cut and pasted from different Thai movies starring Sorapong Chatree.
 
 ### Ref Ninja
