@@ -10,7 +10,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Changeman Ep 1 00:01:58
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Changeman Ep 1](https://ia803108.us.archive.org/21/items/01KamenRiderStronger27/02%20-%20Changeman%2001.mp4?start=118) | | 
+|  | [Changeman Ep 1 at 1:58](https://ia803108.us.archive.org/21/items/01KamenRiderStronger27/02%20-%20Changeman%2001.mp4?start=118) | | 
+
+### Egg
+#### Changeman Ep 1 00:06:24
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Changeman Ep 1 at 6:24](https://ia903108.us.archive.org/21/items/01KamenRiderStronger27/02%20-%20Changeman%2001.mp4?start=384)
 
 ### Low Poly
 ### Pickara
