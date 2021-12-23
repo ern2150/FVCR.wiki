@@ -44,7 +44,7 @@ rel time | segment tag
 00:18:36.800 | [opel ad] (continues from previous source)
 00:19:10.867 | [[Common Sources: Mission Thunderbolt (1983)#Daw Bridge]]
 00:20:57.966 | [Go Renjai compilation at 54:58](https://youtu.be/OKvHzkeVX4o?t=3298)
-00:22:16.100 | prof rocky
+00:22:16.100 | [Professor Rocky the Cat Who Poops in a Toilet feat Shiho Wakabayashi] (breaks my heart that there's no source other than a [rakuten listing](https://item.rakuten.co.jp/honokaze/hb07420/))
 00:24:04.166 | mike headband smg
 00:25:27.633 | SEASIDE
 00:26:21.300 | [camera shop ad](https://archive.org/details/JPCM_98_1988?start=425)
