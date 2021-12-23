@@ -1,5 +1,5 @@
 For some reason "Thunder Score" is listed as an alternate title for this movie, but they are _not_ the same.
-Both movies have scenes cut and pasted from other Thai movies starring Sorapong Chatree.
+Both movies have scenes cut and pasted from different Thai movies starring Sorapong Chatree.
 
 ### Ref Ninja
 ### Black Denim
