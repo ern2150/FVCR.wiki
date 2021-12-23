@@ -12,6 +12,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Changeman Ep 1](https://ia803108.us.archive.org/21/items/01KamenRiderStronger27/02%20-%20Changeman%2001.mp4?start=118) | | 
 
+### Low Poly
+### Pickara
+#### Changeman Ep 5 00:06:00
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [Low Poly Man](https://www.instagram.com/p/CKzEDk0BiXc/) | [Changeman episode 5 at 6:00](https://youtu.be/6t6YE6N5xZE?t=360) | ? | Space Beast Warrior Pickara attacks Changeman til “He’s gone?” |
+
 ### Low Poly Bazookad
 #### Changeman Ep 5 00:12:00
 Screenshot | Video Source | Music Source(s) | Notes
