@@ -24,7 +24,7 @@ rel time | segment tag
 00:02:40.534 | [HI-TOUCH](https://archive.org/details/1980_CM_6_1987_1_11_80s_Japanese_commercials_Part_6_TBS_11_1_87?start=60)
 00:02:53.467 | [YOBODASHI](https://archive.org/details/YodobashiCamera85)
 00:03:22.566 | [VIDEO RELEASING ORGANIZATION](https://www.youtube.com/watch?v=T3ZjmEyV5b0&feature=youtu.be)
-00:04:02.900 | [CHANGEMAN OP](https://www.youtube.com/watch?v=d-7MzNRs4CY)
+00:04:02.900 | [[Common Sources: Dengeki Sentai Changeman (1985)#Opening]]
 00:05:23.366 | [[Common Sources: Rock's Winning Workout Without Weights (1990)#zar vertical]]
 00:06:17.200 | [boy zapped](https://youtu.be/ww607cHuuWg?t=4797)
 00:06:43.233 | [temptation](https://youtu.be/88-TzL5wMA4)
@@ -32,7 +32,7 @@ rel time | segment tag
 00:09:00 | [Toy Machine - Heavy Metal](https://youtu.be/9H-WMZitwsc?t=420) / [Jon Spencer Blues Explosion - Bellbottoms](https://www.youtube.com/watch?v=XlTqcshkmc8&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=287)
 00:10:56.700 | [[Common Sources: Ninja Knight Thunder Fox (1990)#Ninja Empire Credits]]
 00:12:46.534 | [[Vortex#INDY 500]]
-00:13:23.833 | gozmad changeman
+00:13:23.833 | [[Common Sources: Dengeki Sentai Changeman (1985)#Gozmad]]
 00:15:06.633 | [breakdance ad](https://youtu.be/qgZfH5xKWc4)
 00:15:34.833 | kmart ad
 00:16:04.500 | [loughrains ad](https://archive.org/details/Loughrans_1984)
@@ -74,7 +74,7 @@ rel time | segment tag
 01:10:42.134 | [[Common Sources: Ninja Powerforce (1988)#Gordon vs Red and Silver Ninja]]
 01:14:17.300 | [[Vortex#22]]
 01:14:29.400 | [[Common Sources: Rock's Winning Workout Without Weights (1990)#on the juice]]
-01:15:33.900 | Changeman
+01:15:33.900 | [[Common Sources: Dengeki Sentai Changeman (1985)#Closing]]
 01:16:38.200 | Ninja Force of Assassins
 01:22:45.233 | [SAIGODA ad](https://archive.org/details/JPCM_100_1988?start=44)
 01:24:20.766 | [[Common Sources: Ninja Showdown (1986)#Gordon v Purple Boss]]
