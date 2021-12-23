@@ -69,7 +69,7 @@ rel time | segment tag
 00:59:54.966 | [[Vortex#OH]]
 00:59:56.400 | The Warrior (Prima)
 01:04:06 | [[Vortex#PROJECTOR]]
-01:04:26 | Changeman egg
+01:04:26 | [[Common Sources: Dengeki Sentai Changeman (1985)#Egg]]
 01:09:04.966 | Fist of the North Star Closing
 01:10:42.134 | [[Common Sources: Ninja Powerforce (1988)#Gordon vs Red and Silver Ninja]]
 01:14:17.300 | [[Vortex#22]]
