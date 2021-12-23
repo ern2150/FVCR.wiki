@@ -62,7 +62,7 @@ Screenshots | Video Source | Music Source | Notes
 [umbrella of regret](https://www.instagram.com/p/CNLZ7JAhjUh/) | [ad for TV drama?](https://archive.org/details/jpcm37_87?start=952) | | love the "Let's" slate at the end
 [shipping ninjas face off](https://www.instagram.com/p/CNLaQdChBhP/) | [Bionic Ninja at 86:00](https://youtu.be/-xatX3MsHAY?t=5160)  
 [sega kids 8:57](https://www.instagram.com/p/CNLaW2YhQS2/) | [MegaKidsTV ep 19940415 at 27:15](https://youtu.be/UbGXUP15Q-I?t=1635) |
-[ref white v black denim ninja](https://www.instagram.com/p/CNLauUzBCAs/), [hay, no fair](https://www.instagram.com/p/CNLa98dBs2M) | ? unknown IFD ?
+|  | [[Common Sources: Instant Rage (1989)#Ref Ninja]]
 | | [[Vortex#BERL]] |
  
 
