@@ -1,4 +1,4 @@
-This movie is listed as an alternate title for Instant Rage, but they aren't the same movies.
+This movie is listed as an alternate title for Instant Rage, but [they aren't the same movies](https://github.com/ern2150/FVCR/issues/16#issuecomment-1000461089).
 They share similar Godfrey Ho tropes, including White Ninjas named Wilbur who bounce around trees in the forest.
 
 ### Slinky
