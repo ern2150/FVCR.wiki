@@ -11,3 +11,10 @@ aka "The Ninja Empire"
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 | [Unlucky in Junk?](https://www.instagram.com/p/CKfdtADB59P/?igshid=eqrv04mlxi07)[Forget about Luck](https://www.instagram.com/p/CKfeFjhhsMg/?igshid=1793vwlnaqr1k) | [Ninja Knight Thunder Fox at 51:20](https://archive.org/details/godfreyhoninjacollectionpart5/Ninja+Knight+-+Thunder+Fox+DVD-Rip+English+by+OnkelMP.avi?start=3080) |
+
+
+### IFnoboDies
+#### Ninja Knight Thunder Fox 01:08:56
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+[IMDblank faces](https://www.instagram.com/p/CMdAtsDhAMj/) | [Ninja Knight Thunder Fox at 68:56](https://archive.org/details/godfreyhoninjacollectionpart5/Ninja+Knight+-+Thunder+Fox+DVD-Rip+English+by+OnkelMP.avi?start=4136) | 
