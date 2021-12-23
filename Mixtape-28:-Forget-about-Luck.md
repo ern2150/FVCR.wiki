@@ -50,7 +50,7 @@ Version 20200423 (Archive) Length: 01:08:50, contents:
 |  | [[Common Sources: Ninja Strike Force (1988)#Balloons for Mickey]]
 | [T](https://www.instagram.com/p/CKfcKUyhM3N/?igshid=yg72l0cix6r2)[O](https://www.instagram.com/p/CKfcTRUhQNs/?igshid=cwxlja1vil1c) [P Mission](https://www.instagram.com/p/CKfc1-0BJ4Y/?igshid=1izqfc4fmsg0d) | [Top Mission til 1:46](https://youtu.be/2xacHh7r4og) |
 |  | [[Common Sources: Thunder of Gigantic Serpent (1988)#Finish him off]]
-| [Unlucky in Junk?](https://www.instagram.com/p/CKfdtADB59P/?igshid=eqrv04mlxi07)[Forget about Luck](https://www.instagram.com/p/CKfeFjhhsMg/?igshid=1793vwlnaqr1k) | [Ninja Knight Thunder Fox at 51:20](https://archive.org/details/godfreyhoninjacollectionpart5/Ninja+Knight+-+Thunder+Fox+DVD-Rip+English+by+OnkelMP.avi?start=3080) |
+|  | [[Common Sources: Ninja Knight Thunder Fox (1990)#Forget about Luck]]
 | [Delicious](https://www.instagram.com/p/CKfegpZBnli/?igshid=1cvuz7s4ehmmg) [Buns](https://www.instagram.com/p/CKfeoclB_0i/?igshid=1fnnnda2vba2g) | [Thunder Kids Golden Adventure at 25:11](https://youtu.be/Z4xIVGsImNw?t=1511) | [Yellow Magic Orchestra - La femme Chinoise](https://www.youtube.com/watch?v=dKW6eqlPcBY&list=PLJtR8g5T43rswvQtnj7YwHNckhZT8oMXc&index=364) |
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 |  | [[Common Sources: Ninja Strike Force (1988)#Credits]]
