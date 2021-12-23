@@ -42,7 +42,7 @@ rel time | segment tag
 00:18:04 | [[Vortex#OH]]
 00:18:07.700 | [BeCan lake ad](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=60)
 00:18:36.800 | [opel ad] (continues from previous source)
-00:19:10.867 | steve daw bridge
+00:19:10.867 | [[Common Sources: Mission Thunderbolt (1983)#Daw Bridge]]
 00:20:57.966 | comedy sentai
 00:22:16.100 | prof rocky
 00:24:04.166 | mike headband smg
