@@ -49,7 +49,7 @@ rel time | segment tag
 00:25:27.633 | [[Vortex#SEASIDE]]
 00:26:21.300 | [camera shop ad](https://archive.org/details/JPCM_98_1988?start=425)
 00:26:30.134 | [Stan Hansen v Kenta Kobashi 19910904](https://www.youtube.com/watch?v=pq25HUA9kf4)
-00:37:15.467 | lady surprised she was shot on hill
+00:37:15.467 | [lady surprised she was shot on hill from Instant Rage at 1:18:11](https://ia803105.us.archive.org/2/items/godfreyhoninjacollectionpart2/instant%20rage%20.mp4?start=4691)
 00:42:02.300 | [[Vortex#MY HERT]]
 00:43:32.600 | Maskman
 00:44:10.833 | Lethal Panther
