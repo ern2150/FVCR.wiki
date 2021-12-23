@@ -51,7 +51,7 @@ Version studied: 20200102 (Archive), Length: 01:21:30, contents:
 | [Roof Cats](https://www.instagram.com/p/CKzD1Hyhrbx/) | [Dark Cat OVA at 5:12](https://youtu.be/BcLI9fk4n5Q?t=312) |
 | [Cat-crobatics](https://www.instagram.com/p/CKzD8sLhQjt/) | [The Cat 1992 aka 1000 Years Cat aka Wisely’s Old Cat at 42:50](https://www.dailymotion.com/video/xs1fzf) | ? | see next |
 | [Anyone for tennis](https://www.instagram.com/p/CKzD_ltBylF/) | [The Cat (see previous) at 22:55](https://www.dailymotion.com/video/xs1fzf) | ? | don't watch the rest of this movie if squeamish |
-| [Low Poly Man](https://www.instagram.com/p/CKzEDk0BiXc/) | [Changeman episode 5 at 6:00](https://youtu.be/6t6YE6N5xZE?t=360) | ? | Space Beast Warrior Pickara attacks Changeman til “He’s gone?” |
+|  | [[Common Sources: Dengeki Sentai Changeman (1985)#Low Poly]]
 | [CAD-3D National](https://www.instagram.com/p/CKzEMpIB4IM/) | [National Panasonic Video Demonstration at 2:00](https://youtu.be/JWy5qHjSJQE?t=120) | ? | different than "THEN press the play button" |
 |  | [[Vortex#Seaside]]
 | [Suitcase bombs, flaming arrows, ninja Stu](https://www.instagram.com/p/CKzEWIRBsc8/) | [Ninja in the Killing Fields at 30:22](https://youtu.be/WRSCb8tn6_c?t=1822) | ?,[Stop - Wake Up](https://www.youtube.com/watch?v=QuOQkvTgX1U&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=50) |
