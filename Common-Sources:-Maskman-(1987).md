@@ -42,3 +42,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Maskman ep 41 at 18:04](https://youtu.be/RPLfUXND0QA?t=1084)
+
+### Closing
+#### Maskman Ep 00:20:00
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [Burning Aura](https://www.instagram.com/p/CKKvt95hYva) | [Maskman Ai No Soldier](https://www.youtube.com/watch?v=tDuAp6rheD4&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=197) | | |
