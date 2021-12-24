@@ -50,6 +50,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Maskman ep 41 at 18:04](https://youtu.be/RPLfUXND0QA?t=1084)
 
+### Floor Tusks
+#### Maskman Ep 46 00:07:47
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|-
+| | [Maskman Ep 46 at 7:47](https://youtu.be/eThxAOqfK-g?t=467)
+
 ### Closing
 #### Maskman Ep 00:20:00
 Screenshot | Video Source | Music Source(s) | Notes
