@@ -51,7 +51,8 @@ rel time | segment tag
 00:26:30.134 | [Stan Hansen v Kenta Kobashi 19910904](https://www.youtube.com/watch?v=pq25HUA9kf4)
 00:37:15.467 | [[Common Sources: Instant Rage (1989)#Surprise Shot]]
 00:42:02.300 | [[Vortex#MY HERT]]
-00:43:32.600 | Maskman
+00:43:32.600 | [Maskman ep 46 at 8:06](https://youtu.be/eThxAOqfK-g)
+0:44:10 | [[Vortex#OH]]
 00:44:10.833 | Lethal Panther
 00:45:20.966 | [java tea ad](https://archive.org/details/JPCM90s_02_JOCX-TV_1991?start=190)
 00:45:36.733 | [war movie promo] (continues from previous source)
