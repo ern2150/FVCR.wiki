@@ -56,7 +56,7 @@ rel time | segment tag
 00:44:10.833 | [[Common Sources: Lethal Panther (1991)#Credits]]
 00:45:20.966 | [java tea ad](https://archive.org/details/JPCM90s_02_JOCX-TV_1991?start=190)
 00:45:36.733 | [war movie promo] (continues from previous source)
-00:45:55.334 | Lethal Panther
+00:45:55.334 | [[Common Sources: Lethal Panther (1991)#Spread Out]]
 00:49:21 | [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI-TORQUE]]
 00:49:41 | [[Common Sources: Rock's Winning Workout Without Weights (1990)#ZAR on a bike]]
 00:50:11.933 | Golden Ninja Warrior
