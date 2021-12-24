@@ -23,6 +23,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Maskman Ep 1 at 9:50](https://archive.org/details/HikariSentaiMaskmanEpisode001?start=590) 
 
+### Igam
+### Damn You, Blue Mask
+#### Maskman Ep 5 00:09:50
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|-
+| | [Maskman ep 5](https://youtu.be/oLxfEpOSXeo?t=674)
+
 
 ### Possessed Hat Gunners
 #### Maskman Ep 41 00:02:17
