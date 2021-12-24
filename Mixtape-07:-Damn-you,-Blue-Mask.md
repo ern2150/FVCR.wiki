@@ -56,7 +56,7 @@ Version 20191105 (Archive) Length: 01:32:44, contents:
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [reacts](https://youtu.be/0wuMrjnLMdE?t=6) | ibid | Y'know from the billiards thing earlier |
 | [Giant Inframan squish tiny crab boy](https://www.instagram.com/p/CKKqDdIB_2u) | [The SuperInframan at 45:00](https://archive.org/details/thesuperinframant00?start=2700) | ? | from a little bit ago in the mix |
 | [doot doot 22 bamboo](https://www.instagram.com/p/CKKqJMGhVfc) | [Science Show ep 22](https://archive.org/details/ScienceShow22) | ? | we sourced the bamboo! |
-| | Maskman ep ? | | TITLE DROP (somehow missed this when assembling the page each time?!)
+| | [Maskman ep 5](https://youtu.be/oLxfEpOSXeo) | | TITLE DROP (somehow missed this when assembling the page each time?!)
 | [OK boomer](https://www.instagram.com/p/CKKqR2zB4qk) | [Bicycle Safety Camp credits](https://archive.org/details/Bicycle_Safety_Camp_1989_VHSRip?start=1311) | ? | the actual short was Rifftraxd |
 |  | [[Vortex#Satanic Calendar]] | | (brief)
 |  | [[Common Sources: Ninja Strike Force (1988)#Vortex ZOO]]
