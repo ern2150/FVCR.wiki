@@ -61,7 +61,7 @@ Version 20191105 (Archive) Length: 01:32:44, contents:
 |  | [[Vortex#Satanic Calendar]] | | (brief)
 |  | [[Common Sources: Ninja Strike Force (1988)#Vortex ZOO]]
 | [White ninja training and battle with black ninja clones](https://www.instagram.com/p/CKKvoflBif5) | [Ninja vs Ninja til 2:16](https://youtu.be/4u98ydab7-c) | [Theme from Electric Horsemen](https://youtu.be/H2_oCm1ZVbA) | Disco track at beginning is used elsewhere, [other movie scenes in Mixtape 11]( https://github.com/ern2150/FVCR/issues/6#issuecomment-759127081 ) |
-| [Burning Aura](https://www.instagram.com/p/CKKvt95hYva) | [Maskman Ai No Soldier](https://www.youtube.com/watch?v=tDuAp6rheD4&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=197) | | |
+|  | [[Common Sources: Maskman (1987)#Closing]]
 | [Grease the rails](https://www.instagram.com/p/CKKv9_2hGnt) | [Gou Miyagi Overground](https://youtu.be/JVGgqvsz3qA) | [Moochy - Snake Head Koza](https://youtu.be/G_lS2-Z0Els) | |
 | [Stuart v stuck car](https://www.instagram.com/p/CKKwu2GB5HZ), [Stu tills and battles red ninja](https://www.instagram.com/p/CKKw2GaB4gw) | [Ninja in the Killing Fields at 84:05](https://youtu.be/WRSCb8tn6_c?t=5045) | ? | |
 |  | [[Vortex#INDY 500]]
