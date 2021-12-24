@@ -116,7 +116,7 @@ Contents:
 
 [[Vortex#Champ]] 00:00:31
 
-[Lethal Panther at 18:10](ia903105.us.archive.org/2/items/godfreyhoninjacollectionpart2/Lethal%20Panther%20%281990%29%20GUNBAYvhsrip.mp4?start=1090) 00:02:39
+[[Common Sources: Lethal Panther (1991)#Boring meeting]] 00:02:39
 
 [[Vortex#OH]] 00:00:03
 
