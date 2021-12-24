@@ -113,9 +113,9 @@ Rainbow Force Credits 1:30 ([screenshots](https://www.instagram.com/p/CR8-qJILEI
 
 [[Common Sources: Ocean Shores#Gong Shin]] 4s (also present in below video source for Lethal Panther)
 
-[This Articles Offense](https://archive.org/details/godfreyhoninjacollectionpart2/Lethal+Panther+(1990)+GUNBAYvhsrip.avi?start=5) 10s
+[[Common Sources: Lethal Panther (1991)#Offense]] 10s
 
-[Lethal Panther Credits](https://archive.org/details/godfreyhoninjacollectionpart2/Lethal+Panther+(1990)+GUNBAYvhsrip.avi?start=15) 51s (follows on from previous clip's source)
+[[Common Sources: Lethal Panther (1991)#Credits]] 51s (follows on from previous clip's source)
 
 [[Common Sources: Full Metal Ninja (1989)#Credits]] 2:43
 
