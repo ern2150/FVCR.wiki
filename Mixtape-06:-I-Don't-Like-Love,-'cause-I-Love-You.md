@@ -65,13 +65,13 @@ rel time | segment tag
 00:54:39.500 | Undefeatable
 00:55:40 | [[Vortex#BERL]] interrupted
 00:55:53 | Battle Fever Japan ED
-00:56:33 | more fisheye skate
+00:56:33 | [Toy Machine - Heavy Metal](https://youtu.be/9H-WMZitwsc?t=559) / Police - Every Little Thing She Does Is Magic
 00:57:19 | Devil's Sword river styx
 00:59:54.966 | [[Vortex#OH]]
 00:59:56.400 | The Warrior (Prima)
 01:04:06 | [[Vortex#PROJECTOR]]
 01:04:26 | [[Common Sources: Dengeki Sentai Changeman (1985)#Egg]]
-01:09:04.966 | Fist of the North Star Closing
+01:09:04.966 | Fist of the North Star Closing TITLE DROP
 01:10:42.134 | [[Common Sources: Ninja Powerforce (1988)#Gordon vs Red and Silver Ninja]]
 01:14:17.300 | [[Vortex#22]]
 01:14:29.400 | [[Common Sources: Rock's Winning Workout Without Weights (1990)#on the juice]]
