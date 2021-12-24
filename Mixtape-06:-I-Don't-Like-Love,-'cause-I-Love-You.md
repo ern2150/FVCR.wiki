@@ -52,7 +52,7 @@ rel time | segment tag
 00:37:15.467 | [[Common Sources: Instant Rage (1989)#Surprise Shot]]
 00:42:02.300 | [[Vortex#MY HERT]]
 00:43:32.600 | [[Common Sources: Maskman (1987)#Floor Tusks]]
-0:44:10 | [[Vortex#OH]]
+0:44:07 | [[Vortex#OH]]
 00:44:10.833 | Lethal Panther
 00:45:20.966 | [java tea ad](https://archive.org/details/JPCM90s_02_JOCX-TV_1991?start=190)
 00:45:36.733 | [war movie promo] (continues from previous source)
