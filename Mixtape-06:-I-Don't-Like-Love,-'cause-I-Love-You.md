@@ -68,7 +68,7 @@ rel time | segment tag
 00:56:33 | [Toy Machine - Heavy Metal](https://youtu.be/9H-WMZitwsc?t=559) / [Police - Every Little Thing She Does Is Magic](https://www.youtube.com/watch?v=aENX1Sf3fgQ&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=299)
 00:57:19 | [[Common Sources: Devil's Sword (1984)#River styx]]
 00:59:54.966 | [[Vortex#OH]]
-00:59:56.400 | The Warrior (Prima)
+00:59:56.400 | [Jaka Sembung / The Warrior (Prima) at 1:13:43](https://youtu.be/87QJzPUuiB0?t=4423)
 01:04:06 | [[Vortex#PROJECTOR]]
 01:04:26 | [[Common Sources: Dengeki Sentai Changeman (1985)#Egg]]
 01:09:04.966 | Fist of the North Star Closing TITLE DROP
