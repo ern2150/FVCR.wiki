@@ -76,7 +76,7 @@ rel time | segment tag
 01:14:17.300 | [[Vortex#22]]
 01:14:29.400 | [[Common Sources: Rock's Winning Workout Without Weights (1990)#on the juice]]
 01:15:33.900 | [[Common Sources: Dengeki Sentai Changeman (1985)#Closing]]
-01:16:38.200 | [Ninja Force of Assassins at 1:23:21](https://youtu.be/LuFh3cvOdgg?t=5001)
+01:16:38.200 | [[Common Sources: Ninja Force of Assassins (1988)#Woods]]
 01:22:45.233 | [SAIGODA ad](https://archive.org/details/JPCM_100_1988?start=44)
 01:24:20.766 | [[Common Sources: Ninja Showdown (1986)#Gordon v Purple Boss]]
 01:26:22.333 | [World Business Satellite ad](https://archive.org/details/JPCM_100_1988?start=105)
