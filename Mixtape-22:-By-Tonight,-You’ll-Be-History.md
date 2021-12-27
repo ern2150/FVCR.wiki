@@ -36,7 +36,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 [Steve Brule's giant tool](https://www.instagram.com/p/CMOmbFDBvVu/) | [Super Platoon at 11:02](https://youtu.be/qET370uwI3M?t=662) |
 [Paraglide into another dimension](https://www.instagram.com/p/CMOnIC3Bkfw/) | [National demonstration at 6:29](https://youtu.be/JWy5qHjSJQE?t=389) | 
 |  | [[Common Sources: Ninja USA (1985)#Mustache Meeting]]
-Nerd [storms gate](https://www.instagram.com/p/CMOprAaBy6S/), [kicks butt](https://www.instagram.com/p/CMOp-rkBXi_/), [splits](https://www.instagram.com/p/CMOqQh5B4X6/) | [Golden Ninja Warrior at 68:41](https://youtu.be/NY05mY0Bxz4?t=4121), [70:28](https://youtu.be/NY05mY0Bxz4?t=4228), [71:00](https://youtu.be/NY05mY0Bxz4?t=4260) |
+|  | [[Common Sources: Golden Ninja Warrior (1986)#Storm the gate]]
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 [Tron-nubis](https://www.instagram.com/p/CMPy_RNBE3I/) | [Cyber Ninja at 37:29](https://archive.org/details/CYBERNINJA_201812/CYBER+NINJA.ISO?start=2249) | 
 | | [[Common Sources: Ninja the Protector (1986)#Money Changer]] |
