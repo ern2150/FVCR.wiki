@@ -38,11 +38,11 @@ Disclaimer: OFFENSIVE TO SOME VIEWERS 10s [screenshot](https://www.instagram.com
 
 [To Hell with the Devil at 5:21](https://www.dailymotion.com/video/x759sjc#5:21) 1:57
 
-[Devil's Sword at 48:46](https://youtu.be/HoIuBebirPA?t=2926) 3:32
+[[Common Sources: Devil's Sword (1984)#No boat here though]] 3:32
 
 [Mazes and Monsters at 45:58](https://archive.org/details/Mazes_And_Monsters_TBS_WOC_1995-02-11?start=2758) 1:26
 
-[Devil's Sword at 1:05:50](https://youtu.be/HoIuBebirPA?t=3950) 3:14
+[[Common Sources: Devil's Sword (1984)#One Eye]] 3:14
 
 [[Common Sources: Undefeatable (1993)#Hand-eye coordination]] 33s
 
