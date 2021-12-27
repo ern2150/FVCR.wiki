@@ -12,6 +12,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Undefeatable at 78:10](https://youtu.be/JCf4dDCqGPM?t=4690)
 
+### keep your eye on the wall
+#### Undefeatable 01:29:54
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [hook me once](https://www.instagram.com/p/CK7sx6gBQBD/), [shame on you](https://www.instagram.com/p/CK7s2txhg70/) | [Undefeatable at 89:54](https://youtu.be/JCf4dDCqGPM?t=5394) |
+
 ### Hand-eye coordination
 #### Undefeatable 01:29:57
 Screenshot | Video Source | Music Source(s) | Notes
