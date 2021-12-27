@@ -66,7 +66,7 @@ rel time | segment tag
 00:55:40 | [[Vortex#BERL]] interrupted
 00:55:53 | [[Common Sources: Battle Fever J (1979)#Closing]]
 00:56:33 | [Toy Machine - Heavy Metal](https://youtu.be/9H-WMZitwsc?t=559) / [Police - Every Little Thing She Does Is Magic](https://www.youtube.com/watch?v=aENX1Sf3fgQ&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=299)
-00:57:19 | Devil's Sword river styx
+00:57:19 | [[Common Sources: Devil's Sword (1984)#River styx]]
 00:59:54.966 | [[Vortex#OH]]
 00:59:56.400 | The Warrior (Prima)
 01:04:06 | [[Vortex#PROJECTOR]]
