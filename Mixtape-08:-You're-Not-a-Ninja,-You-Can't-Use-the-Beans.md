@@ -42,7 +42,7 @@ Version studied: 20200531 (Archive), Length: 01:27:09, Contents:
 | | [[Common Sources: Ninja Operation 3 - Licensed to Terminate (1987)#Engineer Death]] |
 [beginning of Stan v Motoshi](https://www.instagram.com/p/CLHiXSbBW8O/?igshid=1rl0w7kw0j69x) | [Stan Hansen vs Motoshi Okuma til 4:51](https://youtu.be/xYXD5UzqUoo) | [AJPW All-Stars - Stan Hansen Sunrise](https://www.youtube.com/watch?v=FfMTVG3Ii8M&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=19) | video source missing "45" title card  
 [Gorenger introduces Kenji Asuka](https://www.instagram.com/p/CLPiqyZhYMC/?igshid=1ktyqrtwkm1ls) | [Gorenger Ep 1 at 6:35](https://archive.org/details/TVNiponGorenger01TN01EP01BDV2?start=395) |  
-[The old sand trick](https://www.instagram.com/p/CLM91BYhkxZ/?igshid=12n2hf7i3z8r) | [Ninja Force of Assassins at 5:20](https://youtu.be/LuFh3cvOdgg?t=320) | | Youtube link identifies some music sources  
+|  | [[Common Sources: Ninja Force of Assassins (1988)#Sand Trick]]
 |  | [[Common Sources: Maskman (1987)#Introducing Red Mask]]  
 [yellow ninja exploding rainbow beans](https://www.instagram.com/p/CLPiykkhQU9/?igshid=10byihq7j1ydb) | [Ninja Demon Massacre at 51:22](https://youtu.be/BsXrzeYJlic?t=3082) | | ends up with distressingly wet mask  
 |  | [[Vortex#INDY 500]]
