@@ -3,3 +3,9 @@
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [oxford assassins](https://www.instagram.com/p/CMdMT_MhdWX/) | [Ninja, Force of Assassins at 0:10](https://youtu.be/LuFh3cvOdgg?t=10) | [Azul y Negra - Isadora](https://www.youtube.com/watch?v=BLSMJnrXKDQ&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=246)
+
+### Sand trick
+#### Ninja Force of Assassins 00:05:20
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[The old sand trick](https://www.instagram.com/p/CLM91BYhkxZ/?igshid=12n2hf7i3z8r) | [Ninja Force of Assassins at 5:20](https://youtu.be/LuFh3cvOdgg?t=320)
