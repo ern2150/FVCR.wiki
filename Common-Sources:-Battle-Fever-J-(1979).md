@@ -8,4 +8,4 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Battle Fever J Ep 3 00:22:56
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Battle Fever J Ep 3 at 22:56](https://archive.org/details/01BattleFeverJ03_201702/01+-+Battle+Fever+J+03.mp4?start=1376)
+| [United Colors of Battleton](https://www.instagram.com/p/CKzBsLHh7m-/)  | [Battle Fever J Ep 3 at 22:56](https://archive.org/details/01BattleFeverJ03_201702/01+-+Battle+Fever+J+03.mp4?start=1376)
