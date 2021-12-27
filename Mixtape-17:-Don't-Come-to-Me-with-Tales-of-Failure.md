@@ -27,7 +27,7 @@ Version studied: 20200102 (Archive), Length: 01:21:30, contents:
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
 |  | [[Common Sources: National#Vortex EZ Movie]]
 |  | [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]]
-| [Buncha no-good shitheads](https://www.instagram.com/p/CKzATLMBASS/) | [Golden Ninja Warrior at 72:55](https://archive.org/details/godfreyhoninjacollectionpart4/Golden.Ninja.Warrior.1986.DVDRIP.XViD%5Bdrguildo%5D-CG.avi?start=4375) |
+|  | [[Common Sources: Golden Ninja Warrior (1986)#No-good shitheads]]
 |  | [[Common Sources: Mission Thunderbolt (1983)#Credits]]
 | [Ain't Easy Bein' Green](https://www.instagram.com/p/CKzAn3GBgJj/) | [Boxer’s Omen at 12:44](https://youtu.be/XDCRBrogB2Q?t=764) | | until bat flies away |
 |  | [[Common Sources: Toshiba#Mary Stewardess]] |
