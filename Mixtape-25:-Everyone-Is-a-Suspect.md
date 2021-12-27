@@ -82,7 +82,7 @@ Contents*
 
 [[Vortex#OH]] 2s
 
-[Battle Fever J Ep 3 at 13:38](https://archive.org/details/01BattleFeverJ03_201702/01+-+Battle+Fever+J+03.mp4?start=818) 2:01
+[[Common Sources: Battle Fever J (1979)#Rear-view]] 2:01
 
 destroy your losings from _Winning Lotto: Lottery Strategies by Fran and David Wilhite_ 26s [screenshots](https://www.instagram.com/p/CUpeNeZgP-b/) [more info](https://letterboxd.com/film/winning-lotto-lottery-strategies/)
 
