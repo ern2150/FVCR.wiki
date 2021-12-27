@@ -43,7 +43,7 @@ MegaKidsTV 8:50 | [MegaKidsTV episode 19900805 at 20:34](https://youtu.be/1sySLj
 karaoke For your eyes only | [For Your Eyes Only (Karaoke Hell)](https://www.youtube.com/watch?v=qHkSsYtw5CQ)
 IFD hitman the cobra | [Hitman the Cobra at 83:44](https://youtu.be/SNvkO6LKJT4?t=5024)
 Photoshop | [The Best of Photoshop at 78:51](https://archive.org/details/TheBestOfPhotoshop4.0?start=4731)
-Undefeatable | [Undefeatable at 78:10](https://youtu.be/JCf4dDCqGPM?t=4690)
+|  | [[Common Sources: Undefeatable (1993)#Chain swap]]
 Commercial block | [JOKR-TV 19870404 at 3:50](https://archive.org/details/jpcm36_April1987?start=230)
 TV Science Report NEC | (same as previous, skips to 5:15)
 IFD peekaboo shuriken | [Peekaboo](https://github.com/ern2150/FVCR/wiki/Common-Sources:-Ninja-Terminator-(1985)#peekaboo)
