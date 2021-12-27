@@ -53,7 +53,7 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 |  | [[Common Sources: Diamond Ninja Force (1988)#Shuriken Death]]
 | [Sling in the Ring](https://www.instagram.com/p/CK7oCqeB692/) | [All-Japan highlights feat Funk](https://youtu.be/-W6-mB_sifI) |
 | [Quick elbow to the gut](https://www.instagram.com/p/CK7oKcQh4qq/) | [Defend Yourself at 10:55](https://www.youtube.com/watch?v=k2gyZ6ZFtuM?t=655) |
-| [Bear! Tupperwear!](https://www.instagram.com/p/CK7oiNWhzDu/) | [Undefeatable at 30:45](https://youtu.be/JCf4dDCqGPM?t=1845) |
+|  | [[Common Sources: Undefeatable (1993)#Tupperware]]
 | [That boy needs therapy](https://www.instagram.com/p/CK7ooxphsuG/) | [Avalanches - Frontier Psychiatry](https://www.youtube.com/watch?v=qLrnkK2YEcE&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=80) | [Avalanches - Frontier Psychiatrist](https://open.spotify.com/track/0E2UdlzNQP9I70MYumYlFo) |
 |  | [[Common Sources: Rivals of the Dragon (1980)#Pants pistol]]
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
@@ -65,7 +65,7 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [Ninja Chess](https://www.instagram.com/p/CK7rumBBOdt/) | [Ninja Checkmate opener](https://youtu.be/JA4DIgY3pFg)
 | [Ninja Checkers](https://www.instagram.com/p/CK7rumBBOdt/) | [[Common Sources: Silver Dragon Ninja (1986)#THIS IS ONLY A PHYSICAL DEATH]] 
 | [Moe-cap tech](https://www.instagram.com/p/CK7r5uWBdZr/) | [Defend Yourself at 47:02](https://youtu.be/k2gyZ6ZFtuM?t=2822) | | slam George's head into (soft) wall |
-| [hook me once](https://www.instagram.com/p/CK7sx6gBQBD/), [shame on you](https://www.instagram.com/p/CK7s2txhg70/) | [Undefeatable at 89:54](https://youtu.be/JCf4dDCqGPM?t=5394) |
+|  | [[Common Sources: Undefeatable (1993)#keep your eye on the wall]]
 | | [[Vortex#BERL]] |
 
 
