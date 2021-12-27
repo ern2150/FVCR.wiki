@@ -4,6 +4,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Devil's Sword at 48:46](https://youtu.be/HoIuBebirPA?t=2926)
 
+### Oh there it is
+### River styx
+#### Devil's Sword 00:49:24
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Devil's Sword at 49:24](https://youtu.be/HoIuBebirPA?t=2964)
+
 ### Trap cave
 ### One Eye
 #### Devil's Sword 01:05:50
