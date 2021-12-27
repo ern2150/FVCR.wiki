@@ -71,7 +71,7 @@ rel time | segment tag
 00:59:56.400 | [Jaka Sembung / The Warrior (Prima) at 1:13:43](https://youtu.be/87QJzPUuiB0?t=4423)
 01:04:06 | [[Vortex#PROJECTOR]]
 01:04:26 | [[Common Sources: Dengeki Sentai Changeman (1985)#Egg]]
-01:09:04.966 | Fist of the North Star Closing TITLE DROP
+01:09:04.966 | [Fist of the North Star 2 Closing](https://www.youtube.com/watch?v=QR65PunUPgI) TITLE DROP
 01:10:42.134 | [[Common Sources: Ninja Powerforce (1988)#Gordon vs Red and Silver Ninja]]
 01:14:17.300 | [[Vortex#22]]
 01:14:29.400 | [[Common Sources: Rock's Winning Workout Without Weights (1990)#on the juice]]
