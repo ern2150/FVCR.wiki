@@ -44,7 +44,7 @@ Disclaimer: OFFENSIVE TO SOME VIEWERS 10s [screenshot](https://www.instagram.com
 
 [Devil's Sword at 1:05:50](https://youtu.be/HoIuBebirPA?t=3950) 3:14
 
-[Undefeatable at 1:29:54](https://youtu.be/JCf4dDCqGPM?t=5394) 33s
+[[Common Sources: Undefeatable (1993)#Hand-eye coordination]] 33s
 
 [Elm Street the Making of a Nightmare at 27:41](https://youtu.be/esAV2twu984?t=1661) 55s
 
