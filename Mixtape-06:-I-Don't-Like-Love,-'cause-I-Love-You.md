@@ -59,7 +59,7 @@ rel time | segment tag
 00:45:55.334 | [[Common Sources: Lethal Panther (1991)#Spread Out]]
 00:49:21 | [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI-TORQUE]]
 00:49:41 | [[Common Sources: Rock's Winning Workout Without Weights (1990)#ZAR on a bike]]
-00:50:11.933 | Golden Ninja Warrior
+00:50:11.933 | [[Common Sources: Golden Ninja Warrior (1986)#Trailer]]
 00:52:42.667 | Double Dare at Home
 00:53:07.067 | Self Defense with Master
 00:54:39.500 | Undefeatable
