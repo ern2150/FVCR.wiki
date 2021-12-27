@@ -47,8 +47,8 @@ Version studied: 20200531 (Archive), Length: 01:27:09, Contents:
 [yellow ninja exploding rainbow beans](https://www.instagram.com/p/CLPiykkhQU9/?igshid=10byihq7j1ydb) | [Ninja Demon Massacre at 51:22](https://youtu.be/BsXrzeYJlic?t=3082) | | ends up with distressingly wet mask  
 |  | [[Vortex#INDY 500]]
 |  | [[Common Sources: Ultimate Ninja (1986)#Stuart doll]]
-[Lady forces nerd into sideways splits](https://www.instagram.com/p/CLFsCKShhmN/?igshid=1fztki22dv4sp) | [Golden Ninja Warrior at 71:23](https://archive.org/details/godfreyhoninjacollectionpart4/Golden.Ninja.Warrior.1986.DVDRIP.XViD%5Bdrguildo%5D-CG.avi?start=4283) |  
-| [Buncha no-good shitheads](https://www.instagram.com/p/CKzATLMBASS/) | [Golden Ninja Warrior at 72:55](https://archive.org/details/godfreyhoninjacollectionpart4/Golden.Ninja.Warrior.1986.DVDRIP.XViD%5Bdrguildo%5D-CG.avi?start=4375) |
+|  | [[Common Sources: Golden Ninja Warrior (1986)#Splits]]
+|  | [[Common Sources: Golden Ninja Warrior (1986)#No-good shitheads]]
 |  | [[Common Sources: Mission Thunderbolt (1983)#Credits]]
 [Yellow Stage Dirtybutt](https://www.instagram.com/p/CLEsCRcBA1E/?igshid=17f97varq0ti7) | [Bionic Ninja at 26:35](https://youtu.be/-xatX3MsHAY?t=1595) | [Andrew Poppy - Listening in at 1:35](https://youtu.be/EO-BkfjGAec?t=95) | [Poppy on Spoppy](https://open.spotify.com/track/1vkMyIF7XkM4cLUQFhRh5T?si=70f1fa889b9e41a5)
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) | 
