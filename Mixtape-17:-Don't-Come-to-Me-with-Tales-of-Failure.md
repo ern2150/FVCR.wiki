@@ -37,7 +37,7 @@ Version studied: 20200102 (Archive), Length: 01:21:30, contents:
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) | 
 | [Goblin parade until stomped](https://www.instagram.com/p/CKzBKxzBQTC/) | [Yokai Monsters Spook Warfare at 68:15](https://youtu.be/c50unnENBoo?t=4095) |
 |  | [[Common Sources: Toshiba#Speed Control]] |
-| [United Colors of Battleton](https://www.instagram.com/p/CKzBsLHh7m-/) | [Battle Fever J end credits](https://twitter.com/tetsuya_kuroki/status/1101148774867456000?s=21) | ? |
+|  | [[Common Sources: Battle Fever J (1979)#Closing]]
 | [Camo vs Scooby the White](https://www.instagram.com/p/CKzBykPBqG5/) | [Tough Ninja Shadow Warrior](https://youtu.be/xmwvIbQPUx4?t=5091) | ? | TITLE DROP |
 |  | [[Common Sources: Toshiba#Sports]] |
 |  | [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI-TORQUE]] 
