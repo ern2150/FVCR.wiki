@@ -77,7 +77,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 [Chivalry ain’t dead](https://www.instagram.com/p/CMdBX92B1EE/) | [Golden Ninja Warrior at 31:11](https://youtu.be/NY05mY0Bxz4?t=1871)
 |  | [[Vortex#MY HERT]]
 |  | [[Common Sources: Kamen Rider Black (1987)#Mob]]
-[oxford assassins](https://www.instagram.com/p/CMdMT_MhdWX/) | [Ninja, Force of Assassins at 0:10](https://youtu.be/LuFh3cvOdgg?t=10) | [Azul y Negra - Isadora](https://www.youtube.com/watch?v=BLSMJnrXKDQ&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=246)
+|  | [[Common Sources: Ninja Force of Assassins (1988)#Credits]]
 [big wrestlers in Japan](https://www.instagram.com/p/CMdMdd1Bjcx/) | [1985 Super Power Wars promo](https://youtu.be/-HHR5e1s9_o) | [Meco - Star Wars Disco](https://www.youtube.com/watch?v=a3w6j-jOOXU&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=56) | missing from "New"
 [Jeep sponsored by Mama Cats](https://www.instagram.com/p/CMdMklchziL/) | Japan Good Trip ep ?
 |  | [[Common Sources: Ninja Avengers (1987)#Gordons hill meditations]]
