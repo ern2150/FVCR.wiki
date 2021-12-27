@@ -60,7 +60,7 @@ rel time | segment tag
 00:49:21 | [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI-TORQUE]]
 00:49:41 | [[Common Sources: Rock's Winning Workout Without Weights (1990)#ZAR on a bike]]
 00:50:11.933 | [[Common Sources: Golden Ninja Warrior (1986)#Trailer]]
-00:52:42.667 | Double Dare at Home
+00:52:42.667 | [Double Dare at Home at 10:25](https://youtu.be/cFOVCMizY1I?t=625)
 00:53:07.067 | Self Defense with Master
 00:54:39.500 | Undefeatable
 00:55:40 | [[Vortex#BERL]] interrupted
