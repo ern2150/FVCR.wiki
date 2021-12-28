@@ -125,10 +125,12 @@ Contents:
 
 [[Vortex#OH]] 2s 
 
+[Jaka Sembung / The Warrior (Prima) at 1:13:43](https://youtu.be/87QJzPUuiB0?t=4423) 4:11
+
+[[Vortex#PROJECTOR]] 17s
+
 col 1 | col 2
 -- | --
-00:59:56.400 | [Jaka Sembung / The Warrior (Prima) at 1:13:43](https://youtu.be/87QJzPUuiB0?t=4423)
-01:04:06 | [[Vortex#PROJECTOR]]
 01:04:26 | [[Common Sources: Dengeki Sentai Changeman (1985)#Egg]]
 01:09:04.966 | [Fist of the North Star 2 Closing](https://www.youtube.com/watch?v=QR65PunUPgI) TITLE DROP
 01:10:42.134 | [[Common Sources: Ninja Powerforce (1988)#Gordon vs Red and Silver Ninja]]
