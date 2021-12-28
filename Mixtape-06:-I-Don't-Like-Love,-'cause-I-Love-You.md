@@ -23,11 +23,12 @@ Contents:
 
 [hello SEIKO Grace Jones and Akira Sakata](https://archive.org/details/CM_Seiko_Hybrid_Watches_1982) 15s
 
+[Kenji "Julie" Sawada National alpha ad](https://archive.org/details/nationalalpha) RGB NEW Grids 30s
+
+[[Vortex#OH]] full 15s
+
 col 1 | col 2
 -- | --
-00:01:38.966 | 
-00:01:54.067 | [julie alpha](https://archive.org/details/nationalalpha)
-00:02:25.067 | [[Vortex#OH]] full
 00:02:40.534 | [HI-TOUCH](https://archive.org/details/1980_CM_6_1987_1_11_80s_Japanese_commercials_Part_6_TBS_11_1_87?start=60)
 00:02:53.467 | [YOBODASHI](https://archive.org/details/YodobashiCamera85)
 00:03:22.566 | [VIDEO RELEASING ORGANIZATION](https://www.youtube.com/watch?v=T3ZjmEyV5b0&feature=youtu.be)
