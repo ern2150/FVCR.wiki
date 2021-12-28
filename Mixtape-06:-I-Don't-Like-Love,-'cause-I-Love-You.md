@@ -39,7 +39,7 @@ Contents:
 
 [[Common Sources: Rock's Winning Workout Without Weights (1990)#zar vertical]] 57s
 
-[Boy God at 1:19:57 LINK BROKE] (https://youtu.be/ww607cHuuWg?t=4797) 20s
+[Boy God at ~1:20:00](https://youtu.be/6dUiY85El98?t=4808) 20s
 
 col 1 | col 2
 -- | --
