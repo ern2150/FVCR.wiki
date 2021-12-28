@@ -41,10 +41,10 @@ Contents:
 
 [Boy God at ~1:20:00](https://youtu.be/6dUiY85El98?t=4808) 20s
 
+[Minako Honda - Temptation](https://youtu.be/88-TzL5wMA4) 1:43
+
 col 1 | col 2
 -- | --
-00:06:17.200 | 
-00:06:43.233 | [temptation](https://youtu.be/88-TzL5wMA4)
 00:08:22.800 | [[Common Sources: Gosei Sentai Dairanger (1993)#Kou won't do homework]]
 00:09:00 | [Toy Machine - Heavy Metal](https://youtu.be/9H-WMZitwsc?t=420) / [Jon Spencer Blues Explosion - Bellbottoms](https://www.youtube.com/watch?v=XlTqcshkmc8&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=287)
 00:10:56.700 | [[Common Sources: Ninja Knight Thunder Fox (1990)#Ninja Empire Credits]]
