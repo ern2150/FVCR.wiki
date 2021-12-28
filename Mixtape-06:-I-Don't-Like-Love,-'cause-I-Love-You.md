@@ -35,10 +35,12 @@ Contents:
 
 [VIDEO RELEASING ORGANIZATION warning](https://www.youtube.com/watch?v=T3ZjmEyV5b0&feature=youtu.be) 38s
 
+[[Common Sources: Dengeki Sentai Changeman (1985)#Opening]] 1:18
+
+[[Common Sources: Rock's Winning Workout Without Weights (1990)#zar vertical]] 57s
+
 col 1 | col 2
 -- | --
-00:04:02.900 | [[Common Sources: Dengeki Sentai Changeman (1985)#Opening]]
-00:05:23.366 | [[Common Sources: Rock's Winning Workout Without Weights (1990)#zar vertical]]
 00:06:17.200 | [boy zapped](https://youtu.be/ww607cHuuWg?t=4797)
 00:06:43.233 | [temptation](https://youtu.be/88-TzL5wMA4)
 00:08:22.800 | [[Common Sources: Gosei Sentai Dairanger (1993)#Kou won't do homework]]
