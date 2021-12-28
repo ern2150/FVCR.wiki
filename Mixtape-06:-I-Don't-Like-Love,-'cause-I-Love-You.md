@@ -17,9 +17,11 @@ Contents:
 
 [PC mk II ad](https://archive.org/details/PC8001mkII_1983) 30s
 
+[SONY Video 8 ad](https://m.youtube.com/watch?v=3p7T455UoaU) 15s
+
 col 1 | col 2
 -- | --
-00:01:09.166 | [handicam](https://m.youtube.com/watch?v=3p7T455UoaU)
+00:01:09.166 | 
 00:01:24.100 | [5 component tape](https://archive.org/details/MaxellTape_12-31-85)
 00:01:38.966 | [seiko](https://archive.org/details/CM_Seiko_Hybrid_Watches_1982)
 00:01:54.067 | [julie alpha](https://archive.org/details/nationalalpha)
