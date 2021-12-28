@@ -27,11 +27,14 @@ Contents:
 
 [[Vortex#OH]] full 15s
 
+[HI-TOUCH oil ad](https://archive.org/details/1980_CM_6_1987_1_11_80s_Japanese_commercials_Part_6_TBS_11_1_87?start=60) 15s
+
+[YOBODASHI ad](https://archive.org/details/YodobashiCamera85) 18s
+
+[VIDEO RELEASING ORGANIZATION warning](https://www.youtube.com/watch?v=T3ZjmEyV5b0&feature=youtu.be) 38s
+
 col 1 | col 2
 -- | --
-00:02:40.534 | [HI-TOUCH](https://archive.org/details/1980_CM_6_1987_1_11_80s_Japanese_commercials_Part_6_TBS_11_1_87?start=60)
-00:02:53.467 | [YOBODASHI](https://archive.org/details/YodobashiCamera85)
-00:03:22.566 | [VIDEO RELEASING ORGANIZATION](https://www.youtube.com/watch?v=T3ZjmEyV5b0&feature=youtu.be)
 00:04:02.900 | [[Common Sources: Dengeki Sentai Changeman (1985)#Opening]]
 00:05:23.366 | [[Common Sources: Rock's Winning Workout Without Weights (1990)#zar vertical]]
 00:06:17.200 | [boy zapped](https://youtu.be/ww607cHuuWg?t=4797)
