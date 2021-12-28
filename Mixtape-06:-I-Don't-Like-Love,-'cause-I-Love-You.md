@@ -67,11 +67,16 @@ Contents:
 
 [[Vortex#OH]] 2s
 
+[BeCan lake ad](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=60) 29s
+
+[Isuzu Opel Omega ad] (continues from previous source) 29s
+
+[[Common Sources: Mission Thunderbolt (1983)#Daw Bridge]] 1:49
+
+[[Vortex#OH]] 2s
+
 col 1 | col 2
 -- | --
-00:18:07.700 | [BeCan lake ad](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=60)
-00:18:36.800 | [opel ad] (continues from previous source)
-00:19:10.867 | [[Common Sources: Mission Thunderbolt (1983)#Daw Bridge]]
 00:20:57.966 | [Go Renjai compilation at 54:58](https://youtu.be/OKvHzkeVX4o?t=3298)
 00:22:16.100 | [Professor Rocky the Cat Who Poops in a Toilet feat Shiho Wakabayashi] (breaks my heart that there's no source other than a [rakuten listing](https://item.rakuten.co.jp/honokaze/hb07420/))
 00:24:04.166 | [[Common Sources: Ninja Knight Thunder Fox (1990)#Mike v Marko]]
