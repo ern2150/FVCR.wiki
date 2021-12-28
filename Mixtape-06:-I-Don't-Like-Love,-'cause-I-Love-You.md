@@ -43,9 +43,10 @@ Contents:
 
 [Minako Honda - Temptation](https://youtu.be/88-TzL5wMA4) 1:43
 
+[[Common Sources: Gosei Sentai Dairanger (1993)#Kou won't do homework]] 30s
+
 col 1 | col 2
 -- | --
-00:08:22.800 | [[Common Sources: Gosei Sentai Dairanger (1993)#Kou won't do homework]]
 00:09:00 | [Toy Machine - Heavy Metal](https://youtu.be/9H-WMZitwsc?t=420) / [Jon Spencer Blues Explosion - Bellbottoms](https://www.youtube.com/watch?v=XlTqcshkmc8&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=287)
 00:10:56.700 | [[Common Sources: Ninja Knight Thunder Fox (1990)#Ninja Empire Credits]]
 00:12:46.534 | [[Vortex#INDY 500]]
