@@ -57,13 +57,18 @@ Contents:
 
 [Australian Kmart Sega ad](https://fxtwitter.com/FlemishDog/status/1165646557980442624) 29s
 
+[Loughrans ad](https://archive.org/details/Loughrans_1984) 29s
+
+[Sharp 8300 VCR ad](https://www.youtube.com/watch?v=gOXBsfuRTN4) 30s
+
+[Vehicle Voltron Matchbox "Santa Line" ad](https://archive.org/details/Voltron_1986) 29s
+
+[REBECCA - Vanity Angel](https://www.nicovideo.jp/watch/sm8230458) 33s
+
+[[Vortex#OH]] 2s
+
 col 1 | col 2
 -- | --
-00:16:04.500 | [loughrains ad](https://archive.org/details/Loughrans_1984)
-00:16:33.933 | [old sharp vcr ad](https://www.youtube.com/watch?v=gOXBsfuRTN4)
-00:17:21 | [vehicle voltron matchbox ad australia](https://archive.org/details/Voltron_1986)
-00:17:36.366 | [REBECCA - Vanity Angel](https://www.nicovideo.jp/watch/sm8230458)
-00:18:04 | [[Vortex#OH]]
 00:18:07.700 | [BeCan lake ad](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=60)
 00:18:36.800 | [opel ad] (continues from previous source)
 00:19:10.867 | [[Common Sources: Mission Thunderbolt (1983)#Daw Bridge]]
