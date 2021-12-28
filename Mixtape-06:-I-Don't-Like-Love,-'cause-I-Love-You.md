@@ -75,10 +75,13 @@ Contents:
 
 [[Vortex#OH]] 2s
 
+[Go Renjai compilation at 54:58](https://youtu.be/OKvHzkeVX4o?t=3298) 1:19
+
+Professor [Rocky the Cat](https://www.instagram.com/p/CD4N9rhBCWC/) Who Poops in a Toilet feat [Shiho Wakabayashi](https://www.instagram.com/p/CD9Xqgqh-7A/) (breaks my heart that there's no source other than a [rakuten listing](https://item.rakuten.co.jp/honokaze/hb07420/))
+
 col 1 | col 2
 -- | --
-00:20:57.966 | [Go Renjai compilation at 54:58](https://youtu.be/OKvHzkeVX4o?t=3298)
-00:22:16.100 | [Professor Rocky the Cat Who Poops in a Toilet feat Shiho Wakabayashi] (breaks my heart that there's no source other than a [rakuten listing](https://item.rakuten.co.jp/honokaze/hb07420/))
+00:22:16.100 | 
 00:24:04.166 | [[Common Sources: Ninja Knight Thunder Fox (1990)#Mike v Marko]]
 00:25:27.633 | [[Vortex#SEASIDE]]
 00:26:21.300 | [camera shop ad](https://archive.org/details/JPCM_98_1988?start=425)
