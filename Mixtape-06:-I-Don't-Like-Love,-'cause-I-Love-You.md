@@ -105,11 +105,14 @@ Contents:
 
 [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI-TORQUE]] 19s
 
+[[Common Sources: Rock's Winning Workout Without Weights (1990)#ZAR on a bike]] 33s
+
+[[Common Sources: Golden Ninja Warrior (1986)#Trailer]] 2:28
+
+[Double Dare at Home at 10:25](https://youtu.be/cFOVCMizY1I?t=625) "It's a stick-up!" 29s
+
 col 1 | col 2
 -- | --
-00:49:41 | [[Common Sources: Rock's Winning Workout Without Weights (1990)#ZAR on a bike]]
-00:50:11.933 | [[Common Sources: Golden Ninja Warrior (1986)#Trailer]]
-00:52:42.667 | [Double Dare at Home at 10:25](https://youtu.be/cFOVCMizY1I?t=625)
 00:53:07.067 | [Master Tsai 13:43](https://youtu.be/rv49muRqdSQ?t=823)
 00:54:39.500 | [[Common Sources: Undefeatable (1993)#Hand-eye coordination]]
 00:55:40 | [[Vortex#BERL]] interrupted
