@@ -83,12 +83,16 @@ Contents:
 
 [[Vortex#SEASIDE]] 49s
 
+[Camera shop Kishifoto ad](https://archive.org/details/JPCM_98_1988?start=425) 15s
+
+[Stan Hansen v Kenta Kobashi 19910904](https://www.youtube.com/watch?v=pq25HUA9kf4) 10:40 (!)
+
+[[Common Sources: Instant Rage (1989)#Surprise Shot]] 4:48
+
+[[Vortex#MY HERT]] 1:26
+
 col 1 | col 2
 -- | --
-00:26:21.300 | [camera shop ad](https://archive.org/details/JPCM_98_1988?start=425)
-00:26:30.134 | [Stan Hansen v Kenta Kobashi 19910904](https://www.youtube.com/watch?v=pq25HUA9kf4)
-00:37:15.467 | [[Common Sources: Instant Rage (1989)#Surprise Shot]]
-00:42:02.300 | [[Vortex#MY HERT]]
 00:43:32.600 | [[Common Sources: Maskman (1987)#Floor Tusks]]
 0:44:07 | [[Vortex#OH]]
 00:44:10.833 | [[Common Sources: Lethal Panther (1991)#Credits]]
