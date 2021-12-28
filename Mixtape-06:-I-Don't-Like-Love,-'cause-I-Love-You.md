@@ -91,10 +91,12 @@ Contents:
 
 [[Vortex#MY HERT]] 1:26
 
+[[Common Sources: Maskman (1987)#Floor Tusks]] 44s
+
+[[Vortex#OH]] 2s
+
 col 1 | col 2
 -- | --
-00:43:32.600 | [[Common Sources: Maskman (1987)#Floor Tusks]]
-0:44:07 | [[Vortex#OH]]
 00:44:10.833 | [[Common Sources: Lethal Panther (1991)#Credits]]
 00:45:20.966 | [java tea ad](https://archive.org/details/JPCM90s_02_JOCX-TV_1991?start=190)
 00:45:36.733 | [war movie promo] (continues from previous source)
