@@ -111,11 +111,14 @@ Contents:
 
 [Double Dare at Home at 10:25](https://youtu.be/cFOVCMizY1I?t=625) "It's a stick-up!" 29s
 
+[Master Tsai 13:43](https://youtu.be/rv49muRqdSQ?t=823) 1:23
+
+[[Common Sources: Undefeatable (1993)#Hand-eye coordination]] 1:03
+
+[[Vortex#BERL]] interrupted 14s
+
 col 1 | col 2
 -- | --
-00:53:07.067 | [Master Tsai 13:43](https://youtu.be/rv49muRqdSQ?t=823)
-00:54:39.500 | [[Common Sources: Undefeatable (1993)#Hand-eye coordination]]
-00:55:40 | [[Vortex#BERL]] interrupted
 00:55:53 | [[Common Sources: Battle Fever J (1979)#Closing]]
 00:56:33 | [Toy Machine - Heavy Metal](https://youtu.be/9H-WMZitwsc?t=559) / [Police - Every Little Thing She Does Is Magic](https://www.youtube.com/watch?v=aENX1Sf3fgQ&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=299)
 00:57:19 | [[Common Sources: Devil's Sword (1984)#River styx]]
