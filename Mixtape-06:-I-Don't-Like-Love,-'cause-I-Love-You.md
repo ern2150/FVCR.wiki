@@ -14,9 +14,11 @@ Contents:
 [[Common Sources: National#Vortex EZ Movie]] 30s
 
 [Scotch EG ad](https://archive.org/details/ScotchEG_12-31-85) / [Joe Hisaishi - DA MA SHI E](https://www.youtube.com/watch?v=FW4mLHv7lI8) 15s
+
+[PC mk II ad](https://archive.org/details/PC8001mkII_1983) 30s
+
 col 1 | col 2
 -- | --
-00:00:39.200 | [pc mk ii](https://archive.org/details/PC8001mkII_1983)
 00:01:09.166 | [handicam](https://m.youtube.com/watch?v=3p7T455UoaU)
 00:01:24.100 | [5 component tape](https://archive.org/details/MaxellTape_12-31-85)
 00:01:38.966 | [seiko](https://archive.org/details/CM_Seiko_Hybrid_Watches_1982)
