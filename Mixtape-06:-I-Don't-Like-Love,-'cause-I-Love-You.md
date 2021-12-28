@@ -1,11 +1,13 @@
 Title (as of 20210326): I Don't Like Love, Cause I Love You
 
-Summary:
+Summary: beginning of the "watchable" mixtapes
 
 Versions: 
 20191027 (New), 20191029 (Repeat), 20191124 (Archive)
 
 Other broadcasts: 20191231, 20200220, 20200312, 20200423, 20200604, 20200813, 20201112
+
+End of service: Megamix 3 "Blood, Lust, and Intrigue" (whose title comes from a clip on this mixtape) officially supersedes this.  Prior to that, many clips from this were used in Mixtape 10: Everything at Once, which itself was superseded by Megamix 1 "Get Rich Regardless of the Means" (whose title comes from another clip on this mixtape).
 
 Length: 1:31:21
 
