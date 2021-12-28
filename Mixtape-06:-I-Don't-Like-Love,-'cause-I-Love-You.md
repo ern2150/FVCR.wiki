@@ -77,7 +77,7 @@ Contents:
 
 [Go Renjai compilation at 54:58](https://youtu.be/OKvHzkeVX4o?t=3298) 1:19
 
-[Prof. ROCKY's Toilet Training](https://archive.org/details/ProfRocky_1991) 1:05
+[Prof. ROCKY's Toilet Training](https://archive.org/details/ProfRocky_1991)^ 1:05 
 
 [[Common Sources: Ninja Knight Thunder Fox (1990)#Mike v Marko]] 2:04
 
@@ -152,3 +152,7 @@ Contents:
 [[Common Sources: Ninja Avengers (1987)#Gordon v Stu]] 3:01
 
 [[Vortex#BERL]] 46s
+
+Notes
+-----
+^hat tip to AlucardRD for finding Rocky the pooping cat
