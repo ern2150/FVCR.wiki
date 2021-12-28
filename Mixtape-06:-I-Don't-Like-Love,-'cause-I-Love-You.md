@@ -137,14 +137,18 @@ Contents:
 
 [[Vortex#22]] 13s
 
-col 1 | col 2
--- | --
-01:14:29.400 | [[Common Sources: Rock's Winning Workout Without Weights (1990)#on the juice]]
-01:15:33.900 | [[Common Sources: Dengeki Sentai Changeman (1985)#Closing]]
-01:16:38.200 | [[Common Sources: Ninja Force of Assassins (1988)#Woods]]
-01:22:45.233 | [SAIGODA ad](https://archive.org/details/JPCM_100_1988?start=44)
-01:24:20.766 | [[Common Sources: Ninja Showdown (1986)#Gordon v Purple Boss]]
-01:26:22.333 | [World Business Satellite ad](https://archive.org/details/JPCM_100_1988?start=105)
-01:27:11.000 | [[Common Sources: Ninja Avengers (1987)#Gordon v Stu]]
-01:30:16.134 | [[Vortex#BERL]]
+[[Common Sources: Rock's Winning Workout Without Weights (1990)#on the juice]] 1:02
 
+[[Common Sources: Dengeki Sentai Changeman (1985)#Closing]] 59s
+
+[[Common Sources: Ninja Force of Assassins (1988)#Woods]] 6:13
+
+[SAIGODA, Dr Owl ad](https://archive.org/details/JPCM_100_1988?start=44) 59s
+
+[[Common Sources: Ninja Showdown (1986)#Gordon v Purple Boss]] 2:39
+
+[World Business Satellite ad](https://archive.org/details/JPCM_100_1988?start=105) 29s
+
+[[Common Sources: Ninja Avengers (1987)#Gordon v Stu]] 3:01
+
+[[Vortex#BERL]] 46s
