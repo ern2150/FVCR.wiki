@@ -53,10 +53,12 @@ Contents:
 
 [[Common Sources: Dengeki Sentai Changeman (1985)#Gozmad]] 1:46
 
+[Breakdance album ad](https://youtu.be/qgZfH5xKWc4) 29s
+
+[Australian Kmart Sega ad](https://fxtwitter.com/FlemishDog/status/1165646557980442624) 29s
+
 col 1 | col 2
 -- | --
-00:15:06.633 | [breakdance ad](https://youtu.be/qgZfH5xKWc4)
-00:15:34.833 | [kmart ad](https://fxtwitter.com/FlemishDog/status/1165646557980442624)
 00:16:04.500 | [loughrains ad](https://archive.org/details/Loughrans_1984)
 00:16:33.933 | [old sharp vcr ad](https://www.youtube.com/watch?v=gOXBsfuRTN4)
 00:17:21 | [vehicle voltron matchbox ad australia](https://archive.org/details/Voltron_1986)
