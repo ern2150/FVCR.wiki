@@ -45,12 +45,16 @@ Contents:
 
 [[Common Sources: Gosei Sentai Dairanger (1993)#Kou won't do homework]] 30s
 
+[Toy Machine - Heavy Metal](https://youtu.be/9H-WMZitwsc?t=420) / [Jon Spencer Blues Explosion - Bellbottoms](https://www.youtube.com/watch?v=XlTqcshkmc8&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=287) 2:04
+
+[[Common Sources: Ninja Knight Thunder Fox (1990)#Ninja Empire Credits]] 1:50
+
+[[Vortex#INDY 500]] 33s
+
+[[Common Sources: Dengeki Sentai Changeman (1985)#Gozmad]] 1:46
+
 col 1 | col 2
 -- | --
-00:09:00 | [Toy Machine - Heavy Metal](https://youtu.be/9H-WMZitwsc?t=420) / [Jon Spencer Blues Explosion - Bellbottoms](https://www.youtube.com/watch?v=XlTqcshkmc8&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=287)
-00:10:56.700 | [[Common Sources: Ninja Knight Thunder Fox (1990)#Ninja Empire Credits]]
-00:12:46.534 | [[Vortex#INDY 500]]
-00:13:23.833 | [[Common Sources: Dengeki Sentai Changeman (1985)#Gozmad]]
 00:15:06.633 | [breakdance ad](https://youtu.be/qgZfH5xKWc4)
 00:15:34.833 | [kmart ad](https://fxtwitter.com/FlemishDog/status/1165646557980442624)
 00:16:04.500 | [loughrains ad](https://archive.org/details/Loughrans_1984)
