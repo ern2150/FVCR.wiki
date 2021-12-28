@@ -95,13 +95,18 @@ Contents:
 
 [[Vortex#OH]] 2s
 
+[[Common Sources: Lethal Panther (1991)#Credits]] 1:02
+
+[Sinvino Java Tea ad](https://archive.org/details/JPCM90s_02_JOCX-TV_1991?start=190) 25s
+
+[war movie promo] (continues from previous source) 11s
+
+[[Common Sources: Lethal Panther (1991)#Spread Out]] 3:42
+
+[[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI-TORQUE]] 19s
+
 col 1 | col 2
 -- | --
-00:44:10.833 | [[Common Sources: Lethal Panther (1991)#Credits]]
-00:45:20.966 | [java tea ad](https://archive.org/details/JPCM90s_02_JOCX-TV_1991?start=190)
-00:45:36.733 | [war movie promo] (continues from previous source)
-00:45:55.334 | [[Common Sources: Lethal Panther (1991)#Spread Out]]
-00:49:21 | [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI-TORQUE]]
 00:49:41 | [[Common Sources: Rock's Winning Workout Without Weights (1990)#ZAR on a bike]]
 00:50:11.933 | [[Common Sources: Golden Ninja Warrior (1986)#Trailer]]
 00:52:42.667 | [Double Dare at Home at 10:25](https://youtu.be/cFOVCMizY1I?t=625)
