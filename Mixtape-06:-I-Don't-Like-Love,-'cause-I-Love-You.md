@@ -13,17 +13,19 @@ Contents:
 ---------
 [[Common Sources: National#Vortex EZ Movie]] 30s
 
-[Scotch EG ad](https://archive.org/details/ScotchEG_12-31-85) / [Joe Hisaishi - DA MA SHI E](https://www.youtube.com/watch?v=FW4mLHv7lI8) 15s
+###### [Scotch EG ad](https://archive.org/details/ScotchEG_12-31-85) / [Joe Hisaishi - DA MA SHI E](https://www.youtube.com/watch?v=FW4mLHv7lI8) 15s
 
 [PC mk II ad](https://archive.org/details/PC8001mkII_1983) 30s
 
-[SONY Video 8 ad](https://m.youtube.com/watch?v=3p7T455UoaU) 15s
+[Video 8 Handicam ad](https://m.youtube.com/watch?v=3p7T455UoaU) 15s
+
+[5 component tape ad](https://archive.org/details/MaxellTape_12-31-85) 15s
+
+[hello SEIKO Grace Jones and Akira Sakata](https://archive.org/details/CM_Seiko_Hybrid_Watches_1982) 15s
 
 col 1 | col 2
 -- | --
-00:01:09.166 | 
-00:01:24.100 | [5 component tape](https://archive.org/details/MaxellTape_12-31-85)
-00:01:38.966 | [seiko](https://archive.org/details/CM_Seiko_Hybrid_Watches_1982)
+00:01:38.966 | 
 00:01:54.067 | [julie alpha](https://archive.org/details/nationalalpha)
 00:02:25.067 | [[Vortex#OH]] full
 00:02:40.534 | [HI-TOUCH](https://archive.org/details/1980_CM_6_1987_1_11_80s_Japanese_commercials_Part_6_TBS_11_1_87?start=60)
