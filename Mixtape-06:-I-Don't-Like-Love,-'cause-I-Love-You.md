@@ -129,12 +129,16 @@ Contents:
 
 [[Vortex#PROJECTOR]] 17s
 
+[[Common Sources: Dengeki Sentai Changeman (1985)#Egg]] 4:42
+
+[Fist of the North Star 2 Closing](https://www.youtube.com/watch?v=QR65PunUPgI) TITLE DROP 1:36
+
+[[Common Sources: Ninja Powerforce (1988)#Gordon vs Red and Silver Ninja]] 3:35
+
+[[Vortex#22]] 13s
+
 col 1 | col 2
 -- | --
-01:04:26 | [[Common Sources: Dengeki Sentai Changeman (1985)#Egg]]
-01:09:04.966 | [Fist of the North Star 2 Closing](https://www.youtube.com/watch?v=QR65PunUPgI) TITLE DROP
-01:10:42.134 | [[Common Sources: Ninja Powerforce (1988)#Gordon vs Red and Silver Ninja]]
-01:14:17.300 | [[Vortex#22]]
 01:14:29.400 | [[Common Sources: Rock's Winning Workout Without Weights (1990)#on the juice]]
 01:15:33.900 | [[Common Sources: Dengeki Sentai Changeman (1985)#Closing]]
 01:16:38.200 | [[Common Sources: Ninja Force of Assassins (1988)#Woods]]
