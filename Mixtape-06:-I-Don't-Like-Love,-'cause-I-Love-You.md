@@ -39,9 +39,11 @@ Contents:
 
 [[Common Sources: Rock's Winning Workout Without Weights (1990)#zar vertical]] 57s
 
+[Boy God at 1:19:57 LINK BROKE] (https://youtu.be/ww607cHuuWg?t=4797) 20s
+
 col 1 | col 2
 -- | --
-00:06:17.200 | [boy zapped](https://youtu.be/ww607cHuuWg?t=4797)
+00:06:17.200 | 
 00:06:43.233 | [temptation](https://youtu.be/88-TzL5wMA4)
 00:08:22.800 | [[Common Sources: Gosei Sentai Dairanger (1993)#Kou won't do homework]]
 00:09:00 | [Toy Machine - Heavy Metal](https://youtu.be/9H-WMZitwsc?t=420) / [Jon Spencer Blues Explosion - Bellbottoms](https://www.youtube.com/watch?v=XlTqcshkmc8&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=287)
