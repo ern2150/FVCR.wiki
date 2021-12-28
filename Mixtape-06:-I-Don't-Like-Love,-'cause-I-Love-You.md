@@ -117,12 +117,16 @@ Contents:
 
 [[Vortex#BERL]] interrupted 14s
 
+[[Common Sources: Battle Fever J (1979)#Closing]] 39s
+
+[Toy Machine - Heavy Metal](https://youtu.be/9H-WMZitwsc?t=559) / [Police - Every Little Thing She Does Is Magic](https://www.youtube.com/watch?v=aENX1Sf3fgQ&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=299) 46s
+
+[[Common Sources: Devil's Sword (1984)#River styx]] 2:41
+
+[[Vortex#OH]] 2s 
+
 col 1 | col 2
 -- | --
-00:55:53 | [[Common Sources: Battle Fever J (1979)#Closing]]
-00:56:33 | [Toy Machine - Heavy Metal](https://youtu.be/9H-WMZitwsc?t=559) / [Police - Every Little Thing She Does Is Magic](https://www.youtube.com/watch?v=aENX1Sf3fgQ&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=299)
-00:57:19 | [[Common Sources: Devil's Sword (1984)#River styx]]
-00:59:54.966 | [[Vortex#OH]]
 00:59:56.400 | [Jaka Sembung / The Warrior (Prima) at 1:13:43](https://youtu.be/87QJzPUuiB0?t=4423)
 01:04:06 | [[Vortex#PROJECTOR]]
 01:04:26 | [[Common Sources: Dengeki Sentai Changeman (1985)#Egg]]
