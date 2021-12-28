@@ -77,7 +77,7 @@ Contents:
 
 [Go Renjai compilation at 54:58](https://youtu.be/OKvHzkeVX4o?t=3298) 1:19
 
-Professor [Rocky the Cat](https://www.instagram.com/p/CD4N9rhBCWC/) Who Poops in a Toilet feat [Shiho Wakabayashi](https://www.instagram.com/p/CD9Xqgqh-7A/) (breaks my heart that there's no source other than a [rakuten listing](https://item.rakuten.co.jp/honokaze/hb07420/)) 1:05
+[Prof. ROCKY's Toilet Training](https://archive.org/details/ProfRocky_1991) 1:05
 
 [[Common Sources: Ninja Knight Thunder Fox (1990)#Mike v Marko]] 2:04
 
