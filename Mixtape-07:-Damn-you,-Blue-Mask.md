@@ -4,19 +4,31 @@ Other Broadcasts: 20200419, 20201006
 
 Summary: Masks, dummies, ollies and keyboards.
 
-Version 20191105 (Archive) Length: 01:32:44, contents:
+Version 20191105 (Archive) Length: 01:32:44
+
+Contents
+--------
+
+[[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]] 1:06
+
+[[Common Sources: National#Vortex EZ Movie]] 29s
+
+[Hitachi Portable ad](https://archive.org/details/CM_Hitachi_Portable_VCR_1983) 16s
+
+[Vibration Pioneer ad](https://youtu.be/hYB-uumFAnE?t=955) / [Timothy B. Schmit - So in Love](https://www.youtube.com/watch?v=Q-TRYvuQz-g&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=71) 15s
+
+[National Technics Love Call ad](https://archive.org/details/CM_National_Technics_1983) / National hand bell ringers of Japan [alternate video source](https://youtu.be/fQt_9Bgw2kg?t=4647) 1:59
+
+[Nissan Fire Insurance ad](https://archive.org/details/JPCM19_JOEXTV_1985?start=101) 4s
+
+[Nissan ... Women's Reserve Fire Insurance ad] (continues from previous source) 16s
+
+[Potato Salad can ad] (continues from previous source) "Pa!" 30s
+
+[Mini cup Phoebe Cates ad] (continues from previous source) 29s
 
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]]
-|  | [[Common Sources: National#Vortex EZ Movie]] 
-| [Modular VCR](https://www.instagram.com/p/CKKZlr2hfyq) | [Hitachi Portable](https://archive.org/details/CM_Hitachi_Portable_VCR_1983) | ? | Instrumental Song is kinda GoLion-y |
-| [Boombox commercial brief](https://www.instagram.com/p/CKKZ3U4BUvz) | [Vibration](https://youtu.be/hYB-uumFAnE?t=955) | [Timothy B. Schmit - So in Love](https://www.youtube.com/watch?v=Q-TRYvuQz-g&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=71) | |
-| [Colorful boomboxes](https://www.instagram.com/p/CKKaPxvBfNL) | [National Technics Commercial](https://archive.org/details/CM_National_Technics_1983) | ? | National hand bell ringers of Japan [alternate video source](https://youtu.be/fQt_9Bgw2kg?t=4647) |
-| [Pillowy rainbow](https://www.instagram.com/p/CKKaegPhHUm) | [Nissan Fire Insurance commercial](https://archive.org/details/JPCM19_JOEXTV_1985?start=101) | ? | JOEX Commercial block source begins |
-| [Cartoony cocktail and mock surprise](https://www.instagram.com/p/CKKakyZhfZ9) | [Nissan ... Women's Reserve Fire Insurance](https://archive.org/details/JPCM19_JOEXTV_1985?start=105) | ? | you have a WOMAN's insurance, m'lud |
-| [Men are from mountains women are from river](https://www.instagram.com/p/CKKa8yzhw7O) | [Potato Salad commercial](https://archive.org/details/JPCM19_JOEXTV_1985?start=121) | ? | that feeling when potato can goes Pa |
-| [Phoebe Cates pot noodle](https://www.instagram.com/p/CKKbHgJh6HE) | [Mini cup noodle commercials](https://archive.org/details/JPCM19_JOEXTV_1985?start=151) | ? | Commercial block source ends / switches to non-mix stuff |
 | [Come back here with my tv](https://www.instagram.com/p/CKKbPvYBlU6) | [Sony Trinitron commercial and blooper](https://archive.org/details/Trinitron86) | ? | This is some famous gi |
 | [NV-880HD](https://www.instagram.com/p/CKKbkeih4A-) | ? | ? | Don't put the VCR on a pedestal |
 | [Technics CDer plays Popular songs](https://www.instagram.com/p/CKKbry4BpZD) | ? | Popular to someone? | More CDer later |
