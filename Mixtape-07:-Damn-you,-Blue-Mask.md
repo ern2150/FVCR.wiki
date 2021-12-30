@@ -27,12 +27,14 @@ Contents
 
 [Mini cup Phoebe Cates ad] (continues from previous source) 29s
 
-[Sony Trinitron commercial and blooper](https://archive.org/details/Trinitron86) 30s
+[Sony Trinitron ad and blooper](https://archive.org/details/Trinitron86) 30s
+
+Unknown NV-880HD ad [screenshots](https://www.instagram.com/p/CKKbkeih4A-) 17s 
+
+Unknown Technics CDer ad "Popular songs" [screenshots](https://www.instagram.com/p/CKKbry4BpZD) 50s
 
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [NV-880HD](https://www.instagram.com/p/CKKbkeih4A-) | ? | ? | Don't put the VCR on a pedestal |
-| [Technics CDer plays Popular songs](https://www.instagram.com/p/CKKbry4BpZD) | ? | Popular to someone? | More CDer later |
 | [Sk8 or don’t](https://www.instagram.com/p/CKKb3F0BKfA) | [Welcome to Hell at +1:53](https://youtu.be/-hycfRCWr14?t=688) | [Iron Maiden - Hallowed Be Thy Name](https://youtu.be/J51LPlP-s9o) | Sacrilege? More sk8r l8r |
 | [Wondertwin semaphore](https://www.instagram.com/p/CKKb-inhkuh) | [Wink - Where Were You Last Night (video)](https://www.youtube.com/watch?v=GsqM0jyMUxE&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=35) | [Wink - Where Were You Last Night](https://open.spotify.com/track/4jjKH52QUSJNEGMTunYcBA) | Frogbunnies |
 | [Throw me the rope](https://www.instagram.com/p/CKKcL9-hMtF) | [American Commando Ninja at 1:15](https://youtu.be/b9_4BBa6vj4?t=75) | ? | "Hocus Pocus" [different parts in Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759247178) |
