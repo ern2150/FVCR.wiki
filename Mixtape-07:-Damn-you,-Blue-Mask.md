@@ -52,7 +52,7 @@ Unknown Technics CDer ad "Popular songs" [screenshots](https://www.instagram.com
 | [OH full](https://www.instagram.com/p/CKKnZm-hjRj) | [Billiards Commercial](https://youtu.be/0wuMrjnLMdE) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) | [notes from Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751398081) |
 | [Red v Baron](https://www.instagram.com/p/CKKnjEIhSKM) | [Ninja Champion at 36:36](https://youtu.be/BeA8taFIA6I?t=2196) | [Alan Parsons Project - Stereotomy](https://open.spotify.com/track/0SwIB1o6qeNsnyGPLEmy24?si=slQT6iLET4OLtGtT5dvZCQ), ? | Dramatic orchestral instrumental after APP |
 |  | [[Vortex#Seaside]]
-| [Jushin Liger in a 30 minute match](https://www.instagram.com/p/CKKn0aSB7J4) | ? | ? | sourpls |
+| [Jushin Liger in a 30 minute match](https://www.instagram.com/p/CKKn0aSB7J4) | [WAR Super J Cup 1995](https://youtu.be/shb6QGgwhy8) | ? | sourpls |
 | [Keyboards in Space](https://www.instagram.com/p/CKKn733hGcG) | [YMO - Rydeen](https://www.youtube.com/watch?v=wJZYFUFMNOU&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=1) | [YMO - Rydeen](https://open.spotify.com/track/1YuQx0kg7RmQpbplPkJUQx?si=KsS9C7n4RTCqPMcIOxVRUA) | tiny drums or giant of percussion you decide |
 |  | [[Common Sources: Ninja Powerforce (1988)#Gordon vs Red Ninja]]
 | [same background as Technics CDer, karaoke machine](https://www.instagram.com/p/CKKofnfBTSp) | ? | ? | more of the lady singing karaoke in other mixtapes |
