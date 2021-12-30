@@ -27,9 +27,10 @@ Contents
 
 [Mini cup Phoebe Cates ad] (continues from previous source) 29s
 
+[Sony Trinitron commercial and blooper](https://archive.org/details/Trinitron86) 30s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Come back here with my tv](https://www.instagram.com/p/CKKbPvYBlU6) | [Sony Trinitron commercial and blooper](https://archive.org/details/Trinitron86) | ? | This is some famous gi |
 | [NV-880HD](https://www.instagram.com/p/CKKbkeih4A-) | ? | ? | Don't put the VCR on a pedestal |
 | [Technics CDer plays Popular songs](https://www.instagram.com/p/CKKbry4BpZD) | ? | Popular to someone? | More CDer later |
 | [Sk8 or don’t](https://www.instagram.com/p/CKKb3F0BKfA) | [Welcome to Hell at +1:53](https://youtu.be/-hycfRCWr14?t=688) | [Iron Maiden - Hallowed Be Thy Name](https://youtu.be/J51LPlP-s9o) | Sacrilege? More sk8r l8r |
