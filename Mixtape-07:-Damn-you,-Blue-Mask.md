@@ -33,10 +33,12 @@ Unknown NV-880HD ad [screenshots](https://www.instagram.com/p/CKKbkeih4A-) 17s
 
 Unknown Technics CDer ad "Popular songs" [screenshots](https://www.instagram.com/p/CKKbry4BpZD) 50s
 
+[Welcome to Hell at +1:53](https://youtu.be/-hycfRCWr14?t=688) / [Iron Maiden - Hallowed Be Thy Name](https://youtu.be/J51LPlP-s9o) 2:56
+
+[Wink - Where Were You Last Night (music video)](https://www.youtube.com/watch?v=GsqM0jyMUxE&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=35) 3:53
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Sk8 or don’t](https://www.instagram.com/p/CKKb3F0BKfA) | [Welcome to Hell at +1:53](https://youtu.be/-hycfRCWr14?t=688) | [Iron Maiden - Hallowed Be Thy Name](https://youtu.be/J51LPlP-s9o) | Sacrilege? More sk8r l8r |
-| [Wondertwin semaphore](https://www.instagram.com/p/CKKb-inhkuh) | [Wink - Where Were You Last Night (video)](https://www.youtube.com/watch?v=GsqM0jyMUxE&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=35) | [Wink - Where Were You Last Night](https://open.spotify.com/track/4jjKH52QUSJNEGMTunYcBA) | Frogbunnies |
 | [Throw me the rope](https://www.instagram.com/p/CKKcL9-hMtF) | [American Commando Ninja at 1:15](https://youtu.be/b9_4BBa6vj4?t=75) | ? | "Hocus Pocus" [different parts in Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-759247178) |
 | [Affable news crew](https://www.instagram.com/p/CKKccbABjR1) | [News station preview](https://archive.org/details/JPCM19_JOEXTV_1985?start=1162) | ? | More JOEX content |
 | [Superman III preview](https://www.instagram.com/p/CKKct-NB2dk) | [Corner seat mini](https://archive.org/details/JPCM19_JOEXTV_1985?start=1220) | ? | JOEX, star of non-superman thing introduces a promo |
