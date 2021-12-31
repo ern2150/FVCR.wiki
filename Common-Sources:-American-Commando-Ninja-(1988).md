@@ -5,3 +5,25 @@ AKA the prequel? to Born a Ninja
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Throw me the rope](https://www.instagram.com/p/CKKcL9-hMtF) | [American Commando Ninja at 1:15](https://youtu.be/b9_4BBa6vj4?t=75) | ? | "Hocus Pocus" |
+
+### Haha Mark
+### Picasso
+#### American Commando Ninja 00:38:57
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [head like Picasso](https://www.instagram.com/p/CK2MJ22B_qR/) | [American Commando Ninja at 38:57](https://www.youtube.com/watch?t=2337&v=b9_4BBa6vj4) | Multiple, includes "Tiger of the Night"? | Badly dubbed boss laughs about Mark, disco massacre |
+
+Music
+-----
+Starting at 38:57:
+1. [instrumental orchestral background for Wiseau guy]
+2. [instrumental Casio accents for Picasso threat]
+3. [Tiger of the Night for disco]
+4. [instrumental tense string orchestral post massacre]
+[sedan chase, gazebo treehouse fight, bridge death, Buddha andGetchoo] 73:04
+5. [at least two soundtracks vying for attention, one orchestra hits, one disco-like beat]
+6. [pause in music then 70s cop show bass piano and drums come back in]
+7. [two soundtracks overlapping again]
+8. [Audubon society music wins briefly, then 70s cop music wins]
+[you’re really stubborn Mark]
+9. [eventually synth drum syncopation and wailing guitar come back]
