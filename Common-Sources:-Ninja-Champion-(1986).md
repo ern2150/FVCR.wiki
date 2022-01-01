@@ -13,3 +13,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 Blunt Dance Entertainment | [Ninja Champion at 50:32](https://youtu.be/BeA8taFIA6I?t=3032) | [Traditional Taiwan "Mountain Love Song"](https://www.youtube.com/watch?v=TcM2dGs_TPQ)
 
+### Bridge semaphore
+#### Ninja Champion 00:52:00
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+Bridge semaphore | [Ninja Champion at 52:00](https://youtu.be/BeA8taFIA6I?t=3120)
+
