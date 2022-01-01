@@ -54,7 +54,7 @@ Terror from above | [Terrorvision at 7:34](https://youtu.be/F_5TUg9GOCo?t=454)
 |  | [[Common Sources: Ninja American Warrior (1987)#Faker]]
 Pool Humans | [Ninja in the Killing Fields at 50:46](https://youtu.be/jkgc4Q0pM9A?t=3046)
 | [Your Hert](https://www.instagram.com/p/CKzE3n9h871/) CONTINUES | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26&t=59) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
-Blunt Dance Entertainment | [Ninja Champion at 50:32](https://youtu.be/BeA8taFIA6I?t=3032)
+|  | [[Common Sources: Ninja Champion (1986)#Blunt]]
 Sidewalk Shakedown | [Bionic Ninja at 21:48](https://youtu.be/-xatX3MsHAY?t=1308)
 Spoil the whole movie I guess | [Ninja vs Ninja at 5:58](https://youtu.be/4u98ydab7-c?t=358)
 Camo Stu surprised by frog | [Ninja in the Killing Fields at 89:19](https://youtu.be/jkgc4Q0pM9A?t=5359)
@@ -70,7 +70,7 @@ They got Yoko? | [[Common Sources: Space Sheriff Shaider (1984)#Yoko]]
 |  | [[Common Sources: Ninja American Warrior (1987)#Target practice]]
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [reacts](https://youtu.be/0wuMrjnLMdE?t=6) | ibid | Y'know from the billiards thing earlier |
 |  | [[Common Sources: Ninja American Warrior (1987)#White Ninja v guards]]
-Bridge semaphore | [Ninja Champion at 52:00](https://youtu.be/BeA8taFIA6I?t=3120)
+|  | [[Common Sources: Ninja Champion (1986)#Bridge semaphore]]
 | | [[Common Sources: Ninja Masters of Death (1985)#Shiatsu]]
 | | [[Common Sources: Ninja Squad (1986)#Everyone starts shooting]]
 | | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#them fuckin cars man]]
