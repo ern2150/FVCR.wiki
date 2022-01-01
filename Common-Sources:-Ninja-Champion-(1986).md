@@ -1,5 +1,11 @@
 apparently recycles footage from [[Common Sources: Ninja Terminator (1985)]] for Harrison's appearances
 
+### Trailer
+#### Ninja Champion Trailer 00:00:00
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [trailer](https://www.youtube.com/watch?v=7CR_i4W0aHU)
+
 ### Red v Baron
 #### Ninja Champion 00:36:36
 Screenshot | Video Source | Music Source(s) | Notes
