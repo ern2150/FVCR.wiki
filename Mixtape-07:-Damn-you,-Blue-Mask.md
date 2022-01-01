@@ -45,9 +45,10 @@ Technics CDer ad "Popular songs" [screenshots](https://www.instagram.com/p/CKKbr
 
 [[Common Sources: Ninja American Warrior (1987)#Cruel White Ninja]] 39s
 
+[[Vortex#OS]] 8s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|[Quick bluescreen id](https://www.instagram.com/p/CKKdSpPBwvP) | [Opening promotional card for science show](https://archive.org/details/ScienceShow22) | ? | "bamboo" is in a later clip |
 | [Title card and Fist of the North Star S2 Intro](https://www.instagram.com/p/CKKmWvWhQGZ) | [FotNS S2 Intro](https://www.youtube.com/watch?v=PnRuhAc8GAc) | [Tom Cat - Tough Boy](https://www.youtube.com/watch?v=Mdju-W_ZAnw&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=38) | We still fight! Fightin in 90s! |
 | [Couple rips seaweed strip with mouths](https://www.instagram.com/p/CKKmjKYBKNv) | ? | ? | OCR "Sea vegetables, I give it to you, Saga Ariake Sun Li" Brand "SAN" |
 | [Lollipop parade](https://www.instagram.com/p/CKKmwRQBBIb) | [peropero](https://youtu.be/nq2JpEpmFV8) | ? | [other screenshots](https://twitter.com/screw_cork/status/722059244036468736) |
