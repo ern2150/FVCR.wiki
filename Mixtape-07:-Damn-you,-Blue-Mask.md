@@ -49,7 +49,7 @@ Technics CDer ad "Popular songs" [screenshots](https://www.instagram.com/p/CKKbr
 
 [Fist of the North Star aka Hokuto no Ken 2 Intro](https://www.youtube.com/watch?v=PnRuhAc8GAc) / [Tom Cat - Tough Boy](https://www.youtube.com/watch?v=Mdju-W_ZAnw&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=38) 1:32
 
-Saga Ariake SAN Sun-Nori ad [screenshots](https://www.instagram.com/p/CKKmjKYBKNv) "Sea Vegetables, Gift of Trout" 25s
+[Saga Ariake SAN Sun-Nori ad](https://ia803205.us.archive.org/20/items/vintage-anime-original-broadcasts/Hokuto%20no%20Ken%202%2031%20%28original%20Japanese%20broadcast%29%20%5BBeta%20HiFi%20710x480%20h264%20LPCM%5D%20%5BC23DA755%5D.mp4?start=102) 25s
 
 [Lollipop ad](https://youtu.be/nq2JpEpmFV8) 14s
 
