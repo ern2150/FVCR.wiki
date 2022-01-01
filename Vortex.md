@@ -266,6 +266,13 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 |-------------|--------------|--------------|-------|
 | [CHAMP](https://www.instagram.com/p/CLW92a6hdDZ/?igshid=m9jxjs0vuj80) | [JOAX-TV commercial block](https://archive.org/details/JPCM_43_1982?start=5) |
 
+### OS
+### Science Slate
+#### Science Show 22 00:00:00
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+|[Quick bluescreen id](https://www.instagram.com/p/CKKdSpPBwvP) | [Opening promotional card for science show](https://archive.org/details/ScienceShow22) | ? | "bamboo" is in a later clip |
+
 ### 22
 ### Bamboo
 #### Science Show 22 00:00:44
