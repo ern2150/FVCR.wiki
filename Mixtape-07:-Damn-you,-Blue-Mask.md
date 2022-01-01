@@ -65,10 +65,12 @@ Nippon News Network Ident with unhelpfully generic subtitles ("Peace child") [sc
 
 [[Vortex#OH]] full 15s
 
+[[Common Sources: Ninja Champion (1986)#Red v Baron]] 1:55
+
+[[Vortex#Seaside]] 18s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Red v Baron](https://www.instagram.com/p/CKKnjEIhSKM) | [Ninja Champion at 36:36](https://youtu.be/BeA8taFIA6I?t=2196) | [Alan Parsons Project - Stereotomy](https://open.spotify.com/track/0SwIB1o6qeNsnyGPLEmy24?si=slQT6iLET4OLtGtT5dvZCQ), ? | Dramatic orchestral instrumental after APP |
-|  | [[Vortex#Seaside]]
 | [Jushin Liger in a 30 minute match](https://www.instagram.com/p/CKKn0aSB7J4) | [WAR Super J Cup 1995](https://youtu.be/shb6QGgwhy8) | ? | sourpls |
 | [Keyboards in Space](https://www.instagram.com/p/CKKn733hGcG) | [YMO - Rydeen](https://www.youtube.com/watch?v=wJZYFUFMNOU&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=1) | [YMO - Rydeen](https://open.spotify.com/track/1YuQx0kg7RmQpbplPkJUQx?si=KsS9C7n4RTCqPMcIOxVRUA) | tiny drums or giant of percussion you decide |
 |  | [[Common Sources: Ninja Powerforce (1988)#Gordon vs Red Ninja]]
