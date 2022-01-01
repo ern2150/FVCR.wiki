@@ -47,12 +47,18 @@ Technics CDer ad "Popular songs" [screenshots](https://www.instagram.com/p/CKKbr
 
 [[Vortex#OS]] 8s
 
+[Fist of the North Star aka Hokuto no Ken 2 Intro](https://www.youtube.com/watch?v=PnRuhAc8GAc) / [Tom Cat - Tough Boy](https://www.youtube.com/watch?v=Mdju-W_ZAnw&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=38) 1:32
+
+Saga Ariake SAN Sun-Nori ad [screenshots](https://www.instagram.com/p/CKKmjKYBKNv) "Sea Vegetables, Gift of Trout" 25s
+
+[Lollipop ad](https://youtu.be/nq2JpEpmFV8) 14s
+
+Hokuto no Ken 2 commercial slate 9s
+
+[[Common Sources: Rock's Winning Workout Without Weights (1990)#Zar Pool]] 10s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Title card and Fist of the North Star S2 Intro](https://www.instagram.com/p/CKKmWvWhQGZ) | [FotNS S2 Intro](https://www.youtube.com/watch?v=PnRuhAc8GAc) | [Tom Cat - Tough Boy](https://www.youtube.com/watch?v=Mdju-W_ZAnw&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=38) | We still fight! Fightin in 90s! |
-| [Couple rips seaweed strip with mouths](https://www.instagram.com/p/CKKmjKYBKNv) | ? | ? | OCR "Sea vegetables, I give it to you, Saga Ariake Sun Li" Brand "SAN" |
-| [Lollipop parade](https://www.instagram.com/p/CKKmwRQBBIb) | [peropero](https://youtu.be/nq2JpEpmFV8) | ? | [other screenshots](https://twitter.com/screw_cork/status/722059244036468736) |
-|  | [[Common Sources: Rock's Winning Workout Without Weights (1990)#Zar Pool]]
 | [Technics CDer carrying case](https://www.instagram.com/p/CKKnHOohPIL) | ? | ? | mmm mint hifi |
 | [Henshin Hert playset](https://www.instagram.com/p/CKKnM9qBsHO) | [Carranger White Racer](https://youtu.be/NuDaMICtZG4?t=340) | [she has a theme](https://www.youtube.com/watch?v=lpFMGP7oO9A) | turns out this is a show! bubble background vfx match... | 
 | [NNN](https://www.instagram.com/p/CKKnT9PBhTX) | ? | ? | Nippon News Network Ident with three clips with unhelpfully generic subtitles |
