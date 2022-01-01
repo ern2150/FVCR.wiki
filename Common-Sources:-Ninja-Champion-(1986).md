@@ -1,0 +1,7 @@
+apparently recycles footage from [[Common Sources: Ninja Terminator (1985)]] for Harrison's appearances
+
+### Red v Baron
+#### Ninja Champion 00:36:36
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [Red v Baron](https://www.instagram.com/p/CKKnjEIhSKM) | [Ninja Champion at 36:36](https://youtu.be/BeA8taFIA6I?t=2196) | [Alan Parsons Project - Stereotomy](https://open.spotify.com/track/0SwIB1o6qeNsnyGPLEmy24?si=slQT6iLET4OLtGtT5dvZCQ), ? | Dramatic orchestral instrumental after APP |
