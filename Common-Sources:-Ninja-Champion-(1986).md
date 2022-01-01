@@ -25,7 +25,7 @@ Bridge semaphore | [Ninja Champion at 52:00](https://youtu.be/BeA8taFIA6I?t=3120
 ### Selfich
 ### Haha
 ### Baron v Raisebeck
-#### Ninja Champion 00:52:00
+#### Ninja Champion 01:21:28
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Baron faceoff](https://www.instagram.com/p/CMxnmhAB62A/) | [Ninja Champion at 81:28](https://youtu.be/BeA8taFIA6I?t=4888)
