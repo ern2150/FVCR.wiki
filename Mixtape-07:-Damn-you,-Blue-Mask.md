@@ -51,9 +51,9 @@ Technics CDer ad "Popular songs" [screenshots](https://www.instagram.com/p/CKKbr
 
 [Saga Ariake SAN Sun-Nori ad](https://ia803205.us.archive.org/20/items/vintage-anime-original-broadcasts/Hokuto%20no%20Ken%202%2031%20%28original%20Japanese%20broadcast%29%20%5BBeta%20HiFi%20710x480%20h264%20LPCM%5D%20%5BC23DA755%5D.mp4?start=102) 25s
 
-[Lollipop ad](https://youtu.be/nq2JpEpmFV8) 14s
+[Lollipop ad](https://youtu.be/nq2JpEpmFV8) (alternately follows from previous source after skipping one ad) 14s
 
-Hokuto no Ken 2 commercial slate 9s
+[Hokuto no Ken 2 commercial slate](https://ia803205.us.archive.org/20/items/vintage-anime-original-broadcasts/Hokuto%20no%20Ken%202%2031%20%28original%20Japanese%20broadcast%29%20%5BBeta%20HiFi%20710x480%20h264%20LPCM%5D%20%5BC23DA755%5D.mp4?start=162) 9s
 
 [[Common Sources: Rock's Winning Workout Without Weights (1990)#Zar Pool]] 10s
 
