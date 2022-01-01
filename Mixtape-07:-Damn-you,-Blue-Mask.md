@@ -29,9 +29,9 @@ Contents
 
 [Sony Trinitron ad and blooper](https://archive.org/details/Trinitron86) 30s
 
-NV-880HD ad [screenshots](https://www.instagram.com/p/CKKbkeih4A-) 17s 
+NV-880HD demo [screenshots](https://www.instagram.com/p/CKKbkeih4A-) 17s 
 
-Technics CDer ad "Popular songs" [screenshots](https://www.instagram.com/p/CKKbry4BpZD) 50s
+Technics CDer demo "Popular songs" [screenshots](https://www.instagram.com/p/CKKbry4BpZD) 50s
 
 [Welcome to Hell at +1:53](https://youtu.be/-hycfRCWr14?t=688) / [Iron Maiden - Hallowed Be Thy Name](https://youtu.be/J51LPlP-s9o) 2:56
 
@@ -51,18 +51,22 @@ Technics CDer ad "Popular songs" [screenshots](https://www.instagram.com/p/CKKbr
 
 [Saga Ariake SAN Sun-Nori ad](https://ia803205.us.archive.org/20/items/vintage-anime-original-broadcasts/Hokuto%20no%20Ken%202%2031%20%28original%20Japanese%20broadcast%29%20%5BBeta%20HiFi%20710x480%20h264%20LPCM%5D%20%5BC23DA755%5D.mp4?start=102) 25s
 
-[Lollipop ad](https://youtu.be/nq2JpEpmFV8) (alternately follows from previous source after skipping one ad) 14s
+[Lollipop ad](https://youtu.be/nq2JpEpmFV8) (alt source follows from previous source after skipping one ad) 14s
 
 [Hokuto no Ken 2 commercial slate](https://ia803205.us.archive.org/20/items/vintage-anime-original-broadcasts/Hokuto%20no%20Ken%202%2031%20%28original%20Japanese%20broadcast%29%20%5BBeta%20HiFi%20710x480%20h264%20LPCM%5D%20%5BC23DA755%5D.mp4?start=162) 9s
 
 [[Common Sources: Rock's Winning Workout Without Weights (1990)#Zar Pool]] 10s
 
+Technics CDer carrying case demo [screenshots](https://www.instagram.com/p/CKKnHOohPIL) 1:57
+
+[Carranger White Racer first appearance +05:40](https://youtu.be/NuDaMICtZG4?t=340) / [her theme](https://www.youtube.com/watch?v=lpFMGP7oO9A) bubbles match... 19s
+
+Nippon News Network Ident with unhelpfully generic subtitles ("Peace child") [screenshots](https://www.instagram.com/p/CKKnT9PBhTX) / Christmassy music? 24s
+
+[[Vortex#OH]] full 15s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Technics CDer carrying case](https://www.instagram.com/p/CKKnHOohPIL) | ? | ? | mmm mint hifi |
-| [Henshin Hert playset](https://www.instagram.com/p/CKKnM9qBsHO) | [Carranger White Racer](https://youtu.be/NuDaMICtZG4?t=340) | [she has a theme](https://www.youtube.com/watch?v=lpFMGP7oO9A) | turns out this is a show! bubble background vfx match... | 
-| [NNN](https://www.instagram.com/p/CKKnT9PBhTX) | ? | ? | Nippon News Network Ident with three clips with unhelpfully generic subtitles |
-| [OH full](https://www.instagram.com/p/CKKnZm-hjRj) | [Billiards Commercial](https://youtu.be/0wuMrjnLMdE) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) | [notes from Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751398081) |
 | [Red v Baron](https://www.instagram.com/p/CKKnjEIhSKM) | [Ninja Champion at 36:36](https://youtu.be/BeA8taFIA6I?t=2196) | [Alan Parsons Project - Stereotomy](https://open.spotify.com/track/0SwIB1o6qeNsnyGPLEmy24?si=slQT6iLET4OLtGtT5dvZCQ), ? | Dramatic orchestral instrumental after APP |
 |  | [[Vortex#Seaside]]
 | [Jushin Liger in a 30 minute match](https://www.instagram.com/p/CKKn0aSB7J4) | [WAR Super J Cup 1995](https://youtu.be/shb6QGgwhy8) | ? | sourpls |
