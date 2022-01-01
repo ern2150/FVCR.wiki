@@ -39,11 +39,14 @@ Technics CDer ad "Popular songs" [screenshots](https://www.instagram.com/p/CKKbr
 
 [[Common Sources: American Commando Ninja (1988)#Rope]] 1:50
 
+[19850310 JOEX Affable News team preview at +19:22](https://archive.org/details/JPCM19_JOEXTV_1985?start=1162) 58s
+
+[TV, Superman III preview] (continues from previous source) 1:00
+
+[[Common Sources: Ninja American Warrior (1987)#Cruel White Ninja]] 39s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Affable news crew](https://www.instagram.com/p/CKKccbABjR1) | [News station preview](https://archive.org/details/JPCM19_JOEXTV_1985?start=1162) | ? | More JOEX content |
-| [Superman III preview](https://www.instagram.com/p/CKKct-NB2dk) | [Corner seat mini](https://archive.org/details/JPCM19_JOEXTV_1985?start=1220) | ? | JOEX, star of non-superman thing introduces a promo |
-|  | [[Common Sources: Ninja American Warrior (1987)#Cruel White Ninja]]
 |[Quick bluescreen id](https://www.instagram.com/p/CKKdSpPBwvP) | [Opening promotional card for science show](https://archive.org/details/ScienceShow22) | ? | "bamboo" is in a later clip |
 | [Title card and Fist of the North Star S2 Intro](https://www.instagram.com/p/CKKmWvWhQGZ) | [FotNS S2 Intro](https://www.youtube.com/watch?v=PnRuhAc8GAc) | [Tom Cat - Tough Boy](https://www.youtube.com/watch?v=Mdju-W_ZAnw&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=38) | We still fight! Fightin in 90s! |
 | [Couple rips seaweed strip with mouths](https://www.instagram.com/p/CKKmjKYBKNv) | ? | ? | OCR "Sea vegetables, I give it to you, Saga Ariake Sun Li" Brand "SAN" |
