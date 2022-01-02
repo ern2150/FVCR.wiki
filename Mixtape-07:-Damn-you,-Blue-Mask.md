@@ -87,11 +87,14 @@ Technics Karaoke demo [screenshots](https://www.instagram.com/p/CKKofnfBTSp) 1:2
 
 [[Common Sources: The Super Inframan (1975)#Sun beam]] 3:48
 
+[JNN Hodo cilp](https://archive.org/details/JNN_Hodo_Tokushu_TBS_11_1_87) 30s
+
+[Dragonball Z, Z Knight ad](https://archive.org/details/JPCM90s_02_JOCX-TV_1991) 20s
+
+[International Sports Fair 91 Spring "SNIFFERS"] (continues from previous source) 15s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [JNN brief](https://www.instagram.com/p/CKKpQ0WhlYE) | [JNN Hodo cilp](https://archive.org/details/JNN_Hodo_Tokushu_TBS_11_1_87) | ? | |
-| [Dragonball sponsor slate then commercial](https://www.instagram.com/p/CKKpcJKhFFv) | [Z Knight commercial](https://archive.org/details/JPCM90s_02_JOCX-TV_1991) | ? | same block as sniffers |
-| [SNIFFERS](https://www.instagram.com/p/CKKpi44hnYe) | [International Sports Fair 91 Spring](https://archive.org/details/JPCM90s_02_JOCX-TV_1991?start=21) | ? | ad for winning a ticket to Japan Formula 1 racing | 
 | [moar fisheye boards](https://www.instagram.com/p/CKKpntfBvbi) | [Ed Templeton - Welcome to Hell](https://youtu.be/UZrYYdwc-aI?t=49) | [Sonic Youth - Titanium Exposure](https://www.youtube.com/watch?v=1lWwdpBeZd0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=230) | popular title for skate vids I guess |
 |  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#Alphonse watch the trees]]
 | [Greenscreen arcade scribbles](https://www.instagram.com/p/CKKpyW3BpkT) | [YMO - Tong Poo](https://www.youtube.com/watch?v=AyoH2FhWlC8&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=156) | [YMO - Tong Poo](https://open.spotify.com/track/3Nu0bAIjU2OuqEgGxGIaTX?si=fhWF4GOrQda_FkL7548vMw) | |
