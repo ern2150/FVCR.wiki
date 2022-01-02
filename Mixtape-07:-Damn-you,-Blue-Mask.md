@@ -109,11 +109,14 @@ Technics Karaoke demo [screenshots](https://www.instagram.com/p/CKKofnfBTSp) 1:2
 
 [[Common Sources: Maskman (1987)#Damn You, Blue Mask]] TITLE DROP 2:49
 
+[Bicycle Safety Camp credits at 21:51](https://archive.org/details/Bicycle_Safety_Camp_1989_VHSRip?start=1311) feat. Boomer 27s
+
+[[Vortex#Satanic Calendar]] 14s
+
+[[Common Sources: Ninja Strike Force (1988)#Vortex ZOO]] 1:12
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [OK boomer](https://www.instagram.com/p/CKKqR2zB4qk) | [Bicycle Safety Camp credits](https://archive.org/details/Bicycle_Safety_Camp_1989_VHSRip?start=1311) | ? | the actual short was Rifftraxd |
-|  | [[Vortex#Satanic Calendar]] | | (brief)
-|  | [[Common Sources: Ninja Strike Force (1988)#Vortex ZOO]]
 | [White ninja training and battle with black ninja clones](https://www.instagram.com/p/CKKvoflBif5) | [Ninja vs Ninja til 2:16](https://youtu.be/4u98ydab7-c) | [Theme from Electric Horsemen](https://youtu.be/H2_oCm1ZVbA) | Disco track at beginning is used elsewhere, [other movie scenes in Mixtape 11]( https://github.com/ern2150/FVCR/issues/6#issuecomment-759127081 ) |
 |  | [[Common Sources: Maskman (1987)#Closing]]
 | [Grease the rails](https://www.instagram.com/p/CKKv9_2hGnt) | [Gou Miyagi Overground](https://youtu.be/JVGgqvsz3qA) | [Moochy - Snake Head Koza](https://youtu.be/G_lS2-Z0Els) | |
