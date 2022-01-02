@@ -125,9 +125,11 @@ Technics Karaoke demo [screenshots](https://www.instagram.com/p/CKKofnfBTSp) 1:2
 
 [[Vortex#INDY 500]] 33s
 
+[[Common Sources: Ninja American Warrior (1987)#Colorful Forest Search Party]] 5:48
+
+[[Vortex#PROJECTOR]] 26s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|  | [[Common Sources: Ninja American Warrior (1987)#Colorful Forest Search Party]]
-| [Projector room review](https://www.instagram.com/p/CKKxOZzB2Ro) | ? | ? | Cut off before she speaks unlike [Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751476906) |
 | [Blessed Missile](https://www.instagram.com/p/CKKxXTkhjc3) | [[Common Sources: Shadow Killer (1986)#Miss in the Woods]], [[Common Sources: Shadow Killer (1986)#Blessed Missile]] | | [also in Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-752767399) |
 | | [[Vortex#BERL]] |
