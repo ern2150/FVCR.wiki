@@ -69,9 +69,10 @@ Nippon News Network Ident with unhelpfully generic subtitles ("Peace child") [sc
 
 [[Vortex#Seaside]] 18s
 
+[WAR Super J Cup 1995 - Liger v Ultimo](https://youtu.be/shb6QGgwhy8) 12:36 (!)
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Jushin Liger in a 30 minute match](https://www.instagram.com/p/CKKn0aSB7J4) | [WAR Super J Cup 1995](https://youtu.be/shb6QGgwhy8) | ? | sourpls |
 | [Keyboards in Space](https://www.instagram.com/p/CKKn733hGcG) | [YMO - Rydeen](https://www.youtube.com/watch?v=wJZYFUFMNOU&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=1) | [YMO - Rydeen](https://open.spotify.com/track/1YuQx0kg7RmQpbplPkJUQx?si=KsS9C7n4RTCqPMcIOxVRUA) | tiny drums or giant of percussion you decide |
 |  | [[Common Sources: Ninja Powerforce (1988)#Gordon vs Red Ninja]]
 | [same background as Technics CDer, karaoke machine](https://www.instagram.com/p/CKKofnfBTSp) | ? | ? | more of the lady singing karaoke in other mixtapes |
