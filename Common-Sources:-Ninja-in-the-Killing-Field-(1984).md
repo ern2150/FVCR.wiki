@@ -14,6 +14,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Shirtless Stu](https://www.instagram.com/p/CKzEhKmhAjk/) | [Ninja in the Killing Fields at 34:39](https://youtu.be/WRSCb8tn6_c?t=2079) | ? | YESCHIEF |
 
+### Sai
+### Double Hert Attack
+#### Ninja in the Killing Field 00:44:17
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [Herts Sai](https://www.instagram.com/p/CKzEvVyBjIo/) | [Ninja in the Killing Fields at 44:17](https://youtu.be/WRSCb8tn6_c?t=2657) |
 
 ### Car stuck in sand
 #### Ninja in the Killing Field 01:24:05
