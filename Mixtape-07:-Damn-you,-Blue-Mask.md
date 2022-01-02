@@ -119,9 +119,10 @@ Technics Karaoke demo [screenshots](https://www.instagram.com/p/CKKofnfBTSp) 1:2
 
 [[Common Sources: Maskman (1987)#Closing]] 58s
 
+[Gou Miyagi Overground](https://youtu.be/JVGgqvsz3qA) / [Moochy - Snake Head Koza](https://youtu.be/G_lS2-Z0Els) 4:00
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Grease the rails](https://www.instagram.com/p/CKKv9_2hGnt) | [Gou Miyagi Overground](https://youtu.be/JVGgqvsz3qA) | [Moochy - Snake Head Koza](https://youtu.be/G_lS2-Z0Els) | |
 | [Stuart v stuck car](https://www.instagram.com/p/CKKwu2GB5HZ), [Stu tills and battles red ninja](https://www.instagram.com/p/CKKw2GaB4gw) | [Ninja in the Killing Fields at 84:05](https://youtu.be/WRSCb8tn6_c?t=5045) | ? | |
 |  | [[Vortex#INDY 500]]
 |  | [[Common Sources: Ninja American Warrior (1987)#Colorful Forest Search Party]]
