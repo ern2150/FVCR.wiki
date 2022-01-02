@@ -83,9 +83,10 @@ Technics Karaoke demo [screenshots](https://www.instagram.com/p/CKKofnfBTSp) 1:2
 
 [[Common Sources: Ninja Squad (1986)#Camo vs Hotdog]] 1:30
 
+[Let's Enjoy Corn at +6:00](https://youtu.be/QJOhVsv6cLk?t=360) feat. Naoko Kawai 15s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Let's enjoy corn](https://www.instagram.com/p/CKKo_l9hGo4) | [Corn Chip commercial at source's 6:00](https://youtu.be/QJOhVsv6cLk?t=360) | [of course it’s Naoko](https://youtu.be/tH5mlCdP8TU) | Horsies |
 | [Super Inframan Sun Beam](https://www.instagram.com/p/CKKpHxthsu8) | [The SuperInframan at 39:00](https://archive.org/details/thesuperinframant00?start=2340) | ? | another bit with crab guy later |
 | [JNN brief](https://www.instagram.com/p/CKKpQ0WhlYE) | [JNN Hodo cilp](https://archive.org/details/JNN_Hodo_Tokushu_TBS_11_1_87) | ? | |
 | [Dragonball sponsor slate then commercial](https://www.instagram.com/p/CKKpcJKhFFv) | [Z Knight commercial](https://archive.org/details/JPCM90s_02_JOCX-TV_1991) | ? | same block as sniffers |
