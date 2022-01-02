@@ -129,7 +129,6 @@ Technics Karaoke demo [screenshots](https://www.instagram.com/p/CKKofnfBTSp) 1:2
 
 [[Vortex#PROJECTOR]] 26s
 
-| Screenshots | Video Source | Music Source | Notes |
-|-------------|--------------|--------------|-------|
-| [Blessed Missile](https://www.instagram.com/p/CKKxXTkhjc3) | [[Common Sources: Shadow Killer (1986)#Miss in the Woods]], [[Common Sources: Shadow Killer (1986)#Blessed Missile]] | | [also in Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-752767399) |
-| | [[Vortex#BERL]] |
+[[Common Sources: Shadow Killer (1986)#Miss in the woods]] 5:07
+
+[[Vortex#BERL]] 48s
