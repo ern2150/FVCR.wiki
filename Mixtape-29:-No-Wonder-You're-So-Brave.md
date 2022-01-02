@@ -52,12 +52,12 @@ Terror from above | [Terrorvision at 7:34](https://youtu.be/F_5TUg9GOCo?t=454)
 |  | [[Common Sources: Ninja American Warrior (1987)#Cardiac]]
 |  | [[Vortex#MY HERT]] |  | Interrupted...
 |  | [[Common Sources: Ninja American Warrior (1987)#Faker]]
-Pool Humans | [Ninja in the Killing Fields at 50:46](https://youtu.be/jkgc4Q0pM9A?t=3046)
+|  | [[Common Sources: Ninja in the Killing Field (1984)#Pool]]
 | [Your Hert](https://www.instagram.com/p/CKzE3n9h871/) CONTINUES | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26&t=59) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
 |  | [[Common Sources: Ninja Champion (1986)#Blunt]]
 Sidewalk Shakedown | [Bionic Ninja at 21:48](https://youtu.be/-xatX3MsHAY?t=1308)
 |  | [[Common Sources: Ninja vs Ninja (1987)#Late credits]]
-Camo Stu surprised by frog | [Ninja in the Killing Fields at 89:19](https://youtu.be/jkgc4Q0pM9A?t=5359)
+|  | [[Common Sources: Ninja in the Killing Field (1984)#Frog]]
 See the world through Amber glasses | ?? | "My boss doesn't like nosey guys"
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 |  | [[Common Sources: Ninja Showdown (1986)#Purple ninjas spot Gordon]]
