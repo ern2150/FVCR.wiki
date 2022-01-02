@@ -75,11 +75,14 @@ Nippon News Network Ident with unhelpfully generic subtitles ("Peace child") [sc
 
 [[Common Sources: Ninja Powerforce (1988)#Gordon vs Red Ninja]] 56s
 
+Technics Karaoke demo [screenshots](https://www.instagram.com/p/CKKofnfBTSp) 1:28
+
+[Wink - 淋しい熱帯魚](https://www.youtube.com/watch?v=qazEhYX5Qkk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=36) "Lonely Tropical Fish" 33s
+
+[[Common Sources: Maskman (1987)#Credits]] 1:30
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [same background as Technics CDer, karaoke machine](https://www.instagram.com/p/CKKofnfBTSp) | ? | ? | more of the lady singing karaoke in other mixtapes |
-|   | [[Common Sources: Maskman (1987)#Credits]]
-| [Neon glove ring pop keyboard](https://www.instagram.com/p/CKKoqRQBLMv) | [Wink - 淋しい熱帯魚](https://www.youtube.com/watch?v=qazEhYX5Qkk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=36) | [Wink - 淋しい熱帯魚](https://open.spotify.com/track/77K5zzltmaQLkiXEo5csth?si=I5LFC5rZQ0OYFf27x6wP0w) | Lonely Tropical Fish |
 | | [[Common Sources: Ninja Squad (1986)#Camo vs Hotdog]]
 | [Let's enjoy corn](https://www.instagram.com/p/CKKo_l9hGo4) | [Corn Chip commercial at source's 6:00](https://youtu.be/QJOhVsv6cLk?t=360) | [of course it’s Naoko](https://youtu.be/tH5mlCdP8TU) | Horsies |
 | [Super Inframan Sun Beam](https://www.instagram.com/p/CKKpHxthsu8) | [The SuperInframan at 39:00](https://archive.org/details/thesuperinframant00?start=2340) | ? | another bit with crab guy later |
