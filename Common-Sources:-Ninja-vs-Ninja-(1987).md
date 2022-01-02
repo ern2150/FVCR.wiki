@@ -5,3 +5,10 @@
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [White ninja training and battle with black ninja clones](https://www.instagram.com/p/CKKvoflBif5) | [Ninja vs Ninja til 2:16](https://youtu.be/4u98ydab7-c) | [Theme from Electric Horsemen](https://youtu.be/H2_oCm1ZVbA) | Disco track at beginning is used elsewhere, [other movie scenes in Mixtape 11]( https://github.com/ern2150/FVCR/issues/6#issuecomment-759127081 ) |
+
+
+### Freeze frame
+#### Ninja vs Ninja  01:13:43
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [Sparks fly, frames freeze](https://www.instagram.com/p/CK2Lw1gBpF8/) | [Ninja vs Ninja at 73:43](https://youtu.be/4u98ydab7-c?t=4423) | [New American Orchestra - Blade Runner End Titles Reprise](https://www.youtube.com/watch?v=ONP8ZGjcZ_s), ? | White Ninja fights, then escapes to freeze frame fields https://github.com/ern2150/FVCR/issues/6#issuecomment-759127081 |
