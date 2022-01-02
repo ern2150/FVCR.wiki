@@ -85,9 +85,10 @@ Technics Karaoke demo [screenshots](https://www.instagram.com/p/CKKofnfBTSp) 1:2
 
 [Let's Enjoy Corn at +6:00](https://youtu.be/QJOhVsv6cLk?t=360) feat. Naoko Kawai 15s
 
+[[Common Sources: The Super Inframan (1975)#Sun beam]] 3:48
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Super Inframan Sun Beam](https://www.instagram.com/p/CKKpHxthsu8) | [The SuperInframan at 39:00](https://archive.org/details/thesuperinframant00?start=2340) | ? | another bit with crab guy later |
 | [JNN brief](https://www.instagram.com/p/CKKpQ0WhlYE) | [JNN Hodo cilp](https://archive.org/details/JNN_Hodo_Tokushu_TBS_11_1_87) | ? | |
 | [Dragonball sponsor slate then commercial](https://www.instagram.com/p/CKKpcJKhFFv) | [Z Knight commercial](https://archive.org/details/JPCM90s_02_JOCX-TV_1991) | ? | same block as sniffers |
 | [SNIFFERS](https://www.instagram.com/p/CKKpi44hnYe) | [International Sports Fair 91 Spring](https://archive.org/details/JPCM90s_02_JOCX-TV_1991?start=21) | ? | ad for winning a ticket to Japan Formula 1 racing | 
@@ -96,7 +97,7 @@ Technics Karaoke demo [screenshots](https://www.instagram.com/p/CKKofnfBTSp) 1:2
 | [Greenscreen arcade scribbles](https://www.instagram.com/p/CKKpyW3BpkT) | [YMO - Tong Poo](https://www.youtube.com/watch?v=AyoH2FhWlC8&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=156) | [YMO - Tong Poo](https://open.spotify.com/track/3Nu0bAIjU2OuqEgGxGIaTX?si=fhWF4GOrQda_FkL7548vMw) | |
 |  | [[Common Sources: Ninja Strike Force (1988)#Sword of Catastrophe]]
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [reacts](https://youtu.be/0wuMrjnLMdE?t=6) | ibid | Y'know from the billiards thing earlier |
-| [Giant Inframan squish tiny crab boy](https://www.instagram.com/p/CKKqDdIB_2u) | [The SuperInframan at 45:00](https://archive.org/details/thesuperinframant00?start=2700) | ? | from a little bit ago in the mix |
+|  | [[Common Sources: The Super Inframan (1975)#Squish]]
 | [doot doot 22 bamboo](https://www.instagram.com/p/CKKqJMGhVfc) | [Science Show ep 22](https://archive.org/details/ScienceShow22) | ? | we sourced the bamboo! |
 |  | [[Common Sources: Maskman (1987)#Damn You, Blue Mask]] | | TITLE DROP 
 | [OK boomer](https://www.instagram.com/p/CKKqR2zB4qk) | [Bicycle Safety Camp credits](https://archive.org/details/Bicycle_Safety_Camp_1989_VHSRip?start=1311) | ? | the actual short was Rifftraxd |
