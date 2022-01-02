@@ -56,7 +56,7 @@ Pool Humans | [Ninja in the Killing Fields at 50:46](https://youtu.be/jkgc4Q0pM9
 | [Your Hert](https://www.instagram.com/p/CKzE3n9h871/) CONTINUES | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26&t=59) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
 |  | [[Common Sources: Ninja Champion (1986)#Blunt]]
 Sidewalk Shakedown | [Bionic Ninja at 21:48](https://youtu.be/-xatX3MsHAY?t=1308)
-Spoil the whole movie I guess | [Ninja vs Ninja at 5:58](https://youtu.be/4u98ydab7-c?t=358)
+|  | [[Common Sources: Ninja vs Ninja (1987)#Late credits]]
 Camo Stu surprised by frog | [Ninja in the Killing Fields at 89:19](https://youtu.be/jkgc4Q0pM9A?t=5359)
 See the world through Amber glasses | ?? | "My boss doesn't like nosey guys"
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
@@ -74,7 +74,7 @@ They got Yoko? | [[Common Sources: Space Sheriff Shaider (1984)#Yoko]]
 | | [[Common Sources: Ninja Masters of Death (1985)#Shiatsu]]
 | | [[Common Sources: Ninja Squad (1986)#Everyone starts shooting]]
 | | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#them fuckin cars man]]
-Roof Knife Tape Fight ... Splat | [Ninja vs Ninja at 59:20](https://youtu.be/4u98ydab7-c?t=3560)
+|  | [[Common Sources: Ninja vs Ninja (1987)#Roof fight]]
 Pearl vs Trigger Boss | [[Common Sources: Wolfen Ninja (1982)#NO WONDER YOURE SO BRAVE]] | | He said the thing
 Grandma's a secret Fushigirl | [[Common Sources: Space Sheriff Shaider (1984)#Wheres The Data]]
 |  | [[Common Sources: Full Metal Ninja (1989)#Invention of Guns]]
