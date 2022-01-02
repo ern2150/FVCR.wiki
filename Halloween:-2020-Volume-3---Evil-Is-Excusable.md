@@ -48,7 +48,7 @@ Disclaimer: OFFENSIVE TO SOME VIEWERS 10s [screenshot](https://www.instagram.com
 
 [Elm Street the Making of a Nightmare at 27:41](https://youtu.be/esAV2twu984?t=1661) 55s
 
-[Inframan at 45:00](https://archive.org/details/thesuperinframant00?start=2700) 24s
+[[Common Sources: The Super Inframan (1975)#Squish]] 24s
 
 [Bone, Thugs, and Harmony Could Teach World](https://www.dailymotion.com/video/x79p7) 5:18 (omitted from repeat)
 
