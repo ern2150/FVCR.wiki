@@ -93,7 +93,7 @@ Technics Karaoke demo [screenshots](https://www.instagram.com/p/CKKofnfBTSp) 1:2
 
 [International Sports Fair 91 Spring "SNIFFERS"] (continues from previous source) 15s
 
-[Ed Templeton - Welcome to Hell](https://youtu.be/UZrYYdwc-aI?t=49) / [Sonic Youth - Titanium Exposure](https://www.youtube.com/watch?v=1lWwdpBeZd0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=230) 1:59
+[Ed Templeton - Welcome to Hell at +00:49](https://youtu.be/UZrYYdwc-aI?t=49) / [Sonic Youth - Titanium Exposure](https://www.youtube.com/watch?v=1lWwdpBeZd0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=230) 1:59
 
 [[Common Sources: Ninja Operation - Knight and Warrior (1987)#Alphonse watch the trees]] 52s
 
