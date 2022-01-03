@@ -48,10 +48,12 @@ Contents
 
 [[Common Sources: Ninja USA (1985)#Why Are You Playing Heroes]] 1:40
 
+[Stan Hansen "Fat wife and nine kids" promo at 1:22](https://youtu.be/i5UQbsAVNl0?t=82) 1:04
+
+[Stan Hansen vs Motoshi Okuma at 4:51](https://youtu.be/xYXD5UzqUoo?t=291) / [AJPW All-Stars - Stan Hansen Sunrise](https://www.youtube.com/watch?v=FfMTVG3Ii8M&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=19) 18s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[Stan: "FAT WIFE AND NINE KIDS"](https://www.instagram.com/p/CLDkg88hJJe/?igshid=188yyj1dw5id4) | [Stan Hansen promo at 0:43](https://m.youtube.com/watch?v=i5UQbsAVNl0) |  
-[stan highlights and win pose](https://www.instagram.com/p/CLDlC8Mh_t3/?igshid=xso9sw619ikp) | [Stan Hansen vs Motoshi Okuma at 4:51](https://youtu.be/xYXD5UzqUoo?t=291) | [AJPW All-Stars - Stan Hansen Sunrise](https://www.youtube.com/watch?v=FfMTVG3Ii8M&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=19) | [quieter stan](https://youtu.be/1u_-7p845tY)
 [tokyo dome sentai shows look bonkers](https://www.instagram.com/p/CLM9rB9he9j/?igshid=1elxm1spyp6jj) | [Tokyo Dome Sentai Show Summer Vacation 1992 ad](https://youtu.be/12Dbb90BPDs?t=18) |  
 [Mike Abbott in a Filmark instead of IFD](https://www.instagram.com/p/CLFqhQTBgP_/?igshid=g5vuy4d8gxfl) | [Death Code Ninja at 4:00](https://youtu.be/iZlbUJuSOdY?t=240) |  
 | [Projector room review](https://www.instagram.com/p/CKKxOZzB2Ro) | ? | ? | Cut off before she speaks unlike [Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751476906) |
