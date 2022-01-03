@@ -60,11 +60,14 @@ Contents
 
 [Tokyo Dome Sentai Show Winter Vacation ad at 2:30](https://youtu.be/P_if4LolQGA?t=150) 30s
 
+[Ninja 8: Warriors of Fire at 45:20](https://youtu.be/-HKai6ycVHg?t=2719) [(screenshots)](https://www.instagram.com/p/CLPildXB1YI/) 3:00
+
+[[Common Sources: Kagaku Sentai Dynaman (1983)#Evolved Crab]] 5:00
+
+[[Vortex#Seaside]] (a little early, not as early as Hanabi) 34s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[White v black ninjas w polearms hostage rescue](https://www.instagram.com/p/CLPildXB1YI/?igshid=59tnzn84iryd) | [Ninja 8 Warriors of Fire at 45:20](https://youtu.be/-HKai6ycVHg?t=2719) |  
-[Evolved Crab!](https://www.instagram.com/p/CLIvqJtBbvz/?igshid=1ovl9k1ax8u91) | [Dynaman Ep 1 at 1:20](https://archive.org/details/KagakuSentaiDynaman01?start=80) |  
-|  | [[Vortex#Seaside]]
 [Dark to garage axe biker](https://www.instagram.com/p/CLFr7FChxqx/?igshid=v2qs6vo2ipyi) | [Ninja USA at 46:35](https://youtu.be/sbsIuwWd0O8?t=2795) |  
 [Kamen Rider Super One Closer](https://www.instagram.com/p/CLHiJM0hD0B/?igshid=3gaur1szi8cq) | [Kamen Rider Super One Ep 1 at 22:56](https://archive.org/details/01KamenRiderSuper104/01+-+Kamen+Rider+Super-1+04.mp4?start=1376) |  
 | | [[Common Sources: Ninja Operation 3 - Licensed to Terminate (1987)#Engineer Death]] |
