@@ -36,7 +36,7 @@ Kodak scatter | [Kodak Video logo](https://youtu.be/v3L_D0l-o3s)
 |  | [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]]
 |  | [[Common Sources: Super Power (1980)#Credits]]
 |  | [[Common Sources: Ultimate Ninja (1986)#Be a good ninja]]
-Hey what's that behind you | [Ninja Demon's Massacre at 37:16](https://youtu.be/BsXrzeYJlic?t=2236) | "I like to listen... to the NEWS"
+|  | [[Common Sources: Ninja Demon's Massacre (1988)#News]]
 |  | [[Common Sources: Maximum Force (1992)#Hey buddy]]
 |  | [[Common Sources: Haunted House Elf (1990)#I want to eat their meat]]
 Red target practice | [Fatal Command opening](https://youtu.be/5BqfqczQ8Vc) | “seemple”
@@ -45,11 +45,11 @@ Trippy poses | [Yoga Moves with Alan Finger at 00:56](https://youtu.be/mZOJ2SMPo
 |  | [[Vortex#Seaside]] | | INTERRUPTED
 Failed Car transaction becomes motorcycle stunt show then knife fight | [Ninja Phantom Heroes at 57:37](https://youtu.be/6pD_UqU4FaI?t=3457)
 Seaside in the Twilight continues | (ibid)
-Blonde Stu v Beach Ninjas | [Ninja Demon’s Massacre at 37:49](https://youtu.be/BsXrzeYJlic?t=2269)
+|  | [[Common Sources: Ninja Demon's Massacre (1988)#Blonde Stu]]
 Cyberjackin | [Virtual Assassin at 23:03](https://youtu.be/XHWxHg1rqSY?t=1383)
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 |  | [[Common Sources: Thundering Ninja (1986)#When the phone rings]]
-Stuart v Bulldog, wall shooter, run over | [Ninja Demon's Massacre at 81:07](https://youtu.be/BsXrzeYJlic?t=4867) | "Target is a PROACH ing"
+|  | [[Common Sources: Ninja Demon's Massacre (1988)#apPROACHing]]
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
 Hanging Ninja, Conehead Wizard | [[Common Sources: Wolfen Ninja (1982)#Wolf Trigger Boss]]
 Trigger Boss | [Yes I Can! An Asthma ... Program at 9:29](https://youtu.be/YSwdKsGYUlw?t=569)
