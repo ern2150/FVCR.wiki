@@ -2,16 +2,22 @@ Title (as of 20210207): You're Not a Ninja, You Can't Use the Beans
 Versions: 20191107 (New), 20200227 (Repeat), 20200531 (Archive), 20201108 (Update) [abridged]  
 Other Broadcasts: 20191208?, 20200109?, 20200419, 20200728, 20201008  
 
-
 Summary: Exploding Beans all over the place, what's a boy to do?
 
-Version studied: 20200531 (Archive), Length: 01:27:09, Contents:
+End of Service:  Megamix 2 "Why Are You Playing Heroes" officially supersedes this.  Prior to that, clips from this were used in Mixtape 10: Everything at Once, which itself was superseded by Megamix 1 "Get Rich Regardless of the Means".
+
+Version studied: 20200531 (Archive), Length: 01:27:09.
+
+Contents
+--------
+[[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 23s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]] 1:05
+
+[[Common Sources: National#Vortex EZ Movie]] 29s
 
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|  | [[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]]
-| [EZ Movie](https://www.instagram.com/p/CKKZeSmhBZD) | [National EZ Movie til 0:30](https://www.youtube.com/watch?v=_bZYsYmowdQ) | ? | [It even plays pre-recorded tapes!](https://github.com/ern2150/FVCR/issues/6#issuecomment-758881472) |
 [train robot](https://www.instagram.com/p/CLCG9ZRh4rF/?igshid=hjbc2y4pazve) [toy](https://www.instagram.com/p/CLCHRWzBh6D/?igshid=10fx0mmsuhx3i) | [Bandai DX Chogokin Grandliner ad](https://vimeo.com/455771737) |  
 [N64](https://www.instagram.com/p/CLCjCFiB76g/?igshid=1h5446xg8wst6) [Ogre Battle](https://www.instagram.com/p/CLCfJL2B6IX/?igshid=k7a3ip15adgh) | [Ogre Battle 64 ad](https://youtu.be/De5vvhZDSOw) |  
 [Playstation Ape](https://www.instagram.com/p/CLCk7dvBhWI/?igshid=j49dhxx94tm3) [Escape Commercial](https://www.instagram.com/p/CLCkyDUhQ8s/?igshid=euyj4iooka9y) | [Ape Escape ad](https://m.youtube.com/watch?v=woaKjEZW62Q) | | OCR "monkey" [more simian symbology](https://www.sara-net.jp/?p=56463)  
