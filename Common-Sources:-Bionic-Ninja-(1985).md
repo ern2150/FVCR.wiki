@@ -17,7 +17,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Bionic Ninja 01:05:10
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[everyone starts fighting.](https://www.instagram.com/p/CNK9rsnBqDO/) | [Bionic Ninja at 65:10](https://youtu.be/-xatX3MsHAY?t=3910) | Re-Flex - Keep in Touch ? |
+[everyone starts fighting.](https://www.instagram.com/p/CNK9rsnBqDO/) | [Bionic Ninja at 65:10](https://youtu.be/-xatX3MsHAY?t=3910) | [Re-Flex - Keep in Touch](https://www.youtube.com/watch?v=stzx77k4FoQ) |
 
 ### Shipping
 #### Bionic Ninja 01:21:30
