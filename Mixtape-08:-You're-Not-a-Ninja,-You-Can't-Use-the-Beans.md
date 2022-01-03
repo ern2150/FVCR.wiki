@@ -80,10 +80,13 @@ Contents
 
 [[Common Sources: Maskman (1987)#Introducing Red Mask]] 14s
 
+[[Common Sources: Ninja Demon's Massacre (1988)#Wet mask]] 2:37
+
+[[Vortex#INDY 500]] 33s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[yellow ninja exploding rainbow beans](https://www.instagram.com/p/CLPiykkhQU9/?igshid=10byihq7j1ydb) | [Ninja Demon Massacre at 51:22](https://youtu.be/BsXrzeYJlic?t=3082) | | ends up with distressingly wet mask  
-|  | [[Vortex#INDY 500]]
+|  | 
 |  | [[Common Sources: Ultimate Ninja (1986)#Stuart doll]]
 |  | [[Common Sources: Golden Ninja Warrior (1986)#Splits]]
 |  | [[Common Sources: Golden Ninja Warrior (1986)#No-good shitheads]]
