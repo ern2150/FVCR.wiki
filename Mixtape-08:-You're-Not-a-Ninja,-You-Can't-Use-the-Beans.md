@@ -16,12 +16,16 @@ Contents
 
 [[Common Sources: National#Vortex EZ Movie]] 29s
 
+[Bandai DX Chogokin Grandliner ad at +00:13](https://archive.org/details/nichiasakidstime1999?start=13) (commercial compilation source) 30s
+
+[Ogre Battle 64 ad](https://archive.org/details/nichiasakidstime1999?start=177) (continues from previous but skips a Pepsi ad) 25s
+
+[Ape Escape ad](https://archive.org/details/nichiasakidstime1999?start=208) (continues from previous but skips a Calpis ad) 19s
+
+[Robokon Funky Opening Credits] (continues from previous source) 18s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[train robot](https://www.instagram.com/p/CLCG9ZRh4rF/?igshid=hjbc2y4pazve) [toy](https://www.instagram.com/p/CLCHRWzBh6D/?igshid=10fx0mmsuhx3i) | [Bandai DX Chogokin Grandliner ad](https://archive.org/details/nichiasakidstime1999?start=13) |  
-[N64](https://www.instagram.com/p/CLCjCFiB76g/?igshid=1h5446xg8wst6) [Ogre Battle](https://www.instagram.com/p/CLCfJL2B6IX/?igshid=k7a3ip15adgh) | [Ogre Battle 64 ad](https://archive.org/details/nichiasakidstime1999?start=177) (continues from previous but skips a Pepsi ad)|  
-[Playstation Ape](https://www.instagram.com/p/CLCk7dvBhWI/?igshid=j49dhxx94tm3) [Escape Commercial](https://www.instagram.com/p/CLCkyDUhQ8s/?igshid=euyj4iooka9y) | [Ape Escape ad](https://archive.org/details/nichiasakidstime1999?start=208) (continues from previous but skips a Calpis ad) | | OCR "monkey" [more simian symbology](https://www.sara-net.jp/?p=56463)  
-[Robokon](https://www.instagram.com/p/CLCzCG3hcTb/?igshid=d7vksha29evy) | [Robokon Funky Opening Credits] (continues from previous source) | 
 [Sentai Sausage](https://www.instagram.com/p/CLC3JsTh13H/?igshid=1ixxq3fmdvqy5) | [Carranger Sausage 1996 ad](https://youtu.be/JbYZXn-id7o) |  
 [SEGATA SANSHIRO](https://www.instagram.com/p/CLC4f0CBwcw/?igshid=19v3jddwbdmum) | [Segata Sanshiro Soccer Sega Saturn ad](https://youtu.be/otXeC5Fstzo) |  
 [Gorenger introduces Tsuyoshi Kaijou](https://www.instagram.com/p/CLDE9VmBGB5/?igshid=1lxtx4r390jpa) | [Gorenger Ep 1 at 1:30](https://archive.org/details/TVNiponGorenger01TN01EP01BDV2?start=90) |  
