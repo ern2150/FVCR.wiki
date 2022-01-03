@@ -94,7 +94,7 @@ VHD fair? 55s [screenshots](https://www.instagram.com/p/CVi1oOzP9w8/)
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 20s
 
-[Goranger ep 7 at 20:00](https://archive.org/details/goranger-hd-english-dub-episode-07?start=1200) 1:54 "IT'S DA MOON, STUPID!"
+[[Common Sources: Himitsu Sentai Gorenger (1975)#The Moon Stupid]] 1:54
 
 [[Vortex#Seaside]] 1:10
 
