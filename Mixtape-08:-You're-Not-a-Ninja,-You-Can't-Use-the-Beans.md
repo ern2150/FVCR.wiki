@@ -49,7 +49,7 @@ Contents
 [[Common Sources: Ninja USA (1985)#Why Are You Playing Heroes]] 1:40
 
 | Screenshots | Video Source | Music Source | Notes |
-|-------------|--------------|--------------|-------| 
+|-------------|--------------|--------------|-------|
 [Stan: "FAT WIFE AND NINE KIDS"](https://www.instagram.com/p/CLDkg88hJJe/?igshid=188yyj1dw5id4) | [Stan Hansen promo at 0:43](https://m.youtube.com/watch?v=i5UQbsAVNl0) |  
 [stan highlights and win pose](https://www.instagram.com/p/CLDlC8Mh_t3/?igshid=xso9sw619ikp) | [Stan Hansen vs Motoshi Okuma at 4:51](https://youtu.be/xYXD5UzqUoo?t=291) | [AJPW All-Stars - Stan Hansen Sunrise](https://www.youtube.com/watch?v=FfMTVG3Ii8M&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=19) | [quieter stan](https://youtu.be/1u_-7p845tY)
 [tokyo dome sentai shows look bonkers](https://www.instagram.com/p/CLM9rB9he9j/?igshid=1elxm1spyp6jj) | [Tokyo Dome Sentai Show Summer Vacation 1992 ad](https://youtu.be/12Dbb90BPDs?t=18) |  
