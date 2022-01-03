@@ -31,3 +31,10 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 Stuart v Bulldog, wall shooter, run over | [Ninja Demon's Massacre at 81:07](https://youtu.be/BsXrzeYJlic?t=4867) | "Target is a PROACH ing"
+
+### The Gift
+### I was just thinking
+#### Ninja Demon's Massacre 01:23:43
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[Bush murder party](https://www.instagram.com/p/CMxhSa_BBAL/) | [Ninja Demon’s Massacre at 73:43](https://youtu.be/BsXrzeYJlic?t=4423) | [Danupoul Kaewkarn - The Gift (ของขวัญ)](https://www.youtube.com/watch?v=vHjr5tzv_R8)
