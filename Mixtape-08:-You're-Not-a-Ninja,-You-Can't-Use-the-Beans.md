@@ -4,7 +4,7 @@ Other Broadcasts: 20191208?, 20200109?, 20200419, 20200728, 20201008
 
 Summary: Exploding Beans all over the place, what's a boy to do?
 
-End of Service:  Megamix 2 "Why Are You Playing Heroes" officially supersedes this.  Prior to that, clips from this were used in Mixtape 10: Everything at Once, which itself was superseded by Megamix 1 "Get Rich Regardless of the Means".
+End of Service:  Megamix 2 "Why Are You Playing Heroes" (whose title comes from a clip on this mixtape) officially supersedes this.  Prior to that, clips from this were used in Mixtape 10: Everything at Once, which itself was superseded by Megamix 1 "Get Rich Regardless of the Means".
 
 Version studied: 20200531 (Archive), Length: 01:27:09.
 
@@ -18,10 +18,10 @@ Contents
 
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[train robot](https://www.instagram.com/p/CLCG9ZRh4rF/?igshid=hjbc2y4pazve) [toy](https://www.instagram.com/p/CLCHRWzBh6D/?igshid=10fx0mmsuhx3i) | [Bandai DX Chogokin Grandliner ad](https://vimeo.com/455771737) |  
-[N64](https://www.instagram.com/p/CLCjCFiB76g/?igshid=1h5446xg8wst6) [Ogre Battle](https://www.instagram.com/p/CLCfJL2B6IX/?igshid=k7a3ip15adgh) | [Ogre Battle 64 ad](https://youtu.be/De5vvhZDSOw) |  
-[Playstation Ape](https://www.instagram.com/p/CLCk7dvBhWI/?igshid=j49dhxx94tm3) [Escape Commercial](https://www.instagram.com/p/CLCkyDUhQ8s/?igshid=euyj4iooka9y) | [Ape Escape ad](https://m.youtube.com/watch?v=woaKjEZW62Q) | | OCR "monkey" [more simian symbology](https://www.sara-net.jp/?p=56463)  
-[Robokon](https://www.instagram.com/p/CLCzCG3hcTb/?igshid=d7vksha29evy) | [Robokon Funky End Credits](https://twitter.com/tokusatsubot_1/status/1122295008508309505?s=21) |  
+[train robot](https://www.instagram.com/p/CLCG9ZRh4rF/?igshid=hjbc2y4pazve) [toy](https://www.instagram.com/p/CLCHRWzBh6D/?igshid=10fx0mmsuhx3i) | [Bandai DX Chogokin Grandliner ad](https://archive.org/details/nichiasakidstime1999?start=13) |  
+[N64](https://www.instagram.com/p/CLCjCFiB76g/?igshid=1h5446xg8wst6) [Ogre Battle](https://www.instagram.com/p/CLCfJL2B6IX/?igshid=k7a3ip15adgh) | [Ogre Battle 64 ad](https://archive.org/details/nichiasakidstime1999?start=177) (continues from previous but skips a Pepsi ad)|  
+[Playstation Ape](https://www.instagram.com/p/CLCk7dvBhWI/?igshid=j49dhxx94tm3) [Escape Commercial](https://www.instagram.com/p/CLCkyDUhQ8s/?igshid=euyj4iooka9y) | [Ape Escape ad](https://archive.org/details/nichiasakidstime1999?start=208) (continues from previous but skips a Calpis ad) | | OCR "monkey" [more simian symbology](https://www.sara-net.jp/?p=56463)  
+[Robokon](https://www.instagram.com/p/CLCzCG3hcTb/?igshid=d7vksha29evy) | [Robokon Funky Opening Credits] (continues from previous source) | 
 [Sentai Sausage](https://www.instagram.com/p/CLC3JsTh13H/?igshid=1ixxq3fmdvqy5) | [Carranger Sausage 1996 ad](https://youtu.be/JbYZXn-id7o) |  
 [SEGATA SANSHIRO](https://www.instagram.com/p/CLC4f0CBwcw/?igshid=19v3jddwbdmum) | [Segata Sanshiro Soccer Sega Saturn ad](https://youtu.be/otXeC5Fstzo) |  
 [Gorenger introduces Tsuyoshi Kaijou](https://www.instagram.com/p/CLDE9VmBGB5/?igshid=1lxtx4r390jpa) | [Gorenger Ep 1 at 1:30](https://archive.org/details/TVNiponGorenger01TN01EP01BDV2?start=90) |  
@@ -30,9 +30,9 @@ Contents
 [Exploding boats](https://www.instagram.com/p/CLFrfrUBBNU/?igshid=1ejmhsr1q165a) | [Ninja USA at 2:50](https://youtu.be/sbsIuwWd0O8?t=170) |  
 [Pink Laundromat](https://www.instagram.com/p/CLDQ2GthSDO/?igshid=1dzyxxae4tqbf) | [Seiko Matsuda - Cherry Blossom TV performance 1981](https://youtu.be/EgZq3hArCGA) | [Seiko Matsuda - Cherry Blossom song](https://youtu.be/G_opg6_TqkY)
 [Gorenger introduces sole survivor Peggy](https://www.instagram.com/p/CLIsJy7BUff/?igshid=1gc6s7g31stvb) | [Gorenger Ep1 at 5:55](https://archive.org/details/TVNiponGorenger01TN01EP01BDV2?start=355) |  
-[Donald McDonald Bikes](https://www.instagram.com/p/CLM9eQeBTln/?igshid=bj2w82fc2kml) | [McDonald's Japanese ads 97-05 at 7:00](https://youtu.be/1oRwybCEMHg?t=420) |  
-[daiwa co jp](https://www.instagram.com/p/CLP46J7ByvV/?igshid=17bbx4e1cqtiz) | [TV ads (including Daiwa) 1997 at 9:07](https://youtu.be/24hjmYwVNHM?t=547) |  
-[Gogo Merch](https://www.instagram.com/p/CLM9lbHBfRO/?igshid=kzjlzyzz4hqd) | [GogoFive ads at 1:30](https://youtu.be/RS21Q11DmcY?t=90) |  
+[Donald McDonald Bikes](https://www.instagram.com/p/CLM9eQeBTln/?igshid=bj2w82fc2kml) | [McDonald's Japanese ad](https://archive.org/details/nichiasakidstime1999?start=262) (continues from previous source after Robocon) |  
+[daiwa co jp](https://www.instagram.com/p/CLP46J7ByvV/?igshid=17bbx4e1cqtiz) | [Daiwa ad] (continues from previous source) |  
+[Gogo Merch](https://www.instagram.com/p/CLM9lbHBfRO/?igshid=kzjlzyzz4hqd) | [GogoFive ads] (continues from previous source) |  
 [Playing heroes, my wife](https://www.instagram.com/p/CLFrztwhWG8/?igshid=1784x51q26bnt) | [Ninja USA at 44:55](https://youtu.be/sbsIuwWd0O8?t=2695) |  
 [Stan: "FAT WIFE AND NINE KIDS"](https://www.instagram.com/p/CLDkg88hJJe/?igshid=188yyj1dw5id4) | [Stan Hansen promo at 0:43](https://m.youtube.com/watch?v=i5UQbsAVNl0) |  
 [stan highlights and win pose](https://www.instagram.com/p/CLDlC8Mh_t3/?igshid=xso9sw619ikp) | [Stan Hansen vs Motoshi Okuma at 4:51](https://youtu.be/xYXD5UzqUoo?t=291) | [AJPW All-Stars - Stan Hansen Sunrise](https://www.youtube.com/watch?v=FfMTVG3Ii8M&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=19) | [quieter stan](https://youtu.be/1u_-7p845tY)
