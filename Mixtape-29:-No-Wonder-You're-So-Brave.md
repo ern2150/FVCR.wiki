@@ -55,7 +55,7 @@ Terror from above | [Terrorvision at 7:34](https://youtu.be/F_5TUg9GOCo?t=454)
 |  | [[Common Sources: Ninja in the Killing Field (1984)#Pool]]
 | [Your Hert](https://www.instagram.com/p/CKzE3n9h871/) CONTINUES | [Naoko Kawai - Little House in The Woods (TV Performance)](https://www.youtube.com/watch?v=LtIjozDhbYQ&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=26&t=59) | [河合奈保子 - 大きな森の小さなお家](https://www.youtube.com/watch?v=z-Z8qiIQ8qg) | Shimmy |
 |  | [[Common Sources: Ninja Champion (1986)#Blunt]]
-Sidewalk Shakedown | [Bionic Ninja at 21:48](https://youtu.be/-xatX3MsHAY?t=1308)
+|  | [[Common Sources: Bionic Ninja (1985)#Sidewalk shakedown]]
 |  | [[Common Sources: Ninja vs Ninja (1987)#Late credits]]
 |  | [[Common Sources: Ninja in the Killing Field (1984)#Frog]]
 See the world through Amber glasses | ?? | "My boss doesn't like nosey guys"
