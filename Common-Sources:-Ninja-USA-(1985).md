@@ -6,6 +6,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ninja USA Credits](https://www.youtube.com/watch?v=sbsIuwWd0O8) | 
 
+### Exploding boats
+### Not with that
+#### Ninja USA 00:02:50
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[Exploding boats](https://www.instagram.com/p/CLFrfrUBBNU/?igshid=1ejmhsr1q165a) | [Ninja USA at 2:50](https://youtu.be/sbsIuwWd0O8?t=170) 
+
 ### Mustache Meeting
 #### Ninja USA 00:16:23
 Screenshot | Video Source | Music Source(s) | Notes
