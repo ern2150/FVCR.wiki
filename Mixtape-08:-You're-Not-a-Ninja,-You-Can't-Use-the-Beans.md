@@ -30,11 +30,13 @@ Contents
 
 [[Common Sources: Himitsu Sentai Gorenger (1975)#Black Cross]] 57s
 
+[Wax - California (music video)](https://youtu.be/U5vzJZHc59s) 2:14
+
+[GogoFive movie opening](https://archive.org/details/01GoGoFiveTheMovie/01+-+Go+Go+Five+-+The+Movie.mp4) 3:15
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[Fiyrrre yeah heheh](https://www.instagram.com/p/CLDHdEXBVxJ/?igshid=yaq1k2oemo06) | [Wax - California music video](https://youtu.be/U5vzJZHc59s) | [Wax - California song](https://open.spotify.com/track/0Oi2D0vVXlCxaRhWa8AZEZ)
-[gogofive](https://www.instagram.com/p/CLDKH2QBLSk/?igshid=6min5bjreeud) [movie](https://www.instagram.com/p/CLDLLh-hJ9D/?igshid=1qbolyitk576k) | [GogoFive movie til 3:15](https://archive.org/details/01GoGoFiveTheMovie/01+-+Go+Go+Five+-+The+Movie.mp4) |  
-[Exploding boats](https://www.instagram.com/p/CLFrfrUBBNU/?igshid=1ejmhsr1q165a) | [Ninja USA at 2:50](https://youtu.be/sbsIuwWd0O8?t=170) |  
+[Exploding boats](https://www.instagram.com/p/CLFrfrUBBNU/?igshid=1ejmhsr1q165a) | [Ninja USA at 2:50](https://youtu.be/sbsIuwWd0O8?t=170) 
 [Pink Laundromat](https://www.instagram.com/p/CLDQ2GthSDO/?igshid=1dzyxxae4tqbf) | [Seiko Matsuda - Cherry Blossom TV performance 1981](https://youtu.be/EgZq3hArCGA) | [Seiko Matsuda - Cherry Blossom song](https://youtu.be/G_opg6_TqkY)
 | | [[Common Sources: Himitsu Sentai Gorenger (1975)#Peggy]]
 [Donald McDonald Bikes](https://www.instagram.com/p/CLM9eQeBTln/?igshid=bj2w82fc2kml) | [McDonald's Japanese ad](https://archive.org/details/nichiasakidstime1999?start=262) (continues from previous source after Robocon) |  
