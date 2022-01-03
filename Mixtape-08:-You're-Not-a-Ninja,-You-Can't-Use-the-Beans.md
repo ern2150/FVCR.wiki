@@ -36,14 +36,20 @@ Contents
 
 [[Common Sources: Ninja USA (1985)#Exploding boats]] 4:45
 
+[Seiko Matsuda - Cherry Blossom TV performance 1981](https://youtu.be/EgZq3hArCGA) 2:10
+
+[[Common Sources: Himitsu Sentai Gorenger (1975)#Peggy]] 27s
+
+[McDonald's Japanese bikes ad](https://archive.org/details/nichiasakidstime1999?start=262) (continues from previous source after Robocon) 30s
+
+[Daiwa ad] (continues from previous source) 29s
+
+[GogoFive ad] (continues from previous source) 15s  
+
+[[Common Sources: Ninja USA (1985)#Why Are You Playing Heroes]] 1:40
+
 | Screenshots | Video Source | Music Source | Notes |
-|-------------|--------------|--------------|-------|
-[Pink Laundromat](https://www.instagram.com/p/CLDQ2GthSDO/?igshid=1dzyxxae4tqbf) | [Seiko Matsuda - Cherry Blossom TV performance 1981](https://youtu.be/EgZq3hArCGA) | [Seiko Matsuda - Cherry Blossom song](https://youtu.be/G_opg6_TqkY)
-| | [[Common Sources: Himitsu Sentai Gorenger (1975)#Peggy]]
-[Donald McDonald Bikes](https://www.instagram.com/p/CLM9eQeBTln/?igshid=bj2w82fc2kml) | [McDonald's Japanese ad](https://archive.org/details/nichiasakidstime1999?start=262) (continues from previous source after Robocon) |  
-[daiwa co jp](https://www.instagram.com/p/CLP46J7ByvV/?igshid=17bbx4e1cqtiz) | [Daiwa ad] (continues from previous source) |  
-[Gogo Merch](https://www.instagram.com/p/CLM9lbHBfRO/?igshid=kzjlzyzz4hqd) | [GogoFive ads] (continues from previous source) |  
-[Playing heroes, my wife](https://www.instagram.com/p/CLFrztwhWG8/?igshid=1784x51q26bnt) | [Ninja USA at 44:55](https://youtu.be/sbsIuwWd0O8?t=2695) |  
+|-------------|--------------|--------------|-------| 
 [Stan: "FAT WIFE AND NINE KIDS"](https://www.instagram.com/p/CLDkg88hJJe/?igshid=188yyj1dw5id4) | [Stan Hansen promo at 0:43](https://m.youtube.com/watch?v=i5UQbsAVNl0) |  
 [stan highlights and win pose](https://www.instagram.com/p/CLDlC8Mh_t3/?igshid=xso9sw619ikp) | [Stan Hansen vs Motoshi Okuma at 4:51](https://youtu.be/xYXD5UzqUoo?t=291) | [AJPW All-Stars - Stan Hansen Sunrise](https://www.youtube.com/watch?v=FfMTVG3Ii8M&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=19) | [quieter stan](https://youtu.be/1u_-7p845tY)
 [tokyo dome sentai shows look bonkers](https://www.instagram.com/p/CLM9rB9he9j/?igshid=1elxm1spyp6jj) | [Tokyo Dome Sentai Show Summer Vacation 1992 ad](https://youtu.be/12Dbb90BPDs?t=18) |  
