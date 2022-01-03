@@ -34,9 +34,10 @@ Contents
 
 [GogoFive movie opening](https://archive.org/details/01GoGoFiveTheMovie/01+-+Go+Go+Five+-+The+Movie.mp4) 3:15
 
+[[Common Sources: Ninja USA (1985)#Exploding boats]] 4:45
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[Exploding boats](https://www.instagram.com/p/CLFrfrUBBNU/?igshid=1ejmhsr1q165a) | [Ninja USA at 2:50](https://youtu.be/sbsIuwWd0O8?t=170) 
 [Pink Laundromat](https://www.instagram.com/p/CLDQ2GthSDO/?igshid=1dzyxxae4tqbf) | [Seiko Matsuda - Cherry Blossom TV performance 1981](https://youtu.be/EgZq3hArCGA) | [Seiko Matsuda - Cherry Blossom song](https://youtu.be/G_opg6_TqkY)
 | | [[Common Sources: Himitsu Sentai Gorenger (1975)#Peggy]]
 [Donald McDonald Bikes](https://www.instagram.com/p/CLM9eQeBTln/?igshid=bj2w82fc2kml) | [McDonald's Japanese ad](https://archive.org/details/nichiasakidstime1999?start=262) (continues from previous source after Robocon) |  
