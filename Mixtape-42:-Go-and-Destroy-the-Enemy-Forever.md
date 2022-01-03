@@ -112,7 +112,7 @@ Weapon World [Prince Paul - Prince Among Thieves at 2:25](https://youtu.be/6GQfY
 
 [[Vortex#Goodtimes]] 00:00:14
 
-[Kamen Rider Super 1 Ep 7 at 10:39](ia801609.us.archive.org/21/items/01KamenRiderSuper107/01%20-%20Kamen%20Rider%20Super-1%2007.mp4?start=639) 00:01:44
+[[Common Sources: Kamen Rider Super 1 (1980)#Dare to obstruct me]] 00:01:44
 
 [[Vortex#A B Collection]] 00:00:50
 
