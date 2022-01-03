@@ -14,3 +14,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [ninjas arrive at shipping](https://www.instagram.com/p/CNK1ofPhoaY/) | [Bionic Ninja at 81:30](https://youtu.be/-xatX3MsHAY?t=4890) |
+
+### Hide and seek
+#### Bionic Ninja 01:23:38
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[shipping hide and seek](https://www.instagram.com/p/CNK2CFZhL0l/) | [Bionic Ninja at 83:38](https://youtu.be/-xatX3MsHAY?t=5018)| 
