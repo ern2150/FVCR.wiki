@@ -66,9 +66,10 @@ Contents
 
 [[Vortex#Seaside]] (a little early, not as early as Hanabi) 34s
 
+[[Common Sources: Ninja USA (1985)#Dark walk]] 6:17 (!)
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[Dark to garage axe biker](https://www.instagram.com/p/CLFr7FChxqx/?igshid=v2qs6vo2ipyi) | [Ninja USA at 46:35](https://youtu.be/sbsIuwWd0O8?t=2795) |  
 [Kamen Rider Super One Closer](https://www.instagram.com/p/CLHiJM0hD0B/?igshid=3gaur1szi8cq) | [Kamen Rider Super One Ep 1 at 22:56](https://archive.org/details/01KamenRiderSuper104/01+-+Kamen+Rider+Super-1+04.mp4?start=1376) |  
 | | [[Common Sources: Ninja Operation 3 - Licensed to Terminate (1987)#Engineer Death]] |
 [beginning of Stan v Motoshi](https://www.instagram.com/p/CLHiXSbBW8O/?igshid=1rl0w7kw0j69x) | [Stan Hansen vs Motoshi Okuma til 4:51](https://youtu.be/xYXD5UzqUoo) | [AJPW All-Stars - Stan Hansen Sunrise](https://www.youtube.com/watch?v=FfMTVG3Ii8M&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=19) | video source missing "45" title card  
