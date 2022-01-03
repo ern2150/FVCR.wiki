@@ -24,9 +24,9 @@ Screenshots | Video Source | Music Source | Notes
 [Gardening Kills](https://www.instagram.com/p/CNK07PhhpbZ/) | [Hard Justice at 45:31](https://youtu.be/yk7lE2HPA9A?t=2731) | | same guy as Ivan the Terrible Accent from ?
 |  | [[Common Sources: MegaKidsTV#Vortex VIDEWO]]
 [...extended videwo to 8:35!](https://www.instagram.com/p/CNK1SAGBL-l/) | (continues from normal videwo clip) |
-[ninjas arrive at shipping](https://www.instagram.com/p/CNK1ofPhoaY/) | [Bionic Ninja at 81:30](https://youtu.be/-xatX3MsHAY?t=4890) |
+|  | [[Common Sources: Bionic Ninja (1985)#Shipping]]
 [karaoke 8:30-1](https://www.instagram.com/p/CNK1zbrB6g8/) | [MegaKidsTV ep 19900415 at 0:09](https://youtu.be/UbGXUP15Q-I?t=9) | [Seiko Matsuda - Angel’s Wink](https://youtu.be/izVEEL9Oxus) | 
-[shipping hide and seek](https://www.instagram.com/p/CNK2CFZhL0l/) | [Bionic Ninja at 83:38](https://youtu.be/-xatX3MsHAY?t=5018)| 
+|  | [[Common Sources: Bionic Ninja (1985)#Hide and seek]]
 [road warriors 3:56](https://www.instagram.com/p/CNK2crohsHC/) | ? road warriors on AJPW? | 
 [BMX above and beyond](https://www.instagram.com/p/CNK67mXhAwB/) | [BMX Hot Rad Trick at 9:04](https://youtu.be/bbYaWrOFyds?t=544) | | starting with "free-style, free-style"
 |  | [[Vortex#Seaside]]
@@ -36,7 +36,7 @@ Screenshots | Video Source | Music Source | Notes
 [fuck you brian](https://www.instagram.com/p/CNK8wplhRnB/) | Fatal Glory at ? |
 [dating style 8:31-4](https://www.instagram.com/p/CNK9Jf8BmOP/) | [MegaKidsTV ep 19900415 at 1:15](https://youtu.be/UbGXUP15Q-I?t=75) | 
 [sega 8:35](https://www.instagram.com/p/CNK9U3JhyA0/) | (continues) | 
-[everyone starts fighting.](https://www.instagram.com/p/CNK9rsnBqDO/) | [Bionic Ninja at 65:10](https://youtu.be/-xatX3MsHAY?t=3910) | Re-Flex - Keep in Touch ? |
+|  | [[Common Sources: Bionic Ninja (1985)#Everyone starts fighting]]
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 [brian chekov's gun](https://www.instagram.com/p/CNK-mQshI7X/) | Fatal Glory at ? |
 [sprites invade 8:52-3](https://www.instagram.com/p/CNK-5kChbXl/) [music by 8:53-4](https://www.instagram.com/p/CNK_DuaB83q/) | [MegaKidsTV ep 19900415 at 23:02](https://youtu.be/UbGXUP15Q-I?t=1382) | [SST Band - Phantasy Star III Theme](https://youtu.be/1FmGy6nyduk) | 
@@ -60,7 +60,7 @@ Screenshots | Video Source | Music Source | Notes
 | [Projector room review](https://www.instagram.com/p/CKKxOZzB2Ro) | ? | ? | Cut off before she speaks unlike [Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751476906) |
 [bikes v barrel](https://www.instagram.com/p/CNLZfXshdW6/), [bikes v snorkel](https://www.instagram.com/p/CNLZtDrhQLC/) |[Hard Justice at 8:57](https://youtu.be/yk7lE2HPA9A?t=537)
 [umbrella of regret](https://www.instagram.com/p/CNLZ7JAhjUh/) | [ad for TV drama?](https://archive.org/details/jpcm37_87?start=952) | | love the "Let's" slate at the end
-[shipping ninjas face off](https://www.instagram.com/p/CNLaQdChBhP/) | [Bionic Ninja at 86:00](https://youtu.be/-xatX3MsHAY?t=5160)  
+|  | [[Common Sources: Bionic Ninja (1985)#Red v White]]
 [sega kids 8:57](https://www.instagram.com/p/CNLaW2YhQS2/) | [MegaKidsTV ep 19940415 at 27:15](https://youtu.be/UbGXUP15Q-I?t=1635) |
 |  | [[Common Sources: Instant Rage (1989)#Ref Ninja]]
 | | [[Vortex#BERL]] |
