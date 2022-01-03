@@ -106,8 +106,8 @@ Contents
 
 [[Vortex#INDY 500]] 33s
 
-| Screenshots | Video Source | Music Source | Notes |
-|-------------|--------------|--------------|-------|
-[Soggy Ark Ninjas](https://www.instagram.com/p/CLFsXzaBM10/?igshid=hvtwoiahy7zt) | [Duel to the Death at 71:36](https://youtu.be/5EvNlBAaBVk?t=4296) | | features leaf-shuriken henshin  
-[Scream at](https://www.instagram.com/p/CLFsnaohExM/?igshid=p1n6bktwge30) [ninja gophers](https://www.instagram.com/p/CLD_SA0BbVk/?igshid=1kgt8d9vmpcx2)  | [Ninja Condors at 84:13](https://youtu.be/nt9W-ZDiAw0?t=5053) |  
-| | [[Vortex#BERL]] |
+[Duel to the Death at 71:36](https://youtu.be/5EvNlBAaBVk?t=4296) [feat. Leaf Shuriken](https://www.instagram.com/p/CLFsXzaBM10/) 2:52
+
+[Ninja Condors at 84:13](https://youtu.be/nt9W-ZDiAw0?t=5053) [feat. screaming lady](https://www.instagram.com/p/CLFsnaohExM/), [gophers](https://www.instagram.com/p/CLD_SA0BbVk/) 4:12
+
+[[Vortex#BERL]] 46s
