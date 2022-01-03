@@ -16,6 +16,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Gorenger introduces sole survivor Peggy](https://www.instagram.com/p/CLIsJy7BUff/?igshid=1gc6s7g31stvb) | [Gorenger Ep1 at 5:44](https://archive.org/details/goranger-hd-english-dub-episode-01?start=344) |  
 
+### Green Gas
+### Kenji
+#### GoRanger Ep 1 00:06:24
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[Gorenger introduces Kenji Asuka](https://www.instagram.com/p/CLPiqyZhYMC/?igshid=1ktyqrtwkm1ls) | [Gorenger Ep 1 at 6:24](https://archive.org/details/TVNiponGorenger01TN01EP01BDV2?start=384) |  
+
 ### Ep 7
 
 ### The Moon Stupid
