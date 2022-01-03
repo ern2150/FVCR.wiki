@@ -68,10 +68,12 @@ Contents
 
 [[Common Sources: Ninja USA (1985)#Dark walk]] 6:17 (!)
 
+[[Common Sources: Kamen Rider Super 1 (1980)#Closing]] 1:00
+
+[[Common Sources: Ninja Operation 3 - Licensed to Terminate (1987)#Engineer Death]] 1:00
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[Kamen Rider Super One Closer](https://www.instagram.com/p/CLHiJM0hD0B/?igshid=3gaur1szi8cq) | [Kamen Rider Super One Ep 1 at 22:56](https://archive.org/details/01KamenRiderSuper104/01+-+Kamen+Rider+Super-1+04.mp4?start=1376) |  
-| | [[Common Sources: Ninja Operation 3 - Licensed to Terminate (1987)#Engineer Death]] |
 [beginning of Stan v Motoshi](https://www.instagram.com/p/CLHiXSbBW8O/?igshid=1rl0w7kw0j69x) | [Stan Hansen vs Motoshi Okuma til 4:51](https://youtu.be/xYXD5UzqUoo) | [AJPW All-Stars - Stan Hansen Sunrise](https://www.youtube.com/watch?v=FfMTVG3Ii8M&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=19) | video source missing "45" title card  
 | | [[Common Sources: Himitsu Sentai Gorenger (1975)#Green Gas]]
 |  | [[Common Sources: Ninja Force of Assassins (1988)#Sand Trick]]
