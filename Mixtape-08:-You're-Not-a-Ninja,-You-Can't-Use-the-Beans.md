@@ -58,9 +58,10 @@ Contents
 
 [[Vortex#PROJECTOR]] 27s
 
+[Tokyo Dome Sentai Show Winter Vacation ad at 2:30](https://youtu.be/P_if4LolQGA?t=150) 30s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[tokyo dome sentai shows look bonkers](https://www.instagram.com/p/CLM9wJoB87S/?igshid=b1f6j9b17xjh) | [Tokyo Dome Sentai Show Winter Vacation at 2:30](https://youtu.be/P_if4LolQGA?t=150) |  
 [White v black ninjas w polearms hostage rescue](https://www.instagram.com/p/CLPildXB1YI/?igshid=59tnzn84iryd) | [Ninja 8 Warriors of Fire at 45:20](https://youtu.be/-HKai6ycVHg?t=2719) |  
 [Evolved Crab!](https://www.instagram.com/p/CLIvqJtBbvz/?igshid=1ovl9k1ax8u91) | [Dynaman Ep 1 at 1:20](https://archive.org/details/KagakuSentaiDynaman01?start=80) |  
 |  | [[Vortex#Seaside]]
