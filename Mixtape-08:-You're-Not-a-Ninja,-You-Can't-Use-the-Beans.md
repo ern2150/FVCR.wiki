@@ -24,11 +24,14 @@ Contents
 
 [Robokon Funky Opening Credits] (continues from previous source) 18s
 
+[Carranger Sausage 1996 ad](https://youtu.be/JbYZXn-id7o) 13s
+
+[Segata Sanshiro Soccer Sega Saturn ad](https://youtu.be/otXeC5Fstzo) 29s
+
+[[Common Sources: Himitsu Sentai Gorenger (1975)#Black Cross]] 57s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[Sentai Sausage](https://www.instagram.com/p/CLC3JsTh13H/?igshid=1ixxq3fmdvqy5) | [Carranger Sausage 1996 ad](https://youtu.be/JbYZXn-id7o) |  
-[SEGATA SANSHIRO](https://www.instagram.com/p/CLC4f0CBwcw/?igshid=19v3jddwbdmum) | [Segata Sanshiro Soccer Sega Saturn ad](https://youtu.be/otXeC5Fstzo) |  
-[Gorenger introduces Tsuyoshi Kaijou](https://www.instagram.com/p/CLDE9VmBGB5/?igshid=1lxtx4r390jpa) | [Gorenger Ep 1 at 1:30](https://archive.org/details/TVNiponGorenger01TN01EP01BDV2?start=90) |  
 [Fiyrrre yeah heheh](https://www.instagram.com/p/CLDHdEXBVxJ/?igshid=yaq1k2oemo06) | [Wax - California music video](https://youtu.be/U5vzJZHc59s) | [Wax - California song](https://open.spotify.com/track/0Oi2D0vVXlCxaRhWa8AZEZ)
 [gogofive](https://www.instagram.com/p/CLDKH2QBLSk/?igshid=6min5bjreeud) [movie](https://www.instagram.com/p/CLDLLh-hJ9D/?igshid=1qbolyitk576k) | [GogoFive movie til 3:15](https://archive.org/details/01GoGoFiveTheMovie/01+-+Go+Go+Five+-+The+Movie.mp4) |  
 [Exploding boats](https://www.instagram.com/p/CLFrfrUBBNU/?igshid=1ejmhsr1q165a) | [Ninja USA at 2:50](https://youtu.be/sbsIuwWd0O8?t=170) |  
