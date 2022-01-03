@@ -19,6 +19,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Undercover interrupts Mustache's meeting](https://www.instagram.com/p/CMOno-SB9IJ/) | [Ninja in the USA at 16:23](https://youtu.be/sbsIuwWd0O8?t=983) | 
 
+### Why Are You Playing Heroes
+### My wife
+#### Ninja USA 00:44:55
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[Playing heroes, my wife](https://www.instagram.com/p/CLFrztwhWG8/?igshid=1784x51q26bnt) | [Ninja USA at 44:55](https://youtu.be/sbsIuwWd0O8?t=2695) | 
 
 ### Gym Rats
 #### Ninja USA 00:55:50
