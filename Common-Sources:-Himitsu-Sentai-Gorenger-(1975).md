@@ -8,3 +8,11 @@ aka GoRanger aka Star Rangers
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Gorenger introduces Tsuyoshi Kaijou](https://www.instagram.com/p/CLDE9VmBGB5/?igshid=1lxtx4r390jpa) | [Gorenger Ep 1 at 1:22](https://archive.org/details/goranger-hd-english-dub-episode-01?start=82)  
+
+
+### The Moon Stupid
+### Ep 7
+#### GoRanger Ep 7 00:20:00
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Goranger ep 7 at 20:00](https://archive.org/details/goranger-hd-english-dub-episode-07?start=1200) | | "IT'S DA MOON, STUPID!"
