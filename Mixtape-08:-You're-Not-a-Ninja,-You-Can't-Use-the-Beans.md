@@ -36,7 +36,7 @@ Contents
 [gogofive](https://www.instagram.com/p/CLDKH2QBLSk/?igshid=6min5bjreeud) [movie](https://www.instagram.com/p/CLDLLh-hJ9D/?igshid=1qbolyitk576k) | [GogoFive movie til 3:15](https://archive.org/details/01GoGoFiveTheMovie/01+-+Go+Go+Five+-+The+Movie.mp4) |  
 [Exploding boats](https://www.instagram.com/p/CLFrfrUBBNU/?igshid=1ejmhsr1q165a) | [Ninja USA at 2:50](https://youtu.be/sbsIuwWd0O8?t=170) |  
 [Pink Laundromat](https://www.instagram.com/p/CLDQ2GthSDO/?igshid=1dzyxxae4tqbf) | [Seiko Matsuda - Cherry Blossom TV performance 1981](https://youtu.be/EgZq3hArCGA) | [Seiko Matsuda - Cherry Blossom song](https://youtu.be/G_opg6_TqkY)
-[Gorenger introduces sole survivor Peggy](https://www.instagram.com/p/CLIsJy7BUff/?igshid=1gc6s7g31stvb) | [Gorenger Ep1 at 5:55](https://archive.org/details/TVNiponGorenger01TN01EP01BDV2?start=355) |  
+| | [[Common Sources: Himitsu Sentai Gorenger (1975)#Peggy]]
 [Donald McDonald Bikes](https://www.instagram.com/p/CLM9eQeBTln/?igshid=bj2w82fc2kml) | [McDonald's Japanese ad](https://archive.org/details/nichiasakidstime1999?start=262) (continues from previous source after Robocon) |  
 [daiwa co jp](https://www.instagram.com/p/CLP46J7ByvV/?igshid=17bbx4e1cqtiz) | [Daiwa ad] (continues from previous source) |  
 [Gogo Merch](https://www.instagram.com/p/CLM9lbHBfRO/?igshid=kzjlzyzz4hqd) | [GogoFive ads] (continues from previous source) |  
@@ -54,7 +54,7 @@ Contents
 [Kamen Rider Super One Closer](https://www.instagram.com/p/CLHiJM0hD0B/?igshid=3gaur1szi8cq) | [Kamen Rider Super One Ep 1 at 22:56](https://archive.org/details/01KamenRiderSuper104/01+-+Kamen+Rider+Super-1+04.mp4?start=1376) |  
 | | [[Common Sources: Ninja Operation 3 - Licensed to Terminate (1987)#Engineer Death]] |
 [beginning of Stan v Motoshi](https://www.instagram.com/p/CLHiXSbBW8O/?igshid=1rl0w7kw0j69x) | [Stan Hansen vs Motoshi Okuma til 4:51](https://youtu.be/xYXD5UzqUoo) | [AJPW All-Stars - Stan Hansen Sunrise](https://www.youtube.com/watch?v=FfMTVG3Ii8M&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=19) | video source missing "45" title card  
-[Gorenger introduces Kenji Asuka](https://www.instagram.com/p/CLPiqyZhYMC/?igshid=1ktyqrtwkm1ls) | [Gorenger Ep 1 at 6:35](https://archive.org/details/TVNiponGorenger01TN01EP01BDV2?start=395) |  
+| | [[Common Sources: Himitsu Sentai Gorenger (1975)#Green Gas]]
 |  | [[Common Sources: Ninja Force of Assassins (1988)#Sand Trick]]
 |  | [[Common Sources: Maskman (1987)#Introducing Red Mask]]  
 [yellow ninja exploding rainbow beans](https://www.instagram.com/p/CLPiykkhQU9/?igshid=10byihq7j1ydb) | [Ninja Demon Massacre at 51:22](https://youtu.be/BsXrzeYJlic?t=3082) | | ends up with distressingly wet mask  
