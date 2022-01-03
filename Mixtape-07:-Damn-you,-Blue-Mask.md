@@ -4,6 +4,8 @@ Other Broadcasts: 20200419, 20201006
 
 Summary: Masks, dummies, ollies and keyboards.
 
+End of Service: Megamix 2 "Why Are You Playing Heroes" officially supersedes this.  Prior to that, many clips from this were used in Mixtape 10: Everything at Once, which itself was superseded by Megamix 1 "Get Rich Regardless of the Means".
+
 Version 20191105 (Archive) Length: 01:32:44
 
 Contents
