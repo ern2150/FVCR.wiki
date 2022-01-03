@@ -9,6 +9,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 Hey what's that behind you | [Ninja Demon's Massacre at 37:16](https://youtu.be/BsXrzeYJlic?t=2236) | "I like to listen... to the NEWS"
 
+### Blonde Stu
+### Beach Ninjas
+#### Ninja Demon's Massacre 00:37:49 
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+Blonde Stu v Beach Ninjas | [Ninja Demon’s Massacre at 37:49](https://youtu.be/BsXrzeYJlic?t=2269)
+
 ### Wet Mask
 ### Rainbow beans
 ### Yellow Ninja
