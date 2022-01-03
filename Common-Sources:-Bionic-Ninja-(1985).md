@@ -25,3 +25,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [shipping hide and seek](https://www.instagram.com/p/CNK2CFZhL0l/) | [Bionic Ninja at 83:38](https://youtu.be/-xatX3MsHAY?t=5018)| 
+
+### Red v White
+#### Bionic Ninja 01:26:00
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[shipping ninjas face off](https://www.instagram.com/p/CNLaQdChBhP/) | [Bionic Ninja at 86:00](https://youtu.be/-xatX3MsHAY?t=5160)  
