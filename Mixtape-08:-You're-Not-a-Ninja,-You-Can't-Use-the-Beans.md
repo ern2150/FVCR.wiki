@@ -96,10 +96,12 @@ Contents
 
 [[Vortex#OH]] 2s
 
+[[Common Sources: Golden Ninja Invasion (1987)#Youre not a ninja you cant use the beans]] TITLE DROP 4:15
+
+[[Common Sources: Ninja Operation 3 - Licensed to Terminate (1987)#Burt Reynolds Ninja]] 2:39
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[Not, a Ninja](https://www.instagram.com/p/CLHjMGIhU_E/?igshid=x7khsv9kzi2b) [like Blu Stu](https://www.instagram.com/p/CLFsI64hHuZ/?igshid=vvaphq675f1m) | [Golden Ninja Invasion at 86:03](https://youtu.be/_GAJsMQ1U1U?t=5163) | [Charles Bernstein - No Escape (Nightmare on Elm Street)](https://open.spotify.com/track/6fqlQpHqhfK6uYIEczGtN9&si=3225c90e4701458e) | [Golden Ninja Invasion Mixtape Title Drop at 89:43](https://youtu.be/_GAJsMQ1U1U?t=5383)
-| | [[Common Sources: Ninja Operation 3 - Licensed to Terminate (1987)#Burt Reynolds Ninja]] |
 [Big muscle punch](https://www.instagram.com/p/CLJICv7hr0-/?igshid=1uj3p7no3af1m) | [Dynaman Ep 1 at 13:49](https://archive.org/details/KagakuSentaiDynaman01?start=829) |  
 | | [[Common Sources: Ninja Operation 3 - Licensed to Terminate (1987)#Devil Rock]] |
 | [April O’Neil wins...again](https://www.instagram.com/p/CKKw7sDBW8J) | (ibid) | (ibid) | 
