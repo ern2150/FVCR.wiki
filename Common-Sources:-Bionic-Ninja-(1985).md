@@ -1,5 +1,10 @@
 aka Ninja Eliminator aka Ninja Assassins (not that one) aka La fuerza del ninja (nope not that one either)
 
+### Sidewalk shakedown
+#### Bionic Ninja 00:21:48
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+Sidewalk Shakedown | [Bionic Ninja at 21:48](https://youtu.be/-xatX3MsHAY?t=1308)
 
 ### Stage
 ### Dirty butt
