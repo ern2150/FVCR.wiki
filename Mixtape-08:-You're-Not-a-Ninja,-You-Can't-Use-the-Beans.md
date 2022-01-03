@@ -84,13 +84,16 @@ Contents
 
 [[Vortex#INDY 500]] 33s
 
+[[Common Sources: Ultimate Ninja (1986)#Stuart doll]] 5:06
+
+[[Common Sources: Golden Ninja Warrior (1986)#Splits]] 
+
+[[Common Sources: Golden Ninja Warrior (1986)#No-good shitheads]] 1:41
+
+[[Common Sources: Mission Thunderbolt (1983)#Credits]] 1:06
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|  | 
-|  | [[Common Sources: Ultimate Ninja (1986)#Stuart doll]]
-|  | [[Common Sources: Golden Ninja Warrior (1986)#Splits]]
-|  | [[Common Sources: Golden Ninja Warrior (1986)#No-good shitheads]]
-|  | [[Common Sources: Mission Thunderbolt (1983)#Credits]]
 [Yellow Stage Dirtybutt](https://www.instagram.com/p/CLEsCRcBA1E/?igshid=17f97varq0ti7) | [Bionic Ninja at 26:35](https://youtu.be/-xatX3MsHAY?t=1595) | [Andrew Poppy - Listening in at 1:35](https://youtu.be/EO-BkfjGAec?t=95) | [Poppy on Spoppy](https://open.spotify.com/track/1vkMyIF7XkM4cLUQFhRh5T?si=70f1fa889b9e41a5)
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) | 
 [Not, a Ninja](https://www.instagram.com/p/CLHjMGIhU_E/?igshid=x7khsv9kzi2b) [like Blu Stu](https://www.instagram.com/p/CLFsI64hHuZ/?igshid=vvaphq675f1m) | [Golden Ninja Invasion at 86:03](https://youtu.be/_GAJsMQ1U1U?t=5163) | [Charles Bernstein - No Escape (Nightmare on Elm Street)](https://open.spotify.com/track/6fqlQpHqhfK6uYIEczGtN9&si=3225c90e4701458e) | [Golden Ninja Invasion Mixtape Title Drop at 89:43](https://youtu.be/_GAJsMQ1U1U?t=5383)
