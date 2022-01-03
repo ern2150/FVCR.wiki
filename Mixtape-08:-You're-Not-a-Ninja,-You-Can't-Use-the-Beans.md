@@ -100,11 +100,14 @@ Contents
 
 [[Common Sources: Ninja Operation 3 - Licensed to Terminate (1987)#Burt Reynolds Ninja]] 2:39
 
+[[Common Sources: Kagaku Sentai Dynaman (1983)#Punch]] 4:31
+
+[[Common Sources: Ninja Operation 3 - Licensed to Terminate (1987)#Devil Rock]] 3:10
+
+[[Vortex#INDY 500]] 33s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[Big muscle punch](https://www.instagram.com/p/CLJICv7hr0-/?igshid=1uj3p7no3af1m) | [Dynaman Ep 1 at 13:49](https://archive.org/details/KagakuSentaiDynaman01?start=829) |  
-| | [[Common Sources: Ninja Operation 3 - Licensed to Terminate (1987)#Devil Rock]] |
-| [April O’Neil wins...again](https://www.instagram.com/p/CKKw7sDBW8J) | (ibid) | (ibid) | 
 [Soggy Ark Ninjas](https://www.instagram.com/p/CLFsXzaBM10/?igshid=hvtwoiahy7zt) | [Duel to the Death at 71:36](https://youtu.be/5EvNlBAaBVk?t=4296) | | features leaf-shuriken henshin  
 [Scream at](https://www.instagram.com/p/CLFsnaohExM/?igshid=p1n6bktwge30) [ninja gophers](https://www.instagram.com/p/CLD_SA0BbVk/?igshid=1kgt8d9vmpcx2)  | [Ninja Condors at 84:13](https://youtu.be/nt9W-ZDiAw0?t=5053) |  
 | | [[Vortex#BERL]] |
