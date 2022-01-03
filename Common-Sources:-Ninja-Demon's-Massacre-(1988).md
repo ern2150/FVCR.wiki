@@ -24,3 +24,10 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [yellow ninja exploding rainbow beans](https://www.instagram.com/p/CLPiykkhQU9/?igshid=10byihq7j1ydb) | [Ninja Demon Massacre at 51:22](https://youtu.be/BsXrzeYJlic?t=3082) | | ends up with distressingly wet mask  
 
+### Stu Antenna
+### Bulldog
+### ApPROACHing
+#### Ninja Demon's Massacre 01:21:07
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+Stuart v Bulldog, wall shooter, run over | [Ninja Demon's Massacre at 81:07](https://youtu.be/BsXrzeYJlic?t=4867) | "Target is a PROACH ing"
