@@ -98,7 +98,7 @@ blue pumpkin house, skiing [JOAX-TV Jan 83 at 1:31](https://archive.org/download
 
 [[Vortex#atlas]] 00:00:20
 
-[Dynaman End Credits](https://archive.org/details/KagakuSentaiDynaman01?start=1358) 00:01:17
+[[Common Sources: Kagaku Sentai Dynaman (1983)#Closing]] 00:01:17
 
 [[Common Sources: Raiders of Galaxy (1982)#Robo tow]] 00:00:34
 
