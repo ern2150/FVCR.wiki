@@ -72,12 +72,16 @@ Contents
 
 [[Common Sources: Ninja Operation 3 - Licensed to Terminate (1987)#Engineer Death]] 1:00
 
+[Stan Hansen vs Motoshi Okuma til 4:51](https://youtu.be/xYXD5UzqUoo) (source missing "title" card) 5:20 (!)
+
+[[Common Sources: Himitsu Sentai Gorenger (1975)#Green Gas]] 24s
+
+[[Common Sources: Ninja Force of Assassins (1988)#Sand Trick]] 36s
+
+[[Common Sources: Maskman (1987)#Introducing Red Mask]] 14s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[beginning of Stan v Motoshi](https://www.instagram.com/p/CLHiXSbBW8O/?igshid=1rl0w7kw0j69x) | [Stan Hansen vs Motoshi Okuma til 4:51](https://youtu.be/xYXD5UzqUoo) | [AJPW All-Stars - Stan Hansen Sunrise](https://www.youtube.com/watch?v=FfMTVG3Ii8M&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=19) | video source missing "45" title card  
-| | [[Common Sources: Himitsu Sentai Gorenger (1975)#Green Gas]]
-|  | [[Common Sources: Ninja Force of Assassins (1988)#Sand Trick]]
-|  | [[Common Sources: Maskman (1987)#Introducing Red Mask]]  
 [yellow ninja exploding rainbow beans](https://www.instagram.com/p/CLPiykkhQU9/?igshid=10byihq7j1ydb) | [Ninja Demon Massacre at 51:22](https://youtu.be/BsXrzeYJlic?t=3082) | | ends up with distressingly wet mask  
 |  | [[Vortex#INDY 500]]
 |  | [[Common Sources: Ultimate Ninja (1986)#Stuart doll]]
