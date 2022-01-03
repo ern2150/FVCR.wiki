@@ -55,7 +55,7 @@ Screenshots | Video Source | Music Source | Notes
 [Ephemeral Thames](https://www.instagram.com/p/CMxg2CbhfMX/) | [Thames Video Collection logo at 0:15](https://youtu.be/oKzcBgJ1qEg?t=14)
 [rainbow](https://www.instagram.com/p/CMxg92lBmgQ/) | [Thames Rainbow intro 1973](https://youtu.be/j6KxYyJPees)
 |  | [[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]]   
-[Bush murder party](https://www.instagram.com/p/CMxhSa_BBAL/) | [Ninja Demon’s Massacre at 73:43](https://youtu.be/BsXrzeYJlic?t=4423) | [Danupoul Kaewkarn - The Gift (ของขวัญ)](https://www.youtube.com/watch?v=vHjr5tzv_R8)
+|  | [[Common Sources: Ninja Demon's Massacre (1988)#The Gift]]
 |  | [[Vortex#2YL8RHK]] |  
 |  | [[Vortex#HONG KONG]] ​|  
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]]
