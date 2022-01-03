@@ -52,9 +52,10 @@ Contents
 
 [Stan Hansen vs Motoshi Okuma at 4:51](https://youtu.be/xYXD5UzqUoo?t=291) / [AJPW All-Stars - Stan Hansen Sunrise](https://www.youtube.com/watch?v=FfMTVG3Ii8M&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=19) 18s
 
+[Tokyo Dome Sentai Show Summer Vacation 1992 ad](https://youtu.be/12Dbb90BPDs?t=18) 9s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[tokyo dome sentai shows look bonkers](https://www.instagram.com/p/CLM9rB9he9j/?igshid=1elxm1spyp6jj) | [Tokyo Dome Sentai Show Summer Vacation 1992 ad](https://youtu.be/12Dbb90BPDs?t=18) |  
 [Mike Abbott in a Filmark instead of IFD](https://www.instagram.com/p/CLFqhQTBgP_/?igshid=g5vuy4d8gxfl) | [Death Code Ninja at 4:00](https://youtu.be/iZlbUJuSOdY?t=240) |  
 | [Projector room review](https://www.instagram.com/p/CKKxOZzB2Ro) | ? | ? | Cut off before she speaks unlike [Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751476906) |
 [tokyo dome sentai shows look bonkers](https://www.instagram.com/p/CLM9wJoB87S/?igshid=b1f6j9b17xjh) | [Tokyo Dome Sentai Show Winter Vacation at 2:30](https://youtu.be/P_if4LolQGA?t=150) |  
