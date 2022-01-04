@@ -21,16 +21,24 @@ Contents:
 
 [[Common Sources: National#Vortex EZ Movie]] 29s
 
+[JOKR-TV 19870404 at +3:30](https://archive.org/details/jpcm37_87?start=210) Yamaha JOG ad 31s
+
+[TBS art] (continues from previous source) 19s
+
+[slates] (continues from previous source) 20s
+
+[previews] (continues from previous source) 39s
+
+[hightop vhs ad] (skips ahead to 6:25) 15s
+
+[miso claymation ad] (skips ahead to 7:22) 15s
+
+[perma hair ad] (continues from previous source) 15s
+
+[fruit up ad] (continues from previous source) 15s 
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-Yamaha JOG | [JOKR-TV 19870404 at +3:30](https://archive.org/details/jpcm37_87?start=210)
-TBS art  | (continues from previous source)
-slates | (continues from previous source)
-previews | (continues from previous source)
-hightop | (skips ahead to 6:25)
-veg claymation miso | (skips ahead to 7:22)
-perma hair | (continues from previous source)
-fruit up | (continues from previous source)
 Spiderman: Cockroach Boy | [Common Sources: Spiderman (1978)#Wall Crawler](https://github.com/ern2150/FVCR/wiki/Common-Sources:-Spiderman-(1978)#wall-crawler)
 Toshiba CORE | [Toshiba CORE ad](https://youtu.be/KeEcqF8sOp0)
 Atari BOB | [Atari Jaguar "The Cave" at 1:13](https://youtu.be/N-NBFaNSDYs?t=73)
