@@ -5,3 +5,13 @@ Episode 19900805
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 | [VIDEWO](https://www.instagram.com/p/CKcat7dhMaT/?igshid=1iz8s2dzgwbgw) | [MegaKidsTV episode 19900805 at 4:13](https://youtu.be/1sySLj8MTg8?t=253) | [LINDBERG - Rush Life](https://open.spotify.com/track/2Dn1N4ZXHjrH5mVOS5EHCS?si=LfiNkhuuR7W3g4ndA6Lx5A) | 
+
+### SEGA DARWIN
+### After Burner
+### Psyoblade
+### COLVMNS
+### Cyberball
+### 19900805 8:50 00:20:34
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+MegaKidsTV 8:50 | [MegaKidsTV episode 19900805 at 20:34](https://youtu.be/1sySLj8MTg8?t=1234)
