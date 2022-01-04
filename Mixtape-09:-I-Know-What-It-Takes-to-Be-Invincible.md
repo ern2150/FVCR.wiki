@@ -47,9 +47,10 @@ Contents:
 
 [My Pet Monster VHS at +6:06](https://youtu.be/sm8Ll1dmoDk?t=426) 39s
 
+[[Common Sources: Ninja Commandments (1987)#Sex before marriage]] 1:25
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-IFD ninja commandments | [Ninja Commandments at 00:16](https://youtu.be/gaT6a9p5eFk?t=15) | [Dif Juz - Mi](https://youtu.be/PsiE1Jk06gk) |
 megaforce commercial | [Wide Show 11pm Time Gang 19820706 at +14:34](https://archive.org/details/wideshow11pm_JOAX-TV_7-6-82?start=874)
 TIME GANG nukes | (skips ahead to 34:19)
 Commercial block  walkman shoes | (skips ahead to 38:26)
