@@ -89,9 +89,10 @@ Contents:
 
 [[Common Sources: Ninja Terminator (1985)#peekaboo]] 1:51
 
+[[Common Sources: MegaKidsTV#SEGA ESWAT]] 1:04
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-MegaKidsTV 8:30 | [MegaKidsTV episode 19900715 at 0:50](https://youtu.be/W9V36X-ETrk?t=50)
  slaps | [Antonio Inoki slaps everyone](https://youtu.be/2Lw8_AKZW6I)
 Jushin Liger v Crab | [Thunder Liger vs Gran Naniwa 30 min 95](https://www.youtube.com/watch?v=OfHyRtAwfm4)
 IFD ninja phantom heroes | [Ninja Phantom Heroes at 7:11](https://youtu.be/6pD_UqU4FaI?t=431)
