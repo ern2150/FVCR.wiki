@@ -253,6 +253,12 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 |-------------|--------------|--------------|-------|
 [fat wife](https://www.instagram.com/p/CLD1JrHhri0/) | [Stan Hansen Promo at +1:22](https://youtu.be/i5UQbsAVNl0?t=82)
 
+### Sunrise
+#### AJPW Hansen vs Okuma 00:04:51 
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [hansen wins](https://www.instagram.com/p/CLDlC8Mh_t3/) | [Stan Hansen vs Motoshi Okuma at 4:51](https://youtu.be/xYXD5UzqUoo?t=291) | [AJPW All-Stars - Stan Hansen Sunrise](https://www.youtube.com/watch?v=FfMTVG3Ii8M&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=19)
+
 ### PROJECTOR
 #### TOMATO TOWER MOMOYA
 | Screenshots | Video Source | Music Source | Notes |
