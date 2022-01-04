@@ -59,9 +59,10 @@ Contents:
 
 [[Common Sources: Ninja Commandments (1987)#Adam killed Master]] 1:29
 
+[[Common Sources: Salamander OVA (1988)#brain stage]] 2:07
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-Salamander credits ep 2 | [Brain stage](https://github.com/ern2150/FVCR/wiki/Common-Sources:-Salamander-OVA-(1988)#brain-stage)
 Zoomby | [Dawn of the Dead review on Japanese tv](https://archive.org/details/JPDawnoftheDead1978Partial)
 IFD ninja commandments | [Ninja Commandments at 83:52](https://youtu.be/gaT6a9p5eFk?t=5032)
 Eagle baseball | [Sam the Olympic Eagle ep ? end credits at 22:47](https://youtu.be/-ra_dAHKTH0?t=1367) | [end theme](https://www.youtube.com/watch?v=keLJRcGilxM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=355)
