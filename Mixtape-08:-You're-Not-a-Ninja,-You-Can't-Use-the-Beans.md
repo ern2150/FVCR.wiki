@@ -50,7 +50,7 @@ Contents
 
 [[Vortex#Fat Wife and Nine Kids]] 1:04
 
-[Stan Hansen vs Motoshi Okuma at 4:51](https://youtu.be/xYXD5UzqUoo?t=291) / [AJPW All-Stars - Stan Hansen Sunrise](https://www.youtube.com/watch?v=FfMTVG3Ii8M&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=19) 18s
+[[Vortex#Sunrise]] 18s
 
 [Tokyo Dome Sentai Show Summer Vacation 1992 ad](https://youtu.be/12Dbb90BPDs?t=18) 9s
 
