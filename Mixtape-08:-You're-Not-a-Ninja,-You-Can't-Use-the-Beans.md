@@ -48,7 +48,7 @@ Contents
 
 [[Common Sources: Ninja USA (1985)#Why Are You Playing Heroes]] 1:40
 
-[Stan Hansen "Fat wife and nine kids" promo at 1:22](https://youtu.be/i5UQbsAVNl0?t=82) 1:04
+[[Vortex#Fat Wife and Nine Kids]] 1:04
 
 [Stan Hansen vs Motoshi Okuma at 4:51](https://youtu.be/xYXD5UzqUoo?t=291) / [AJPW All-Stars - Stan Hansen Sunrise](https://www.youtube.com/watch?v=FfMTVG3Ii8M&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=19) 18s
 
