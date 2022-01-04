@@ -43,8 +43,8 @@ Red target practice | [Fatal Command opening](https://youtu.be/5BqfqczQ8Vc) | â€
 Trippy poses | [Yoga Moves with Alan Finger at 00:56](https://youtu.be/mZOJ2SMPovk?t=56) | | TITLE DROP
 |  | [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Hanuman Theme]]
 |  | [[Vortex#Seaside]] | | INTERRUPTED
-Failed Car transaction becomes motorcycle stunt show then knife fight | [Ninja Phantom Heroes at 57:37](https://youtu.be/6pD_UqU4FaI?t=3457)
-Seaside in the Twilight continues | (ibid)
+|  | [[Common Sources: Ninja Phantom Heroes (1987)#Transaction failed]]
+|  | Seaside in the Twilight continues | (ibid)
 |  | [[Common Sources: Ninja Demon's Massacre (1988)#Blonde Stu]]
 Cyberjackin | [Virtual Assassin at 23:03](https://youtu.be/XHWxHg1rqSY?t=1383)
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
