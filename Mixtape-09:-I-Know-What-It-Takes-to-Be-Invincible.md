@@ -97,9 +97,10 @@ Contents:
 
 [[Common Sources: Ninja Phantom Heroes (1987)#Playground]] 46s
 
+[[Common Sources: Mission Thunderbolt (1983)#credits]] 1:10
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-IFD Mission Thunderbolt credits | [Mission Thunderbolt at 2:09](https://github.com/ern2150/FVCR/wiki/Common-Sources:-Mission-Thunderbolt-(1983)#credits)
 Kamen Rider Blood Toad monster | [Kamen Rider ep 34 at 9:21](https://archive.org/details/01KamenRider34/01+-+Kamen+Rider+34.mp4?start=561)
 IFD ninja destroyer | [Ninja Destroyer at 77:56](https://youtu.be/Hje47o0v2T8?t=4676)
 Ultraman Balls | [Blood-sucking eh](https://github.com/ern2150/FVCR/wiki/Common-Sources:-Ultraman-80-(1980)#credits)
