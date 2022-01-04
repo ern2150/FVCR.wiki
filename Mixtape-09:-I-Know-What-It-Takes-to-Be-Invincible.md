@@ -9,12 +9,20 @@ Other broadcasts: 20191222?, 20200109?, 20200227, 20200419, 20200707, 20200927
 
 Contents:
 ---------
+[[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 23s
+
+[[Vortex#Original]] 26s
+
+[[Common Sources: MegaKidsTV#Vortex VIDEWO]] 11s
+
+[[Common Sources: Ocean Shores#Vortex Ocean Wave]] 31s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]] 1:05
+
+[[Common Sources: National#Vortex EZ Movie]] 29s
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-| [FOR-BIDDEN](https://www.instagram.com/p/CKcZ4CVhr6R/?igshid=vwh89jlxfuq7) | [Ocean Shores Copyright](https://youtu.be/E7R11S-LjlM?t=88) | Voiceover description | 
-|  | [Vortex#original](https://github.com/ern2150/FVCR/wiki/Vortex#original) | 
-| [Harry Look](https://www.instagram.com/p/CKKZUo7B6iw) | [Ninja Terminator at 73:08](https://youtu.be/wQW0_rBq5RQ?t=4388) | [Steve Hillage - Crystal City](https://www.youtube.com/watch?v=WwSfPSoubIE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=34) | [Notes from Mixtape 11](https://github.com/ern2150/FVCR/issues/6#issuecomment-758284119) 1. |
-| [EZ Movie](https://www.instagram.com/p/CKKZeSmhBZD) | [National EZ Movie til 0:30](https://www.youtube.com/watch?v=_bZYsYmowdQ) | ? | [It even plays pre-recorded tapes!](https://github.com/ern2150/FVCR/issues/6#issuecomment-758881472) |
 Yamaha JOG | [JOKR-TV 19870404 at +3:30](https://archive.org/details/jpcm37_87?start=210)
 TBS art  | (continues from previous source)
 slates | (continues from previous source)
