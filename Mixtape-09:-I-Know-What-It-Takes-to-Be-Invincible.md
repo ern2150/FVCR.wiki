@@ -37,12 +37,18 @@ Contents:
 
 [fruit up ad] (continues from previous source) 15s 
 
+[[Common Sources: Spiderman (1978)#Wall Crawler]] 1:33
+
+[JOCX sunset (NOT twilight) signoff](https://archive.org/details/1989_1_13_Fuji_TV_Sea_Idents_January_1989) 44s
+
+[Toshiba CORE ad](https://youtu.be/KeEcqF8sOp0) 30s
+
+[Atari Jaguar "The Cave" at 1:13](https://youtu.be/N-NBFaNSDYs?t=73) feat. BOB 2:40
+
+[My Pet Monster VHS at +6:06](https://youtu.be/sm8Ll1dmoDk?t=426) 39s
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-Spiderman: Cockroach Boy | [Common Sources: Spiderman (1978)#Wall Crawler](https://github.com/ern2150/FVCR/wiki/Common-Sources:-Spiderman-(1978)#wall-crawler)
-Toshiba CORE | [Toshiba CORE ad](https://youtu.be/KeEcqF8sOp0)
-Atari BOB | [Atari Jaguar "The Cave" at 1:13](https://youtu.be/N-NBFaNSDYs?t=73)
-My pet monster | [My Pet Monster VHS at +6:06](https://youtu.be/sm8Ll1dmoDk?t=426)
 IFD ninja commandments | [Ninja Commandments at 00:16](https://youtu.be/gaT6a9p5eFk?t=15) | [Dif Juz - Mi](https://youtu.be/PsiE1Jk06gk) |
 megaforce commercial | [Wide Show 11pm Time Gang 19820706 at +14:34](https://archive.org/details/wideshow11pm_JOAX-TV_7-6-82?start=874)
 TIME GANG nukes | (skips ahead to 34:19)
