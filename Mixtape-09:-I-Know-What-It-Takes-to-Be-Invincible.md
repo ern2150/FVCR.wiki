@@ -49,13 +49,18 @@ Contents:
 
 [[Common Sources: Ninja Commandments (1987)#Sex before marriage]] 1:25
 
+[Wide Show 11pm Time Gang 19820706 at +14:34](https://archive.org/details/wideshow11pm_JOAX-TV_7-6-82?start=874) Megaforce "ooo-dah" ad 14s
+
+[Time Gang nukes] (skips ahead to 34:19) 59s
+
+[walkman shoes ad] (skips ahead to 38:26) 14s
+
+[kin-kan salve ad] (continues from previous source) 15s
+
+[[Common Sources: Ninja Commandments (1987)#Adam killed Master]] 1:29
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-megaforce commercial | [Wide Show 11pm Time Gang 19820706 at +14:34](https://archive.org/details/wideshow11pm_JOAX-TV_7-6-82?start=874)
-TIME GANG nukes | (skips ahead to 34:19)
-Commercial block  walkman shoes | (skips ahead to 38:26)
-Commercial block  kin-kan salve | (continues from previous source)
-IFD ninja commandments | [Ninja Commandments at 24:01](https://youtu.be/gaT6a9p5eFk?t=1441)
 Salamander credits ep 2 | [Brain stage](https://github.com/ern2150/FVCR/wiki/Common-Sources:-Salamander-OVA-(1988)#brain-stage)
 Zoomby | [Dawn of the Dead review on Japanese tv](https://archive.org/details/JPDawnoftheDead1978Partial)
 IFD ninja commandments | [Ninja Commandments at 83:52](https://youtu.be/gaT6a9p5eFk?t=5032)
