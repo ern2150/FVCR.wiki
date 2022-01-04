@@ -67,7 +67,7 @@ Contents:
 
 [Sam the Olympic Eagle ep 49 end credits at 22:47](https://youtu.be/-ra_dAHKTH0?t=1367) / [Eagles - Hashire! Goin' Boy](https://www.youtube.com/watch?v=keLJRcGilxM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=355) 1:28
 
-[[Vortex#Fat Wife and Nine Kids]] (starts 38s late) 37s
+[[Vortex#Fat Wife and Nine Kids]] (starts 38s late) feat. Stan Hansen 37s
 
 [[Vortex#Sunrise]] 18s
 
