@@ -83,11 +83,14 @@ Contents:
 
 [[Common Sources: Undefeatable (1993)#Chain swap]] 4:55
 
+[JOKR-TV 198704?? at +3:50](https://archive.org/details/jpcm36_April1987?start=230) Electronics ad 25s
+
+[TV Science Report NEC] (skips ahead to 5:15) 59s
+
+[[Common Sources: Ninja Terminator (1985)#peekaboo]] 1:51
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-Commercial block | [JOKR-TV 19870404 at 3:50](https://archive.org/details/jpcm36_April1987?start=230)
-TV Science Report NEC | (same as previous, skips to 5:15)
-IFD peekaboo shuriken | [Peekaboo](https://github.com/ern2150/FVCR/wiki/Common-Sources:-Ninja-Terminator-(1985)#peekaboo)
 MegaKidsTV 8:30 | [MegaKidsTV episode 19900715 at 0:50](https://youtu.be/W9V36X-ETrk?t=50)
  slaps | [Antonio Inoki slaps everyone](https://youtu.be/2Lw8_AKZW6I)
 Jushin Liger v Crab | [Thunder Liger vs Gran Naniwa 30 min 95](https://www.youtube.com/watch?v=OfHyRtAwfm4)
