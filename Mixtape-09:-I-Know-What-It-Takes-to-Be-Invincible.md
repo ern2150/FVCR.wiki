@@ -91,10 +91,12 @@ Contents:
 
 [[Common Sources: MegaKidsTV#SEGA ESWAT]] 1:04
 
+[Antonio Inoki slaps everyone](https://youtu.be/2Lw8_AKZW6I) 35s
+
+[Thunder Liger vs Gran Naniwa 30 min 95](https://www.youtube.com/watch?v=OfHyRtAwfm4) 11:54 (!)
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
- slaps | [Antonio Inoki slaps everyone](https://youtu.be/2Lw8_AKZW6I)
-Jushin Liger v Crab | [Thunder Liger vs Gran Naniwa 30 min 95](https://www.youtube.com/watch?v=OfHyRtAwfm4)
 IFD ninja phantom heroes | [Ninja Phantom Heroes at 7:11](https://youtu.be/6pD_UqU4FaI?t=431)
 IFD Mission Thunderbolt credits | [Mission Thunderbolt at 2:09](https://github.com/ern2150/FVCR/wiki/Common-Sources:-Mission-Thunderbolt-(1983)#credits)
 Kamen Rider Blood Toad monster | [Kamen Rider ep 34 at 9:21](https://archive.org/details/01KamenRider34/01+-+Kamen+Rider+34.mp4?start=561)
