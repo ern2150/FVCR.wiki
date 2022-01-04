@@ -48,7 +48,7 @@ Contents
 
 [[Common Sources: Ninja USA (1985)#Why Are You Playing Heroes]] 1:40
 
-[[Vortex#Fat Wife and Nine Kids]] 1:04
+[[Vortex#Fat Wife and Nine Kids]] feat. Stan Hansen 1:04
 
 [[Vortex#Sunrise]] 18s
 
