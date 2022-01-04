@@ -67,9 +67,12 @@ Contents:
 
 [Sam the Olympic Eagle ep 49 end credits at 22:47](https://youtu.be/-ra_dAHKTH0?t=1367) / [Eagles - Hashire! Goin' Boy](https://www.youtube.com/watch?v=keLJRcGilxM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=355) 1:28
 
+[[Vortex#Fat Wife and Nine Kids]] (starts 38s late) 37s
+
+[[Vortex#Sunrise]] 18s
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-| [Stan: "FAT WIFE AND NINE KIDS"](https://www.instagram.com/p/CLDkg88hJJe/?igshid=188yyj1dw5id4) | [Stan Hansen promo at 0:43](https://m.youtube.com/watch?v=i5UQbsAVNl0) |
 toupee mishap Aderans (same source as JOG) | [JOKR-TV 19870404 at 11:07](https://archive.org/details/jpcm37_87?start=667)
 MegaKidsTV 8:50 | [MegaKidsTV episode 19900805 at 20:34](https://youtu.be/1sySLj8MTg8?t=1234)
 karaoke For your eyes only | [For Your Eyes Only (Karaoke Hell)](https://www.youtube.com/watch?v=qHkSsYtw5CQ)
