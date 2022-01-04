@@ -5,3 +5,10 @@ AKA Ninja Empire (one of many)
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 IFD ninja phantom heroes | [Ninja Phantom Heroes at 7:11](https://youtu.be/6pD_UqU4FaI?t=431)
+
+
+### Transaction failed
+#### Ninja Phantom Heroes 00:57:37
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+Failed Car transaction becomes motorcycle stunt show then knife fight | [Ninja Phantom Heroes at 57:37](https://youtu.be/6pD_UqU4FaI?t=3457)
