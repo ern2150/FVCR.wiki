@@ -71,10 +71,12 @@ Contents:
 
 [[Vortex#Sunrise]] 18s
 
+[JOKR-TV 19870404 at 11:07](https://archive.org/details/jpcm37_87?start=667) Aderans toupee ad 14s
+
+[[Common Sources: MegaKidsTV#SEGA DARWIN]] 2:02
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-toupee mishap Aderans (same source as JOG) | [JOKR-TV 19870404 at 11:07](https://archive.org/details/jpcm37_87?start=667)
-MegaKidsTV 8:50 | [MegaKidsTV episode 19900805 at 20:34](https://youtu.be/1sySLj8MTg8?t=1234)
 karaoke For your eyes only | [For Your Eyes Only (Karaoke Hell)](https://www.youtube.com/watch?v=qHkSsYtw5CQ)
 IFD hitman the cobra | [Hitman the Cobra at 83:44](https://youtu.be/SNvkO6LKJT4?t=5024)
 Photoshop | [The Best of Photoshop at 78:51](https://archive.org/details/TheBestOfPhotoshop4.0?start=4731)
