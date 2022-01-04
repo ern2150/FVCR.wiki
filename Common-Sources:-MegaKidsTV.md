@@ -1,4 +1,8 @@
-Episode 19900805
+### SEGA ESWAT
+### 19900715 8:30 00:00:50
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+MegaKidsTV 8:30 | [MegaKidsTV episode 19900715 at 0:50](https://youtu.be/W9V36X-ETrk?t=50)
 
 ### Vortex VIDEWO
 ### 19900805 8:34 00:04:13
@@ -15,3 +19,4 @@ Episode 19900805
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 MegaKidsTV 8:50 | [MegaKidsTV episode 19900805 at 20:34](https://youtu.be/1sySLj8MTg8?t=1234)
+
