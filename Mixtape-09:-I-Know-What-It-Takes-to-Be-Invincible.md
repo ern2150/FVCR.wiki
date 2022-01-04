@@ -95,9 +95,10 @@ Contents:
 
 [Thunder Liger vs Gran Naniwa 30 min 95](https://www.youtube.com/watch?v=OfHyRtAwfm4) 11:54 (!)
 
+[[Common Sources: Ninja Phantom Heroes (1987)#Playground]] 46s
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-IFD ninja phantom heroes | [Ninja Phantom Heroes at 7:11](https://youtu.be/6pD_UqU4FaI?t=431)
 IFD Mission Thunderbolt credits | [Mission Thunderbolt at 2:09](https://github.com/ern2150/FVCR/wiki/Common-Sources:-Mission-Thunderbolt-(1983)#credits)
 Kamen Rider Blood Toad monster | [Kamen Rider ep 34 at 9:21](https://archive.org/details/01KamenRider34/01+-+Kamen+Rider+34.mp4?start=561)
 IFD ninja destroyer | [Ninja Destroyer at 77:56](https://youtu.be/Hje47o0v2T8?t=4676)
