@@ -247,6 +247,12 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 |-------------|--------------|--------------|-------|
 | [Satanic Calendar brief](https://www.instagram.com/p/CKKqXWEh5il) | [Law Enforcement Guide to Satanic Cults at 48:15](https://youtu.be/IfkLxurd1ME?t=2895) |
 
+### Fat Wife and Nine Kids
+#### Stan Hansen Promo 00:01:22 
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+[fat wife](https://www.instagram.com/p/CLD1JrHhri0/) | [Stan Hansen Promo at +1:22](https://youtu.be/i5UQbsAVNl0?t=82)
+
 ### PROJECTOR
 #### TOMATO TOWER MOMOYA
 | Screenshots | Video Source | Music Source | Notes |
