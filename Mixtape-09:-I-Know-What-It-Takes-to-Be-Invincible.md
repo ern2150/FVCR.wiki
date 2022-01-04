@@ -61,10 +61,12 @@ Contents:
 
 [[Common Sources: Salamander OVA (1988)#brain stage]] 2:07
 
+[Dawn of the Dead review on Japanese tv](https://archive.org/details/JPDawnoftheDead1978Partial) 2:18
+
+[[Common Sources: Ninja Commandments (1987)#Gordon v Hotdog]] 3:14
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-Zoomby | [Dawn of the Dead review on Japanese tv](https://archive.org/details/JPDawnoftheDead1978Partial)
-IFD ninja commandments | [Ninja Commandments at 83:52](https://youtu.be/gaT6a9p5eFk?t=5032)
 Eagle baseball | [Sam the Olympic Eagle ep ? end credits at 22:47](https://youtu.be/-ra_dAHKTH0?t=1367) | [end theme](https://www.youtube.com/watch?v=keLJRcGilxM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=355)
 | [Stan: "FAT WIFE AND NINE KIDS"](https://www.instagram.com/p/CLDkg88hJJe/?igshid=188yyj1dw5id4) | [Stan Hansen promo at 0:43](https://m.youtube.com/watch?v=i5UQbsAVNl0) |
 toupee mishap Aderans (same source as JOG) | [JOKR-TV 19870404 at 11:07](https://archive.org/details/jpcm37_87?start=667)
