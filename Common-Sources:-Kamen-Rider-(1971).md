@@ -1,3 +1,15 @@
+### Episode 34
+
+### Blood Toad
+### Velma
+#### Kamen Rider Ep 34 00:09:21
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+Kamen Rider Blood Toad monster | [Kamen Rider ep 34 at 9:21](https://archive.org/details/01KamenRider34/01+-+Kamen+Rider+34.mp4?start=561)
+
+
+### Episode 82
+
 ### Jellyfish Wolf
 ### Kurage Wolf
 ### Icing Werewolf
