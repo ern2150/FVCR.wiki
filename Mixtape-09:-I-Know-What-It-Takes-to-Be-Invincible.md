@@ -123,10 +123,12 @@ Contents:
 
 [[Vortex#22]] 13s
 
+[[Common Sources: Fatal Command (1986)#Creek battle]] 6:22
+
+[[Vortex#Seaside]] 16s
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-IFD Fatal command creek | [Fatal Command at 83:14](https://youtu.be/5BqfqczQ8Vc?t=4994) | [skitso](https://www.youtube.com/watch?v=NM8HJdCX1Es) 
-SEASIDE | [Vortex#Seaside](https://github.com/ern2150/FVCR/wiki/Vortex#seaside)
 IFD Thundering Ninja / Conquista del Mundo | [Ambush Stu](https://github.com/ern2150/FVCR/wiki/Common-Sources:-Thundering-Ninja-(1986)#ambush-stu)
 Kamen Rider Idol's Poison Fangs | [Kamen Rider Black ep 39 at 1:32](https://archive.org/details/699FPJPSIVW6PFIIQUUAD?start=92)
 IFD Ninja In Action | [Ninja In Action at 81:24](https://youtu.be/1QJTlLuai0I?t=4884)
