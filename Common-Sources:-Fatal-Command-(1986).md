@@ -1,3 +1,11 @@
+
+### Seemple
+### Opening
+#### Fatal Command 00:00:00
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+Red target practice | [Fatal Command opening](https://youtu.be/5BqfqczQ8Vc) | “seemple”
+
 ### Creek battle
 #### Fatal Command 01:23:14
 Screenshot | Video Source | Music Source(s) | Notes
