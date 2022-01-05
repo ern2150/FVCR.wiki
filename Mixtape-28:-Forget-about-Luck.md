@@ -68,7 +68,7 @@ Version 20200423 (Archive) Length: 01:08:50, contents:
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [reacts](https://youtu.be/0wuMrjnLMdE?t=6) | ibid | Y'know from the billiards thing earlier |
 |  | [[Common Sources: Thundering Ninja (1986)#Betrayal by buyer]]
 | [Strange Realm strength](https://www.instagram.com/p/CKkQhKVhQj7/?igshid=1j831r6jekp0m) | [[Common Sources: Space Sheriff Shaider (1984)#Stronger in the Strange Realm]] |
-| [Bottom Gap (Mike Abbott) storms the gate](https://www.instagram.com/p/CKkRjI9hrpp/?igshid=4xt32o28cur7) | [Rage of a Ninja at 83:55](https://archive.org/details/godfreyhoninjacollectionpart6/rage+of+the+ninja.avi?start=5035) |
+|  | [[Common Sources: Rage of a Ninja (1988)#Storm the gate]]
 | 10y l8r |
 |  | [[Common Sources: Official Exterminator 4 - Goddess Mission (1988)#Mike Scream Floats]]
 |  | [[Vortex#Seaside]]
