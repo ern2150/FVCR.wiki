@@ -109,9 +109,10 @@ Contents:
 
 [[Common Sources: Robowar (1988)#End Credits]] 35s
 
+[Regno ad](https://www.youtube.com/watch?v=QFY6Kbp7eak), [alt source](https://archive.org/details/JPCM15?start=677) / [Alan Parsons Project - Time at 2:19](https://youtu.be/zhRzORqNa0E?t=139) "Great buns, Regno" 26s
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-Regno ad | [Regno](https://www.youtube.com/watch?v=QFY6Kbp7eak)
 RO-BOXER | [Rings Untouchable at 82:21](https://youtu.be/GoiS6oQPfTw?t=4941)
 Anime initial D commercial, tsuburaya snowboards, weird cartoon ad | [Initial D commercials at 2:37](https://archive.org/details/initialdcms?start=157)
 IFD knife juggler blood mission | [Angel's Blood Mission at 65:17](https://youtu.be/oWxm2Nuwya4?t=3917)
