@@ -101,9 +101,10 @@ Contents:
 
 [[Common Sources: Kamen Rider (1971)#Blood Toad]] 2:22
 
+[[Common Sources: Ninja Destroyer (1986)#Baron v Stu]] 5:08
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-IFD ninja destroyer | [Ninja Destroyer at 77:56](https://youtu.be/Hje47o0v2T8?t=4676)
 Ultraman Balls | [Blood-sucking eh](https://github.com/ern2150/FVCR/wiki/Common-Sources:-Ultraman-80-(1980)#credits)
 IFD royal warriors | [Royal Warriors at 0:29](https://youtu.be/QJAoIskM0RY?t=29)
 ROBOWAR | [Robowar at 88:39](https://youtu.be/n973Nxqb5Ts?t=5319)
