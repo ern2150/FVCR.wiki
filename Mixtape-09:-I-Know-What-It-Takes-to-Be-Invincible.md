@@ -135,9 +135,11 @@ Contents:
 
 [[Vortex#PROJECTOR]] 16s
 
+[[Common Sources: Rage of a Ninja (1988)#Handbook]] 2:09
+
+[[Common Sources: BMX-Plus - Freestyle's Raddest Tricks (1985)#HI TORQUE]] 13s
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-IFD Rage of a Ninja | [Rage of a Ninja at 0:29](https://youtu.be/Ou9gsMfp46k?t=29)
-HI-TORQUE | [Freestyle's Raddest Tricks](https://github.com/ern2150/FVCR/wiki/Common-Sources:-BMX-Plus---Freestyle's-Raddest-Tricks-(1985)#hi-torque)
 IFD Rage of a Ninja | [Rage of a Ninja at 86:12](https://youtu.be/Ou9gsMfp46k?t=5172)
 BERL | 
