@@ -137,7 +137,7 @@ Contents:
 
 [[Vortex#PROJECTOR]] 16s
 
-[[Common Sources: Rage of a Ninja (1988)#Handbook]] 2:09
+[[Common Sources: Rage of a Ninja (1988)#I Know What It Takes to Be Invincible]] TITLE DROP 2:09
 
 [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI TORQUE]] 13s
 
