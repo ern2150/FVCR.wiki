@@ -63,7 +63,7 @@ Contents:
 
 [[Common Sources: Salamander OVA (1988)#brain stage]] 2:07
 
-[Dawn of the Dead review on Japanese tv](https://archive.org/details/JPDawnoftheDead1978Partial) 2:18
+[Dawn of the Dead review on Japanese tv](https://archive.org/details/JPDawnoftheDead1978Partial) "Zoomby" 2:18
 
 [[Common Sources: Ninja Commandments (1987)#Gordon v Hotdog]] 3:14
 
