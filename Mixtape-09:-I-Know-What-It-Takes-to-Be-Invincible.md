@@ -111,10 +111,16 @@ Contents:
 
 [Regno ad](https://www.youtube.com/watch?v=QFY6Kbp7eak), [alt source](https://archive.org/details/JPCM15?start=677) / [Alan Parsons Project - Time at 2:19](https://youtu.be/zhRzORqNa0E?t=139) "Great buns, Regno" 26s
 
+[Rings Untouchable at 82:21](https://youtu.be/GoiS6oQPfTw?t=4941) 2:00
+
+[Initial D teaser at +2:37](https://archive.org/details/initialdcms?start=157) 14s
+
+[tsuburaya snowboards ad] (continues from previous source) / [20th Century - ??] 30s
+
+[I Can't Do That reality show cartoony promo] (continues from previous source) 15s
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-RO-BOXER | [Rings Untouchable at 82:21](https://youtu.be/GoiS6oQPfTw?t=4941)
-Anime initial D commercial, tsuburaya snowboards, weird cartoon ad | [Initial D commercials at 2:37](https://archive.org/details/initialdcms?start=157)
 IFD knife juggler blood mission | [Angel's Blood Mission at 65:17](https://youtu.be/oWxm2Nuwya4?t=3917)
 DOOT DOOT | 
 IFD Fatal command creek | [Fatal Command at 83:14](https://youtu.be/5BqfqczQ8Vc?t=4994) | [skitso](https://www.youtube.com/watch?v=NM8HJdCX1Es) 
