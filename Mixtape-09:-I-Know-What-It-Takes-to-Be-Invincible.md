@@ -119,10 +119,12 @@ Contents:
 
 [I Can't Do That reality show cartoony promo] (continues from previous source) 15s
 
+[Angel's Blood Mission at 65:17](https://youtu.be/oWxm2Nuwya4?t=3917) feat. knife juggler 2:03
+
+[[Vortex#22]] 13s
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-IFD knife juggler blood mission | [Angel's Blood Mission at 65:17](https://youtu.be/oWxm2Nuwya4?t=3917)
-DOOT DOOT | 
 IFD Fatal command creek | [Fatal Command at 83:14](https://youtu.be/5BqfqczQ8Vc?t=4994) | [skitso](https://www.youtube.com/watch?v=NM8HJdCX1Es) 
 SEASIDE | [Vortex#Seaside](https://github.com/ern2150/FVCR/wiki/Vortex#seaside)
 IFD Thundering Ninja / Conquista del Mundo | [Ambush Stu](https://github.com/ern2150/FVCR/wiki/Common-Sources:-Thundering-Ninja-(1986)#ambush-stu)
