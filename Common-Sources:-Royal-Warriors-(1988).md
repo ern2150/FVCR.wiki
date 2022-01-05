@@ -7,6 +7,11 @@ aka Ninja Operation 7 aka Hands of Death
 |-------------|--------------|--------------|-------|
 | | [Royal Warriors at 0:29](https://youtu.be/QJAoIskM0RY?t=29)
 
+### Map
+#### Royal Warriors 00:24:17
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+[purples plan map](https://www.instagram.com/p/CNLN9JbhEUu/) | [Royal Warriors at 24:17](https://youtu.be/QJAoIskM0RY?t=1457) |  
 
 ### Gordon v purple
 #### Royal Warriors 00:53:45
