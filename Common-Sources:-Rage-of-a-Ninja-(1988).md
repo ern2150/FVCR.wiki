@@ -2,16 +2,21 @@
 
 ### Handbook
 ### Yellow Mike
-#### Power of Ninjitsu 00:00:29
+#### Rage of a Ninja 00:00:29
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 mike demands handbook | [Rage of a Ninja at 0:29](https://youtu.be/Ou9gsMfp46k?t=29) | [Clan of Xymox - A Day](https://www.youtube.com/watch?v=x3fsh8JefvM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=279)
 
+### Storm the gate
+#### Rage of a Ninja 01:23:55
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [Bottom Gap (Mike Abbott) storms the gate](https://www.instagram.com/p/CKkRjI9hrpp/?igshid=4xt32o28cur7) | [Rage of a Ninja at 83:55](https://archive.org/download/godfreyhoninjacollectionpart6/rage%20of%20the%20ninja.mp4?start=5035) |
 
 ### Yellow v Purple
 ### Balls
 ### ExplodeEnd
-#### Power of Ninjitsu 01:26:12
+#### Rage of a Ninja 01:26:12
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 final showdown | [Rage of a Ninja at 86:12](https://youtu.be/Ou9gsMfp46k?t=5172)
