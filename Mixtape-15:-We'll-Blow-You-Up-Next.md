@@ -43,16 +43,16 @@ Screenshots | Video Source | Music Source | Notes
 [protracted spin...sit](https://www.instagram.com/p/CNLLSDohN_K/), [beard v brian](https://www.instagram.com/p/CNLLiSZBWxy/), [bike and/or die](https://www.instagram.com/p/CNLLuFWBLGE), [lady saves brian from pottymouth](https://www.instagram.com/p/CNLL-xlBnzW/), [die fluffy](https://www.instagram.com/p/CNLMIo5h5Or/) | Fatal Glory at ? | | all the same damn movie
 |  | [[Vortex#MY HERT]]
 [godzilla report sponsored by SEIYU](https://www.instagram.com/p/CNLMiwihDv3/) | [Godzilla Ad Block](https://youtu.be/H_q6TzBCtdA) |
-[purple v gordon place bets](https://www.instagram.com/p/CNLM0heBeom/) | [Royal Warriors at 53:45](https://youtu.be/QJAoIskM0RY?t=3225) |
+|  | [[Common Sources: Royal Warriors (1988)#Gordon v purple]]
 | [(22)](https://www.instagram.com/p/CKKqJMGhVfc) | [Science Show ep 22](https://archive.org/details/ScienceShow22) | ? | we sourced the bamboo! |
 [bamboo report continues briefly](https://www.instagram.com/p/CNLNbsHhpAF/) | continues from previous |
-[purples plan map](https://www.instagram.com/p/CNLN9JbhEUu/) | [Royal Warriors at 24:17](https://youtu.be/QJAoIskM0RY?t=1457) |  
+|  | [[Common Sources: Royal Warriors (1988)#Map]]
 [godzilla game](https://www.instagram.com/p/CNLONMwBz8D/), [JOMO](https://www.instagram.com/p/CNLOUJNBfd1/), [merch](https://www.instagram.com/p/CNLOomqBeGm/) | [Godzilla Ad Block at +0:58](https://youtu.be/H_q6TzBCtdA?t=58) | 
 [puffah](https://www.instagram.com/p/CNLOzpOBGyA) | [Agro’s Asthma Camp at 1:24](https://youtu.be/xsCZxXEswRU?t=84) | [Warner Chappell Music - Australian Frontier at 1:50](https://www.warnerchappellpm.com/track/MjYzNDgyNjctNjdmODBm/)
-[camo v abbott place bets](https://www.instagram.com/p/CNLPQ3ZBkl2/) | [Royal Warriors at 62:25](https://youtu.be/QJAoIskM0RY?t=3745) |
+|  | [[Common Sources: Royal Warriors (1988)#Camo Gordon meets Abbott]]
 |  | [[Common Sources: Gosei Sentai Dairanger (1993)#Five Star Squad]]
 [puppets love guitar](https://www.instagram.com/p/CNLVhWmBUhZ/) | [Tony's appearance on Pure Rock](https://www.youtube.com/watch?v=o77irg095bA) | Tony McAlpine - Tears of the Sahara 
-[abbott v gordon](https://www.instagram.com/p/CNLV9KnhdUQ/), [axe v chain](https://www.instagram.com/p/CNLWq-5BnfB/), [bomb backfires](https://www.instagram.com/p/CNLW58lBnfI/) | [Royal Warriors at 86:03](https://youtu.be/QJAoIskM0RY?t=5163) |
+|  | [[Common Sources: Royal Warriors (1988)#Gordon v Abbott]]
 |  | [[Vortex#INDY 500]]
 [mis-led by seller](https://www.instagram.com/p/CNLXiG4BkDG/), [missled by buyer](https://www.instagram.com/p/CNLXzCUh6HE/) | Fatal Glory at ? 
 |  | [[Common Sources: Dengeki Sentai Changeman (1985)#Low Poly Bazookad]]
