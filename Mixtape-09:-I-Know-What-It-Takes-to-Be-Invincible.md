@@ -105,9 +105,10 @@ Contents:
 
 [[Common Sources: Ultraman 80 (1980)#credits]] 1:09
 
+[[Common Sources: Royal Warriors (1988)#Kill Them]] 1:45
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-IFD royal warriors | [Royal Warriors at 0:29](https://youtu.be/QJAoIskM0RY?t=29)
 ROBOWAR | [Robowar at 88:39](https://youtu.be/n973Nxqb5Ts?t=5319)
 Regno ad | [Regno](https://www.youtube.com/watch?v=QFY6Kbp7eak)
 RO-BOXER | [Rings Untouchable at 82:21](https://youtu.be/GoiS6oQPfTw?t=4941)
