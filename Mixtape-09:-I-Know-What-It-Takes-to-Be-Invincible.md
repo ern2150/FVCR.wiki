@@ -129,9 +129,10 @@ Contents:
 
 [[Common Sources: Thundering Ninja (1986)#ambush stu]] 5:20
 
+[[Common Sources: Kamen Rider Black (1987)#yukos wonderland]] 32s
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-Kamen Rider Idol's Poison Fangs | [Kamen Rider Black ep 39 at 1:32](https://archive.org/details/699FPJPSIVW6PFIIQUUAD?start=92)
 IFD Ninja In Action | [Ninja In Action at 81:24](https://youtu.be/1QJTlLuai0I?t=4884)
 PROJECTOR TOWER | 
 IFD Rage of a Ninja | [Rage of a Ninja at 0:29](https://youtu.be/Ou9gsMfp46k?t=29)
