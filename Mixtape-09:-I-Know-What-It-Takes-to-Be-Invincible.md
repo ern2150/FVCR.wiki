@@ -99,9 +99,10 @@ Contents:
 
 [[Common Sources: Mission Thunderbolt (1983)#credits]] 1:10
 
+[[Common Sources: Kamen Rider (1971)#Blood Toad]] 2:22
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-Kamen Rider Blood Toad monster | [Kamen Rider ep 34 at 9:21](https://archive.org/details/01KamenRider34/01+-+Kamen+Rider+34.mp4?start=561)
 IFD ninja destroyer | [Ninja Destroyer at 77:56](https://youtu.be/Hje47o0v2T8?t=4676)
 Ultraman Balls | [Blood-sucking eh](https://github.com/ern2150/FVCR/wiki/Common-Sources:-Ultraman-80-(1980)#credits)
 IFD royal warriors | [Royal Warriors at 0:29](https://youtu.be/QJAoIskM0RY?t=29)
