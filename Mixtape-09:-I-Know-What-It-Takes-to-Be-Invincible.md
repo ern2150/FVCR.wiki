@@ -1,11 +1,13 @@
 Title (as of 20210403): I Know What It Takes to Be Invincible
 
-Summary:
+Summary: Ask Him
 
 Versions: 
 20191110 (New), 20191112 (Repeat)?, 20200531 (Archive), 20201108 (Updated)
 
 Other broadcasts: 20191222?, 20200109?, 20200227, 20200419, 20200707, 20200927
+
+End of service: Megamix 2 "Why Are You Playing Heroes" and Megamix 3 "Blood, Lust, and Intrigue" officially supersede this. Prior to that, many clips from this were used in Mixtape 10: Everything at Once, which itself was superseded by Megamix 1 "Get Rich Regardless of the Means".
 
 Contents:
 ---------
