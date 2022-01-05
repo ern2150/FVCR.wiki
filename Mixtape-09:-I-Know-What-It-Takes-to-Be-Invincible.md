@@ -123,13 +123,14 @@ Contents:
 
 [[Vortex#22]] 13s
 
-[[Common Sources: Fatal Command (1986)#Creek battle]] 6:22
+[[Common Sources: Fatal Command (1986)#Creek battle]] 6:22 (!)
 
 [[Vortex#Seaside]] 16s
 
+[[Common Sources: Thundering Ninja (1986)#ambush stu]] 5:20
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-IFD Thundering Ninja / Conquista del Mundo | [Ambush Stu](https://github.com/ern2150/FVCR/wiki/Common-Sources:-Thundering-Ninja-(1986)#ambush-stu)
 Kamen Rider Idol's Poison Fangs | [Kamen Rider Black ep 39 at 1:32](https://archive.org/details/699FPJPSIVW6PFIIQUUAD?start=92)
 IFD Ninja In Action | [Ninja In Action at 81:24](https://youtu.be/1QJTlLuai0I?t=4884)
 PROJECTOR TOWER | 
