@@ -137,9 +137,8 @@ Contents:
 
 [[Common Sources: Rage of a Ninja (1988)#Handbook]] 2:09
 
-[[Common Sources: BMX-Plus - Freestyle's Raddest Tricks (1985)#HI TORQUE]] 13s
+[[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI TORQUE]] 13s
 
-Screenshots | Video Source | Music Source | Notes
--- | -- | -- | --
-IFD Rage of a Ninja | [Rage of a Ninja at 86:12](https://youtu.be/Ou9gsMfp46k?t=5172)
-BERL | 
+[[Common Sources: Rage of a Ninja (1988)#Yellow v purple]] 44s
+
+[[Vortex#BERL]] 51s
