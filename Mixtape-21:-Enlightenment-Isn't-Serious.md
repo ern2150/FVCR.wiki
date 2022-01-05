@@ -39,7 +39,7 @@ Kodak scatter | [Kodak Video logo](https://youtu.be/v3L_D0l-o3s)
 |  | [[Common Sources: Ninja Demon's Massacre (1988)#News]]
 |  | [[Common Sources: Maximum Force (1992)#Hey buddy]]
 |  | [[Common Sources: Haunted House Elf (1990)#I want to eat their meat]]
-Red target practice | [Fatal Command opening](https://youtu.be/5BqfqczQ8Vc) | “seemple”
+|  | [[Common Sources: Fatal Command (1986)#Seemple]]
 Trippy poses | [Yoga Moves with Alan Finger at 00:56](https://youtu.be/mZOJ2SMPovk?t=56) | | TITLE DROP
 |  | [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Hanuman Theme]]
 |  | [[Vortex#Seaside]] | | INTERRUPTED
@@ -56,7 +56,7 @@ Trigger Boss | [Yes I Can! An Asthma ... Program at 9:29](https://youtu.be/YSwdK
 |  | [[Common Sources: Thundering Ninja (1986)#Stu escapes down stairs]]
 |  | [[Common Sources: Ninja Showdown (1986)#Gordon hike]]
 |  | [[Common Sources: Haunted House Elf (1990)#Magic chainsaw]]
-From Hillside Gophers to Perforated Tunnels | [Fatal Command at 28:17](https://youtu.be/5BqfqczQ8Vc?t=1697) | "capitalist pig"
+|  | [[Common Sources: Fatal Command (1986)#Capitalist pig]]
 |  | [[Common Sources: Thundering Ninja (1986)#Stu vs shuriken headband]]
 Mysterious Makeout Session | [Life of Ninja at 22:28](https://youtu.be/g7Bey4sJRTU?t=1348) | [James Last - Glow](https://www.youtube.com/watch?v=j0GWzP9iWp8) 
 |  | [[Vortex#MY HERT]]
