@@ -103,9 +103,10 @@ Contents:
 
 [[Common Sources: Ninja Destroyer (1986)#Baron v Stu]] 5:08
 
+[[Common Sources: Ultraman 80 (1980)#credits]] 1:09
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-Ultraman Balls | [Blood-sucking eh](https://github.com/ern2150/FVCR/wiki/Common-Sources:-Ultraman-80-(1980)#credits)
 IFD royal warriors | [Royal Warriors at 0:29](https://youtu.be/QJAoIskM0RY?t=29)
 ROBOWAR | [Robowar at 88:39](https://youtu.be/n973Nxqb5Ts?t=5319)
 Regno ad | [Regno](https://www.youtube.com/watch?v=QFY6Kbp7eak)
