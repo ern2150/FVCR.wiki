@@ -107,9 +107,10 @@ Contents:
 
 [[Common Sources: Royal Warriors (1988)#Kill Them]] 1:45
 
+[[Common Sources: Robowar (1988)#End Credits]] 35s
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-ROBOWAR | [Robowar at 88:39](https://youtu.be/n973Nxqb5Ts?t=5319)
 Regno ad | [Regno](https://www.youtube.com/watch?v=QFY6Kbp7eak)
 RO-BOXER | [Rings Untouchable at 82:21](https://youtu.be/GoiS6oQPfTw?t=4941)
 Anime initial D commercial, tsuburaya snowboards, weird cartoon ad | [Initial D commercials at 2:37](https://archive.org/details/initialdcms?start=157)
