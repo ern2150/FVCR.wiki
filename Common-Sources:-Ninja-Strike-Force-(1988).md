@@ -1,3 +1,5 @@
+aka Ninja Operation 2: Way of Challenge
+
 ### Credits
 #### Ninja Strike Force 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
