@@ -115,7 +115,7 @@ Contents:
 
 [Initial D teaser at +2:37](https://archive.org/details/initialdcms?start=157) 14s
 
-[tsuburaya snowboards ad] (continues from previous source) / [20th Century - ??] 30s
+[tsuburaya snowboards ad] (continues from previous source) / [20th Century - always](https://youtu.be/tjMyDH9Ds7g) 30s
 
 [I Can't Do That reality show cartoony promo] (continues from previous source) 15s
 
