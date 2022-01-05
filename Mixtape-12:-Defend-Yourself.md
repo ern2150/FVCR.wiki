@@ -44,7 +44,7 @@ Version 20191127 (Archive) Length: 01:27:58, contents:
 | [Ninja sandcastles](https://www.instagram.com/p/CK7lV7AhBDX/) | [Ninja in the Dragon’s Den opener](https://youtu.be/uhn7fGCwzB0) | [Casey Rankin - Legend of the Ninja](https://www.youtube.com/watch?v=NLmDcZM7L44) | Shaka Ninja |
 | [Jerry Pastel Pony](https://www.instagram.com/p/CK9Ke8vBrQm/) | [Jerry Harris - Show You How I Care](https://youtu.be/to0rEIsKsaY?t=848) | | You Got You Got You Got What I Need cos I’m Your Teddy Bear |
 |  | [[Common Sources: Ninja Showdown (1986)#Credits]]
-| [Icing Werewolf Pottymouth](https://www.instagram.com/p/CK7mzwFh3Fa/) | Kamen Rider ep ? |
+|  | [[Common Sources: Kamen Rider (1971)#Jellyfish Wolf]]
 |  | [[Common Sources: Diamond Ninja Force (1988)#Tai Chi vs Red Blur]]
 | [Paul Bearer video game](https://www.instagram.com/p/CK7nMRpBdIK/) | [Wrestlemania the arcade game at 7:26](https://youtu.be/zcQF4T41Ptc?t=446) |
 | [Pink Lady and Jeff Hot Tub](https://www.instagram.com/p/CK7nS_mBWrp/) | [Pink Lady and Jeff promo 1980 NBC](https://youtu.be/DcJGGRyeLuQ) |
