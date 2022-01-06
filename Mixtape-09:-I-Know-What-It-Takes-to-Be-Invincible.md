@@ -11,9 +11,9 @@ End of service: Megamix 2 "Why Are You Playing Heroes" and Megamix 3 "Blood, Lus
 
 Contents:
 ---------
-##### [[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 23s
+##### [[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 22s
 
-[[Vortex#Original]] 26s
+[[Vortex#Original]] 25s
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 11s
 
