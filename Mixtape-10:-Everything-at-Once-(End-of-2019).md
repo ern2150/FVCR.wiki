@@ -1,9 +1,10 @@
 Title (as of 20201223): Everything at Once  
 Versions: 20191114 (New), 20200405 (Repeat), 20200531 (Archive), 20200628 (Update) [rescaled], 20210103 (Update) [abridged]  
-Other Broadcasts: 20191231, 20200524, 20200906  
+Other Broadcasts: 20191231(?), 20200524, 20200906  
 
+Summary: A mashup of the earliest mixtapes up to that point, including clips from ones that never aired again.  This gets conflated with the "End of 2019" mix because in a later update it absorbed clips from that special event.
 
-Summary: A mashup of the earliest mixtapes up to that point, including clips from ones that are now retired.
+End of service: This was superseded by Megamix 1 "Get Rich Regardless of the Means" (whose title comes from a Mixtape 06 clip).
 
 Version studied: 20200531 (Archive), Length: 02:03:00, Contents:
 
