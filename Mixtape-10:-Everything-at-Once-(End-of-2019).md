@@ -20,3 +20,8 @@ Contents
 [[Common Sources: Ocean Shores#Vortex Ocean Wave]] 31s
 
 [[Vortex#IFD]] 19s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]] 1:05
+
+[[Common Sources: National#Vortex EZ Movie]] 29s
+
