@@ -8,7 +8,7 @@ End of service: This was superseded by Megamix 1 "Get Rich Regardless of the Mea
 
 Version studied: 20200531 (Archive), Length: 02:03:00.  
 
-Because this is a meta-mix I'll link to the relevant mixtapes themselves sometimes, instead of Common Sources or direct sources.
+Because this is a meta-mix I'll link to the relevant mixtapes themselves sometimes, especially where three or more sources in a row are used.
 
 Contents
 --------
@@ -16,3 +16,7 @@ Contents
 [[Mixtape 09: I Know What It Takes to Be Invincible#Opening]] thru VIDEWO 58s
 
 [[Vortex#Olympic]] 10s
+
+[[Common Sources: Ocean Shores#Vortex Ocean Wave]] 31s
+
+[[Vortex#IFD]] 19s
