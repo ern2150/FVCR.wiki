@@ -6,7 +6,11 @@ Summary: A mashup of the earliest mixtapes up to that point, including clips fro
 
 End of service: This was superseded by Megamix 1 "Get Rich Regardless of the Means" (whose title comes from a Mixtape 06 clip).
 
-Version studied: 20200531 (Archive), Length: 02:03:00, Contents:
+Version studied: 20200531 (Archive), Length: 02:03:00.  
 
-| Screenshots | Video Source | Music Source | Notes |
-|-------------|--------------|--------------|-------|
+Because this is a meta-mix I'll link to the relevant mixtapes themselves sometimes, instead of Common Sources or direct sources.
+
+Contents
+--------
+
+[[Mixtape 09: I Know What It Takes to Be Invincible#Opening]] thru VIDEWO 58s
