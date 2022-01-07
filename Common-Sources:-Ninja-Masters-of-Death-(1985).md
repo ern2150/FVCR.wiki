@@ -24,4 +24,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ninja Project Daredevils / Masters of Death at 65:37](https://youtu.be/MjG8GybZaaM?t=3937) | 
-
+ 
+### Fire v Ice 
+#### Ninja Masters of Death 01:20:45
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|-
+|  | [Ninja Masters of Death at 1:20:45](https://youtu.be/MjG8GybZaaM?t=4845) | | [epic fire and ice battle that ends in the ninja spirit bird escaping]
