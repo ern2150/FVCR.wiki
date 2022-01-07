@@ -16,7 +16,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Ninja Squad 00:22:49
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Ninja Squad at 22:49](https://youtu.be/6gpACMv8hU4?t=1369)
+|  | [Ninja Squad at 22:49](https://youtu.be/6gpACMv8hU4?t=1369) | |  [yellow ninja practices with flexi pole and red/yellow ninja defeats him, removing headband with sword and walking off to mountains]
 
 ### Camo vs Hotdog
 #### Ninja Squad 00:44:58
