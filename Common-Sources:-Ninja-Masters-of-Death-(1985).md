@@ -1,5 +1,11 @@
 AKA Ninja Project Daredevils
 
+### Nasty Methods to Get Rich
+#### Ninja Masters of Death 00:05:15
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja Masters of Death at 5:15](https://youtu.be/MjG8GybZaaM?t=315)
+
 ### Yellow v Purple
 #### Ninja Masters of Death 00:27:13
 Screenshot | Video Source | Music Source(s) | Notes
