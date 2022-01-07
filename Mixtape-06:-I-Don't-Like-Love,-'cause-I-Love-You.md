@@ -110,6 +110,7 @@ Contents:
 
 [[Common Sources: Golden Ninja Warrior (1986)#Trailer]] 2:28
 
+###### Stick Up
 [Double Dare at Home at 10:25](https://youtu.be/cFOVCMizY1I?t=625) "It's a stick-up!" 29s
 
 [Master Tsai 13:43](https://youtu.be/rv49muRqdSQ?t=823) 1:23
