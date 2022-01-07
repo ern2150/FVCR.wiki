@@ -30,4 +30,8 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ninja Squad at 48:00](https://youtu.be/6gpACMv8hU4?t=2880) | [Hawkwind - Masters of the Universe](https://www.youtube.com/watch?v=rFKhj5UUfJs&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=52)
  
-
+### Billy
+#### Ninja Squad 01:22:15
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja Squad at 82:15](https://youtu.be/6gpACMv8hU4?t=4935) | | [Gordon's chimes go off and he says "Billy" until he defeats hotdog ninja and backflips til 86:20]
