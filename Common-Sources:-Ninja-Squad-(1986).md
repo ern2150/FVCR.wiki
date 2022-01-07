@@ -12,6 +12,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 |-------------|--------------|--------------|-------|
 | [10 YEARS LATER](https://www.instagram.com/p/CKfZ2--hl9B/?igshid=asubmfkt6tvk) | [Ninja Squad at 2:15](https://youtu.be/6gpACMv8hU4?t=135) | | (kicked myself when I found it)
 
+### Yellow vs Hotdog
+#### Ninja Squad 00:22:49
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja Squad at 22:49](https://youtu.be/6gpACMv8hU4?t=1369)
+
 ### Camo vs Hotdog
 #### Ninja Squad 00:44:58
 Screenshot | Video Source | Music Source(s) | Notes
