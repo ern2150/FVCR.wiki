@@ -15,7 +15,8 @@ Contents:
 ---------
 [[Common Sources: National#Vortex EZ Movie]] 30s
 
-###### [Scotch EG ad](https://archive.org/details/ScotchEG_12-31-85) / [Joe Hisaishi - DA MA SHI E](https://www.youtube.com/watch?v=FW4mLHv7lI8) 15s
+###### Ad Block 1
+[Scotch EG ad](https://archive.org/details/ScotchEG_12-31-85) / [Joe Hisaishi - DA MA SHI E](https://www.youtube.com/watch?v=FW4mLHv7lI8) 15s
 
 [PC mk II ad](https://archive.org/details/PC8001mkII_1983) 30s
 
