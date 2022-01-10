@@ -36,3 +36,7 @@ Telop Blue Slate for Sake and Nori [screenshot](https://www.instagram.com/p/CYcD
 End Slate for FNN [screenshot](https://www.instagram.com/p/CYcDneTJ07J/) 4s
 
 [Ito Ham Wiener Festival ad at +4:11](https://youtu.be/Hn8zAAkwXPs?t=251) 15s
+
+[Kamen No Ninja Akakage ep 4 Opening](https://archive.org/download/vintage-anime-original-broadcasts/Akakage%2004%20%28original%20Japanese%20broadcast%29%20%5BBeta%20HiFi%20712x480%20h264%20LPCM%5D%20%5B5AD62D24%5D.mp4) 1:28
+
+[Telop Blue Slate for TOMY] (continues from previous) 9s
