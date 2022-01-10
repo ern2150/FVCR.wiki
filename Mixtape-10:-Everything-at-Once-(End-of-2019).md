@@ -74,3 +74,23 @@ End Slate for FNN [screenshot](https://www.instagram.com/p/CYcDneTJ07J/) 4s
 [[Common Sources: Thunder Score (1986)#flower basket]] 1:17
 
 [[Common Sources: Kamen Rider (1971)#Rollercoaster]] 1:37
+
+[Akakage ep 4 at 2:50](https://archive.org/download/vintage-anime-original-broadcasts/Akakage%2004%20%28original%20Japanese%20broadcast%29%20%5BBeta%20HiFi%20712x480%20h264%20LPCM%5D%20%5B5AD62D24%5D.mp4?start=170) TOMY slot car ad (continues from previous Akakage source) 14s
+
+[TOMY samurai board game ad] (continues from previous) 15s
+
+[Akakage see-saw commercial slate] (skips ahead to 14:04) 5s
+
+[Maglev toy train ad] (continues from previous) 30s
+
+[and now back to Akakage] (continues from previous) 8s
+
+[different Akakage commercial slate] (skips ahead to 27:10) 3s
+
+[safety parade ad] (continues from previous) feat. smoking monkeys 29s
+
+[talking stuffed alligator and bear ad] (continues from previous) 30s
+
+[Akakage action figures and beyblade-style board game ad] (continues from previous) 30s
+
+[Akakage action figures only ad] (continues from previous) 25s
