@@ -58,3 +58,5 @@ End Slate for FNN [screenshot](https://www.instagram.com/p/CYcDneTJ07J/) 4s
 [[Vortex#Mexico City]] feat. Stan Hansen 2:21
 
 [[Common Sources: Kamen Rider Stronger (1975)#Cyberdemon Major Skull]] 1:23
+
+[[Vortex#Seaside]] 23s
