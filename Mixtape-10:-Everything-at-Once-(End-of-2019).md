@@ -60,3 +60,7 @@ End Slate for FNN [screenshot](https://www.instagram.com/p/CYcDneTJ07J/) 4s
 [[Common Sources: Kamen Rider Stronger (1975)#Cyberdemon Major Skull]] 1:23
 
 [[Vortex#Seaside]] 23s
+
+[JOKR-TV 19830905 at +6:51](https://archive.org/details/1980_CM_1_1983_5_9_80s_Japanese_commercials_Part_1_TBS_9_5_83?start=411) Mountain Dew ad feat ice cavalry 30s
+
+[Weather with orange swirlies] (continues from previous source) 21s
