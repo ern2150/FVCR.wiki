@@ -64,3 +64,5 @@ End Slate for FNN [screenshot](https://www.instagram.com/p/CYcDneTJ07J/) 4s
 [JOKR-TV 19830905 at +6:51](https://archive.org/details/1980_CM_1_1983_5_9_80s_Japanese_commercials_Part_1_TBS_9_5_83?start=411) Mountain Dew ad feat ice cavalry 30s
 
 [Weather with orange swirlies] (continues from previous source) 21s
+
+[Scorpion Thunderbolt at 82:34](https://archive.org/download/godfreyhoninjacollectionpart3/Scorpion%20Thunderbolt%20DVD-Rip%20English%20ripped%20by%20OnkelMP.mp4?start=4954) Gordon's butt vs sports fan 1:17
