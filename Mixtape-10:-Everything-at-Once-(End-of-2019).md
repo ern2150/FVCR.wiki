@@ -25,3 +25,14 @@ Contents
 
 [[Common Sources: National#Vortex EZ Movie]] 29s
 
+[Gegege no Kitaro (board game) ad](https://www.youtube.com/watch?v=dS0-lomNFSE) 15s
+
+[Mello Yello Wonder Woman Return of the Jedi ad](https://www.youtube.com/watch?v=NtlNl8gVzfg) 15s
+
+People in bug-catching gear [screenshot](https://www.instagram.com/p/CYcDjklJ6Jv/) 1s
+
+Telop Blue Slate for Sake and Nori [screenshot](https://www.instagram.com/p/CYcDll3Jbk7/) 2s
+
+End Slate for FNN [screenshot](https://www.instagram.com/p/CYcDneTJ07J/) 4s
+
+[Ito Ham Wiener Festival ad at +4:11](https://youtu.be/Hn8zAAkwXPs?t=251) 15s
