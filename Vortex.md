@@ -259,6 +259,12 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 |-------------|--------------|--------------|-------|
 | [hansen wins](https://www.instagram.com/p/CLDlC8Mh_t3/) | [Stan Hansen vs Motoshi Okuma at 4:51](https://youtu.be/xYXD5UzqUoo?t=291) | [AJPW All-Stars - Stan Hansen Sunrise](https://www.youtube.com/watch?v=FfMTVG3Ii8M&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=19)
 
+### Mexico City
+#### Stan Hansen Mexico City Promo 00:00:00 
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+|  | [Stan Hansen Mexico City promo](https://www.youtube.com/watch?v=h3MBXBKT-yw) | [AJPW All-Stars - Stan Hansen Sunrise](https://www.youtube.com/watch?v=FfMTVG3Ii8M&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=19) | Stan Hansen trains in Mexico City to defeat Japanese wrestlers, yells Baba aaaaaAAAAAAa
+
 ### PROJECTOR
 #### TOMATO TOWER MOMOYA
 | Screenshots | Video Source | Music Source | Notes |
