@@ -19,3 +19,11 @@ Kamen Rider Blood Toad monster | [Kamen Rider ep 34 at 9:21](https://archive.org
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Icing Werewolf Pottymouth](https://www.instagram.com/p/CK7mzwFh3Fa/) | [Kamen Rider ep 82 at 19:11](https://archive.org/download/01KamenRider82/01%20-%20Kamen%20Rider%2082.mp4?start=1150) |
+
+
+### Double Riders
+### Rollercoaster
+#### Kamen Rider Ep 98 00:08:10
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Kamen Rider ep 98 at 8:10](https://archive.org/download/01KamenRider98/01%20-%20Kamen%20Rider%2098.mp4?start=490) | | Double Riders v Rollercoaster 
