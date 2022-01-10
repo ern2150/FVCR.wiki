@@ -40,3 +40,7 @@ End Slate for FNN [screenshot](https://www.instagram.com/p/CYcDneTJ07J/) 4s
 [Kamen No Ninja Akakage ep 4 Opening](https://archive.org/download/vintage-anime-original-broadcasts/Akakage%2004%20%28original%20Japanese%20broadcast%29%20%5BBeta%20HiFi%20712x480%20h264%20LPCM%5D%20%5B5AD62D24%5D.mp4) 1:28
 
 [Telop Blue Slate for TOMY] (continues from previous) 9s
+
+[Revenge of the Ninja (1983) Trailer](https://www.youtube.com/watch?v=WFncNfFfeA4) 1:54
+
+[[Vortex#IFD]] 16s
