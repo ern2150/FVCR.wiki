@@ -55,4 +55,6 @@ End Slate for FNN [screenshot](https://www.instagram.com/p/CYcDneTJ07J/) 4s
 
 [Scorpion Thunderbolt at 47:48](https://archive.org/download/godfreyhoninjacollectionpart3/Scorpion%20Thunderbolt%20DVD-Rip%20English%20ripped%20by%20OnkelMP.mp4?start=2868) Gordon's march and Scorpion Witch Queen of the Vampires exposition 2:39
 
-[[Vortex#Mexico City]] 2:21
+[[Vortex#Mexico City]] feat. Stan Hansen 2:21
+
+[[Common Sources: Kamen Rider Stronger (1975)#Cyberdemon Major Skull]] 1:23
