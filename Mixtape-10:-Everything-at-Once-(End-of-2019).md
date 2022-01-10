@@ -72,3 +72,5 @@ End Slate for FNN [screenshot](https://www.instagram.com/p/CYcDneTJ07J/) 4s
 [Minako Honda - Marilyn](https://www.youtube.com/watch?v=We9HWo_zqnw) 2:56
 
 [[Common Sources: Thunder Score (1986)#flower basket]] 1:17
+
+[[Common Sources: Kamen Rider (1971)#Rollercoaster]] 1:37
