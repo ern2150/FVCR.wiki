@@ -44,3 +44,5 @@ End Slate for FNN [screenshot](https://www.instagram.com/p/CYcDneTJ07J/) 4s
 [Revenge of the Ninja (1983) Trailer](https://www.youtube.com/watch?v=WFncNfFfeA4) 1:54
 
 [[Vortex#IFD]] 16s
+
+[[Common Sources: Ninja Champion (1986)#trailer]] 2:34
