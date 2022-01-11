@@ -136,3 +136,5 @@ Ninja Puppets Cold Medicine ad [(screenshots)](https://www.instagram.com/p/CYj6Z
 [[Common Sources: Ninja Squad (1986)#Billy]] 3:14
 
 [[Vortex#Indy 500]] 33s
+
+[[Common Sources: Ninja Champion (1986)#Complicated]] 2:58
