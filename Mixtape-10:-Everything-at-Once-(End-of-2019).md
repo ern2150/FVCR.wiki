@@ -118,3 +118,5 @@ Ninja Puppets Cold Medicine ad [(screenshots)](https://www.instagram.com/p/CYj6Z
 [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#Vortex HI-TORQUE]] 1:11
 
 [[Common Sources: Ninja the Protector (1986)#Ninjas assemble]] 2:27
+
+[[Common Sources: Ninja Squad (1986)#Yellow vs hotdog]] 1:15
