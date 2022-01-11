@@ -106,3 +106,5 @@ Ninja Puppets Cold Medicine ad [(screenshots)](https://www.instagram.com/p/CYj6Z
 [[Common Sources: Thunder of Gigantic Serpent (1988)#Mosler vs bridge]] 3:40
 
 [2019 After the Fall of New York at 11:00](https://archive.org/download/2019.After.the.Fall.of.New.York.DVDRip.1983/2019.After.the.Fall.of.New.York.DVDRip.1983.mp4?start=660) 57s
+
+[Pink Lady - UFO on Let's Go Young 1977](https://www.youtube.com/watch?v=VdhzASa2DQM) 1:25
