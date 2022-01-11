@@ -113,6 +113,6 @@ Ninja Puppets Cold Medicine ad [(screenshots)](https://www.instagram.com/p/CYj6Z
 
 [GZA - Come Do Me](https://youtu.be/ORCr5X_9pbA) 1:20
 
-[[Common Sources: Gary Coleman For Safety's Sake (1986)#Control room]] 1:46
+[[Common Sources: Gary Coleman - For Safety's Sake (1986)#Control Room]] 1:46
 
-[[Common Sources: BMX Plus Freestyle's Raddest Tricks (1985)#Vortex HI-TORQUE]] 1:11
+[[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#Vortex HI-TORQUE]] 1:11
