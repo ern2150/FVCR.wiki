@@ -110,3 +110,5 @@ Ninja Puppets Cold Medicine ad [(screenshots)](https://www.instagram.com/p/CYj6Z
 [Pink Lady - UFO on Let's Go Young 1977](https://www.youtube.com/watch?v=VdhzASa2DQM) 1:25
 
 [[Common Sources: Ninja Destroyer (1986)#Gazebo]] 1:40
+
+[GZA - Come Do Me](https://youtu.be/ORCr5X_9pbA) 1:20
