@@ -104,3 +104,5 @@ Ninja Puppets Cold Medicine ad [(screenshots)](https://www.instagram.com/p/CYj6Z
 [Buy NEC C&C products and win an Alaska Aurora cruise](https://youtu.be/4P3OJZNQers) feat. Yuki Saito 斉藤由貴 16s
 
 [[Common Sources: Thunder of Gigantic Serpent (1988)#Mosler vs bridge]] 3:40
+
+[2019 After the Fall of New York at 11:00](https://archive.org/download/2019.After.the.Fall.of.New.York.DVDRip.1983/2019.After.the.Fall.of.New.York.DVDRip.1983.mp4?start=660) 57s
