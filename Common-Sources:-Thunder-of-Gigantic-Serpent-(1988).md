@@ -50,4 +50,4 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### King of Snake 01:02:20
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|-
-|  | [Thunder of Gigantic Serpent at 72:20](https://archive.org/download/KingOfSnake/King%20of%20Snake.mp4?start=3737) |
+|  | [Thunder of Gigantic Serpent at 72:20](https://archive.org/download/KingOfSnake/King%20of%20Snake.mp4?start=3737) | | this copy has the yellow blocky "3I / 31" in the top left corner like on-stream
