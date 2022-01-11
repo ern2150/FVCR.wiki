@@ -102,3 +102,5 @@ JNN special announcement [(screenshot)](https://www.instagram.com/p/CYj6d00J1Uc/
 Ninja Puppets Cold Medicine ad [(screenshots)](https://www.instagram.com/p/CYj6ZESJ4af/) feat. Kumiko Okae 岡江久美子 14s
 
 [Buy NEC C&C products and win an Alaska Aurora cruise](https://youtu.be/4P3OJZNQers) feat. Yuki Saito 斉藤由貴 16s
+
+[[Common Sources: Thunder of Gigantic Serpent (1988)#Mosler vs bridge]] 3:40
