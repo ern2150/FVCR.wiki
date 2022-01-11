@@ -130,3 +130,5 @@ Ninja Puppets Cold Medicine ad [(screenshots)](https://www.instagram.com/p/CYj6Z
 [[Common Sources: Ninja USA (1985)#Credits]] 2:55
 
 [[Common Sources: National#National VHD Vol 1]] 2:00
+
+[[Common Sources: Salamander OVA (1988)#Giant skull]] 1:47
