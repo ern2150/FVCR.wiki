@@ -112,3 +112,5 @@ Ninja Puppets Cold Medicine ad [(screenshots)](https://www.instagram.com/p/CYj6Z
 [[Common Sources: Ninja Destroyer (1986)#Gazebo]] 1:40
 
 [GZA - Come Do Me](https://youtu.be/ORCr5X_9pbA) 1:20
+
+[[Common Sources: Gary Coleman For Safety's Sake (1986)#Control room]] 1:46
