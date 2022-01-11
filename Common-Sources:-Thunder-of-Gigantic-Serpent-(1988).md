@@ -1,3 +1,5 @@
+some copies call it "King of Snake" despite that being the source movie (aka no IFD footage)
+
 ### Credits
 #### Thunder of Gigantic Serpent 00:00:00
 Screenshot | Video Source | Music Source(s) | Notes
@@ -43,3 +45,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Mosler vs small crowd](https://www.instagram.com/p/CKkIPs4BoWD/?igshid=1b6uqiwjie9yu) | [Thunder of Gigantic Serpent at 49:47](https://youtu.be/_gjI5SkNOB4?t=2987) |
+
+### Mosler vs bridge
+#### King of Snake 01:02:20
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|-
+|  | [Thunder of Gigantic Serpent at 72:20](https://archive.org/download/KingOfSnake/King%20of%20Snake.mp4?start=3737) |
