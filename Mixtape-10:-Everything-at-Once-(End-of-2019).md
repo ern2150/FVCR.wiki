@@ -98,3 +98,7 @@ End Slate for FNN [screenshot](https://www.instagram.com/p/CYcDneTJ07J/) 4s
 [JNN end slates](https://archive.org/download/JNN_1987_1_11_JNN_Newscope_TBS_11_1_87/JNNNewsscope.mp4?start=1004) 11s
 
 JNN special announcement [(screenshot)](https://www.instagram.com/p/CYj6d00J1Uc/) 3s
+
+Ninja Puppets Cold Medicine ad [(screenshots)](https://www.instagram.com/p/CYj6ZESJ4af/) feat. Kumiko Okae 岡江久美子 14s
+
+[Win tickets to this ... electronics conference?](https://youtu.be/4P3OJZNQers) feat. Yuki Saito 斉藤由貴 16s
