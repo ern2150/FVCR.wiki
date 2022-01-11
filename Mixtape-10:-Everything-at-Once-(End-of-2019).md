@@ -94,3 +94,7 @@ End Slate for FNN [screenshot](https://www.instagram.com/p/CYcDneTJ07J/) 4s
 [Akakage action figures and beyblade-style board game ad] (continues from previous) 30s
 
 [Akakage action figures only ad] (continues from previous) 25s
+
+[JNN end slates](https://archive.org/download/JNN_1987_1_11_JNN_Newscope_TBS_11_1_87/JNNNewsscope.mp4?start=1004) 11s
+
+JNN special announcement [(screenshot)](https://www.instagram.com/p/CYj6d00J1Uc/) 3s
