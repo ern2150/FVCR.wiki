@@ -120,3 +120,9 @@ Ninja Puppets Cold Medicine ad [(screenshots)](https://www.instagram.com/p/CYj6Z
 [[Common Sources: Ninja the Protector (1986)#Ninjas assemble]] 2:27
 
 [[Common Sources: Ninja Squad (1986)#Yellow vs hotdog]] 1:15
+
+[Moonwalker for Sega Japan ad](https://www.youtube.com/watch?v=gMSuTX5JWbI) 15s
+
+[Sorcerian ""](https://www.youtube.com/watch?v=VMwEjEHDbLA) 15s 
+
+[Revenge of Shinobi and Super Monaco ""](https://www.youtube.com/watch?v=2kxghxCcfqo) 29s
