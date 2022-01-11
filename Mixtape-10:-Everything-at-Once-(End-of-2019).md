@@ -132,3 +132,5 @@ Ninja Puppets Cold Medicine ad [(screenshots)](https://www.instagram.com/p/CYj6Z
 [[Common Sources: National#National VHD Vol 1]] 2:00
 
 [[Common Sources: Salamander OVA (1988)#Giant skull]] 1:47
+
+[[Common Sources: Ninja Squad (1986)#Billy]] 3:14
