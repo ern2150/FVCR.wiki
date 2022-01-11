@@ -126,3 +126,7 @@ Ninja Puppets Cold Medicine ad [(screenshots)](https://www.instagram.com/p/CYj6Z
 [Sorcerian ""](https://www.youtube.com/watch?v=VMwEjEHDbLA) 15s 
 
 [Revenge of Shinobi and Super Monaco ""](https://www.youtube.com/watch?v=2kxghxCcfqo) 29s
+
+[[Common Sources: Ninja USA (1985)#Credits]] 2:55
+
+[National VHD vol 1](https://www.youtube.com/watch?v=tx7zqAb3lJ0)
