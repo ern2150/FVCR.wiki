@@ -152,3 +152,5 @@ Animal Musicians of Bremen ブレーメンの音楽隊 on Japanese TV take a bow
 [[Common Sources: Ninja Masters of Death (1985)#Fire v Ice]] 5:55
 
 [Our Feature Presentation](https://youtu.be/rmSK1imravY) 15s
+
+[[Common Sources: Ninja in the Dragon's Den (1982)#The Real Thing]] 4:58
