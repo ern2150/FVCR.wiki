@@ -146,3 +146,7 @@ Animal Musicians of Bremen ブレーメンの音楽隊 on Japanese TV take a bow
 [[Common Sources: Ninja Masters of Death (1985)#Nasty Methods to Get Rich]] 4:10
 
 [Video Challenger Road Blaster at 6:51](https://archive.org/details/VideoChallengerRoadBlasterTakaraDataEast?start=411) 29s
+
+[[Common Sources: Ninja Masters of Death (1985)#Sword trampoline]] 1:15
+
+[[Common Sources: Ninja Masters of Death (1985)#Fire v Ice]] 5:55
