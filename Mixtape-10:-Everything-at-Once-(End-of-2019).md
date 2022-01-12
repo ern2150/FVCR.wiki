@@ -165,4 +165,6 @@ Animal Musicians of Bremen ブレーメンの音楽隊 on Japanese TV take a bow
 
 [[Common Sources: Diamond Ninja Force (1988)#Garphone]] 5s
 
-[[Mixtape 06: I Don't Like Love, 'cause I Love You#post-title-drop]] from Gordon v Red and Silver to Gordon v Stu (9 segments, 19:03)
+[[Mixtape 06: I Don't Like Love, 'cause I Love You#post title drop]] from Gordon v Red and Silver to Gordon v Stu (9 segments, 19:03)
+
+[[Mixtape 06: I Don't Like Love, 'cause I Love You#stick up]] til Battle Fever J closing (6 segments, 3:54)
