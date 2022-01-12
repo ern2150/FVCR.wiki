@@ -112,7 +112,7 @@ VHD fair? 55s [screenshots](https://www.instagram.com/p/CVi1oOzP9w8/)
 
 [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#It's RAD]] 1:32 
 
-[Ninja in the Dragon's Den at 36:02](https://youtu.be/uhn7fGCwzB0?t=2162) 3:58  
+[[Common Sources: Ninja in the Dragon's Den (1982)#Water Wheel]] 3:58  
 
 [[Common Sources: Space Sheriff Shaider (1984)#Moon dance]] 41s DOOT begins
 
