@@ -144,3 +144,5 @@ Animal Musicians of Bremen ブレーメンの音楽隊 on Japanese TV take a bow
 ["Neenja" Tecmo Famicom ad](https://www.youtube.com/watch?v=R1vbheQp33k) 27s
 
 [[Common Sources: Ninja Masters of Death (1985)#Nasty Methods to Get Rich]] 4:10
+
+[Video Challenger Road Blaster at 6:51](https://archive.org/details/VideoChallengerRoadBlasterTakaraDataEast?start=411) 29s
