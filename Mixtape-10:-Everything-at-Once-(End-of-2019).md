@@ -150,3 +150,5 @@ Animal Musicians of Bremen ブレーメンの音楽隊 on Japanese TV take a bow
 [[Common Sources: Ninja Masters of Death (1985)#Sword trampoline]] 1:15
 
 [[Common Sources: Ninja Masters of Death (1985)#Fire v Ice]] 5:55
+
+[Our Feature Presentation](https://youtu.be/rmSK1imravY) 15s
