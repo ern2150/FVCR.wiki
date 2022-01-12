@@ -140,3 +140,7 @@ Ninja Puppets Cold Medicine ad [(screenshots)](https://www.instagram.com/p/CYj6Z
 [[Common Sources: Ninja Champion (1986)#Haha]] 2:58
 
 Animal Musicians of Bremen ブレーメンの音楽隊 on Japanese TV take a bow [(screenshots)](https://www.instagram.com/p/CYnIm2dNFWo/) 22s
+
+["Neenja" Tecmo Famicom ad](https://www.youtube.com/watch?v=R1vbheQp33k) 27s
+
+[[Common Sources: Ninja Masters of Death (1985)#Nasty Methods to Get Rich]] 4:10
