@@ -269,7 +269,7 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 #### TOMATO TOWER MOMOYA
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [PROJECTOR DISCUSSION TOMATO TOWER](https://www.instagram.com/p/CKKxOZzB2Ro/) | ??
+| [PROJECTOR DISCUSSION TOMATO TOWER](https://www.instagram.com/p/CKKxOZzB2Ro/) | https://archive.org/details/1983_3_Kigyou_Saizensen_Fuji_TV_March_1983
 
 ### FUN
 #### VIDEO ZINE MILK
