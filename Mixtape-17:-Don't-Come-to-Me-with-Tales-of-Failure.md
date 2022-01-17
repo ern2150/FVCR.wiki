@@ -44,7 +44,7 @@ Version studied: 20200102 (Archive), Length: 01:21:30, contents:
 | [ProPaint and ProPaint Accessories](https://www.instagram.com/p/CKzC151hfQ_/) | ? | ? | [Proto-photoshop demonstration video](https://www.worldcat.org/title/targa-computer-graphic-paintbox-digitized-video-imaging/oclc/31020898) |
 | [Castle blows up on beach](https://www.instagram.com/p/CKzC-YgB-Ip/) | [Dragon Ball Korea from 75:24 til 76:10](https://youtu.be/BTZ1DPoK_OI?t=4524) |
 | [OH!](https://www.instagram.com/p/CKKp8eVhIAY) | ibid | ibid | 
-| [Wrestler Wallpaper Woes](https://www.instagram.com/p/CKzDKHmBFNf/) | [Road Warriors slo-mo growling at 1:07] LINK BROKE (https://youtu.be/esImF-bj5rs?t=67) | | 3:17-8 in top left |
+| [Wrestler Wallpaper Woes](https://www.instagram.com/p/CKzDKHmBFNf/) | [Road Warriors slo-mo growling at 1:07](https://youtu.be/AA5EdVlRSno?t=67) | | 3:17-8 in top left |
 | [Fishnets vs Mario unitard](https://www.instagram.com/p/CKzDj8QhRPa/) | [Devil Masami vs Chigusa Nagayo April 2, 1993 at 2:40](https://youtu.be/z9CcuKAhyRg?t=160) | | All Japan Women’s Pro Wrestling, lots of edits from start til 21:36 |
 | [Pipes](https://www.instagram.com/p/CKzDsJlh3jf/) | [BMX Freestyle Hot, Rad, & Trick at 21:00](https://youtu.be/bbYaWrOFyds?t=1260) | [Mark Hudson - Body Shop](https://www.youtube.com/watch?v=TyS1dCfSezc&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=244) | 
 |  | [[Common Sources: Toshiba#Misses]] |
