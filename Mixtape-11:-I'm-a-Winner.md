@@ -47,7 +47,7 @@ Version studied: 20191120 (Archive), Length: 01:30:47, contents:
 | [sB](https://www.instagram.com/p/CK2M-CJh3Lc/) | [Sony superBeta demo at 0:25](https://youtu.be/M-YHVk7FWFE?t=25) | [library piano music](https://youtu.be/2uRD9FRdVQ8) | https://github.com/ern2150/FVCR/issues/6#issuecomment-759644105 |
 |  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#jun ko]]
 | [Winner](https://www.instagram.com/p/CK2NHCohy-W/) | [BMX Hot Rad and Trick at 0:24](https://youtu.be/bbYaWrOFyds?t=24) | [Lisa Miller - Winner](https://www.youtube.com/watch?v=ltxcLTqluf4) | I’m a Winner https://github.com/ern2150/FVCR/issues/6#issuecomment-759733900 1. |
-| [jasmine penguin viss missing](https://www.instagram.com/p/CK2NWv-hID5/) | Panasonic J27 Demonstration | | timecode unknown  https://github.com/ern2150/FVCR/issues/6#issuecomment-757382973 2-4. |
+| [jasmine penguin viss missing](https://www.instagram.com/p/CK2NWv-hID5/) | ... [Panasonic J27 Demonstration at 16:15](https://youtu.be/BZbwQ_XYJLk?t=975) | | timecode unknown for VISS...  https://github.com/ern2150/FVCR/issues/6#issuecomment-757382973 2-4. |
 |  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#darts]]
 | [hopson twins](https://www.instagram.com/p/CK2NfCphXd_/) | [BMX Hot Rad and Trick at 3:30](https://youtu.be/bbYaWrOFyds?t=210) | [Tata Vega - Through the Wall](https://youtu.be/RXiRX8CAJi8) | Is this how bikes work? https://github.com/ern2150/FVCR/issues/6#issuecomment-759733900 2. |
 | [basic b a d](https://www.instagram.com/p/CK2NjsRBdHm/) | [JVC how to make a video letter at ?](https://www.youtube.com/watch?v=9iehYaYZwAM) | | Basic Camera Work  https://github.com/ern2150/FVCR/issues/6#issuecomment-760495509 4-7. |
