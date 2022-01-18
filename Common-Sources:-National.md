@@ -40,9 +40,8 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Karaoke Penguin!](https://www.instagram.com/p/CKzm2Y3B0vV/) | [Panasonic J27 Demonstration at 0:21](https://youtu.be/BZbwQ_XYJLk?t=21) | [C MUSIC - Hallelujah Chorus](https://cmusic.jp/sounds/AL00541011/item_detail) | [alt 1](https://www.bilibili.com/video/BV1rD4y1R7vX/)
 
-
-Notes
------
-Boxed in by the same tv as used in the Panasonic Penguin Karaoke video are these characters:  
-茉莉花  
-江苏民歌
+### VISS
+#### Panasonic J23 00:13:06
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [jasmine penguin viss](https://www.instagram.com/p/CK2NWv-hID5/) | [Panasonic Karaoke Demonstration at 13:06](https://youtu.be/h1Dl522DlZ4?t=786)
