@@ -78,9 +78,10 @@ Contents:
 
 [[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#I'm a Winner]] (super?) TITLE DROP 3:06
 
+[[Common Sources: National#VISS]] 53s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [jasmine penguin viss missing](https://www.instagram.com/p/CK2NWv-hID5/) | ... [Panasonic J27 Demonstration at 16:15](https://youtu.be/BZbwQ_XYJLk?t=975) | | timecode unknown for VISS...  https://github.com/ern2150/FVCR/issues/6#issuecomment-757382973 2-4. |
 |  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#darts]]
 |  | [[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#Hops]]
 | [basic b a d](https://www.instagram.com/p/CK2NjsRBdHm/) | [JVC how to make a video letter at 2:40](https://youtu.be/9iehYaYZwAM?t=160) | | Basic Camera Work  https://github.com/ern2150/FVCR/issues/6#issuecomment-760495509 4-7. |
