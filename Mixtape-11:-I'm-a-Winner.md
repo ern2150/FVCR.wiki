@@ -66,14 +66,20 @@ Contents:
 
 [Hansen v Ashura 1982](https://youtu.be/Qn9eu3Ld3xU) / [AJPW All-Stars - Stan Hansen Theme “Sunrise” (cover)](https://www.youtube.com/watch?v=FfMTVG3Ii8M&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=19) [(screenshots)](https://www.instagram.com/p/CK2MuGthvMw/) 6:22
 
+[JVC How to shoot a video letter](https://www.youtube.com/watch?v=9iehYaYZwAM) [(screenshots)](https://www.instagram.com/p/CK2MxuXhBfv/) 54s
+
+[Tarracco - Sultana](https://www.youtube.com/watch?v=O9vQ_a2jnB8&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=289) [(screenshots)](https://www.instagram.com/p/CK2M2VHhm8K/) feat. BMX Axe v Desert Drums 3:14
+
+[[Common Sources: Ninja Operation - Knight and Warrior (1987)#ridin dirty]] 1:26
+
+[Sony superBeta demo at 0:25](https://youtu.be/M-YHVk7FWFE?t=25) / [library piano music](https://youtu.be/2uRD9FRdVQ8) [(screenshots)](https://www.instagram.com/p/CK2M-CJh3Lc/) 15s
+
+[[Common Sources: Ninja Operation - Knight and Warrior (1987)#jun ko]] 1:18
+
+[[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#I'm a Winner]] (super?) TITLE DROP 3:06
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [JVC how to make a video letter](https://www.instagram.com/p/CK2MxuXhBfv/) | [How to shoot a video letter](https://www.youtube.com/watch?v=9iehYaYZwAM) | ? | Intro https://github.com/ern2150/FVCR/issues/6#issuecomment-760495509 2-3. |
-| [BMaXe v Desert Drums](https://www.instagram.com/p/CK2M2VHhm8K/) | [Tarracco - Sultana](https://www.youtube.com/watch?v=O9vQ_a2jnB8&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=289) | [Tarracco - Sultana (12”)](https://www.youtube.com/watch?v=Dxrak2EVY2M) | Bloody BMX Axe vs Desert Drums https://github.com/ern2150/FVCR/issues/6#issuecomment-759621148 |
-|  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#ridin dirty]]
-| [sB](https://www.instagram.com/p/CK2M-CJh3Lc/) | [Sony superBeta demo at 0:25](https://youtu.be/M-YHVk7FWFE?t=25) | [library piano music](https://youtu.be/2uRD9FRdVQ8) | https://github.com/ern2150/FVCR/issues/6#issuecomment-759644105 |
-|  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#jun ko]]
-| [Winner](https://www.instagram.com/p/CK2NHCohy-W/) | [BMX Hot Rad and Trick at 0:24](https://youtu.be/bbYaWrOFyds?t=24) | [Lisa Miller - Winner](https://www.youtube.com/watch?v=ltxcLTqluf4) | I’m a Winner https://github.com/ern2150/FVCR/issues/6#issuecomment-759733900 1. |
 | [jasmine penguin viss missing](https://www.instagram.com/p/CK2NWv-hID5/) | ... [Panasonic J27 Demonstration at 16:15](https://youtu.be/BZbwQ_XYJLk?t=975) | | timecode unknown for VISS...  https://github.com/ern2150/FVCR/issues/6#issuecomment-757382973 2-4. |
 |  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#darts]]
 | [hopson twins](https://www.instagram.com/p/CK2NfCphXd_/) | [BMX Hot Rad and Trick at 3:30](https://youtu.be/bbYaWrOFyds?t=210) | [Tata Vega - Through the Wall](https://youtu.be/RXiRX8CAJi8) | Is this how bikes work? https://github.com/ern2150/FVCR/issues/6#issuecomment-759733900 2. |
