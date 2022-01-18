@@ -46,12 +46,16 @@ Contents:
 
 [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#Special Thanks]] 19s
 
+[[Common Sources: Ninja vs Ninja (1987)#Freeze frame]] 3:26
+
+[Synthaxe Demo](https://www.youtube.com/watch?v=JqdVQ9VdoAg) [(screenshots)](https://www.instagram.com/p/CK2L2F5BIm5/) 4:00
+
+[Boytronic - You](https://www.youtube.com/watch?v=Dun-YF48gvo&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=69) [(screenshot)](https://www.instagram.com/p/CK2L5o7hQKd/) 3:26
+
+[Road Warriors threaten Japan at +2:00](https://youtu.be/W2AFG94J9rU?t=120) [(screenshots)](https://www.instagram.com/p/CK2MD47hdJx/) 1:42 
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|  | [[Common Sources: Ninja vs Ninja (1987)#Freeze frame]]
-| [Neville](https://www.instagram.com/p/CK2L2F5BIm5/) | [Synthaxe til 4:02](https://www.youtube.com/watch?v=JqdVQ9VdoAg) | Nigel talks and plays | https://github.com/ern2150/FVCR/issues/6#issuecomment-759228446 |
-| [Me?](https://www.instagram.com/p/CK2L5o7hQKd/) | [Boytronic - You](https://www.youtube.com/watch?v=Dun-YF48gvo&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=69) | [Boytronic - You](https://open.spotify.com/track/3K3o0Sl8j5yHA3JmKjRcpb?si=qAUPcH67QwWh-kETmzqZLw) | https://github.com/ern2150/FVCR/issues/6#issuecomment-757591262 |
-| [what message have you for Japan](https://www.instagram.com/p/CK2MD47hdJx/) | [Road Warriors threaten Japan at 2:00](https://youtu.be/AA5EdVlRSno?t=120) | Hawk and Animal blather | https://github.com/ern2150/FVCR/issues/6#issuecomment-759230951 |
 |  | [[Common Sources: American Commando Ninja (1988)#Haha Mark]]
 | [HELLO](https://www.instagram.com/p/CK2MVcmBQ_v/) | [[Common Sources: Diamond Ninja Force (1988)#Garphone]] | | Gordon (unseen) answers Garfield phone https://github.com/ern2150/FVCR/issues/6#issuecomment-759487487 |
 | [Flat life](https://www.instagram.com/p/CK2MZa8BPNa/) | [Mr. Oizo - Flat Beat feat. Flat Eric](https://www.youtube.com/watch?v=qmsbP13xu6k&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=76) | [Mr. Oizo - Flat Beat (radio edit)](https://open.spotify.com/track/5UJS6tW0EvYT1lsPOb07Jc?si=h9loMI6VTqqtSTJ15vlK7A) | https://github.com/ern2150/FVCR/issues/6#issuecomment-758252862 |
