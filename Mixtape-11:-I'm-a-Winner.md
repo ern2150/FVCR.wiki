@@ -54,14 +54,20 @@ Contents:
 
 [Road Warriors threaten Japan at +2:00](https://youtu.be/W2AFG94J9rU?t=120) [(screenshots)](https://www.instagram.com/p/CK2MD47hdJx/) 1:42 
 
+[[Common Sources: American Commando Ninja (1988)#Haha Mark]] 2:04
+
+[[Common Sources: Diamond Ninja Force (1988)#Garphone]] 5s
+
+[Mr. Oizo - Flat Beat feat. Flat Eric](https://www.youtube.com/watch?v=qmsbP13xu6k&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=76) [(screenshot)](https://www.instagram.com/p/CK2MZa8BPNa/) 2:39
+
+[[Common Sources: Ninja Terminator (1985)#Goodbye Watermelons]] 45s
+
+[[Common Sources: Jerry Harris#Bachelor Life]] 1:23
+
+[Hansen v Ashura 1982](https://youtu.be/Qn9eu3Ld3xU) / [AJPW All-Stars - Stan Hansen Theme “Sunrise” (cover)](https://www.youtube.com/watch?v=FfMTVG3Ii8M&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=19) [(screenshots)](https://www.instagram.com/p/CK2MuGthvMw/) 6:22
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|  | [[Common Sources: American Commando Ninja (1988)#Haha Mark]]
-| [HELLO](https://www.instagram.com/p/CK2MVcmBQ_v/) | [[Common Sources: Diamond Ninja Force (1988)#Garphone]] | | Gordon (unseen) answers Garfield phone https://github.com/ern2150/FVCR/issues/6#issuecomment-759487487 |
-| [Flat life](https://www.instagram.com/p/CK2MZa8BPNa/) | [Mr. Oizo - Flat Beat feat. Flat Eric](https://www.youtube.com/watch?v=qmsbP13xu6k&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=76) | [Mr. Oizo - Flat Beat (radio edit)](https://open.spotify.com/track/5UJS6tW0EvYT1lsPOb07Jc?si=h9loMI6VTqqtSTJ15vlK7A) | https://github.com/ern2150/FVCR/issues/6#issuecomment-758252862 |
-|  | [[Common Sources: Ninja Terminator (1985)#Goodbye Watermelons]]
-| [Bachelor on the run](https://www.instagram.com/p/CK2MpXchRKy/) | [Jerry Harris - Bachelor Life til +1:00](https://www.youtube.com/watch?t=280&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://open.spotify.com/track/6PsbtRcA1aqyrAsvAxt5SQ?si=gD419-8dSI6cc_YO6QMXDg) | Wanna see my lady https://github.com/ern2150/FVCR/issues/6#issuecomment-759580075 |
-| [AJPW Stan Hansen v Ashura Hara 30 min](https://www.instagram.com/p/CK2MuGthvMw/) | [Hansen v Ashura 1982](https://youtu.be/Qn9eu3Ld3xU) | [AJPW All-Stars - Stan Hansen Theme “Sunrise” (cover)](https://www.youtube.com/watch?v=FfMTVG3Ii8M&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=19) | https://github.com/ern2150/FVCR/issues/6#issuecomment-759592036 |
 | [JVC how to make a video letter](https://www.instagram.com/p/CK2MxuXhBfv/) | [How to shoot a video letter](https://www.youtube.com/watch?v=9iehYaYZwAM) | ? | Intro https://github.com/ern2150/FVCR/issues/6#issuecomment-760495509 2-3. |
 | [BMaXe v Desert Drums](https://www.instagram.com/p/CK2M2VHhm8K/) | [Tarracco - Sultana](https://www.youtube.com/watch?v=O9vQ_a2jnB8&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=289) | [Tarracco - Sultana (12”)](https://www.youtube.com/watch?v=Dxrak2EVY2M) | Bloody BMX Axe vs Desert Drums https://github.com/ern2150/FVCR/issues/6#issuecomment-759621148 |
 |  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#ridin dirty]]
