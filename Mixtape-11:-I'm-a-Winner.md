@@ -14,13 +14,18 @@ Contents:
 
 [[Common Sources: National#Hallelujah]] 30s
 
+[[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]] 1:05
+
+[[Common Sources: National#Exciting Video]] 1:53
+
+[[Common Sources: National#Vortex THEN]] (follows from previous source) 17s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 26s
+
+[[Common Sources: National#Vortex EZ Movie]] 30s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]]
-|  | [[Common Sources: National#Exciting Video]]
-|  | [[Common Sources: National#Vortex THEN]]
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
-|  | [[Common Sources: National#Vortex EZ Movie]]
 |  | [[Vortex#At Last]] 
 |  | [[Vortex#HI FI VIDEO]] 
 | [MUS](https://www.instagram.com/p/CKzpR-ShAPZ/)[IC](https://www.instagram.com/p/CKzpY2OhoYY/) | [Young Ones episode Bambi at 15:17](https://youtu.be/GTd1SSYYyss) | [Motörhead - The Ace of Spades](https://www.youtube.com/watch?v=J-QAKCP8ong&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=16) | https://github.com/ern2150/FVCR/issues/6#issuecomment-758281516 |
