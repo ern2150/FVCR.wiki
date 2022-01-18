@@ -82,7 +82,7 @@ Contents:
 |-------------|--------------|--------------|-------|
 | [jasmine penguin viss missing](https://www.instagram.com/p/CK2NWv-hID5/) | ... [Panasonic J27 Demonstration at 16:15](https://youtu.be/BZbwQ_XYJLk?t=975) | | timecode unknown for VISS...  https://github.com/ern2150/FVCR/issues/6#issuecomment-757382973 2-4. |
 |  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#darts]]
-| [hopson twins](https://www.instagram.com/p/CK2NfCphXd_/) | [BMX Hot Rad and Trick at 3:30](https://youtu.be/bbYaWrOFyds?t=210) | [Tata Vega - Through the Wall](https://youtu.be/RXiRX8CAJi8) | Is this how bikes work? https://github.com/ern2150/FVCR/issues/6#issuecomment-759733900 2. |
+|  | [[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#Hops]]
 | [basic b a d](https://www.instagram.com/p/CK2NjsRBdHm/) | [JVC how to make a video letter at 2:40](https://youtu.be/9iehYaYZwAM?t=160) | | Basic Camera Work  https://github.com/ern2150/FVCR/issues/6#issuecomment-760495509 4-7. |
 | [deadly disc](https://www.instagram.com/p/CK2NoboBlZM/) | [Master of Flying Guillotine at 50:03](https://youtu.be/sTRXDrdR3zI?t=3003) | | Flying Guillotine with ricochet sounds https://github.com/ern2150/FVCR/issues/6#issuecomment-759777790 |
 | [old makeup](https://www.instagram.com/p/CK2Nr19BSJ9/) | [Gazebo - Lunatic](https://www.youtube.com/watch?v=PzGUbTTa4Rk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=279) | [Gazebo - Lunatic](https://open.spotify.com/track/1EvFqNmnDi90DDHgWT0RUM?si=zNHIV5_cSA-ZokyO8SLJ2A) | Bad Old Man Makeup plays transparent violin https://github.com/ern2150/FVCR/issues/6#issuecomment-758257410 |
