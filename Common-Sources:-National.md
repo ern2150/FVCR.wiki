@@ -1,3 +1,5 @@
+aka Panasonic in Japan
+
 ### Exciting Video
 #### Video Recorder Demonstration 00:00:00
 Screenshot | Video Source | Music Source(s) | Notes
@@ -25,9 +27,15 @@ Screenshot | Video Source | Music Source(s) | Notes
 | [FROM NATional.](https://www.instagram.com/p/CKcfUSmB-6Z/?igshid=h5p2hcvtd5m3) | [National VCRs commercial at 0:25](https://archive.org/details/National_VCRs_1983?start=25) | | Jingle goes down in notes instead of usual up |
 
 
-
 ### National VHD Vol 1
 #### National VHD Vol 1 00:00:00
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [gesture at product](https://www.instagram.com/p/CYmUPmoJ5ri/) | [National VHD vol 1](https://www.youtube.com/watch?v=tx7zqAb3lJ0)
+
+### Hallelujah
+### Karaoke Penguin
+#### Panasonic J27 00:00:21
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [Karaoke Penguin!](https://www.instagram.com/p/CKzm2Y3B0vV/) | [Panasonic J27 Demonstration at 0:21](https://youtu.be/BZbwQ_XYJLk?t=21) | [C MUSIC - Hallelujah Chorus](https://cmusic.jp/sounds/AL00541011/item_detail)
