@@ -12,7 +12,7 @@ Because this is a meta-mix I'll link to the relevant mixtapes themselves sometim
 
 Contents
 --------
-
+###### Opening
 [[Mixtape 09: I Know What It Takes to Be Invincible#Opening]] thru VIDEWO 58s
 
 [[Vortex#Olympic]] 10s
