@@ -28,9 +28,10 @@ Contents:
 
 [[Vortex#HI FI VIDEO]] 1:18
 
+[Young Ones episode Bambi at 15:17](https://youtu.be/GTd1SSYYyss) / [Motörhead - The Ace of Spades](https://www.youtube.com/watch?v=J-QAKCP8ong&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=16) [(screen](https://www.instagram.com/p/CKzpR-ShAPZ/)[shots)](https://www.instagram.com/p/CKzpY2OhoYY/) 2:50
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [MUS](https://www.instagram.com/p/CKzpR-ShAPZ/)[IC](https://www.instagram.com/p/CKzpY2OhoYY/) | [Young Ones episode Bambi at 15:17](https://youtu.be/GTd1SSYYyss) | [Motörhead - The Ace of Spades](https://www.youtube.com/watch?v=J-QAKCP8ong&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=16) | https://github.com/ern2150/FVCR/issues/6#issuecomment-758281516 |
 | [Car ballet](https://www.instagram.com/p/CKzpv3whbAe/) | [Isuzu Gemini ad](https://youtu.be/ikWSo-eqjFM?t=299) | [Percy Faith - Fascination](https://www.youtube.com/watch?v=zD34V3ZNUAc&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=64) | https://github.com/ern2150/FVCR/issues/6#issuecomment-757480440 |
 | [Shin-Etsu](https://www.instagram.com/p/CKzqIuXBE2q/), [Daiichi](https://www.instagram.com/p/CKzqNBQBgFd/), [American Express](https://www.instagram.com/p/CKzqRvdhRoU/) | [commercials at 3:00](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=180) | | "Don't Give Up the Dream" https://github.com/ern2150/FVCR/issues/6#issuecomment-757592509 |
 | [Spooplagmites](https://www.instagram.com/p/CKzqXnQBCpH/) | [Child of Peach at 77:50](https://youtu.be/bXdgyfugzUs?t=4670) | | Skull lasers til row away https://github.com/ern2150/FVCR/issues/6#issuecomment-760353038 1. |
