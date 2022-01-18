@@ -38,12 +38,16 @@ Contents:
 
 [American Express ad] (follows) [(screenshots)](https://www.instagram.com/p/CKzqRvdhRoU/) 29s
 
+[Child of Peach at 77:50](https://youtu.be/bXdgyfugzUs?t=4670) [(screenshots)](https://www.instagram.com/p/CKzqXnQBCpH/) 1:19
+
+[[Vortex#Seaside]] 22s
+
+[Child of Peach at 80:11](https://youtu.be/bXdgyfugzUs?t=4811) [(screenshots)](https://www.instagram.com/p/CKzq17UBdXB/) 56s
+
+[[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#Special Thanks]] 19s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Spooplagmites](https://www.instagram.com/p/CKzqXnQBCpH/) | [Child of Peach at 77:50](https://youtu.be/bXdgyfugzUs?t=4670) | | Skull lasers til row away https://github.com/ern2150/FVCR/issues/6#issuecomment-760353038 1. |
-|  | [[Vortex#Seaside]]
-| [Shark boy falls](https://www.instagram.com/p/CKzq17UBdXB/) | [Child of Peach at 80:11](https://youtu.be/bXdgyfugzUs?t=4811) | | Peach kid v Shark boy til he flips https://github.com/ern2150/FVCR/issues/6#issuecomment-760353038 2. |
-|  | [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#Special Thanks]] | | https://github.com/ern2150/FVCR/issues/6#issuecomment-759114739 |
 |  | [[Common Sources: Ninja vs Ninja (1987)#Freeze frame]]
 | [Neville](https://www.instagram.com/p/CK2L2F5BIm5/) | [Synthaxe til 4:02](https://www.youtube.com/watch?v=JqdVQ9VdoAg) | Nigel talks and plays | https://github.com/ern2150/FVCR/issues/6#issuecomment-759228446 |
 | [Me?](https://www.instagram.com/p/CK2L5o7hQKd/) | [Boytronic - You](https://www.youtube.com/watch?v=Dun-YF48gvo&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=69) | [Boytronic - You](https://open.spotify.com/track/3K3o0Sl8j5yHA3JmKjRcpb?si=qAUPcH67QwWh-kETmzqZLw) | https://github.com/ern2150/FVCR/issues/6#issuecomment-757591262 |
