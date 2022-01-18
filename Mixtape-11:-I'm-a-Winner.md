@@ -6,17 +6,16 @@ Other Broadcasts: 20200519, 20200712, 20200818, 20201020, 20210121
 
 Summary: AND DON'T FORGET THA JOKA
 
-Version studied: 20191120 (Archive), Length: 01:30:47, contents:
+Version studied: 20191120 (Archive), Length: 01:30:47.
+
+Contents:
+---------
+[[Mixtape 10: Everything at Once (End of 2019)#Opening]] thru IFD, 2:00
+
+[[Common Sources: National#Hallelujah]] 30s
 
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|  | [[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 
-|  | [[Vortex#Original]] 
-|  | [[Common Sources: MegaKidsTV#Vortex VIDEWO]]
-|  | [[Vortex#Olympic]]
-|  | [[Common Sources: Ocean Shores#Vortex Ocean Wave]]
-|  | [[Vortex#IFD]]
-| [Karaoke Penguin!](https://www.instagram.com/p/CKzm2Y3B0vV/) | [Panasonic J27 Demonstration at 0:21](https://youtu.be/BZbwQ_XYJLk?t=21) | [C MUSIC - Hallelujah Chorus](https://cmusic.jp/sounds/AL00541011/item_detail) | https://github.com/ern2150/FVCR/issues/6#issuecomment-757382973 1. |
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]]
 |  | [[Common Sources: National#Exciting Video]]
 |  | [[Common Sources: National#Vortex THEN]]
