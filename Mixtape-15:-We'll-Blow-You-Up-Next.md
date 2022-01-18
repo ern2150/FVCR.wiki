@@ -28,9 +28,9 @@ Screenshots | Video Source | Music Source | Notes
 [karaoke 8:30-1](https://www.instagram.com/p/CNK1zbrB6g8/) | [MegaKidsTV ep 19900415 at 0:09](https://youtu.be/UbGXUP15Q-I?t=9) | [Seiko Matsuda - Angel’s Wink](https://youtu.be/izVEEL9Oxus) | 
 |  | [[Common Sources: Bionic Ninja (1985)#Hide and seek]]
 [road warriors 3:56](https://www.instagram.com/p/CNK2crohsHC/) | ? road warriors on AJPW? | 
-[BMX above and beyond](https://www.instagram.com/p/CNK67mXhAwB/) | [BMX Hot Rad Trick at 9:04](https://youtu.be/bbYaWrOFyds?t=544) | | starting with "free-style, free-style"
+|  | [[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#Freestyle]]
 |  | [[Vortex#Seaside]]
-[bikes go splash](https://www.instagram.com/p/CNK7S8KhQAe/) | Hot Rad Trick contd | |
+|  | [[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#Splash]]
 |  | [[Common Sources: Crocodile Fury (1988)#Interrupting Croc]]
 [OP BMX](https://www.instagram.com/p/CNK8GcnBAGD/) | Hot Rad Trick contd | |
 [fuck you brian](https://www.instagram.com/p/CNK8wplhRnB/) | Fatal Glory at ? |
