@@ -30,10 +30,16 @@ Contents:
 
 [Young Ones episode Bambi at 15:17](https://youtu.be/GTd1SSYYyss) / [Motörhead - The Ace of Spades](https://www.youtube.com/watch?v=J-QAKCP8ong&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=16) [(screen](https://www.instagram.com/p/CKzpR-ShAPZ/)[shots)](https://www.instagram.com/p/CKzpY2OhoYY/) 2:50
 
+[JORX-TV 19890129 at 2:30](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=150) Isuzu Gemini ad / [Percy Faith - Fascination](https://www.youtube.com/watch?v=zD34V3ZNUAc&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=64) [(screenshots)](https://www.instagram.com/p/CKzpv3whbAe/) 29s
+
+[Shin-Etsu chip ad] (follows from previous source) [(screenshots)](https://www.instagram.com/p/CKzqIuXBE2q/) 29s (would love to find "Don't Give Up the Dream" song)
+
+[Daiichi ad] (follows from previous) [(screenshots)](https://www.instagram.com/p/CKzqNBQBgFd/) 29s
+
+[American Express ad] (follows) [(screenshots)](https://www.instagram.com/p/CKzqRvdhRoU/) 29s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Car ballet](https://www.instagram.com/p/CKzpv3whbAe/) | [Isuzu Gemini ad](https://youtu.be/ikWSo-eqjFM?t=299) | [Percy Faith - Fascination](https://www.youtube.com/watch?v=zD34V3ZNUAc&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=64) | https://github.com/ern2150/FVCR/issues/6#issuecomment-757480440 |
-| [Shin-Etsu](https://www.instagram.com/p/CKzqIuXBE2q/), [Daiichi](https://www.instagram.com/p/CKzqNBQBgFd/), [American Express](https://www.instagram.com/p/CKzqRvdhRoU/) | [commercials at 3:00](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=180) | | "Don't Give Up the Dream" https://github.com/ern2150/FVCR/issues/6#issuecomment-757592509 |
 | [Spooplagmites](https://www.instagram.com/p/CKzqXnQBCpH/) | [Child of Peach at 77:50](https://youtu.be/bXdgyfugzUs?t=4670) | | Skull lasers til row away https://github.com/ern2150/FVCR/issues/6#issuecomment-760353038 1. |
 |  | [[Vortex#Seaside]]
 | [Shark boy falls](https://www.instagram.com/p/CKzq17UBdXB/) | [Child of Peach at 80:11](https://youtu.be/bXdgyfugzUs?t=4811) | | Peach kid v Shark boy til he flips https://github.com/ern2150/FVCR/issues/6#issuecomment-760353038 2. |
