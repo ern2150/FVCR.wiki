@@ -38,4 +38,11 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Panasonic J27 00:00:21
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [Karaoke Penguin!](https://www.instagram.com/p/CKzm2Y3B0vV/) | [Panasonic J27 Demonstration at 0:21](https://youtu.be/BZbwQ_XYJLk?t=21) | [C MUSIC - Hallelujah Chorus](https://cmusic.jp/sounds/AL00541011/item_detail)
+| [Karaoke Penguin!](https://www.instagram.com/p/CKzm2Y3B0vV/) | [Panasonic J27 Demonstration at 0:21](https://youtu.be/BZbwQ_XYJLk?t=21) | [C MUSIC - Hallelujah Chorus](https://cmusic.jp/sounds/AL00541011/item_detail) | [alt 1](https://www.bilibili.com/video/BV1rD4y1R7vX/)
+
+
+Notes
+-----
+Boxed in by the same tv as used in the Panasonic Penguin Karaoke video are these characters:  
+茉莉花  
+江苏民歌
