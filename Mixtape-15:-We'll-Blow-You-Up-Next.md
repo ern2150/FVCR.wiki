@@ -32,7 +32,7 @@ Screenshots | Video Source | Music Source | Notes
 |  | [[Vortex#Seaside]]
 |  | [[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#Splash]]
 |  | [[Common Sources: Crocodile Fury (1988)#Interrupting Croc]]
-[OP BMX](https://www.instagram.com/p/CNK8GcnBAGD/) | Hot Rad Trick contd | |
+|  | [[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#Op]]
 [fuck you brian](https://www.instagram.com/p/CNK8wplhRnB/) | Fatal Glory at ? |
 [dating style 8:31-4](https://www.instagram.com/p/CNK9Jf8BmOP/) | [MegaKidsTV ep 19900415 at 1:15](https://youtu.be/UbGXUP15Q-I?t=75) | 
 [sega 8:35](https://www.instagram.com/p/CNK9U3JhyA0/) | (continues) | 
