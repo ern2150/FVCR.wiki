@@ -247,6 +247,8 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 |-------------|--------------|--------------|-------|
 | [Satanic Calendar brief](https://www.instagram.com/p/CKKqXWEh5il) | [Law Enforcement Guide to Satanic Cults at 48:15](https://youtu.be/IfkLxurd1ME?t=2895) |
 
+### Stan Hansen
+
 ### Fat Wife and Nine Kids
 #### Stan Hansen Promo 00:01:22 
 | Screenshots | Video Source | Music Source | Notes |
@@ -265,11 +267,20 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 |-------------|--------------|--------------|-------|
 |  | [Stan Hansen Mexico City promo](https://www.youtube.com/watch?v=h3MBXBKT-yw) | [AJPW All-Stars - Stan Hansen Sunrise](https://www.youtube.com/watch?v=FfMTVG3Ii8M&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=19) | Stan Hansen trains in Mexico City to defeat Japanese wrestlers, yells Baba aaaaaAAAAAAa
 
+### Savini
+### Letterman
+
+### Squib Letterman
+#### Letterman 1986 00:44:26 
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [Squib Letterman](https://www.instagram.com/p/CK7dub5BXTj/) | [Savini on Letterman 1986](https://youtu.be/d_F_m0YlxG0?t=2666) |
+
 ### PROJECTOR
 #### TOMATO TOWER MOMOYA
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [PROJECTOR DISCUSSION TOMATO TOWER](https://www.instagram.com/p/CKKxOZzB2Ro/) | https://archive.org/details/1983_3_Kigyou_Saizensen_Fuji_TV_March_1983
+| [PROJECTOR DISCUSSION TOMATO TOWER](https://www.instagram.com/p/CKKxOZzB2Ro/) | [Corporate Report 198303xx](https://archive.org/details/1983_3_Kigyou_Saizensen_Fuji_TV_March_1983)
 
 ### FUN
 #### VIDEO ZINE MILK
@@ -283,6 +294,8 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 | [CHAMP](https://www.instagram.com/p/CLW92a6hdDZ/?igshid=m9jxjs0vuj80) | [JOAX-TV commercial block](https://archive.org/details/JPCM_43_1982?start=5) |
+
+### Science
 
 ### OS
 ### Science Slate
