@@ -270,6 +270,12 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 ### Savini
 ### Letterman
 
+### Letterman coverup
+#### Letterman 1985 00:31:46 
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [Letterman bloodmouth coverup](https://www.instagram.com/p/CK7lB5vBTeB/) | [Savini on Letterman 1985](https://youtu.be/d_F_m0YlxG0?t=1906) |
+
 ### Squib Letterman
 #### Letterman 1986 00:44:26 
 | Screenshots | Video Source | Music Source | Notes |
