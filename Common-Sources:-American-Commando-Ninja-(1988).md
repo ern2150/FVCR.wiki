@@ -13,6 +13,14 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [head like Picasso](https://www.instagram.com/p/CK2MJ22B_qR/) | [American Commando Ninja at 38:57](https://www.youtube.com/watch?t=2337&v=b9_4BBa6vj4) | Multiple, includes "Tiger of the Night"? | Badly dubbed boss laughs about Mark, disco massacre |
 
+### Car Chase
+### Bridge
+### Buddha
+#### American Commando Ninja 01:13:04
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [protracted bridge and Buddha](https://www.instagram.com/p/CK2PKSCh9Uk/) | [American Commando Ninja at 73:04](https://youtu.be/b9_4BBa6vj4?t=4384) | | Overlapping soundtracks
+
 Music
 -----
 Starting at 38:57:
