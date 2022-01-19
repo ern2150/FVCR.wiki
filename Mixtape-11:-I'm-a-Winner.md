@@ -90,14 +90,20 @@ Contents:
 
 [Gazebo - Lunatic](https://www.youtube.com/watch?v=PzGUbTTa4Rk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=279) 1:48
 
+[[Common Sources: Kamen Rider Black (1987)#Hopper]] 2:13
+
+[Synthaxe Lee Ritenour - Dolphin Dreams](https://www.youtube.com/watch?v=qm-qNsODg5Y&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=65) 1:19
+
+[[Common Sources: Kamen Rider Black (1987)#Anemone]] 2:04
+
+[JVC Super VHS Demo at +3:56](https://youtu.be/PdjEEx6FFWI?t=236) [(screenshots)](https://www.instagram.com/p/CK2OLOhhFcg/) 48s
+
+[Ninja the Battalion at 82:47](https://youtu.be/1xqvJa6Di7M?t=4967) [(screenshots)](https://www.instagram.com/p/CK2OQK8hFox/) "glorious ninja death" 2:29
+
+[[Vortex#EMERGENCY]] 16s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|  | [[Common Sources: Kamen Rider Black (1987)#Hopper]]
-| [electric seahorses](https://www.instagram.com/p/CK2NzZ9h2cb/) | [Synthaxe Lee Ritenour - Dolphin Dreams](https://www.youtube.com/watch?v=qm-qNsODg5Y&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=65) | [Lee Ritenour - Dolphin Dreams](https://open.spotify.com/track/2rWnfdBESmKLlCL2ZGgTiP?si=Uc6P1sSpRjO91-yz0zq-zw) | https://github.com/ern2150/FVCR/issues/6#issuecomment-759779293 |
-|  | [[Common Sources: Kamen Rider Black (1987)#Anemone]]
-| [ain’t that japan](https://www.instagram.com/p/CK2OLOhhFcg/) | [JVC Super VHS Demo at +3:56](https://youtu.be/PdjEEx6FFWI?t=236) | | Royal rickshaw floats through Hypercube of Historic Japan videos https://github.com/ern2150/FVCR/issues/6#issuecomment-760495509 8. |
-| [kabob](https://www.instagram.com/p/CK2OQK8hFox/) | [Ninja the Battalion at 82:47](https://youtu.be/1xqvJa6Di7M?t=4967) | | Ninja kabob https://github.com/ern2150/FVCR/issues/6#issuecomment-759864254 |
-| [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 | [protracted bridge and Buddha](https://www.instagram.com/p/CK2PKSCh9Uk/) | [American Commando Ninja at 73:04](https://youtu.be/b9_4BBa6vj4?t=4384) | | Overlapping Soundtrack battle https://github.com/ern2150/FVCR/issues/6#issuecomment-759247178 5-9. |
 | [straight ahead](https://www.instagram.com/p/CK2PO12h7tv/) | [The Flirts - Danger](https://www.youtube.com/watch?v=Dy42uoMsiaA&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=149) | [The Flirts - Danger](https://open.spotify.com/track/1p5GFCHCm5u8t2tvhDqQ7Z?si=krwun_PuRyKNh8RKtlU-XA) | Chicago party aunts in a junkyard set https://github.com/ern2150/FVCR/issues/6#issuecomment-758258383 |
 | [peach kid](https://www.instagram.com/p/CK2PSrmBuQe/) | [Child of Peach at 90:56](https://youtu.be/bXdgyfugzUs?t=5456) | [Jean-Michel Jarre - Fourth Rendez-vous](https://www.youtube.com/watch?v=vCLEZM_N0K8&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=293) | Final Boss fight https://github.com/ern2150/FVCR/issues/6#issuecomment-760353038 3. |
