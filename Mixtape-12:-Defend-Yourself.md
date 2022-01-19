@@ -18,9 +18,14 @@ Contents:
 
 [[Common Sources: Ninja Dragon (1985)#HAH]] 2:23
 
+[JORX-TV 19890123 at 23:59](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=1439) They Live ad [(screenshots)](https://www.instagram.com/p/CK7VUvBB4ZN/) 15s
+
+[DIY Sushi Art ad] (follows from previous source) [(screenshot)](https://www.instagram.com/p/CK7VvzYB6iE/) 15s
+
+[Meatballs ad] feat. Lion Mascot (follows from previous) [(screenshot)](https://www.instagram.com/p/CK7V5qLB-bZ/) 15s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [They Live](https://www.instagram.com/p/CK7VUvBB4ZN/), [DIY Sushi Art](https://www.instagram.com/p/CK7VvzYB6iE/), [Scary Lion Mascot Meatballs](https://www.instagram.com/p/CK7V5qLB-bZ/) | TBS/JORX 19890123 commercial block: [They Live promo, DIY Sushi Art, Meatballs](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=1439) |
 | [Subaru](https://www.instagram.com/p/CK7WEa2h17j/), [Hair club for Japan](https://www.instagram.com/p/CK7WMxVhufS/), [Tomato](https://www.instagram.com/p/CK7WUj7hbvr/) | TBS/JORX 19890123 commercial block: [Subaru, Art Nature, Shin-Etsu](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=750) |
 | [Golf](https://www.instagram.com/p/CK7WaeoBaGK/), [Fainting Couch](https://www.instagram.com/p/CK7WhgGhwxd/), [Regain drink](https://www.instagram.com/p/CK7WmKVhM3-/), [Toshiba EMI artist promo](https://www.instagram.com/p/CK7XbJchJG2/), [STEP Mattress](https://www.instagram.com/p/CK7Xl1bBxhI/) | TBS/JORX 19890123 commercial block: [Golf, Towa Decor, Regain, Hiroko Yaksuhimaru, SEIWA](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=630) |
 | [Weather Helper Monkey Write In](https://www.instagram.com/p/CK7Y3okhzIL/) | [TBS/JORX 19890123 news break](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=2075) |
