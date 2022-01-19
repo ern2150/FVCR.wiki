@@ -54,11 +54,14 @@ Contents:
 
 [[Common Sources: Ninja Dragon (1985)#Photo Dart]] 32s
 
+[Defend Yourself with Cynthia Rothrock opening](https://www.youtube.com/watch?v=k2gyZ6ZFtuM) [(screenshots)](https://www.instagram.com/p/CK7eZUJB-S-/) 4:42
+
+[[Common Sources: Rivals of the Dragon (1980)#Nog meer]] 2:44
+
+[[Vortex#OH]] 2s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Defend your briefcase with the 10 master moves](https://www.instagram.com/p/CK7eZUJB-S-/) | [Defend Yourself with Cynthia Rothrock opening](https://www.youtube.com/watch?v=k2gyZ6ZFtuM) |
-|  | [[Common Sources: Rivals of the Dragon (1980)#Nog meer]]
-| [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [reacts](https://youtu.be/0wuMrjnLMdE?t=6) | ibid | Y'know from the billiards thing earlier |
 | [Veggie man eat weiner](https://www.instagram.com/p/CK7epYuh-yv/), [Romance sink](https://www.instagram.com/p/CK7ezmFBNOm/), [Arvina](https://www.instagram.com/p/CK7e8VJh06C/), [Kids love workbooks](https://www.instagram.com/p/CK7fIJjBCt9/), [S.TAC](https://www.instagram.com/p/CK7fQY0B1IF/) [Pin-Pon](https://www.instagram.com/p/CK7fWtDBLy_/) | TBS/JORX 19890123 commercial block: [GREAT TASTE, Braun, Arvina, Learn with Mercari, S.TAC](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=869) | | [S.Tac jingle translation](http://overthemoon.rgr.jp/miho/cm/estac04.html) |
 |  | [[Common Sources: Ninja Dragon (1985)#GODDAMMIT NOTHINGS WORKING]]
 |  | [[Common Sources: Raiders of Galaxy (1982)#most powerful robot]]
