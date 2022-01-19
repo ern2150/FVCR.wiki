@@ -4,6 +4,8 @@ Other Broadcasts: 20200315, 20200721, 20201020, 20201210
 
 Summary: C Y N T H W A V E
 
+End of Service: Superseded by MM5 "Danger Straight Ahead".
+
 Version 20191127 (Archive) Length: 01:27:58.
 
 Contents:
