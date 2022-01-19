@@ -48,18 +48,21 @@ Contents:
 
 [KPLC Police ad at +0:14](https://youtu.be/UFrPUjgagEs?t=14) [(screenshots)](https://www.instagram.com/p/CK7dhwVB6pi/) 30s
 
+[[Vortex#Squib Letterman]] 58s
+
+[[Vortex#MY HERT]] 44s
+
+[[Common Sources: Ninja Dragon (1985)#Photo Dart]] 32s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Squib Letterman](https://www.instagram.com/p/CK7dub5BXTj/) | [Savini on Letterman 1986](https://youtu.be/d_F_m0YlxG0?t=2666) |
-|  | [[Vortex#MY HERT]]
-| | [[Common Sources: Ninja Dragon (1985)#Photo Dart]]
 | [Defend your briefcase with the 10 master moves](https://www.instagram.com/p/CK7eZUJB-S-/) | [Defend Yourself with Cynthia Rothrock opening](https://www.youtube.com/watch?v=k2gyZ6ZFtuM) |
 |  | [[Common Sources: Rivals of the Dragon (1980)#Nog meer]]
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [reacts](https://youtu.be/0wuMrjnLMdE?t=6) | ibid | Y'know from the billiards thing earlier |
 | [Veggie man eat weiner](https://www.instagram.com/p/CK7epYuh-yv/), [Romance sink](https://www.instagram.com/p/CK7ezmFBNOm/), [Arvina](https://www.instagram.com/p/CK7e8VJh06C/), [Kids love workbooks](https://www.instagram.com/p/CK7fIJjBCt9/), [S.TAC](https://www.instagram.com/p/CK7fQY0B1IF/) [Pin-Pon](https://www.instagram.com/p/CK7fWtDBLy_/) | TBS/JORX 19890123 commercial block: [GREAT TASTE, Braun, Arvina, Learn with Mercari, S.TAC](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=869) | | [S.Tac jingle translation](http://overthemoon.rgr.jp/miho/cm/estac04.html) |
 |  | [[Common Sources: Ninja Dragon (1985)#GODDAMMIT NOTHINGS WORKING]]
 |  | [[Common Sources: Raiders of Galaxy (1982)#most powerful robot]]
-| [Letterman bloodmouth coverup](https://www.instagram.com/p/CK7lB5vBTeB/) | [Savini on Letterman 1985](https://youtu.be/d_F_m0YlxG0?t=1906) |
+|  | [[Vortex#Letterman coverup]]
 | [Ninja sandcastles](https://www.instagram.com/p/CK7lV7AhBDX/) | [Ninja in the Dragon’s Den opener](https://youtu.be/uhn7fGCwzB0) | [Casey Rankin - Legend of the Ninja](https://www.youtube.com/watch?v=NLmDcZM7L44) | Shaka Ninja |
 | [Jerry Pastel Pony](https://www.instagram.com/p/CK9Ke8vBrQm/) | [Jerry Harris - Show You How I Care](https://youtu.be/to0rEIsKsaY?t=848) | | You Got You Got You Got What I Need cos I’m Your Teddy Bear |
 |  | [[Common Sources: Ninja Showdown (1986)#Credits]]
