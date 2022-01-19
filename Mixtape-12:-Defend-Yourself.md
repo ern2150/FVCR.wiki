@@ -38,11 +38,12 @@ Contents:
 
 [Hiroko Yaksuhimaru album ad] (follows) [(screenshot)](https://www.instagram.com/p/CK7XbJchJG2/) 13s
 
-[SEIWA STEP ad] (follows) [(screenshot)]((https://www.instagram.com/p/CK7Xl1bBxhI/) 15s
+[SEIWA STEP ad] (follows) [(screenshot)](https://www.instagram.com/p/CK7Xl1bBxhI/) 15s
+
+[Weather, Helper Monkey, and Contest] (skips ahead to 34:35) [(screenshots)](https://www.instagram.com/p/CK7Y3okhzIL/) 1:59
 
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Weather Helper Monkey Write In](https://www.instagram.com/p/CK7Y3okhzIL/) | [TBS/JORX 19890123 news break](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=2075) |
 | [Grundig Synchro Funk](https://www.instagram.com/p/CK7ZCeOBVmC/) | [Grundig Synchro Edit Funktion](https://youtu.be/FX_VadIfkmY?t=104) |
 | [OH full](https://www.instagram.com/p/CKKnZm-hjRj) | [Billiards Commercial](https://youtu.be/0wuMrjnLMdE) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) | [notes from Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751398081) |
 | [The Badge Means You Care](https://www.instagram.com/p/CK7dhwVB6pi/) | [KPLC Police Promo](https://youtu.be/UFrPUjgagEs?t=14) |
