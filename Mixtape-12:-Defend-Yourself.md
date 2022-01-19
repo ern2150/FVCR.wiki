@@ -118,10 +118,12 @@ Contents:
  
 [[Vortex#PROJECTOR]] 16s
 
-| Screenshots | Video Source | Music Source | Notes |
-|-------------|--------------|--------------|-------|
-| [Ninja Chess](https://www.instagram.com/p/CK7rumBBOdt/) | [Ninja Checkmate opener](https://youtu.be/JA4DIgY3pFg)
-| [Ninja Checkers](https://www.instagram.com/p/CK7rumBBOdt/) | [[Common Sources: Silver Dragon Ninja (1986)#THIS IS ONLY A PHYSICAL DEATH]] 
-| [Moe-cap tech](https://www.instagram.com/p/CK7r5uWBdZr/) | [Defend Yourself at 47:02](https://youtu.be/k2gyZ6ZFtuM?t=2822) | | slam George's head into (soft) wall |
-|  | [[Common Sources: Undefeatable (1993)#keep your eye on the wall]]
-| | [[Vortex#BERL]] |
+[Ninja Checkmate opener](https://youtu.be/JA4DIgY3pFg) [(screenshots)](https://www.instagram.com/p/CK7rumBBOdt/) 30s
+
+[[Common Sources: Silver Dragon Ninja (1986)#THIS IS ONLY A PHYSICAL DEATH]] 4:33
+
+[Defend Yourself at 47:02](https://youtu.be/k2gyZ6ZFtuM?t=2822) [(screenshots)](https://www.instagram.com/p/CK7r5uWBdZr/) 1:38
+
+[[Common Sources: Undefeatable (1993)#keep your eye on the wall]] 1:19
+
+[[Vortex#BERL]] 45s
