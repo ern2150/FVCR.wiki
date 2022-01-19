@@ -88,10 +88,12 @@ Contents:
 
 [Wrestlemania arcade game guide at 7:26](https://youtu.be/zcQF4T41Ptc?t=446) "t'wards" [(screenshot)](https://www.instagram.com/p/CK7nMRpBdIK/)  1:05
 
+[Pink Lady and Jeff promo 1980 NBC](https://youtu.be/DcJGGRyeLuQ) [(screenshot)](https://www.instagram.com/p/CK7nS_mBWrp/) 20s
+
+[[Common Sources: Ninja Dragon (1985)#Shot through the hat]] 2:20
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Pink Lady and Jeff Hot Tub](https://www.instagram.com/p/CK7nS_mBWrp/) | [Pink Lady and Jeff promo 1980 NBC](https://youtu.be/DcJGGRyeLuQ) |
-|  | [[Common Sources: Ninja Dragon (1985)#Shot through the hat]]
 | [Women in Prison](https://www.instagram.com/p/CK7nvjQhw8i/) | [Women in Prison opener](https://youtu.be/jwoCmnGkB1o) |
 |  | [[Common Sources: Diamond Ninja Force (1988)#Shuriken Death]]
 | [Sling in the Ring](https://www.instagram.com/p/CK7oCqeB692/) | [All-Japan highlights feat Funk](https://youtu.be/-W6-mB_sifI) |
