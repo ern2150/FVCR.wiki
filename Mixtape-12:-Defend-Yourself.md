@@ -12,7 +12,7 @@ Contents:
 
 [[Common Sources: National#Hallelujah]] 30s
 
-[KPLC NBC 7 signoff](https://youtu.be/UFrPUjgagEs?t=266) / [vangelis - spiral](https://youtu.be/I-0Z5D7eRh8) [(screenshot)](https://www.instagram.com/p/CK7Twh_B3vH/) "watts oral" 53s
+[KPLC NBC 7 signoff at +4:26](https://youtu.be/UFrPUjgagEs?t=266) / [vangelis - spiral](https://youtu.be/I-0Z5D7eRh8) [(screenshot)](https://www.instagram.com/p/CK7Twh_B3vH/) "watts oral" 53s
 
 [[Mixtape 11: I'm a Winner#Harry LOOK]] thru HI FI VIDEO, 6:00
 
@@ -46,9 +46,10 @@ Contents:
 
 [[Vortex#OH]] (full commercial) 14s
 
+[KPLC Police ad at +0:14](https://youtu.be/UFrPUjgagEs?t=14) [(screenshots)](https://www.instagram.com/p/CK7dhwVB6pi/) 30s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [The Badge Means You Care](https://www.instagram.com/p/CK7dhwVB6pi/) | [KPLC Police Promo](https://youtu.be/UFrPUjgagEs?t=14) |
 | [Squib Letterman](https://www.instagram.com/p/CK7dub5BXTj/) | [Savini on Letterman 1986](https://youtu.be/d_F_m0YlxG0?t=2666) |
 |  | [[Vortex#MY HERT]]
 | | [[Common Sources: Ninja Dragon (1985)#Photo Dart]]
