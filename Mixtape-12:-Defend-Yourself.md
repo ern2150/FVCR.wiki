@@ -102,12 +102,16 @@ Contents:
 
 [[Common Sources: Undefeatable (1993)#Tupperware]] 2:28
 
+[Avalanches - Frontier Psychiatry](https://www.youtube.com/watch?v=qLrnkK2YEcE&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=80) 4:02
+
+[[Common Sources: Rivals of the Dragon (1980)#Pants pistol]] 2:15
+
+[[Common Sources: Jerry Harris#Vortex EMERGENCY]] 25s
+
+[[Common Sources: Diamond Ninja Force (1988)#GARPHONE]] 5s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [That boy needs therapy](https://www.instagram.com/p/CK7ooxphsuG/) | [Avalanches - Frontier Psychiatry](https://www.youtube.com/watch?v=qLrnkK2YEcE&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=80) | [Avalanches - Frontier Psychiatrist](https://open.spotify.com/track/0E2UdlzNQP9I70MYumYlFo) |
-|  | [[Common Sources: Rivals of the Dragon (1980)#Pants pistol]]
-| [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
-|  | [[Common Sources: Diamond Ninja Force (1988)#GARPHONE]]
 | [Road Warriors 86](https://www.instagram.com/p/CK7pnMfBzof/) [All-Japan](https://www.instagram.com/p/CK7p4GbBBRq/) [Special](https://www.instagram.com/p/CK7qYzeB56O/) | [All-Japan Road Warriors Special](https://www.youtube.com/watch?v=7QxSZSc0OuI) |
 | [Pin-Pon](https://www.instagram.com/p/CK7fWtDBLy_/) | [S.TAC](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=973) |
 |  | [[Common Sources: Ninja Dragon (1985)#IT WAS GORDON ALL THE TIME]]
