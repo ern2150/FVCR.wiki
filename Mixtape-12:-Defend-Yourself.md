@@ -60,9 +60,18 @@ Contents:
 
 [[Vortex#OH]] 2s
 
+[JORX-TV 19890123 at 14:29](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=869) Wiener ad feat. Veggie Man "GREAT TASTE" [(screenshots)](https://www.instagram.com/p/CK7epYuh-yv/) 30s
+
+[Braun ad] (follows from previous source) [(screenshot)](https://www.instagram.com/p/CK7ezmFBNOm/) 30s
+
+[Arvina ad] (follows from previous) [(screenshot)](https://www.instagram.com/p/CK7e8VJh06C/) 15s
+
+[Mercari school ad] (follows) "Toporan, toporan" [(screenshot)](https://www.instagram.com/p/CK7fIJjBCt9/) 15s
+
+[S.TAC ad] (follows) "PIN PON" feat. [Miho Nakayama](http://overthemoon.rgr.jp/miho/cm/estac04.html) [(screen](https://www.instagram.com/p/CK7fQY0B1IF/)[shots)](https://www.instagram.com/p/CK7fWtDBLy_/) 15s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Veggie man eat weiner](https://www.instagram.com/p/CK7epYuh-yv/), [Romance sink](https://www.instagram.com/p/CK7ezmFBNOm/), [Arvina](https://www.instagram.com/p/CK7e8VJh06C/), [Kids love workbooks](https://www.instagram.com/p/CK7fIJjBCt9/), [S.TAC](https://www.instagram.com/p/CK7fQY0B1IF/) [Pin-Pon](https://www.instagram.com/p/CK7fWtDBLy_/) | TBS/JORX 19890123 commercial block: [GREAT TASTE, Braun, Arvina, Learn with Mercari, S.TAC](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=869) | | [S.Tac jingle translation](http://overthemoon.rgr.jp/miho/cm/estac04.html) |
 |  | [[Common Sources: Ninja Dragon (1985)#GODDAMMIT NOTHINGS WORKING]]
 |  | [[Common Sources: Raiders of Galaxy (1982)#most powerful robot]]
 |  | [[Vortex#Letterman coverup]]
