@@ -80,13 +80,18 @@ Contents:
 
 [[Common Sources: National#VISS]] 53s
 
+[[Common Sources: Ninja Operation - Knight and Warrior (1987)#darts]] 1:29
+
+[[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#Hops]] 3:03
+
+[JVC how to make a video letter at 2:40](https://youtu.be/9iehYaYZwAM?t=160) [(screenshots)](https://www.instagram.com/p/CK2NjsRBdHm/) 5:22
+
+[Master of Flying Guillotine at 50:03](https://youtu.be/sTRXDrdR3zI?t=3003) [(screenshots)](https://www.instagram.com/p/CK2NoboBlZM/) 9s
+
+[Gazebo - Lunatic](https://www.youtube.com/watch?v=PzGUbTTa4Rk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=279) 1:48
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|  | [[Common Sources: Ninja Operation - Knight and Warrior (1987)#darts]]
-|  | [[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#Hops]]
-| [basic b a d](https://www.instagram.com/p/CK2NjsRBdHm/) | [JVC how to make a video letter at 2:40](https://youtu.be/9iehYaYZwAM?t=160) | | Basic Camera Work  https://github.com/ern2150/FVCR/issues/6#issuecomment-760495509 4-7. |
-| [deadly disc](https://www.instagram.com/p/CK2NoboBlZM/) | [Master of Flying Guillotine at 50:03](https://youtu.be/sTRXDrdR3zI?t=3003) | | Flying Guillotine with ricochet sounds https://github.com/ern2150/FVCR/issues/6#issuecomment-759777790 |
-| [old makeup](https://www.instagram.com/p/CK2Nr19BSJ9/) | [Gazebo - Lunatic](https://www.youtube.com/watch?v=PzGUbTTa4Rk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=279) | [Gazebo - Lunatic](https://open.spotify.com/track/1EvFqNmnDi90DDHgWT0RUM?si=zNHIV5_cSA-ZokyO8SLJ2A) | Bad Old Man Makeup plays transparent violin https://github.com/ern2150/FVCR/issues/6#issuecomment-758257410 |
 |  | [[Common Sources: Kamen Rider Black (1987)#Hopper]]
 | [electric seahorses](https://www.instagram.com/p/CK2NzZ9h2cb/) | [Synthaxe Lee Ritenour - Dolphin Dreams](https://www.youtube.com/watch?v=qm-qNsODg5Y&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=65) | [Lee Ritenour - Dolphin Dreams](https://open.spotify.com/track/2rWnfdBESmKLlCL2ZGgTiP?si=Uc6P1sSpRjO91-yz0zq-zw) | https://github.com/ern2150/FVCR/issues/6#issuecomment-759779293 |
 |  | [[Common Sources: Kamen Rider Black (1987)#Anemone]]
