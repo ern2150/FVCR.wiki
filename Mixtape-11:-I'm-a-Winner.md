@@ -102,9 +102,10 @@ Contents:
 
 [[Vortex#EMERGENCY]] 16s
 
+[[Common Sources: American Commando Ninja (1988)#Car chase]] 9:30 (!)
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [protracted bridge and Buddha](https://www.instagram.com/p/CK2PKSCh9Uk/) | [American Commando Ninja at 73:04](https://youtu.be/b9_4BBa6vj4?t=4384) | | Overlapping Soundtrack battle https://github.com/ern2150/FVCR/issues/6#issuecomment-759247178 5-9. |
 | [straight ahead](https://www.instagram.com/p/CK2PO12h7tv/) | [The Flirts - Danger](https://www.youtube.com/watch?v=Dy42uoMsiaA&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=149) | [The Flirts - Danger](https://open.spotify.com/track/1p5GFCHCm5u8t2tvhDqQ7Z?si=krwun_PuRyKNh8RKtlU-XA) | Chicago party aunts in a junkyard set https://github.com/ern2150/FVCR/issues/6#issuecomment-758258383 |
 | [peach kid](https://www.instagram.com/p/CK2PSrmBuQe/) | [Child of Peach at 90:56](https://youtu.be/bXdgyfugzUs?t=5456) | [Jean-Michel Jarre - Fourth Rendez-vous](https://www.youtube.com/watch?v=vCLEZM_N0K8&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=293) | Final Boss fight https://github.com/ern2150/FVCR/issues/6#issuecomment-760353038 3. |
 | | [[Vortex#BERL]] |
