@@ -12,7 +12,7 @@ Contents:
 
 [[Common Sources: National#Hallelujah]] 30s
 
-[KPLC NBC 7 signoff at +4:26](https://youtu.be/UFrPUjgagEs?t=266) / [vangelis - spiral](https://youtu.be/I-0Z5D7eRh8) [(screenshot)](https://www.instagram.com/p/CK7Twh_B3vH/) "watts oral" 53s
+[KPLC NBC 7 signoff at +4:26](https://youtu.be/UFrPUjgagEs?t=266) / [vangelis - spiral](https://youtu.be/I-0Z5D7eRh8) "watts oral" [(screenshot)](https://www.instagram.com/p/CK7Twh_B3vH/)  53s
 
 [[Mixtape 11: I'm a Winner#Harry LOOK]] thru HI FI VIDEO, 6:00
 
@@ -86,9 +86,10 @@ Contents:
 
 [[Common Sources: Diamond Ninja Force (1988)#Tai Chi vs Red Blur]] 20s
 
+[Wrestlemania arcade game guide at 7:26](https://youtu.be/zcQF4T41Ptc?t=446) "t'wards" [(screenshot)](https://www.instagram.com/p/CK7nMRpBdIK/)  1:05
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Paul Bearer video game](https://www.instagram.com/p/CK7nMRpBdIK/) | [Wrestlemania the arcade game at 7:26](https://youtu.be/zcQF4T41Ptc?t=446) |
 | [Pink Lady and Jeff Hot Tub](https://www.instagram.com/p/CK7nS_mBWrp/) | [Pink Lady and Jeff promo 1980 NBC](https://youtu.be/DcJGGRyeLuQ) |
 |  | [[Common Sources: Ninja Dragon (1985)#Shot through the hat]]
 | [Women in Prison](https://www.instagram.com/p/CK7nvjQhw8i/) | [Women in Prison opener](https://youtu.be/jwoCmnGkB1o) |
