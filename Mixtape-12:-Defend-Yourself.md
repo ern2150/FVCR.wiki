@@ -16,9 +16,10 @@ Contents:
 
 [[Mixtape 11: I'm a Winner#Harry LOOK]] thru HI FI VIDEO, 6:00
 
+[[Common Sources: Ninja Dragon (1985)#HAH]] 2:23
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| | [[Common Sources: Ninja Dragon (1985)#HAH]]
 | [They Live](https://www.instagram.com/p/CK7VUvBB4ZN/), [DIY Sushi Art](https://www.instagram.com/p/CK7VvzYB6iE/), [Scary Lion Mascot Meatballs](https://www.instagram.com/p/CK7V5qLB-bZ/) | TBS/JORX 19890123 commercial block: [They Live promo, DIY Sushi Art, Meatballs](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=1439) |
 | [Subaru](https://www.instagram.com/p/CK7WEa2h17j/), [Hair club for Japan](https://www.instagram.com/p/CK7WMxVhufS/), [Tomato](https://www.instagram.com/p/CK7WUj7hbvr/) | TBS/JORX 19890123 commercial block: [Subaru, Art Nature, Shin-Etsu](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=750) |
 | [Golf](https://www.instagram.com/p/CK7WaeoBaGK/), [Fainting Couch](https://www.instagram.com/p/CK7WhgGhwxd/), [Regain drink](https://www.instagram.com/p/CK7WmKVhM3-/), [Toshiba EMI artist promo](https://www.instagram.com/p/CK7XbJchJG2/), [STEP Mattress](https://www.instagram.com/p/CK7Xl1bBxhI/) | TBS/JORX 19890123 commercial block: [Golf, Towa Decor, Regain, Hiroko Yaksuhimaru, SEIWA](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=630) |
@@ -62,71 +63,3 @@ Contents:
 | [Moe-cap tech](https://www.instagram.com/p/CK7r5uWBdZr/) | [Defend Yourself at 47:02](https://youtu.be/k2gyZ6ZFtuM?t=2822) | | slam George's head into (soft) wall |
 |  | [[Common Sources: Undefeatable (1993)#keep your eye on the wall]]
 | | [[Vortex#BERL]] |
-
-
-Defend Yourself:
-* [opening til 10 master moves](https://www.youtube.com/watch?v=k2gyZ6ZFtuM)
-* [gut check](https://www.youtube.com/watch?v=k2gyZ6ZFtuM?t=655)
-* [mo-cap til slam George's head into the wall](https://youtu.be/k2gyZ6ZFtuM?t=2822)
-
-Undefeatable:
-* [at 30:45](https://youtu.be/JCf4dDCqGPM?t=1845) vs Bear
-* [at 89:54](https://youtu.be/JCf4dDCqGPM?t=5394) eyehooks 1-2
-
-Diamond Ninja Force:
-* [at 34:00](https://youtu.be/WUcr2l4zwSk?t=2040) zoom on mansion, garphone hello out of shot
-* [at 73:11](https://youtu.be/WUcr2l4zwSk?t=4391) tai chi mime is Star-struck
-* [at 89:07](https://youtu.be/WUcr2l4zwSk?t=5347) red vs black til star in back
-
-Ninja Dragon:
-* [opening](https://youtu.be/GgGlCymWbLQ)
-* [at 39:18](https://youtu.be/GgGlCymWbLQ?t=2358) gordon darts another 
-* [at 42:12](https://youtu.be/GgGlCymWbLQ?t=2532) tasslestaff v camo gordon
-* [at 43:13](https://youtu.be/GgGlCymWbLQ?t=2593)  Paulo Tocha’s crowning glory
-* [at 48:56](https://youtu.be/GgGlCymWbLQ?t=2936) bust open the doors and start shootin
-* [at 58:03](https://youtu.be/GgGlCymWbLQ?t=3483) it was Gordon all the time
-
-Letterman/Savini:
-* [1985](https://youtu.be/d_F_m0YlxG0?t=1906)
-* [1986](https://youtu.be/d_F_m0YlxG0?t=2666)
-
-KPLC:
-* [The Badge Means You Care](https://youtu.be/UFrPUjgagEs?t=14)
-* [ominous signoff](https://youtu.be/UFrPUjgagEs?t=266),
-[vangelis - spiral](https://youtu.be/I-0Z5D7eRh8)
-
-TBS / JORX commercial marathon from 19890123 has everything:
-* [Golf, Fainting Couch Decorations, Regain, Yakushimaru Toshiba EMI, SEIWA, (skip), Subaru, Art Nature, Shin-Etsu, (skip), GREAT TASTE, Romance Sink, Arvina, Kids love workbooks?, S.TAC Pin-Pon](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=630)
-* [Weather and Monkey Helper](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=2075)
-* [They Live, DIY Sushi Art, Meatballs](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=1439)
-
-[Hiroko Yakushimaru - 語りつぐ愛に (Kataritsugu Ai ni)](https://youtu.be/mqmNDvszRpc)
-
-[All-Japan highlights feat Funk](https://youtu.be/-W6-mB_sifI)
-
-[All-Japan Road Warriors Special](https://www.youtube.com/watch?v=7QxSZSc0OuI)
-
-[breakdown of Raiders of Galaxy](http://spectrumofmadness.blogspot.com/2012/08/raiders-of-galaxy.html?hcb=1&m=1)
-
-[Pink Lady and Jeff promo 1980 NBC](https://youtu.be/DcJGGRyeLuQ)
-
-[Women in Prison opener](https://youtu.be/jwoCmnGkB1o)
-
-[Ninja in the Dragon’s Den opener](https://youtu.be/uhn7fGCwzB0)
-
-[Ninja Showdown opener](https://youtu.be/FmKn_V25XKc)
-
-[Ninja Checkmate opener](https://youtu.be/JA4DIgY3pFg)
-
-[Joseph Koo](https://en.wikipedia.org/wiki/Joseph_Koo)
-is responsible for the [Golden Harvest BIM BOM](https://youtu.be/r22oFniTuQ0?t=97)
-
-[Raiders of Galaxy at 9:36](https://youtu.be/HYyX2WQLbHc?t=576)
-
-[Silver Dragon Ninja at 80:43](https://youtu.be/44YpWb5IBeo?t=4843)
-
-[Wrestlemania the arcade game at 7:26](https://youtu.be/zcQF4T41Ptc?t=446)
-
-[Jerry Harris - Show You How I Care](https://youtu.be/to0rEIsKsaY?t=848) You Got You Got... cos I’m Your Teddy Bear
-
-[Grundig Synchro Edit Funktion](https://youtu.be/FX_VadIfkmY?t=104)
