@@ -70,11 +70,14 @@ Contents:
 
 [S.TAC ad] (follows) "PIN PON" feat. [Miho Nakayama](http://overthemoon.rgr.jp/miho/cm/estac04.html) [(screen](https://www.instagram.com/p/CK7fQY0B1IF/)[shots)](https://www.instagram.com/p/CK7fWtDBLy_/) 15s
 
+[[Common Sources: Ninja Dragon (1985)#GODDAMMIT NOTHINGS WORKING]] 1:19
+
+[[Common Sources: Raiders of Galaxy (1982)#most powerful robot]] 3:30
+
+[[Vortex#Letterman coverup]] 2:15
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|  | [[Common Sources: Ninja Dragon (1985)#GODDAMMIT NOTHINGS WORKING]]
-|  | [[Common Sources: Raiders of Galaxy (1982)#most powerful robot]]
-|  | [[Vortex#Letterman coverup]]
 | [Ninja sandcastles](https://www.instagram.com/p/CK7lV7AhBDX/) | [Ninja in the Dragon’s Den opener](https://youtu.be/uhn7fGCwzB0) | [Casey Rankin - Legend of the Ninja](https://www.youtube.com/watch?v=NLmDcZM7L44) | Shaka Ninja |
 | [Jerry Pastel Pony](https://www.instagram.com/p/CK9Ke8vBrQm/) | [Jerry Harris - Show You How I Care](https://youtu.be/to0rEIsKsaY?t=848) | | You Got You Got You Got What I Need cos I’m Your Teddy Bear |
 |  | [[Common Sources: Ninja Showdown (1986)#Credits]]
