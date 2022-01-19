@@ -48,7 +48,7 @@ Yi-yi-yi-ye-ye (Renown Hanuman ad) [JOKR-TV 19860104 at 8:27](https://ia902809.u
 
 [BBC H2G2 42 at 1:24](https://youtu.be/5ZLtcTZP2js?t=84) 00:00:22
 
-TeeHee art commercial block [JOCX-TV Feb 1982 at 5:41, 7:27](ia802804.us.archive.org/23/items/JPCM_58_JOCX-TV_1985/JPCM_58_JOCX-TV_1985.mp4?start=341) 00:00:49
+TeeHee art commercial block [JOCX-TV Feb 1982 at 5:41, 7:27](https://ia802804.us.archive.org/23/items/JPCM_58_JOCX-TV_1985/JPCM_58_JOCX-TV_1985.mp4?start=341) 00:00:49
 
 [[Common Sources: Raiders of Galaxy (1982)#Robot burp]] 00:01:24
 
@@ -62,7 +62,7 @@ TeeHee art commercial block [JOCX-TV Feb 1982 at 5:41, 7:27](ia802804.us.archive
 
 [[Vortex#My Hert]] 00:01:22
 
-tennis and art  [JOCX-TV Feb 1982 at 7:12](ia802804.us.archive.org/23/items/JPCM_58_JOCX-TV_1985/JPCM_58_JOCX-TV_1985.mp4?start=432) 00:00:55
+tennis and art  [JOCX-TV Feb 1982 at 7:12](https://ia802804.us.archive.org/23/items/JPCM_58_JOCX-TV_1985/JPCM_58_JOCX-TV_1985.mp4?start=432) 00:00:55
 
 [[Common Sources: Golden Harvest#Vortex Big G]] 00:00:16
 
