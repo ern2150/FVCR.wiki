@@ -92,10 +92,12 @@ Contents:
 
 [[Common Sources: Ninja Dragon (1985)#Shot through the hat]] 2:20
 
+[Women in Prison opener](https://youtu.be/jwoCmnGkB1o) [(screenshot)](https://www.instagram.com/p/CK7nvjQhw8i/) 58s
+
+[[Common Sources: Diamond Ninja Force (1988)#Shuriken Death]] 1:05
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Women in Prison](https://www.instagram.com/p/CK7nvjQhw8i/) | [Women in Prison opener](https://youtu.be/jwoCmnGkB1o) |
-|  | [[Common Sources: Diamond Ninja Force (1988)#Shuriken Death]]
 | [Sling in the Ring](https://www.instagram.com/p/CK7oCqeB692/) | [All-Japan highlights feat Funk](https://youtu.be/-W6-mB_sifI) |
 | [Quick elbow to the gut](https://www.instagram.com/p/CK7oKcQh4qq/) | [Defend Yourself at 10:55](https://www.youtube.com/watch?v=k2gyZ6ZFtuM?t=655) |
 |  | [[Common Sources: Undefeatable (1993)#Tupperware]]
