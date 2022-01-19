@@ -24,9 +24,14 @@ Contents:
 
 [Meatballs ad] feat. Lion Mascot (follows from previous) [(screenshot)](https://www.instagram.com/p/CK7V5qLB-bZ/) 15s
 
+[Subaru Justy ad] (skips backward to 12:30) / [Chicago - Saturday in the Park](https://www.youtube.com/watch?v=_Mnw9uiYggU&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=301) [(screenshots)](https://www.instagram.com/p/CK7WEa2h17j/) 30s
+
+[Art Nature Hair Club ad] (follows from previous) [(screenshot)](https://www.instagram.com/p/CK7WMxVhufS/) 30s
+
+[Shin-Etsu Tomato] (follows) [(screenshot)](https://www.instagram.com/p/CK7WUj7hbvr/) 30s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Subaru](https://www.instagram.com/p/CK7WEa2h17j/), [Hair club for Japan](https://www.instagram.com/p/CK7WMxVhufS/), [Tomato](https://www.instagram.com/p/CK7WUj7hbvr/) | TBS/JORX 19890123 commercial block: [Subaru, Art Nature, Shin-Etsu](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=750) |
 | [Golf](https://www.instagram.com/p/CK7WaeoBaGK/), [Fainting Couch](https://www.instagram.com/p/CK7WhgGhwxd/), [Regain drink](https://www.instagram.com/p/CK7WmKVhM3-/), [Toshiba EMI artist promo](https://www.instagram.com/p/CK7XbJchJG2/), [STEP Mattress](https://www.instagram.com/p/CK7Xl1bBxhI/) | TBS/JORX 19890123 commercial block: [Golf, Towa Decor, Regain, Hiroko Yaksuhimaru, SEIWA](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=630) |
 | [Weather Helper Monkey Write In](https://www.instagram.com/p/CK7Y3okhzIL/) | [TBS/JORX 19890123 news break](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=2075) |
 | [Grundig Synchro Funk](https://www.instagram.com/p/CK7ZCeOBVmC/) | [Grundig Synchro Edit Funktion](https://youtu.be/FX_VadIfkmY?t=104) |
