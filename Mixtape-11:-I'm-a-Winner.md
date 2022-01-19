@@ -101,7 +101,7 @@ Contents:
 
 [Ninja the Battalion at 82:47](https://youtu.be/1xqvJa6Di7M?t=4967) [(screenshots)](https://www.instagram.com/p/CK2OQK8hFox/) "glorious ninja death" 2:29
 
-[[Vortex#EMERGENCY]] 16s
+[[Common Sources: Jerry Harris#Vortex EMERGENCY]] 16s
 
 [[Common Sources: American Commando Ninja (1988)#Car chase]] 9:30 (!)
 
