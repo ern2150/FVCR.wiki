@@ -30,9 +30,18 @@ Contents:
 
 [Shin-Etsu Tomato] (follows) [(screenshot)](https://www.instagram.com/p/CK7WUj7hbvr/) 30s
 
+[Golf clothes ad] (skips backward to 10:30) [(screenshot)](https://www.instagram.com/p/CK7WaeoBaGK/) 29s
+
+[Towa Decor ad] (follows from previous) [(screenshot)](https://www.instagram.com/p/CK7WhgGhwxd/) 29s
+
+[Regain drink ad] (follows) [(screenshot)](https://www.instagram.com/p/CK7WmKVhM3-/) 15s
+
+[Hiroko Yaksuhimaru album ad] (follows) [(screenshot)](https://www.instagram.com/p/CK7XbJchJG2/) 13s
+
+[SEIWA STEP ad] (follows) [(screenshot)]((https://www.instagram.com/p/CK7Xl1bBxhI/) 15s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Golf](https://www.instagram.com/p/CK7WaeoBaGK/), [Fainting Couch](https://www.instagram.com/p/CK7WhgGhwxd/), [Regain drink](https://www.instagram.com/p/CK7WmKVhM3-/), [Toshiba EMI artist promo](https://www.instagram.com/p/CK7XbJchJG2/), [STEP Mattress](https://www.instagram.com/p/CK7Xl1bBxhI/) | TBS/JORX 19890123 commercial block: [Golf, Towa Decor, Regain, Hiroko Yaksuhimaru, SEIWA](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=630) |
 | [Weather Helper Monkey Write In](https://www.instagram.com/p/CK7Y3okhzIL/) | [TBS/JORX 19890123 news break](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=2075) |
 | [Grundig Synchro Funk](https://www.instagram.com/p/CK7ZCeOBVmC/) | [Grundig Synchro Edit Funktion](https://youtu.be/FX_VadIfkmY?t=104) |
 | [OH full](https://www.instagram.com/p/CKKnZm-hjRj) | [Billiards Commercial](https://youtu.be/0wuMrjnLMdE) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) | [notes from Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751398081) |
