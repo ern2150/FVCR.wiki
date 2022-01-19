@@ -96,11 +96,14 @@ Contents:
 
 [[Common Sources: Diamond Ninja Force (1988)#Shuriken Death]] 1:05
 
+[All-Japan highlights feat Funk](https://youtu.be/-W6-mB_sifI) [(screenshot)](https://www.instagram.com/p/CK7oCqeB692/) 28s
+
+[Defend Yourself at 10:55](https://www.youtube.com/watch?v=k2gyZ6ZFtuM?t=655) [(screenshot)](https://www.instagram.com/p/CK7oKcQh4qq/) 42s
+
+[[Common Sources: Undefeatable (1993)#Tupperware]] 2:28
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Sling in the Ring](https://www.instagram.com/p/CK7oCqeB692/) | [All-Japan highlights feat Funk](https://youtu.be/-W6-mB_sifI) |
-| [Quick elbow to the gut](https://www.instagram.com/p/CK7oKcQh4qq/) | [Defend Yourself at 10:55](https://www.youtube.com/watch?v=k2gyZ6ZFtuM?t=655) |
-|  | [[Common Sources: Undefeatable (1993)#Tupperware]]
 | [That boy needs therapy](https://www.instagram.com/p/CK7ooxphsuG/) | [Avalanches - Frontier Psychiatry](https://www.youtube.com/watch?v=qLrnkK2YEcE&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=80) | [Avalanches - Frontier Psychiatrist](https://open.spotify.com/track/0E2UdlzNQP9I70MYumYlFo) |
 |  | [[Common Sources: Rivals of the Dragon (1980)#Pants pistol]]
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
