@@ -4,18 +4,18 @@ Other Broadcasts: 20200315, 20200721, 20201020, 20201210
 
 Summary: C Y N T H W A V E
 
-Version 20191127 (Archive) Length: 01:27:58, contents:
+Version 20191127 (Archive) Length: 01:27:58.
+
+Contents:
+---------
+[[Mixtape 10: Everything at Once (End of 2019)#Opening]] thru IFD, 2:00
+
+[[Common Sources: National#Hallelujah]] 30s
+
+[KPLC NBC 7 signoff](https://youtu.be/UFrPUjgagEs?t=266) / [vangelis - spiral](https://youtu.be/I-0Z5D7eRh8) [(screenshot)](https://www.instagram.com/p/CK7Twh_B3vH/) "watts oral" 53s
 
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|  | [[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 
-|  | [[Vortex#Original]] 
-|  | [[Common Sources: MegaKidsTV#Vortex VIDEWO]]
-|  | [[Vortex#Olympic]]
-|  | [[Common Sources: Ocean Shores#Vortex Ocean Wave]]
-|  | [[Vortex#IFD]]
-| [Karaoke Penguin!](https://www.instagram.com/p/CKzm2Y3B0vV/) | [Panasonic J27 Demonstration at 0:21](https://youtu.be/BZbwQ_XYJLk?t=21) | [C MUSIC - Hallelujah Chorus](https://cmusic.jp/sounds/AL00541011/item_detail) | https://github.com/ern2150/FVCR/issues/6#issuecomment-757382973 1. |
-| [KPLC NBC 7](https://www.instagram.com/p/CK7Twh_B3vH/) | [signoff id](https://youtu.be/UFrPUjgagEs?t=266) | [vangelis - spiral](https://youtu.be/I-0Z5D7eRh8) | How many watts oral? |
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]]
 |  | [[Common Sources: National#Exciting Video]]
 |  | [[Common Sources: National#Vortex THEN]]
