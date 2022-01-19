@@ -38,10 +38,10 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Panasonic J23 00:00:21
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [Karaoke Penguin!](https://www.instagram.com/p/CKzm2Y3B0vV/) | [Panasonic J23 Karaoke Demonstration at 0:21](https://youtu.be/h1Dl522DlZ4?t=21) | [C MUSIC - Hallelujah Chorus](https://cmusic.jp/sounds/AL00541011/item_detail) | [alt 1](https://www.bilibili.com/video/BV1rD4y1R7vX/)
+| [Karaoke Penguin!](https://www.instagram.com/p/CKzm2Y3B0vV/) | [Panasonic J23 Karaoke Demonstration at 0:21](https://youtu.be/h1Dl522DlZ4?t=21) | [C MUSIC - Hallelujah Chorus](https://cmusic.jp/sounds/AL00541011/item_detail) 
 
 ### VISS
 #### Panasonic J23 00:13:06
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [jasmine penguin viss](https://www.instagram.com/p/CK2NWv-hID5/) | [Panasonic J23 Karaoke Demonstration at 13:06](https://youtu.be/h1Dl522DlZ4?t=786)
+| [jasmine penguin viss](https://www.instagram.com/p/CK2NWv-hID5/) | [Panasonic J23 Karaoke Demonstration at 13:06](https://youtu.be/h1Dl522DlZ4?t=786) | [C MUSIC - Maiden’s Heart](https://cmusic.jp/sounds/AL00540009/item_detail)
