@@ -6,6 +6,8 @@ Other Broadcasts: 20200519, 20200712, 20200818, 20201020, 20210121
 
 Summary: AND DON'T FORGET THA JOKA
 
+End of Service: Superseded by MM5 "Danger Straight Ahead", whose title comes from a clip in this mixtape.
+
 Version studied: 20191120 (Archive), Length: 01:30:47.
 
 Contents:
