@@ -10,3 +10,27 @@ Version studied: 20191226 (Archive), Length: 1:28:30
 
 Contents:
 ---------
+[[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 22s
+
+[[Vortex#Original]] 25s
+
+[[Vortex#Samwon]] 34s
+
+[[Mixtape 10: Everything at Once (End of 2019)#Olympic]] thru IFD, 1:00
+
+[[Vortex#Caution]] 12s
+
+[[Vortex#A B Collection]] 44s
+
+[[Vortex#EMOTION]] 21s
+
+[[Mixtape 14: ...and I'll Revenge Their Deaths#Harry LOOK]] thru Let's Find Out, 1:40
+
+[[Common Sources: National#Vortex EZ Movie]] 30s
+
+[[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
+
+[[Common Sources: MegaKidsTV#Vortex VIDEWO]] 11s
+
+
+
