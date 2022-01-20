@@ -46,3 +46,5 @@ Contents:
 [Pony Tail Turns Around ep of ? ad] (skips back to 11:32) 29s
 
 [JOCX-TV 198502xx at 2:25](https://archive.org/details/JPCM_58_JOCX-TV_1985?start=145) Cartoon Racecar Driving school ad 14s
+
+[Ricky Lee Jones ad] (follows from previous) 15s
