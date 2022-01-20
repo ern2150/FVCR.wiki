@@ -76,13 +76,16 @@ Fatal Glory at ? [screenshots of Quarry Spin-Sit Kill](https://www.instagram.com
 
 [[Vortex#MY HERT]] 47s
 
+[Godzilla SEIYU ads](https://youtu.be/H_q6TzBCtdA) [(screenshots)](https://www.instagram.com/p/CNLMiwihDv3/) 43s
+
+[[Common Sources: Royal Warriors (1988)#Gordon v purple]] 1:45
+
+[[Vortex#22]] (continues a little longer than normal) 19s
+
+[[Common Sources: Royal Warriors (1988)#Map]] 43s
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[godzilla report sponsored by SEIYU](https://www.instagram.com/p/CNLMiwihDv3/) | [Godzilla Ad Block](https://youtu.be/H_q6TzBCtdA) |
-|  | [[Common Sources: Royal Warriors (1988)#Gordon v purple]]
-| [(22)](https://www.instagram.com/p/CKKqJMGhVfc) | [Science Show ep 22](https://archive.org/details/ScienceShow22) | ? | we sourced the bamboo! |
-[bamboo report continues briefly](https://www.instagram.com/p/CNLNbsHhpAF/) | continues from previous |
-|  | [[Common Sources: Royal Warriors (1988)#Map]]
 [godzilla game](https://www.instagram.com/p/CNLONMwBz8D/), [JOMO](https://www.instagram.com/p/CNLOUJNBfd1/), [merch](https://www.instagram.com/p/CNLOomqBeGm/) | [Godzilla Ad Block at +0:58](https://youtu.be/H_q6TzBCtdA?t=58) | 
 [puffah](https://www.instagram.com/p/CNLOzpOBGyA) | [Agro’s Asthma Camp at 1:24](https://youtu.be/xsCZxXEswRU?t=84) | [Warner Chappell Music - Australian Frontier at 1:50](https://www.warnerchappellpm.com/track/MjYzNDgyNjctNjdmODBm/)
 |  | [[Common Sources: Royal Warriors (1988)#Camo Gordon meets Abbott]]
