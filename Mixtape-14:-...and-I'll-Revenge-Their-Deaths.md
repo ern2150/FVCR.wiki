@@ -4,21 +4,13 @@ Other Broadcasts: 2020428, 20200707
 
 Summary: it means omerta, it means rewengae
 
+End of Service: Retired / not seen since 2020 when updated.  Not officially superseded by a Megamix.
+
 Version 20191210 (Archive) Length: 01:24:35.
 
 Contents
 --------
-[[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 22s
-
-[[Vortex#Original]] 14s
-
-[[Common Sources: MegaKidsTV#Vortex VIDEWO]] 22s
-
-[[Vortex#Olympic]] 16s
-
-[[Common Sources: Ocean Shores#Vortex Ocean Wave]] 26s
-
-[[Vortex#IFD]] 19s
+[[Mixtape 10: Everything at Once (End of 2019)#Opening]] thru IFD, 2:00
 
 [Video International logo](https://youtu.be/ZK_KPKHtbXg) 20s ([screenshot](https://www.instagram.com/p/CLxWdaZBTw_/))
 
@@ -30,11 +22,7 @@ Contents
 
 [[Vortex#A B Collection]] 50s
 
-[[Common Sources: National#Vortex EZ Movie]] 31s
-
-[[Vortex#At Last]] 29s
-
-[[Vortex#HI FI VIDEO]] 1:18
+[[Mixtape 11: I'm a Winner#EZ Movie]] thru HI FI VIDEO, 2:18
 
 [[Common Sources: American Force 4 - Soldier Terminators (1988)#Stanners]] 2:11 
 
