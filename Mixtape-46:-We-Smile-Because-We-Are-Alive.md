@@ -36,7 +36,7 @@ Contents:
 
 [[Vortex#Zodiac]] 00:00:51
 
-[Catman Boxer's Blow at 30:06](https://youtu.be/DcRJ8hxTnDE?t=1806) 00:00:05
+[[Common Sources: Catman in Boxer's Blow (1993)#circular tree saw]] 00:00:05
 
 [Utchan Nanchan ad feat Mamo/Meema](https://archive.org/details/JPCM90s_02_JOCX-TV_1991?start=66) 00:00:15
 
