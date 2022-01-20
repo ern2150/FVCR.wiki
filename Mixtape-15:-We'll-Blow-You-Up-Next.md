@@ -84,12 +84,16 @@ Fatal Glory at ? [screenshots of Quarry Spin-Sit Kill](https://www.instagram.com
 
 [[Common Sources: Royal Warriors (1988)#Map]] 43s
 
+[Godzilla JOMO ads at +0:58](https://youtu.be/H_q6TzBCtdA?t=58) [screenshots of game](https://www.instagram.com/p/CNLONMwBz8D/), [JOMO](https://www.instagram.com/p/CNLOUJNBfd1/), [merch](https://www.instagram.com/p/CNLOomqBeGm/) 2:58
+
+[Agro’s Asthma Camp at 1:24](https://youtu.be/xsCZxXEswRU?t=84) / [Warner Chappell Music - Australian Frontier at 1:50](https://www.warnerchappellpm.com/track/MjYzNDgyNjctNjdmODBm/) [(screenshots)](https://www.instagram.com/p/CNLOzpOBGyA) "puffa" 3:19
+
+[[Common Sources: Royal Warriors (1988)#Camo Gordon meets Abbott]] 1:00
+
+[[Common Sources: Gosei Sentai Dairanger (1993)#Five Star Squad]] 1:13
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[godzilla game](https://www.instagram.com/p/CNLONMwBz8D/), [JOMO](https://www.instagram.com/p/CNLOUJNBfd1/), [merch](https://www.instagram.com/p/CNLOomqBeGm/) | [Godzilla Ad Block at +0:58](https://youtu.be/H_q6TzBCtdA?t=58) | 
-[puffah](https://www.instagram.com/p/CNLOzpOBGyA) | [Agro’s Asthma Camp at 1:24](https://youtu.be/xsCZxXEswRU?t=84) | [Warner Chappell Music - Australian Frontier at 1:50](https://www.warnerchappellpm.com/track/MjYzNDgyNjctNjdmODBm/)
-|  | [[Common Sources: Royal Warriors (1988)#Camo Gordon meets Abbott]]
-|  | [[Common Sources: Gosei Sentai Dairanger (1993)#Five Star Squad]]
 [puppets love guitar](https://www.instagram.com/p/CNLVhWmBUhZ/) | [Tony's appearance on Pure Rock](https://www.youtube.com/watch?v=o77irg095bA) | Tony McAlpine - Tears of the Sahara 
 |  | [[Common Sources: Royal Warriors (1988)#Gordon v Abbott]]
 |  | [[Vortex#INDY 500]]
