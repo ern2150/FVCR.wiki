@@ -20,6 +20,13 @@
 |-------------|--------------|--------------|-------|
 [sega 8:35](https://www.instagram.com/p/CNK9U3JhyA0/) | [MegaKidsTV ep 19900415 at 1:15](https://youtu.be/UbGXUP15Q-I?t=311) | 
 
+### Roof Sprites
+### Ding
+### 19900415 8:52 00:23:02
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+[sprites invade 8:52-3](https://www.instagram.com/p/CNK-5kChbXl/) [music by 8:53-4](https://www.instagram.com/p/CNK_DuaB83q/) | [MegaKidsTV ep 19900415 at 23:02](https://youtu.be/UbGXUP15Q-I?t=1382) | [SST Band - Phantasy Star III Theme](https://youtu.be/1FmGy6nyduk) | 
+
 ### SEGA ESWAT
 ### 19900715 8:30 00:00:50
 | Screenshots | Video Source | Music Source | Notes |
