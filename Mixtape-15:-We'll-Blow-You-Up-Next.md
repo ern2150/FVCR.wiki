@@ -26,12 +26,16 @@ Contents
 
 [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
 
+[Hard Justice at 45:31](https://youtu.be/yk7lE2HPA9A?t=2731) [(screenshots)](https://www.instagram.com/p/CNK07PhhpbZ/) 1:39
+
+[[Common Sources: MegaKidsTV#Vortex VIDEWO]] 11s
+
+[More videwo] (follows from previous source) [(screenshot)](https://www.instagram.com/p/CNK1SAGBL-l/) 50s
+
+[[Common Sources: Bionic Ninja (1985)#Shipping]] 2:32
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[Gardening Kills](https://www.instagram.com/p/CNK07PhhpbZ/) | [Hard Justice at 45:31](https://youtu.be/yk7lE2HPA9A?t=2731) | | same guy as Ivan the Terrible Accent from ?
-|  | [[Common Sources: MegaKidsTV#Vortex VIDEWO]]
-[...extended videwo to 8:35!](https://www.instagram.com/p/CNK1SAGBL-l/) | (continues from normal videwo clip) |
-|  | [[Common Sources: Bionic Ninja (1985)#Shipping]]
 [karaoke 8:30-1](https://www.instagram.com/p/CNK1zbrB6g8/) | [MegaKidsTV ep 19900415 at 0:09](https://youtu.be/UbGXUP15Q-I?t=9) | [Seiko Matsuda - Angel’s Wink](https://youtu.be/izVEEL9Oxus) | 
 |  | [[Common Sources: Bionic Ninja (1985)#Hide and seek]]
 [road warriors 3:56](https://www.instagram.com/p/CNK2crohsHC/) | ? road warriors on AJPW? | 
