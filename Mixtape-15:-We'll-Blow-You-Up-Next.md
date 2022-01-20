@@ -92,11 +92,14 @@ Fatal Glory at ? [screenshots of Quarry Spin-Sit Kill](https://www.instagram.com
 
 [[Common Sources: Gosei Sentai Dairanger (1993)#Five Star Squad]] 1:13
 
+[Pure Rock ep ? at 4:12](https://youtu.be/o77irg095bA?t=252) / [Tony MacAlpine - Tears of Sahara](https://www.youtube.com/watch?v=aMvqc25AQik&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=61) [(screenshots)](https://www.instagram.com/p/CNLVhWmBUhZ/) 4:20
+
+[[Common Sources: Royal Warriors (1988)#Gordon v Abbott]] 3:30
+
+[[Vortex#INDY 500]] 33s
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[puppets love guitar](https://www.instagram.com/p/CNLVhWmBUhZ/) | [Tony's appearance on Pure Rock](https://www.youtube.com/watch?v=o77irg095bA) | Tony McAlpine - Tears of the Sahara 
-|  | [[Common Sources: Royal Warriors (1988)#Gordon v Abbott]]
-|  | [[Vortex#INDY 500]]
 [mis-led by seller](https://www.instagram.com/p/CNLXiG4BkDG/), [missled by buyer](https://www.instagram.com/p/CNLXzCUh6HE/) | Fatal Glory at ? 
 |  | [[Common Sources: Dengeki Sentai Changeman (1985)#Low Poly Bazookad]]
 [CATMAN grenaded?](https://www.instagram.com/p/CNLYmoyh_3j/), [ALLEY-OOP](https://www.instagram.com/p/CNLY-RBh8Mj/), [CATMAN grenades back](https://www.instagram.com/p/CNLZJReBPGT/) | [CATMAN in Boxer's Blow at 85:00](https://youtu.be/DcRJ8hxTnDE?t=5100) |
