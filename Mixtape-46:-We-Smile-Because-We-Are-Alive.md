@@ -52,11 +52,7 @@ Contents:
 
 [[Vortex#Always Good]] 00:00:10
 
-[JOKR-TV 19860104 at 15:17](https://archive.org/details/JPCM_45_1986?start=917) 00:00:12
-
-[JOKR-TV 19860104 at 11:31](https://archive.org/details/JPCM_45_1986?start=691) 00:00:30
-
-[JOCX-TV Feb 1985 at 2:25](https://archive.org/details/JPCM_58_JOCX-TV_1985?start=265) 00:00:20
+[[Mixtape 16: Surprised You're Still Alive#Orange bubbles]] til Cartoon Racecar Driving School 57s
 
 [[Common Sources: Thundering Ninja (1986)#Parking Garage fight]] 00:02:25
 
