@@ -14,6 +14,7 @@ Contents
 
 [Video International logo](https://youtu.be/ZK_KPKHtbXg)  ([screenshot](https://www.instagram.com/p/CLxWdaZBTw_/)) 20s
 
+###### Harry LOOK
 [[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]] 1:05
 
 [[Common Sources: National#Vortex THEN]] 12s
