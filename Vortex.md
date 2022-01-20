@@ -267,6 +267,17 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 |-------------|--------------|--------------|-------|
 |  | [Stan Hansen Mexico City promo](https://www.youtube.com/watch?v=h3MBXBKT-yw) | [AJPW All-Stars - Stan Hansen Sunrise](https://www.youtube.com/watch?v=FfMTVG3Ii8M&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=19) | Stan Hansen trains in Mexico City to defeat Japanese wrestlers, yells Baba aaaaaAAAAAAa
 
+### Road Warriors
+### Legion of Doom
+### Animal
+### Hawk
+
+### Message to Japanese Wrestling Fans 
+#### Road Warriors in Japan 19850308 00:02:00 
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+[(screenshots)](https://www.instagram.com/p/CK2MD47hdJx/) | [Road Warriors threaten Japan at +2:00](https://youtu.be/W2AFG94J9rU?t=120) 
+
 ### Savini
 ### Letterman
 
