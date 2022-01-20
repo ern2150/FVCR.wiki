@@ -40,8 +40,9 @@ Contents:
 
 [JOKR-TV 19860104 at 15:02](https://archive.org/details/JPCM_45_1986?start=902) Fast Peach Festival ad 14s
 
-[Orange bubbles aspirin ad] (follows from previous source) 14s
+###### Orange bubbles
+[aspirin ad] (follows from previous source) 14s
 
 [Pony Tail Turns Around ep of ? ad] (skips back to 11:32) 29s
 
- 
+[JOCX-TV 198502xx at 2:25](https://archive.org/details/JPCM_58_JOCX-TV_1985?start=145) Cartoon Racecar Driving school ad 14s
