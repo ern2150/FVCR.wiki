@@ -12,7 +12,7 @@ Contents
 --------
 [[Mixtape 10: Everything at Once (End of 2019)#Opening]] thru IFD, 2:00
 
-[Video International logo](https://youtu.be/ZK_KPKHtbXg) 20s ([screenshot](https://www.instagram.com/p/CLxWdaZBTw_/))
+[Video International logo](https://youtu.be/ZK_KPKHtbXg)  ([screenshot](https://www.instagram.com/p/CLxWdaZBTw_/)) 20s
 
 [[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]] 1:05
 
@@ -26,11 +26,11 @@ Contents
 
 [[Common Sources: American Force 4 - Soldier Terminators (1988)#Stanners]] 2:11 
 
-[Commercials from Japan including 7-Eleven](https://archive.org/details/JPCM_51_1988?start=652) 1:22 ([screenshots](https://www.instagram.com/p/CL0PboeBjbn/?igshid=9hu9hmhibo0b)), August 1988 broadcast on JOTX-TV
+[JOTX-TV 198808xx at 10:54](https://archive.org/details/JPCM_51_1988?start=652) Wine, 7-Eleven, Nissin Ramen, Kokuyo, One Shot ([screenshots](https://www.instagram.com/p/CL0PboeBjbn/?igshid=9hu9hmhibo0b)) 1:22
 
 [[Common Sources: American Commando 2 - Hunting Express (1988)#Overlook Ambush]] 1:22
 
-[Adelic Penguins](https://www.youtube.com/watch?v=BGvU5lv_VF0) 6:00 (!) ([screenshot](https://www.instagram.com/p/CL0Qcxkhicv/))
+[Adelic Penguins](https://www.youtube.com/watch?v=BGvU5lv_VF0) ([screenshot](https://www.instagram.com/p/CL0Qcxkhicv/)) 6:00 (!) 
 
 [[Common Sources: American Force 4 - Soldier Terminators (1988)#No Vacation]], [[Common Sources: American Force 4 - Soldier Terminators (1988)#Warble]] 1:42
 
@@ -38,15 +38,15 @@ Contents
 
 [[Common Sources: American Force 4 - Soldier Terminators (1988)#This Guys Got a Seiko]] 2:43
 
-Mystery Mountain Credits 23s ([screenshots](https://www.instagram.com/p/CL0RbrRhXvo/?igshid=es07ittlgdw1) of credits from Fuji TV 19820509 movie "The Proud Ones", then advertising "Sun Rises Again" on 19820623?)
+Mystery Mountain Credits ([screenshots](https://www.instagram.com/p/CL0RbrRhXvo/?igshid=es07ittlgdw1) of credits from Fuji TV 19820509 movie "The Proud Ones", then advertising "Sun Rises Again" on 19820623?) 23s 
  
-[Beer suds, Sapporo, Amex](https://archive.org/details/JPCM_52_1988?start=918) 3:10 ([screenshots](https://www.instagram.com/p/CL0RtOphRaV/?igshid=2pkg11v5cgbo))
+[JOTX-TV 198807xx at 15:18](https://archive.org/details/JPCM_52_1988?start=918) Beer suds, Sapporo, Amex  ([screenshots](https://www.instagram.com/p/CL0RtOphRaV/?igshid=2pkg11v5cgbo)) 3:10
 
 [[Common Sources: Born a Ninja (1988)#Playground]] 4:39
 
-[[Vortex#Hanabi]] 1:04 (Pre-aside in the twilight)
+[[Vortex#Hanabi]] (Pre-aside in the twilight) 1:04 
 
-[American Force 2 - Untouchable Glory at 1:18:05](https://youtu.be/mXSMybFBHiE?t=4685) 6:00 (!) ([screenshots](https://www.instagram.com/p/CL0UgL8hZKS/))
+[American Force 2 - Untouchable Glory at 1:18:05](https://youtu.be/mXSMybFBHiE?t=4685)  ([screenshots](https://www.instagram.com/p/CL0UgL8hZKS/)) 6:00 (!)
 
 [[Common Sources: Crocodile Fury (1988)#Croc Wrasslin]] 1:33
 
@@ -58,7 +58,7 @@ Mystery Mountain Credits 23s ([screenshots](https://www.instagram.com/p/CL0RbrRh
 
 [[Common Sources: American Force 4 - Soldier Terminators (1988)#Cast Fakeout]] 2:50
 
-[[Vortex#PROJECTOR]] 2:20 (extended, looking at agricultural work including wetlands, leading to...)
+[[Vortex#PROJECTOR]] (extended, looking at agricultural work including wetlands, leading to...) 2:20 
 
 [[Common Sources: Crocodile Fury (1988)#Interrupting Croc]] 1:23
 
@@ -66,7 +66,7 @@ Mystery Mountain Credits 23s ([screenshots](https://www.instagram.com/p/CL0RbrRh
 
 [[Common Sources: Born a Ninja (1988)#Boing]] 10:40 (!!)
 
-[Mazda... Harmagedon... Full House](archive.org/details/1980_CM_2_80s_Japanese_Commercials_part_2_Fuji_TV_March_1983?start=34) 2:59 (JOCX March 1983 ad block [screen](https://www.instagram.com/p/CL0ZmC3h_he/?igshid=x01pkx9np6nh) [shots](https://www.instagram.com/p/CL0Z1fthPwK/?igshid=pkcidjuxeeq6))
+[JOCX-TV 198303xx at 0:34](https://archive.org/details/1980_CM_2_80s_Japanese_Commercials_part_2_Fuji_TV_March_1983?start=34) Mazda, Harmagedon, Full House [(screen](https://www.instagram.com/p/CL0ZmC3h_he/)[shots)](https://www.instagram.com/p/CL0Z1fthPwK/) 2:59
 
 [[Common Sources: Cobra against Ninja (1987)#Alfred Pears]] 2:30 
 
@@ -76,7 +76,7 @@ Mystery Mountain Credits 23s ([screenshots](https://www.instagram.com/p/CL0RbrRh
 
 [[Vortex#INDY 500]] 34s
 
-[[Common Sources: Cobra against Ninja (1987)#and Ill Revenge Their Deaths]] 3:58 (title drop)
+[[Common Sources: Cobra against Ninja (1987)#and Ill Revenge Their Deaths]] 3:58 (TITLE DROP)
 
 [[Common Sources: American Force 4 - Soldier Terminators (1988)#MORE WARBLE]] 26s
 
