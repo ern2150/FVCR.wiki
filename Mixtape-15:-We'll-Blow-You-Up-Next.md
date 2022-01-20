@@ -102,10 +102,12 @@ Fatal Glory at ? [screenshots of being mis-led by seller](https://www.instagram.
 
 [[Common Sources: Dengeki Sentai Changeman (1985)#Low Poly Bazookad]] 5:40
 
+[[Common Sources: Catman in Boxer's Blow (1993)#OK Pussycat]] 5:10
+
+[[Vortex#PROJECTOR]] 16s
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[CATMAN grenaded?](https://www.instagram.com/p/CNLYmoyh_3j/), [ALLEY-OOP](https://www.instagram.com/p/CNLY-RBh8Mj/), [CATMAN grenades back](https://www.instagram.com/p/CNLZJReBPGT/) | [CATMAN in Boxer's Blow at 85:00](https://youtu.be/DcRJ8hxTnDE?t=5100) |
-| [Projector room review](https://www.instagram.com/p/CKKxOZzB2Ro) | ? | ? | Cut off before she speaks unlike [Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751476906) |
 [bikes v barrel](https://www.instagram.com/p/CNLZfXshdW6/), [bikes v snorkel](https://www.instagram.com/p/CNLZtDrhQLC/) |[Hard Justice at 8:57](https://youtu.be/yk7lE2HPA9A?t=537)
 [umbrella of regret](https://www.instagram.com/p/CNLZ7JAhjUh/) | [ad for TV drama?](https://archive.org/details/jpcm37_87?start=952) | | love the "Let's" slate at the end
 |  | [[Common Sources: Bionic Ninja (1985)#Red v White]]
