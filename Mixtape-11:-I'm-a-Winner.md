@@ -56,7 +56,7 @@ Contents:
 
 [Boytronic - You](https://www.youtube.com/watch?v=Dun-YF48gvo&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=69) [(screenshot)](https://www.instagram.com/p/CK2L5o7hQKd/) 3:26
 
-[Road Warriors threaten Japan at +2:00](https://youtu.be/W2AFG94J9rU?t=120) [(screenshots)](https://www.instagram.com/p/CK2MD47hdJx/) 1:42 
+[[Vortex#Message to Japanese Wrestling Fans]] feat. Road Warriors 1:42 
 
 [[Common Sources: American Commando Ninja (1988)#Haha Mark]] 2:04
 
