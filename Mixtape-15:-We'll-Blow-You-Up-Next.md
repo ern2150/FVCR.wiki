@@ -34,10 +34,12 @@ Contents
 
 [[Common Sources: Bionic Ninja (1985)#Shipping]] 2:32
 
+[[Common Sources: MegaKidsTV#Karaoke]] 1:04
+
+[[Common Sources: Bionic Ninja (1985)#Hide and seek]] 2:18
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[karaoke 8:30-1](https://www.instagram.com/p/CNK1zbrB6g8/) | [MegaKidsTV ep 19900415 at 0:09](https://youtu.be/UbGXUP15Q-I?t=9) | [Seiko Matsuda - Angel’s Wink](https://youtu.be/izVEEL9Oxus) | 
-|  | [[Common Sources: Bionic Ninja (1985)#Hide and seek]]
 [road warriors 3:56](https://www.instagram.com/p/CNK2crohsHC/) | ? road warriors on AJPW? | 
 |  | [[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#Freestyle]]
 |  | [[Vortex#Seaside]]
