@@ -32,5 +32,7 @@ Contents:
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 11s
 
+[Attack of the Super Monsters at 0:06](https://archive.org/details/AttackOfTheSuperMonsters?start=6) 4:43
 
+[[Common Sources: Jerry Harris#Vortex EMERGENCY]] 16s
 
