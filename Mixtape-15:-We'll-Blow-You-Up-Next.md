@@ -38,15 +38,20 @@ Contents
 
 [[Common Sources: Bionic Ninja (1985)#Hide and seek]] 2:18
 
-[[Vortex#3:56]] feat. Road Warriors 1:13
+[[Vortex#356]] feat. Road Warriors 1:13
+
+[[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#Freestyle]] 4:01
+
+[[Vortex#Seaside]] 1:01
+
+[[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#Splash]] 13s
+
+[[Common Sources: Crocodile Fury (1988)#Interrupting Croc]] 10s
+
+[[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#Op]] 39s
 
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-|  | [[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#Freestyle]]
-|  | [[Vortex#Seaside]]
-|  | [[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#Splash]]
-|  | [[Common Sources: Crocodile Fury (1988)#Interrupting Croc]]
-|  | [[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#Op]]
 [fuck you brian](https://www.instagram.com/p/CNK8wplhRnB/) | Fatal Glory at ? |
 [dating style 8:31-4](https://www.instagram.com/p/CNK9Jf8BmOP/) | [MegaKidsTV ep 19900415 at 1:15](https://youtu.be/UbGXUP15Q-I?t=75) | 
 [sega 8:35](https://www.instagram.com/p/CNK9U3JhyA0/) | (continues) | 
