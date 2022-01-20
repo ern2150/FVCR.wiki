@@ -2,20 +2,26 @@ Title (as of 20210328): We'll Blow You Up Next
 Versions: 20191215 (New), 20191217 (Archive), 20201122 (Update)  
 Other Broadcasts: 20191217, 20200225, 20200412, 20200607
 
-
 Summary: CATMAN
 
-Version 20191217 (Archive) Length: 01:29:25, contents:
+End of Service: Superseded by MM4 "I'm Glad to See You're Prepared to Die", whose title comes from a clip on this mixtape.
+
+Version 20191217 (Archive) Length: 01:29:25.
+
+Contents
+--------
+[[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 22s
+
+[[Vortex#Original]] 25s
+
+[[Mixtape 10: Everything at Once (End of 2019)#Olympic]] thru IFD, 1:00
+
+[[Vortex#Caution]] 12s
+
+[[Vortex#A B Collection]] 44s
 
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-|  | [[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 
-|  | [[Vortex#Original]] 
-|  | [[Vortex#Olympic]]
-|  | [[Common Sources: Ocean Shores#Vortex Ocean Wave]]
-|  | [[Vortex#IFD]]
-| [Owwoooooo](https://www.instagram.com/p/CKcc67BBx6U/?igshid=dh8nx2kbi2i9) | [Caution video logo](https://www.youtube.com/watch?v=5jIHPATiziY) |
-|  | [[Vortex#A B Collection]]
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]]
 |  | [[Common Sources: National#Vortex THEN]]
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
