@@ -52,7 +52,7 @@ Contents:
 
 [[Vortex#Always Good]] 00:00:10
 
-[[Mixtape 16: Surprised You're Still Alive#Orange bubbles]] til Cartoon Racecar Driving School 57s
+[[Mixtape 16: Surprised You're Still Alive#Orange bubbles]] til Ricky Lee Jones 1:02
 
 [[Common Sources: Thundering Ninja (1986)#Parking Garage fight]] 00:02:25
 
