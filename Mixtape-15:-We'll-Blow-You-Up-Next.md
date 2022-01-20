@@ -106,11 +106,14 @@ Fatal Glory at ? [screenshots of being mis-led by seller](https://www.instagram.
 
 [[Vortex#PROJECTOR]] 16s
 
+[Hard Justice at 8:57](https://youtu.be/yk7lE2HPA9A?t=537) [screenshots of bikes v barrel](https://www.instagram.com/p/CNLZfXshdW6/), [bikes v snorkel](https://www.instagram.com/p/CNLZtDrhQLC/) 2:32
+
+[JOKR-TV 19870404 at 15:52](https://archive.org/details/jpcm37_87?start=952) [screenshot of umbrella of regret](https://www.instagram.com/p/CNLZ7JAhjUh/) / [Momoko Kikuchi - Idol wo Sagase](https://open.spotify.com/track/0RgMGkuNLDYb9YdL9o50T6?si=1dd343d077bc4a63&nd=1) 14s
+
+[[Common Sources: Bionic Ninja (1985)#Red v White]] 3:29
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[bikes v barrel](https://www.instagram.com/p/CNLZfXshdW6/), [bikes v snorkel](https://www.instagram.com/p/CNLZtDrhQLC/) |[Hard Justice at 8:57](https://youtu.be/yk7lE2HPA9A?t=537)
-[umbrella of regret](https://www.instagram.com/p/CNLZ7JAhjUh/) | [ad for TV drama?](https://archive.org/details/jpcm37_87?start=952) | | love the "Let's" slate at the end
-|  | [[Common Sources: Bionic Ninja (1985)#Red v White]]
 [sega kids 8:57](https://www.instagram.com/p/CNLaW2YhQS2/) | [MegaKidsTV ep 19940415 at 27:15](https://youtu.be/UbGXUP15Q-I?t=1635) |
 |  | [[Common Sources: Instant Rage (1989)#Ref Ninja]]
 | | [[Vortex#BERL]] |
