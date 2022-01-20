@@ -2,7 +2,7 @@ Title (as of 20210328): We'll Blow You Up Next
 Versions: 20191215 (New), 20191217 (Archive), 20201122 (Update)  
 Other Broadcasts: 20191217, 20200225, 20200412, 20200607
 
-Summary: CATMAN
+Summary: CATMAN (and first? appearance of Ninja Anthem)
 
 End of Service: Superseded by MM4 "I'm Glad to See You're Prepared to Die", whose title comes from a clip on this mixtape.
 
@@ -60,10 +60,12 @@ Fatal Glory at ? feat. Jonathan Isgar "Fuck you, Brian" [(screenshots)](https://
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 47s
 
+Fatal Glory at ? feat. Wayne Archer as Malcolm? [(screenshots)](https://www.instagram.com/p/CNK-mQshI7X/) 24s
+
+[[Common Sources: MegaKidsTV#Roof sprites]] (follows from prior MegaKidsTV source) 1:49
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[brian chekov's gun](https://www.instagram.com/p/CNK-mQshI7X/) | Fatal Glory at ? |
-[sprites invade 8:52-3](https://www.instagram.com/p/CNK-5kChbXl/) [music by 8:53-4](https://www.instagram.com/p/CNK_DuaB83q/) | [MegaKidsTV ep 19900415 at 23:02](https://youtu.be/UbGXUP15Q-I?t=1382) | [SST Band - Phantasy Star III Theme](https://youtu.be/1FmGy6nyduk) | 
 [protracted spin...sit](https://www.instagram.com/p/CNLLSDohN_K/), [beard v brian](https://www.instagram.com/p/CNLLiSZBWxy/), [bike and/or die](https://www.instagram.com/p/CNLLuFWBLGE), [lady saves brian from pottymouth](https://www.instagram.com/p/CNLL-xlBnzW/), [die fluffy](https://www.instagram.com/p/CNLMIo5h5Or/) | Fatal Glory at ? | | all the same damn movie
 |  | [[Vortex#MY HERT]]
 [godzilla report sponsored by SEIYU](https://www.instagram.com/p/CNLMiwihDv3/) | [Godzilla Ad Block](https://youtu.be/H_q6TzBCtdA) |
