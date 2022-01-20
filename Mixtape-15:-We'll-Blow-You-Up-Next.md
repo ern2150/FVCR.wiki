@@ -50,9 +50,10 @@ Contents
 
 [[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#Op]] 39s
 
+Fatal Glory at ? feat. Jonathan Isgar "Fuck you, Brian" [(screenshots)](https://www.instagram.com/p/CNK8wplhRnB/) [(research)](https://github.com/ern2150/FVCR/issues/16#issuecomment-1017697057) 25s
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[fuck you brian](https://www.instagram.com/p/CNK8wplhRnB/) | Fatal Glory at ? |
 [dating style 8:31-4](https://www.instagram.com/p/CNK9Jf8BmOP/) | [MegaKidsTV ep 19900415 at 1:15](https://youtu.be/UbGXUP15Q-I?t=75) | 
 [sega 8:35](https://www.instagram.com/p/CNK9U3JhyA0/) | (continues) | 
 |  | [[Common Sources: Bionic Ninja (1985)#Everyone starts fighting]]
