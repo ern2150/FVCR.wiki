@@ -112,18 +112,8 @@ Fatal Glory at ? [screenshots of being mis-led by seller](https://www.instagram.
 
 [[Common Sources: Bionic Ninja (1985)#Red v White]] 3:29
 
-Screenshots | Video Source | Music Source | Notes
--- | -- | -- | --
-[sega kids 8:57](https://www.instagram.com/p/CNLaW2YhQS2/) | [MegaKidsTV ep 19940415 at 27:15](https://youtu.be/UbGXUP15Q-I?t=1635) |
-|  | [[Common Sources: Instant Rage (1989)#Ref Ninja]]
-| | [[Vortex#BERL]] |
- 
+[[Common Sources: MegaKidsTV#Rainbow Checkerboard]] 14s
 
+[[Common Sources: Instant Rage (1989)#Ref Ninja]] 3:47
 
-
-Research 
---------
-Jonathan Isgar is CATMAN!
-Boxer’s Blow is the Catman movie for this mix, and much of its cast is reused for The Fatal Quarry -- sorry, The Fatal Glory.
-https://youtu.be/WtswuH7Q4AA
-
+[[Vortex#BERL]] 45s
