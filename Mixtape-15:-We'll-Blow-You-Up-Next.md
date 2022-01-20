@@ -38,9 +38,10 @@ Contents
 
 [[Common Sources: Bionic Ninja (1985)#Hide and seek]] 2:18
 
+[[Vortex#3:56]] feat. Road Warriors 1:13
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[road warriors 3:56](https://www.instagram.com/p/CNK2crohsHC/) | ? road warriors on AJPW? | 
 |  | [[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#Freestyle]]
 |  | [[Vortex#Seaside]]
 |  | [[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#Splash]]
