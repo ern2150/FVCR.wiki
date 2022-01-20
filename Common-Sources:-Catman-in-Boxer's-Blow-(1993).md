@@ -7,3 +7,10 @@ AKA U.S. Catman 2 - Boxer's Blow
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Catman Boxer's Blow at 30:06](https://youtu.be/DcRJ8hxTnDE?t=1806) 
+
+
+### OK Pussycat
+#### Boxers Blow 01:25:00
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[CATMAN grenaded?](https://www.instagram.com/p/CNLYmoyh_3j/), [ALLEY-OOP](https://www.instagram.com/p/CNLY-RBh8Mj/), [CATMAN grenades back](https://www.instagram.com/p/CNLZJReBPGT/) | [CATMAN in Boxer's Blow at 85:00](https://youtu.be/DcRJ8hxTnDE?t=5100) |
