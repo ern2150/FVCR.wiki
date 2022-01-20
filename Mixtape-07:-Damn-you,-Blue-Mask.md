@@ -85,7 +85,7 @@ Technics Karaoke demo [screenshots](https://www.instagram.com/p/CKKofnfBTSp) 1:2
 
 [[Common Sources: Ninja Squad (1986)#Camo vs Hotdog]] 1:30
 
-[Let's Enjoy Corn at +6:00](https://youtu.be/QJOhVsv6cLk?t=360) feat. Naoko Kawai 15s
+[JOKR-TV 19860104 at 16:35](https://archive.org/details/JPCM_45_1986?start=995) Let's Enjoy Corn feat. Naoko Kawai 15s
 
 [[Common Sources: The Super Inframan (1975)#Sun beam]] 3:48
 
