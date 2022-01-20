@@ -20,13 +20,14 @@ Contents
 
 [[Vortex#A B Collection]] 44s
 
+[[Mixtape 14: ...and I'll Revenge Their Deaths#Harry LOOK]] thru Let's Find Out, 1:40
+
+[[Common Sources: National#Vortex EZ Movie]] 30s
+
+[[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]]
-|  | [[Common Sources: National#Vortex THEN]]
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
-|  | [[Common Sources: National#Vortex EZ Movie]]
-|  | [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]]
 [Gardening Kills](https://www.instagram.com/p/CNK07PhhpbZ/) | [Hard Justice at 45:31](https://youtu.be/yk7lE2HPA9A?t=2731) | | same guy as Ivan the Terrible Accent from ?
 |  | [[Common Sources: MegaKidsTV#Vortex VIDEWO]]
 [...extended videwo to 8:35!](https://www.instagram.com/p/CNK1SAGBL-l/) | (continues from normal videwo clip) |
