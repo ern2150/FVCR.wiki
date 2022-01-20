@@ -27,6 +27,13 @@
 |-------------|--------------|--------------|-------|
 [sprites invade 8:52-3](https://www.instagram.com/p/CNK-5kChbXl/) [music by 8:53-4](https://www.instagram.com/p/CNK_DuaB83q/) | [MegaKidsTV ep 19900415 at 23:02](https://youtu.be/UbGXUP15Q-I?t=1382) | [SST Band - Phantasy Star III Theme](https://youtu.be/1FmGy6nyduk) | 
 
+
+### Rainbow Checkerboard
+### 19900415 8:57 00:27:15
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+[sega kids 8:57](https://www.instagram.com/p/CNLaW2YhQS2/) | [MegaKidsTV ep 19940415 at 27:15](https://youtu.be/UbGXUP15Q-I?t=1635) |
+
 ### SEGA ESWAT
 ### 19900715 8:30 00:00:50
 | Screenshots | Video Source | Music Source | Notes |
