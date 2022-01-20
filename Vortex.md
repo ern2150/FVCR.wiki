@@ -332,7 +332,7 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 #### Science Show 22 00:00:44
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [doot doot 22 bamboo](https://www.instagram.com/p/CKKqJMGhVfc) | [Science Show ep 22 at 0:44](https://ia802903.us.archive.org/12/items/ScienceShow22/ScienceShow22.ogv) | ? | we sourced the bamboo! |
+| [doot doot 22 bamboo](https://www.instagram.com/p/CKKqJMGhVfc), [bamboo report continues briefly](https://www.instagram.com/p/CNLNbsHhpAF/) | [Science Show ep 22 at 0:44](https://ia802903.us.archive.org/12/items/ScienceShow22/ScienceShow22.ogv) | ? | we sourced the bamboo! |
 
 ### INDY 500
 ### THE DREAM
