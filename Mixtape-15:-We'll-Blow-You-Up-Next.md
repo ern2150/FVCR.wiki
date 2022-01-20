@@ -98,10 +98,12 @@ Fatal Glory at ? [screenshots of Quarry Spin-Sit Kill](https://www.instagram.com
 
 [[Vortex#INDY 500]] 33s
 
+Fatal Glory at ? [screenshots of being mis-led by seller](https://www.instagram.com/p/CNLXiG4BkDG/), [missle-d by buyer](https://www.instagram.com/p/CNLXzCUh6HE/) 6:14 
+
+[[Common Sources: Dengeki Sentai Changeman (1985)#Low Poly Bazookad]] 5:40
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[mis-led by seller](https://www.instagram.com/p/CNLXiG4BkDG/), [missled by buyer](https://www.instagram.com/p/CNLXzCUh6HE/) | Fatal Glory at ? 
-|  | [[Common Sources: Dengeki Sentai Changeman (1985)#Low Poly Bazookad]]
 [CATMAN grenaded?](https://www.instagram.com/p/CNLYmoyh_3j/), [ALLEY-OOP](https://www.instagram.com/p/CNLY-RBh8Mj/), [CATMAN grenades back](https://www.instagram.com/p/CNLZJReBPGT/) | [CATMAN in Boxer's Blow at 85:00](https://youtu.be/DcRJ8hxTnDE?t=5100) |
 | [Projector room review](https://www.instagram.com/p/CKKxOZzB2Ro) | ? | ? | Cut off before she speaks unlike [Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751476906) |
 [bikes v barrel](https://www.instagram.com/p/CNLZfXshdW6/), [bikes v snorkel](https://www.instagram.com/p/CNLZtDrhQLC/) |[Hard Justice at 8:57](https://youtu.be/yk7lE2HPA9A?t=537)
