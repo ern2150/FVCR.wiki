@@ -52,12 +52,16 @@ Contents
 
 Fatal Glory at ? feat. Jonathan Isgar "Fuck you, Brian" [(screenshots)](https://www.instagram.com/p/CNK8wplhRnB/) [(research)](https://github.com/ern2150/FVCR/issues/16#issuecomment-1017697057) 25s
 
+[[Common Sources: MegaKidsTV#Dating Style]] (follows from prior MegaKidsTV source) 4:00
+
+[[Common Sources: MegaKidsTV#Phantasy Star III]] (follows from previous source) 35s
+
+[[Common Sources: Bionic Ninja (1985)#Everyone starts fighting]] 3:33
+
+[[Common Sources: Jerry Harris#Vortex EMERGENCY]] 47s
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[dating style 8:31-4](https://www.instagram.com/p/CNK9Jf8BmOP/) | [MegaKidsTV ep 19900415 at 1:15](https://youtu.be/UbGXUP15Q-I?t=75) | 
-[sega 8:35](https://www.instagram.com/p/CNK9U3JhyA0/) | (continues) | 
-|  | [[Common Sources: Bionic Ninja (1985)#Everyone starts fighting]]
-| [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 [brian chekov's gun](https://www.instagram.com/p/CNK-mQshI7X/) | Fatal Glory at ? |
 [sprites invade 8:52-3](https://www.instagram.com/p/CNK-5kChbXl/) [music by 8:53-4](https://www.instagram.com/p/CNK_DuaB83q/) | [MegaKidsTV ep 19900415 at 23:02](https://youtu.be/UbGXUP15Q-I?t=1382) | [SST Band - Phantasy Star III Theme](https://youtu.be/1FmGy6nyduk) | 
 [protracted spin...sit](https://www.instagram.com/p/CNLLSDohN_K/), [beard v brian](https://www.instagram.com/p/CNLLiSZBWxy/), [bike and/or die](https://www.instagram.com/p/CNLLuFWBLGE), [lady saves brian from pottymouth](https://www.instagram.com/p/CNLL-xlBnzW/), [die fluffy](https://www.instagram.com/p/CNLMIo5h5Or/) | Fatal Glory at ? | | all the same damn movie
