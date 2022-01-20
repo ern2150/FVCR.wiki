@@ -64,10 +64,20 @@ Fatal Glory at ? feat. Wayne Archer as Malcolm? [(screenshots)](https://www.inst
 
 [[Common Sources: MegaKidsTV#Roof sprites]] (follows from prior MegaKidsTV source) 1:49
 
+Fatal Glory at ? [screenshots of Quarry Spin-Sit Kill](https://www.instagram.com/p/CNLLSDohN_K/) 1:30
+
+[Malcolm v Brian](https://www.instagram.com/p/CNLLiSZBWxy/) (follows from previous source) 27s
+
+[Bike and/or Die](https://www.instagram.com/p/CNLLuFWBLGE) (follows directly from previous) 1:13
+
+[Detective saves Brian from pottymouth](https://www.instagram.com/p/CNLL-xlBnzW/) (follows) feat. Allison Lundgren 2:00
+
+[Die fluffy](https://www.instagram.com/p/CNLMIo5h5Or/) (follows directly) 1:02
+
+[[Vortex#MY HERT]] 47s
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[protracted spin...sit](https://www.instagram.com/p/CNLLSDohN_K/), [beard v brian](https://www.instagram.com/p/CNLLiSZBWxy/), [bike and/or die](https://www.instagram.com/p/CNLLuFWBLGE), [lady saves brian from pottymouth](https://www.instagram.com/p/CNLL-xlBnzW/), [die fluffy](https://www.instagram.com/p/CNLMIo5h5Or/) | Fatal Glory at ? | | all the same damn movie
-|  | [[Vortex#MY HERT]]
 [godzilla report sponsored by SEIYU](https://www.instagram.com/p/CNLMiwihDv3/) | [Godzilla Ad Block](https://youtu.be/H_q6TzBCtdA) |
 |  | [[Common Sources: Royal Warriors (1988)#Gordon v purple]]
 | [(22)](https://www.instagram.com/p/CKKqJMGhVfc) | [Science Show ep 22](https://archive.org/details/ScienceShow22) | ? | we sourced the bamboo! |
