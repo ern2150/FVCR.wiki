@@ -1,5 +1,12 @@
 AKA U.S. Catman 2 - Boxer's Blow
 
+
+### Not Libyans
+#### Boxers Blow 00:28:13
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Catman Boxer's Blow at 28:13](https://youtu.be/DcRJ8hxTnDE?t=1693)
+
 ### Drop it chopped
 ### Circular Tree Saw
 ### Not metal detector
