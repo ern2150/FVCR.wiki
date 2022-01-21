@@ -83,3 +83,9 @@ Contents:
 [Lady Oh - Aitsu Bye Bye](https://www.youtube.com/watch?v=8dVXGNHNBjQ&t=637s) 48s
 
 [[Common Sources: Empire of the Spiritual Ninja (1987)#Ninjas 3 and 9]] 1:50
+
+Public Showcase ?
+
+Nikko Securities ?
+
+[JOCX-TV 198501xx at 13:53](https://archive.org/details/JPCM21_JODXTV_1985?start=833) Show Shell Dune Buggy
