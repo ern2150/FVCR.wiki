@@ -35,7 +35,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 [Baron faceoff](https://www.instagram.com/p/CMxnmhAB62A/) | [Ninja Champion at 81:28](https://youtu.be/BeA8taFIA6I?t=4888)
 
 ### Haha
-### Baron v Raisebeck
+### Baron v Tremblay
 #### Ninja Champion 01:23:55
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
