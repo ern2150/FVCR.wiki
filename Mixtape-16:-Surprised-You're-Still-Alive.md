@@ -81,3 +81,5 @@ Contents:
 [Devil's Dynamite at 29:41](https://youtu.be/UtYgV9habSM?t=1781) 2:05
 
 [Lady Oh - Aitsu Bye Bye](https://www.youtube.com/watch?v=8dVXGNHNBjQ&t=637s) 48s
+
+Danny Raisebeck camo then Disco?? 1:50
