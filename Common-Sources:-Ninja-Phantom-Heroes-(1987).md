@@ -12,3 +12,9 @@ IFD ninja phantom heroes | [Ninja Phantom Heroes at 7:11](https://youtu.be/6pD_U
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 Failed Car transaction becomes motorcycle stunt show then knife fight | [Ninja Phantom Heroes at 57:37](https://youtu.be/6pD_UqU4FaI?t=3457)
+
+### Plates
+#### Ninja Phantom Heroes 01:21:35
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+Isgar has a lot on his plate(s) | [Ninja Phantom Heroes at 81:35](https://youtu.be/6pD_UqU4FaI?t=4895)
