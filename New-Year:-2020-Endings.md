@@ -37,7 +37,7 @@ Contents*
 
 [[Common Sources: Robowar (1988)#End]] 2:12
 
-[Empire of the spiritual ninja at 35:36](https://youtu.be/kePQtU3BiuI?t=2136) 1:35 "Someone's killed him!" "...Ninjas."
+[[Common Sources: Empire of the Spiritual Ninja (1987)#Paddleboats]] 1:35
 
 [[Common Sources: Ninja the Protector (1986)#Whats a ninja]] 9s
 
