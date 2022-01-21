@@ -48,3 +48,22 @@ Contents:
 [JOCX-TV 198502xx at 2:25](https://archive.org/details/JPCM_58_JOCX-TV_1985?start=145) Cartoon Racecar Driving school ad 14s
 
 [Ricky Lee Jones ad] (follows from previous) 15s
+
+[[Common Sources: Diamond Ninja Force (1988)#Skate and die]] 2:24
+
+[[Vortex#OH]] 2s
+
+###### Commando 5
+[JOCX-TV 198803xx at 2:46](https://archive.org/details/JPCM_94_1988?start=166) 30s
+
+[Volleyball ad] (follows from previous source) 14s
+
+[JOCX-TV 198502xx at 5:56](https://archive.org/details/JPCM_58_JOCX-TV_1985?start=356) Anzen Chitai in Budokan ad / [Anzen Chitai - Passionate Eyes](https://youtu.be/Xjmlh5yPXpg) 14s
+
+[Man's Home Economics ad] (follows from previous source) 14s
+
+[Hiroshi Ogawa ad] (follows from previous) 15s
+
+[Nice Day show ad] (follows) feat. Horse Treadmill 14s
+
+[I Will Judge drama ad] (follows) 14s
