@@ -52,7 +52,7 @@ Contents:
 
 [[Vortex#Always Good]] 00:00:10
 
-[[Mixtape 16: Surprised You're Still Alive#Orange bubbles]] til Ricky Lee Jones 1:02
+[[Mixtape 16: Surprised You're Still Alive#Orange bubbles]] til Ricky Lee Jones, 1:02
 
 [[Common Sources: Thundering Ninja (1986)#Parking Garage fight]] 00:02:25
 
@@ -62,9 +62,7 @@ Contents:
 
 [[Vortex#Seaside]] 00:00:48
 
-[JOCX-TV Mar 1988 at 2:46](https://archive.org/details/JPCM_94_1988?start=166) 00:00:27
-
-[JOCX-TV Feb 1985 at 5:56](https://archive.org/details/JPCM_58_JOCX-TV_1985?start=356) 00:01:33
+[[Mixtape 16: Surprised You're Still Alive#Commando 5]] til I Will Judge ad, 2:00
 
 [[Common Sources: Ninja Operation - Knight and Warrior (1987)#Alphonse and friend v black ninjas]] 00:00:39
 
