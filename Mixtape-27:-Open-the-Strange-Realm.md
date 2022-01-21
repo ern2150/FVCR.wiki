@@ -130,7 +130,7 @@ VHD fair? 55s [screenshots](https://www.instagram.com/p/CVi1oOzP9w8/)
 
 [[Vortex#MY HERT]] 1:26
 
-[Empire of the spiritual ninja at 35:36](https://youtu.be/kePQtU3BiuI?t=2136) 1:35 "Someone's killed him!" "...Ninjas."
+[[Common Sources: Empire of the Spiritual Ninja (1987)#Paddleboats]] 1:35 
 
 [[Common Sources: Ninja the Protector (1986)#Whats a ninja]] 11s
 
