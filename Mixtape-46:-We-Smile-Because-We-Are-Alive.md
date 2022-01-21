@@ -40,9 +40,9 @@ Contents:
 
 [Utchan Nanchan ad feat Mamo/Meema](https://archive.org/details/JPCM90s_02_JOCX-TV_1991?start=66) 00:00:15
 
-[Devil's Dynamite at 29:41](https://youtu.be/UtYgV9habSM?t=1781) 00:02:23
+[Devil's Dynamite at 29:41](https://youtu.be/UtYgV9habSM?t=1781) 00:02:05
 
-[Lady Oh - Aitsu Bye Bye](https://www.youtube.com/watch?v=8dVXGNHNBjQ&t=637s) 00:00:42
+[Lady Oh - Aitsu Bye Bye](https://www.youtube.com/watch?v=8dVXGNHNBjQ&t=637s) 00:00:48
 
 [[Common Sources: Raiders of Galaxy (1982)#Humans enter bots leave]] 00:00:56
 
