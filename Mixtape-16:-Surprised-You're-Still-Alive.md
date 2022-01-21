@@ -82,4 +82,4 @@ Contents:
 
 [Lady Oh - Aitsu Bye Bye](https://www.youtube.com/watch?v=8dVXGNHNBjQ&t=637s) 48s
 
-Danny Raisebeck camo then Disco?? 1:50
+[[Common Sources: Empire of the Spiritual Ninja (1987)#Ninjas 3 and 9]] 1:50
