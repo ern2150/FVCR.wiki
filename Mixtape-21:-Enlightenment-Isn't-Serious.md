@@ -67,7 +67,7 @@ Frame Explodes, Stu--hey waitaminute | (ibid)
 We ride to destruction | [[Common Sources: Wolfen Ninja (1982)#White sand decapitation]]
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
 Wolf v Gophers | [[Common Sources: Wolfen Ninja (1982)#White sand gophers]]
-Isgar has a lot on his plate(s) | [Ninja Phantom Heroes at 81:35](https://youtu.be/6pD_UqU4FaI?t=4895)
+|  | [[Common Sources: Ninja Phantom Heroes (1987)#Plates]]
 Wolf in Boss' Lair | [[Common Sources: Wolfen Ninja (1982)#Wolf Trigger Lair]]
 I'm Bald Jackass | [Stone Cold VHS at 61:02](https://youtu.be/Qnkun6347ps?t=3662)
 Beach Botch | Fatal Glory at ?
