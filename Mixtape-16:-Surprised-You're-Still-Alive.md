@@ -73,3 +73,7 @@ Contents:
 [[Common Sources: Catman in Boxer's Blow (1993)#circular tree saw]] (follows directly from previous source) 5s
 
 [JOCX-TV 199105xx](https://archive.org/details/JPCM90s_02_JOCX-TV_1991?start=66) Utchan Nanchan ad feat. Mamo/Meema 14s
+
+[Dragonball telop slate] (follows from previous source) 5s
+
+[Hisamitsu BE ad] (follows from previous) / [Sheena and the Rokkets - Donmai](https://www.youtube.com/watch?v=JJxvvdErppE&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=187) 14s
