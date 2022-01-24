@@ -143,3 +143,11 @@ Contents:
 [[Common Sources: Lethal Panther (1991)#Guns and Ammo]] 2:15
 
 [JOTX-TV 19870102 at 0:30](https://archive.org/details/1980_CM_7_1987_1_2_80s_Japanese_commercials_Part_7_TV_Tokyo_2_1_1987?start=30) North Star construction ad 29s
+
+[Menican contacts ad] (skips ahead to 19:30) 29s
+
+[Sky Court ad] (follows from previous) 30s
+
+[Toshiba Digital PCM VCR ad](https://archive.org/details/HiFi_A-900PCM_CM_Toshiba_Hifi_VCR_1987) / [Kate Bush - Wuthering Heights](https://www.youtube.com/watch?v=-1pMMIe4hb4&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=176) 30s
+
+[Nikko Securities bike lady ad] (follows from previous JOTX source) / [Shibugakitai - Lover's Boulevard (シブがき隊 恋人達のＢｌｖｄ)](https://youtu.be/CzeOOuOz-e8?t=67) 28s
