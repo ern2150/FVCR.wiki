@@ -125,3 +125,5 @@ Contents:
 [Sawako Kitahara - Glass no Sedai](https://youtu.be/8dVXGNHNBjQ?t=126) "Goodbye-ee Ra-ee-Nen (来年)" 55s
 
 [Star Crash at 1:25:18](https://archive.org/details/Starcrash?start=5118) feat. southern robot spacing himself 2:34
+
+[JOCX-TV 198502xx at 3:10](https://archive.org/details/JPCM_58_JOCX-TV_1985?start=190) Living Book zero gravity ride ad 29s
