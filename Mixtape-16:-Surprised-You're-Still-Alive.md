@@ -89,3 +89,21 @@ Contents:
 [Nikko Securities continents ad] (follows from previous source) 29s
 
 [JOCX-TV 198501xx at 13:53](https://archive.org/details/JPCM21_JODXTV_1985?start=833) Show Shell Dune Buggy 14s
+
+[[Common Sources: Ninja Dragon (1985)#Gordon fan]] (starts early with guy smoking) 47s
+
+[JOAX-TV 19870815 at 1:07](https://archive.org/details/jpcm39_August82?start=67) P.M.9 Eikichi Yazawa 矢沢永吉 13s
+
+[Sake ad] (follows from previous source) 14s
+
+[Smile eye drops ad] (follows from previous) 14s
+
+[Suntory Gin Fizz ad] (follows) / [Kuh Ledesma - One Day Soon](https://www.youtube.com/watch?v=rE6z7gwiBhk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=87) 15s
+
+[Feminine hygiene ad] (follows) 15s
+
+[Animal crackers ad] (follows) 14s
+
+[Acapulco whiskey ad] (follows) 14s
+
+[Iris eye drops ad] / [Kiyohiko Ozaki - Open Your Eyes for Me](https://youtu.be/s-fx3sGdjVk) (follows) 19s
