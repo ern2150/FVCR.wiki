@@ -23,6 +23,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Lethal Panther at 26:21](https://archive.org/download/godfreyhoninjacollectionpart2/Lethal%20Panther%20%281990%29%20GUNBAYvhsrip.mp4?start=1581)
 
+### Grocery
+#### Lethal Panther 00:40:40
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Lethal Panther at 40:40](https://archive.org/download/godfreyhoninjacollectionpart2/Lethal%20Panther%20%281990%29%20GUNBAYvhsrip.mp4?start=2440)
+
 ### Spread Out
 #### Lethal Panther 01:26:45
 Screenshot | Video Source | Music Source(s) | Notes
