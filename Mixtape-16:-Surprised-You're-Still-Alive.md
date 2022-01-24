@@ -153,3 +153,5 @@ Contents:
 [Nikko Securities bike lady ad] (follows from previous JOTX source) / [Shibugakitai - Lover's Boulevard (シブがき隊 恋人達のＢｌｖｄ)](https://youtu.be/CzeOOuOz-e8?t=67) 28s
 
 [Attack of the Super Monsters at 1:14:16](https://archive.org/details/AttackOfTheSuperMonsters?start=4456) 7:23
+
+[[Vortex#SEASIDE]] 14s
