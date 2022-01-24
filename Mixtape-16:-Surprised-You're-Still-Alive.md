@@ -155,3 +155,5 @@ Contents:
 [Attack of the Super Monsters at 1:14:16](https://archive.org/details/AttackOfTheSuperMonsters?start=4456) 7:23
 
 [[Vortex#SEASIDE]] 14s
+
+[[Common Sources: Lethal Panther (1991)#Grocery] 4:10
