@@ -109,3 +109,7 @@ Contents:
 [Iris eye drops ad] / [Kiyohiko Ozaki - Open Your Eyes for Me](https://youtu.be/s-fx3sGdjVk) (follows) 15s
 
 [7 Eleven ad] (follows) 15s
+
+[[Common Sources: Ninja Dragon (1985)#Face bash]] 50s
+
+[[Vortex#OH]] 2s
