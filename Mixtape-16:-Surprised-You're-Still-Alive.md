@@ -117,3 +117,7 @@ Contents:
 [[Vortex#Road Warriors from Outer Space]] 5:22
 
 [[Vortex#SAIGODA]] 29s
+
+[[Common Sources: Empire of the Spiritual Ninja (1987)#Someone's killed him ... ninjas]] 1:47
+
+[[Vortex#INDY 500]] 33s
