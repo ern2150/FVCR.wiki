@@ -123,3 +123,5 @@ Contents:
 [[Vortex#INDY 500]] 33s
 
 [Sawako Kitahara - Glass no Sedai](https://youtu.be/8dVXGNHNBjQ?t=126) "Goodbye-ee Ra-ee-Nen (来年)" 55s
+
+[Star Crash at 1:25:18](https://archive.org/details/Starcrash?start=5118) feat. southern robot spacing himself 2:34
