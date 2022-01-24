@@ -102,7 +102,7 @@ Contents:
 
 [[Vortex#Grando Fair]] 00:00:17
 
-[Akai Sweet Pea on Spring Song 2](https://youtu.be/8dVXGNHNBjQ?t=859) 00:01:48
+[Akai Sweet Pea on Spring Song 2](https://youtu.be/8dVXGNHNBjQ?t=859) feat. Traffic Light Trio 00:01:48
 
 [[Common Sources: Golden Harvest#Vortex Big G]] 00:00:23
 
