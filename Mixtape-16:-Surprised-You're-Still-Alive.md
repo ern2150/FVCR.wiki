@@ -113,3 +113,5 @@ Contents:
 [[Common Sources: Ninja Dragon (1985)#Face bash]] 50s
 
 [[Vortex#OH]] 2s
+
+[[Vortex#Road Warriors from Outer Space]] 5:22
