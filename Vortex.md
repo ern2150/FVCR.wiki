@@ -115,23 +115,26 @@ exploding Rubik's cube | [Viz Video logo](https://youtu.be/fNfwaga0vWw)
 |-------------|--------------|--------------|-------|
 | [LSD Thai](https://www.instagram.com/p/CKccdwqhtsa/?igshid=1pfrqrnpga15m) | [Chaiyo video logo](https://www.youtube.com/watch?v=YSEqk5rEVkY) | | TaTe |
 
+### ART-WISE
+
 ### Colobars
 #### FVCR Sampler 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| Colorbars | [FVCR Sampler](https://www.youtube.com/watch?v=E7R11S-LjlM) | | ...still looking for this...
+| Colorbars | [FVCR Sampler](https://www.youtube.com/watch?v=E7R11S-LjlM) | | Art-wise ep 7 (no online sources yet)
 
 ### Countdown
 #### FVCR Sampler 00:00:01
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| Countdown | [FVCR Sampler at 1s](https://youtu.be/E7R11S-LjlM?t=1) | | ...still looking for this... 
+| Countdown | [FVCR Sampler at 1s](https://youtu.be/E7R11S-LjlM?t=1) | | Art-wise ep 7 
 
 ### Jack Ready
 #### FVCR Sampler 00:00:10
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [JACK](https://www.instagram.com/p/CL6u-JKhTtm/?igshid=mhha9nhz7l4g) [READY](https://www.instagram.com/p/CL6wVkrhJ81/?igshid=1742hz0d9lmsm) | [FVCR Sampler at 10s](https://youtu.be/E7R11S-LjlM?t=1) | | ...still looking for this... 
+| [JACK](https://www.instagram.com/p/CL6u-JKhTtm/?igshid=mhha9nhz7l4g) [READY](https://www.instagram.com/p/CL6wVkrhJ81/?igshid=1742hz0d9lmsm) | [FVCR Sampler at 10s](https://youtu.be/E7R11S-LjlM?t=1) | | Art-wise ep 7 
+
 
 ### Atlas
 #### Atlas Video Logo 00:00:00
@@ -327,6 +330,13 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 | [CHAMP](https://www.instagram.com/p/CLW92a6hdDZ/?igshid=m9jxjs0vuj80) | [JOAX-TV commercial block](https://archive.org/details/JPCM_43_1982?start=5) |
+
+### SAIGODA
+### Dr. Owl
+#### JOTX-TV 1988-03 +00:00:44
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+|  | [JOTX-TV commercial block at 0:44](https://archive.org/details/JPCM_100_1988?start=5) | | Dude is very excited about real estate
 
 ### Science
 
