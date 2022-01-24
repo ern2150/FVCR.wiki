@@ -121,3 +121,5 @@ Contents:
 [[Common Sources: Empire of the Spiritual Ninja (1987)#Someone's killed him ... ninjas]] 1:47
 
 [[Vortex#INDY 500]] 33s
+
+[Sawako Kitahara - Glass no Sedai](https://youtu.be/8dVXGNHNBjQ?t=126) "Goodbye-ee Ra-ee-Nen (来年)" 55s
