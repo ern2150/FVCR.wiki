@@ -146,7 +146,7 @@ Contents:
 
 [[Common Sources: Ninja Force of Assassins (1988)#Woods]] 6:13
 
-[JOTX-TV 198803xx at 0:44](https://archive.org/details/JPCM_100_1988?start=44) SAIGODA, Dr Owl ad  59s
+[[Vortex#SAIGODA]] 59s
 
 [[Common Sources: Ninja Showdown (1986)#Gordon v Purple Boss]] 2:39
 
