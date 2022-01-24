@@ -100,7 +100,7 @@ End Slate for FNN [screenshot](https://www.instagram.com/p/CYcDneTJ07J/) 4s
 
 [JOKR-TV 19870111 at 29:47](https://archive.org/details/1980_CM_6_1987_1_11_80s_Japanese_commercials_Part_6_TBS_11_1_87?start=1787) JNN special announcement [(screenshot)](https://www.instagram.com/p/CYj6d00J1Uc/) 3s
 
-Ninja Puppets Cold Medicine ad [(screenshots)](https://www.instagram.com/p/CYj6ZESJ4af/) feat. Kumiko Okae 岡江久美子 14s
+[Ninja Puppets Cold Medicine ad] (follows from previous source) [(screenshots)](https://www.instagram.com/p/CYj6ZESJ4af/) feat. Kumiko Okae 岡江久美子 14s
 
 [Buy NEC C&C products and win an Alaska Aurora cruise](https://youtu.be/4P3OJZNQers) feat. Yuki Saito 斉藤由貴 16s
 
