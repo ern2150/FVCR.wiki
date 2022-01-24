@@ -11,6 +11,15 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ninja Dragon at 22:50](https://youtu.be/GgGlCymWbLQ?t=1370)
 
+### Door trap
+### Face bash
+### Billy
+### Newsie
+#### Ninja Dragon 00:24:45
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja Dragon at 24:45](https://youtu.be/GgGlCymWbLQ?t=1485)
+
 ### Gordon Darts Towel
 ### Marlboro umbrella
 #### Ninja Dragon 00:26:44
