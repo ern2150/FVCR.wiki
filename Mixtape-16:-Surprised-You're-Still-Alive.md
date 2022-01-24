@@ -141,3 +141,5 @@ Contents:
 [Drama ad] (follows) 14s
 
 [[Common Sources: Lethal Panther (1991)#Guns and Ammo]] 2:15
+
+[JOTX-TV 19870102 at 0:30](https://archive.org/details/1980_CM_7_1987_1_2_80s_Japanese_commercials_Part_7_TV_Tokyo_2_1_1987?start=30) North Star construction ad 29s
