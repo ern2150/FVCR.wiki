@@ -139,3 +139,5 @@ Contents:
 [Hotel ad] (follows) 10s
 
 [Drama ad] (follows) 14s
+
+[[Common Sources: Lethal Panther (1991)#Guns and Ammo]] 2:15
