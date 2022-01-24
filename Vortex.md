@@ -284,6 +284,16 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 |-------------|--------------|--------------|-------|
 [road warriors 3:56](https://www.instagram.com/p/CNK2crohsHC/) | [Road Warriors threaten Japan at +3:43](https://youtu.be/W2AFG94J9rU?t=223)  | [Black Sabbath - Iron Man](https://www.youtube.com/watch?v=5s7_WbiR79E&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=250)
 
+### Road Warriors from Outer Space
+### Raw chicken
+### tobasco
+### beat them up intro
+#### AJPW Debut 00:00:00 
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [AJPW Debut](https://www.youtube.com/watch?v=2ColtUjp2nQ)
+
+
 ### Savini
 ### Letterman
 
