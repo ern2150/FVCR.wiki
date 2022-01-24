@@ -84,8 +84,8 @@ Contents:
 
 [[Common Sources: Empire of the Spiritual Ninja (1987)#Ninjas 3 and 9]] 1:50
 
-Public Showcase ?
+[JONH-TV 198501xx at 6:24](https://archive.org/details/jpcm_69_TNN_85?start=384) Film ad 5s
 
-Nikko Securities ?
+[Nikko Securities continents ad] (follows from previous source) 29s
 
-[JOCX-TV 198501xx at 13:53](https://archive.org/details/JPCM21_JODXTV_1985?start=833) Show Shell Dune Buggy
+[JOCX-TV 198501xx at 13:53](https://archive.org/details/JPCM21_JODXTV_1985?start=833) Show Shell Dune Buggy 14s
