@@ -3,3 +3,11 @@
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [(screenshots)](https://www.instagram.com/p/CLPildXB1YI/) | [Ninja 8: Warriors of Fire at 45:20](https://youtu.be/-HKai6ycVHg?t=2719) 
+
+### What
+### Incomprehensible
+### Red Ninja
+#### Warriors of Fire 01:23:56
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Ninja 8 - Warriors of Fire at 1:23:56](https://youtu.be/-HKai6ycVHg?t=5036) | | feat. Jon Isgar as Red Ninja
