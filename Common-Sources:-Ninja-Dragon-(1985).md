@@ -92,3 +92,10 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ninja Dragon at 1:13:28](https://youtu.be/GgGlCymWbLQ?t=4408)
+
+### Dart photo shirtless
+### Camo meditation
+#### Ninja Dragon 01:22:19
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja Dragon at 1:22:19](https://youtu.be/GgGlCymWbLQ?t=4939)
