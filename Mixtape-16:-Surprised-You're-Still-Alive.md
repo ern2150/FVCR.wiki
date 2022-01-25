@@ -167,3 +167,5 @@ Contents:
 [[Common Sources: Lethal Panther (1991)#Sunset]] 12s
 
 [[Vortex#MY HERT]] 45s
+
+[Ninja 8 - Warriors of Fire at 1:23:56](https://youtu.be/-HKai6ycVHg?t=5036) feat. Jon Isgar as Red Ninja 6:14
