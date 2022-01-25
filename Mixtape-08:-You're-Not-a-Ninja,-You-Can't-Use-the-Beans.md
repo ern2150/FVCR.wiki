@@ -54,7 +54,7 @@ Contents
 
 [Tokyo Dome Sentai Show Summer Vacation 1992 ad](https://youtu.be/12Dbb90BPDs?t=18) 9s
 
-[Death Code Ninja at 4:00](https://youtu.be/iZlbUJuSOdY?t=240) [(screenshots)](https://www.instagram.com/p/CLFqhQTBgP_/) 4:06
+[[Common Sources: Death Code Ninja (1987)#The Map]] 4:06
 
 [[Vortex#PROJECTOR]] 27s
 
