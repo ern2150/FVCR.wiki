@@ -168,7 +168,7 @@ Contents:
 
 [[Vortex#MY HERT]] 45s
 
-[Ninja 8 - Warriors of Fire at 1:23:56](https://youtu.be/-HKai6ycVHg?t=5036) feat. Jon Isgar as Red Ninja 6:14
+[[Common Sources: Ninja 8 - Warriors of Fire (1987)#What]] 6:14
 
 [[Common Sources: Ninja Dragon (1985)#Dart photo shirtless]] 4:20
 
