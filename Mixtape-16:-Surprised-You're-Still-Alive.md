@@ -157,3 +157,5 @@ Contents:
 [[Vortex#SEASIDE]] 14s
 
 [[Common Sources: Lethal Panther (1991)#Grocery]] 4:10
+
+[1987 Ricoh Japan Bowl](https://archive.org/details/ricohjapanbowl-1987-and-various?start=8409) 1:00
