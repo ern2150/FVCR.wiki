@@ -60,7 +60,7 @@ Contents
 
 [Tokyo Dome Sentai Show Winter Vacation ad at 2:30](https://youtu.be/P_if4LolQGA?t=150) 30s
 
-[Ninja 8: Warriors of Fire at 45:20](https://youtu.be/-HKai6ycVHg?t=2719) [(screenshots)](https://www.instagram.com/p/CLPildXB1YI/) 3:00
+[[Common Sources: Ninja 8 - Warriors of Fire (1987)#hostage pipeline]] 3:00
 
 [[Common Sources: Kagaku Sentai Dynaman (1983)#Evolved Crab]] 5:00
 
