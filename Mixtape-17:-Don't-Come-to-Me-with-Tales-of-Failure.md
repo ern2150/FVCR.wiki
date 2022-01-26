@@ -68,9 +68,10 @@ TARGA Truevision Demonstration [ProPaint and ProPaint Accessories screenshots](h
 
 [[Vortex#OH]] 2s
 
+[[Vortex#Slo-mo growl]] feat. Road Warriors 26s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Wrestler Wallpaper Woes](https://www.instagram.com/p/CKzDKHmBFNf/) | [Road Warriors slo-mo growling at 1:07](https://youtu.be/AA5EdVlRSno?t=67) | | 3:17-8 in top left |
 | [Fishnets vs Mario unitard](https://www.instagram.com/p/CKzDj8QhRPa/) | [Devil Masami vs Chigusa Nagayo April 2, 1993 at 2:40](https://youtu.be/z9CcuKAhyRg?t=160) | | All Japan Women’s Pro Wrestling, lots of edits from start til 21:36 |
 | [Pipes](https://www.instagram.com/p/CKzDsJlh3jf/) | [BMX Freestyle Hot, Rad, & Trick at 21:00](https://youtu.be/bbYaWrOFyds?t=1260) | [Mark Hudson - Body Shop](https://www.youtube.com/watch?v=TyS1dCfSezc&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=244) | 
 |  | [[Common Sources: Toshiba#Misses]] |
