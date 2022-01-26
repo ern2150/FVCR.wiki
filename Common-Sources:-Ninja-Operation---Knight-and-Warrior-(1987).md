@@ -12,6 +12,14 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Silent Assassin at 1:45](https://youtu.be/JNgfixFG6zY?t=105)
 
+
+### Rudolph Norman 
+### Stuart Grant
+#### Silent Assassin 00:22:09
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Silent Assassin at 22:09](https://youtu.be/JNgfixFG6zY?t=1329)
+
 ### Conference
 ### Pass the Photos
 #### Silent Assassin 00:31:12
