@@ -24,9 +24,10 @@ Contents
 
 [[Common Sources: National#Vortex THEN]] 12s
 
+[[Vortex#VCpeRv]] 3:51
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [VCpeRv](https://www.instagram.com/p/CKy_4O1BnJ2/) | [Philips 2000 VCR Demonstration til 4:14](https://youtu.be/ZmdffoiW-GI) | | eventually presses the play button |
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
 |  | [[Common Sources: National#Vortex EZ Movie]]
 |  | [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]]
