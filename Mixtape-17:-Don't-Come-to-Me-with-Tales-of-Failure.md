@@ -56,10 +56,14 @@ Contents
 
 [Tough Ninja Shadow Warrior at 1:24:51](https://youtu.be/xmwvIbQPUx4?t=5091) [(screenshots)](https://www.instagram.com/p/CKzBykPBqG5/) TITLE DROP 4:56
 
+[[Common Sources: Toshiba#Sports]] 2:03
+
+[[Common Sources: Gary Coleman - For Safety's Sake (1986)#Look Lindsey no hands]] 15s
+
+[[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI-TORQUE]] 13s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|  | [[Common Sources: Toshiba#Sports]] |
-|  | [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI-TORQUE]] 
 | [ProPaint and ProPaint Accessories](https://www.instagram.com/p/CKzC151hfQ_/) | ? | ? | [Proto-photoshop demonstration video](https://www.worldcat.org/title/targa-computer-graphic-paintbox-digitized-video-imaging/oclc/31020898) |
 | [Castle blows up on beach](https://www.instagram.com/p/CKzC-YgB-Ip/) | [Dragon Ball Korea from 75:24 til 76:10](https://youtu.be/BTZ1DPoK_OI?t=4524) |
 | [OH!](https://www.instagram.com/p/CKKp8eVhIAY) | ibid | ibid | 
