@@ -32,11 +32,14 @@ Contents
 
 [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
 
+[[Common Sources: Golden Ninja Warrior (1986)#No-good shitheads]] 1:41
+
+[[Common Sources: Mission Thunderbolt (1983)#Credits]] 1:06
+
+[Boxer’s Omen at 12:44](https://youtu.be/XDCRBrogB2Q?t=764) [(screenshots)](https://www.instagram.com/p/CKzAn3GBgJj/) feat. bat 1:07
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|  | [[Common Sources: Golden Ninja Warrior (1986)#No-good shitheads]]
-|  | [[Common Sources: Mission Thunderbolt (1983)#Credits]]
-| [Ain't Easy Bein' Green](https://www.instagram.com/p/CKzAn3GBgJj/) | [Boxer’s Omen at 12:44](https://youtu.be/XDCRBrogB2Q?t=764) | | until bat flies away |
 |  | [[Common Sources: Toshiba#Mary Stewardess]] |
 | [Big Earwig](https://www.instagram.com/p/CKzAu97hUC-/) | [Guzoo at 30:30](https://youtu.be/Sh5nMq6qV50?t=1830) | | do not watch ick |
 |  | [[Common Sources: Toshiba#VVVVVVV]] |
