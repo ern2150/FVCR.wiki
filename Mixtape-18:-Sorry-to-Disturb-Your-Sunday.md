@@ -22,3 +22,19 @@ Contents:
 [Brent Walker logos at 0:23](https://youtu.be/bei_SUlbDoo?t=23) 22s
 
 [[Vortex#Samwon]] 34s
+
+[[Common Sources: Golden Harvest#Vortex Big G]] 17s
+
+[[Mixtape 10: Everything at Once (End of 2019)#Olympic]] thru IFD, 1:00
+
+[[Mixtape 16: Surprised You're Still Alive#Caution]] thru EMOTION, 1:17
+
+[[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]] 1:05
+
+[[Common Sources: National#Vortex THEN]] 12s
+
+[[Vortex#oh THAT play button]] feat. VCpeRv 9s
+
+[Pagan Invasion Vol 1 at 1:16](https://youtu.be/Kiv7CQURkYg?t=76) 2:25
+
+[[Mixtape 17: Don't Come to Me with Tales of Failure#Let's find out]] thru Ninja Anthem, 1:47
