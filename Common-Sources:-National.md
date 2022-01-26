@@ -1,5 +1,7 @@
 aka Panasonic in Japan
 
+### Video Recorder
+
 ### Exciting Video
 #### Video Recorder Demonstration 00:00:00
 Screenshot | Video Source | Music Source(s) | Notes
@@ -12,6 +14,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [THEN](https://www.instagram.com/p/CKcep5vBR2X/?igshid=1v1ifmh08su17) | [National Video Recorder demonstration at 2:06](https://youtu.be/MJAUqovXhTA?t=126) | | [press the play button music?](https://github.com/ern2150/FVCR/issues/6#issuecomment-758286284) |
 
+### Peter Allen
 
 ### Vortex EZ Movie
 #### Peter Allen Commercials 00:00:00
@@ -26,12 +29,15 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [FROM NATional.](https://www.instagram.com/p/CKcfUSmB-6Z/?igshid=h5p2hcvtd5m3) | [National VCRs commercial at 0:25](https://archive.org/details/National_VCRs_1983?start=25) | | Jingle goes down in notes instead of usual up |
 
+### VHD
 
 ### National VHD Vol 1
 #### National VHD Vol 1 00:00:00
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [gesture at product](https://www.instagram.com/p/CYmUPmoJ5ri/) | [National VHD vol 1](https://www.youtube.com/watch?v=tx7zqAb3lJ0)
+
+### Panasonic J23 Karaoke
 
 ### Hallelujah
 ### Karaoke Penguin
@@ -45,3 +51,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [jasmine penguin viss](https://www.instagram.com/p/CK2NWv-hID5/) | [Panasonic J23 Karaoke Demonstration at 13:06](https://youtu.be/h1Dl522DlZ4?t=786) | [C MUSIC - Maiden’s Heart](https://cmusic.jp/sounds/AL00540009/item_detail)
+
+### 3D VHS
+#### National Panasonic Demonstration 00:02:00
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [CAD-3D National](https://www.instagram.com/p/CKzEMpIB4IM/) | [National Panasonic Video Demonstration at 2:00](https://youtu.be/JWy5qHjSJQE?t=120) | ? | different than "THEN press the play button" |
