@@ -62,7 +62,7 @@ Contents
 
 [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI-TORQUE]] 13s
 
-TARGA Truevision Demonstration [ProPaint and ProPaint Accessories screenshots](https://www.instagram.com/p/CKzC151hfQ_/) [VHS library entry](https://www.worldcat.org/title/targa-computer-graphic-paintbox-digitized-video-imaging/oclc/31020898) 3:28 
+TARGA Truevision Demonstration [ProPaint and ProPaint Accessories screenshots](https://www.instagram.com/p/CKzC151hfQ_/) [VHS library research](https://www.worldcat.org/title/targa-computer-graphic-paintbox-digitized-video-imaging/oclc/31020898) 3:28 
 
 [Dragon Ball Korea at 75:24](https://youtu.be/BTZ1DPoK_OI?t=4524) [(screenshots)](https://www.instagram.com/p/CKzC-YgB-Ip/) 46s
 
@@ -94,12 +94,16 @@ TARGA Truevision Demonstration [ProPaint and ProPaint Accessories screenshots](h
 
 [[Common Sources: Ninja in the Killing Field (1984)#Shirtless Stu]] 1:57
 
+[Dragon Ball Korea at 82:05](https://youtu.be/BTZ1DPoK_OI?t=4905) [Sneak attack falls flat in cave screenshots](https://www.instagram.com/p/CKzEmedBrMZ/) 2:04
+
+[MUSE Hi-Vision Metamorphosis at 1:44](https://youtu.be/YW26YMe8iUQ?t=104) [Dear in the headlights screenshots](https://www.instagram.com/p/CKzErDUhzQU/) 2:14
+
+[[Common Sources: Ninja in the Killing Field (1984)#Sai]] 1:55
+
+[[Vortex#MY HERT]] 45s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------| 
-| [Sneak attack falls flat in cave](https://www.instagram.com/p/CKzEmedBrMZ/) | [Dragon Ball Korea from 82:05 til 84:09](https://youtu.be/BTZ1DPoK_OI?t=4905) |
-| [Dear in the headlights](https://www.instagram.com/p/CKzErDUhzQU/) | [MUSE Hi-Vision Metamorphosis at 1:44](https://youtu.be/YW26YMe8iUQ?t=104) |
-|  | [[Common Sources: Ninja in the Killing Field (1984)#Sai]]
-|  | [[Vortex#MY HERT]]
 | [Junker v Robot](https://www.instagram.com/p/CKzE_VyhJTH/) | [Dragon Ball Korea from 84:16 til 88:50](https://youtu.be/BTZ1DPoK_OI?t=5056) |
 | [OH!](https://www.instagram.com/p/CKKp8eVhIAY) | ibid | ibid | 
 |  | [[Common Sources: Ninja American Warrior (1987)#Credits]]
