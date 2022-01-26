@@ -26,11 +26,14 @@ Contents
 
 [[Vortex#VCpeRv]] 3:51
 
+[[Common Sources: Ninja Terminator (1985)#Vortex Let's find out]] 23s
+
+[[Common Sources: National#Vortex EZ Movie]] 30s
+
+[[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
-|  | [[Common Sources: National#Vortex EZ Movie]]
-|  | [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]]
 |  | [[Common Sources: Golden Ninja Warrior (1986)#No-good shitheads]]
 |  | [[Common Sources: Mission Thunderbolt (1983)#Credits]]
 | [Ain't Easy Bein' Green](https://www.instagram.com/p/CKzAn3GBgJj/) | [Boxer’s Omen at 12:44](https://youtu.be/XDCRBrogB2Q?t=764) | | until bat flies away |
