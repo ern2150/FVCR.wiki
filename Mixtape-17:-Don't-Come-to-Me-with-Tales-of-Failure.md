@@ -62,9 +62,10 @@ Contents
 
 [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI-TORQUE]] 13s
 
+TARGA Truevision Demonstration [ProPaint and ProPaint Accessories screenshots](https://www.instagram.com/p/CKzC151hfQ_/) [VHS library entry](https://www.worldcat.org/title/targa-computer-graphic-paintbox-digitized-video-imaging/oclc/31020898) 3:28 
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [ProPaint and ProPaint Accessories](https://www.instagram.com/p/CKzC151hfQ_/) | ? | ? | [Proto-photoshop demonstration video](https://www.worldcat.org/title/targa-computer-graphic-paintbox-digitized-video-imaging/oclc/31020898) |
 | [Castle blows up on beach](https://www.instagram.com/p/CKzC-YgB-Ip/) | [Dragon Ball Korea from 75:24 til 76:10](https://youtu.be/BTZ1DPoK_OI?t=4524) |
 | [OH!](https://www.instagram.com/p/CKKp8eVhIAY) | ibid | ibid | 
 | [Wrestler Wallpaper Woes](https://www.instagram.com/p/CKzDKHmBFNf/) | [Road Warriors slo-mo growling at 1:07](https://youtu.be/AA5EdVlRSno?t=67) | | 3:17-8 in top left |
