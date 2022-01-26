@@ -48,12 +48,16 @@ Contents
 
 [[Vortex#OH]] 2s
 
+[Yokai Monsters Spook Warfare at 68:15](https://youtu.be/c50unnENBoo?t=4095) [(screenshots)](https://www.instagram.com/p/CKzBKxzBQTC/) 4:44
+
+[[Common Sources: Toshiba#Speed Control]] 36s
+
+[[Common Sources: Battle Fever J (1979)#Closing]] 52s
+
+[Tough Ninja Shadow Warrior at 1:24:51](https://youtu.be/xmwvIbQPUx4?t=5091) [(screenshots)](https://www.instagram.com/p/CKzBykPBqG5/) TITLE DROP 4:56
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Goblin parade until stomped](https://www.instagram.com/p/CKzBKxzBQTC/) | [Yokai Monsters Spook Warfare at 68:15](https://youtu.be/c50unnENBoo?t=4095) |
-|  | [[Common Sources: Toshiba#Speed Control]] |
-|  | [[Common Sources: Battle Fever J (1979)#Closing]]
-| [Camo vs Scooby the White](https://www.instagram.com/p/CKzBykPBqG5/) | [Tough Ninja Shadow Warrior](https://youtu.be/xmwvIbQPUx4?t=5091) | ? | TITLE DROP |
 |  | [[Common Sources: Toshiba#Sports]] |
 |  | [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI-TORQUE]] 
 | [ProPaint and ProPaint Accessories](https://www.instagram.com/p/CKzC151hfQ_/) | ? | ? | [Proto-photoshop demonstration video](https://www.worldcat.org/title/targa-computer-graphic-paintbox-digitized-video-imaging/oclc/31020898) |
