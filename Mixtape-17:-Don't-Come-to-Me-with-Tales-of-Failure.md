@@ -76,12 +76,16 @@ TARGA Truevision Demonstration [ProPaint and ProPaint Accessories screenshots](h
 
 [[Common Sources: Toshiba#Misses]] 2:04
 
+[Dark Cat OVA at 5:12](https://youtu.be/BcLI9fk4n5Q?t=312) [Roof Cats screenshot](https://www.instagram.com/p/CKzD1Hyhrbx/) 35s
+
+[The Cat 1992 aka 1000 Years Cat aka Wisely’s Old Cat at 42:50](https://www.dailymotion.com/video/xs1fzf) [Cat-crobatics screenshots](https://www.instagram.com/p/CKzD8sLhQjt/) 35s
+
+[The Cat at 22:55] (previous source) [Anyone for tennis screenshots](https://www.instagram.com/p/CKzD_ltBylF/) 8s
+
+[[Common Sources: Dengeki Sentai Changeman (1985)#Low Poly]] 58s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------| 
-| [Roof Cats](https://www.instagram.com/p/CKzD1Hyhrbx/) | [Dark Cat OVA at 5:12](https://youtu.be/BcLI9fk4n5Q?t=312) |
-| [Cat-crobatics](https://www.instagram.com/p/CKzD8sLhQjt/) | [The Cat 1992 aka 1000 Years Cat aka Wisely’s Old Cat at 42:50](https://www.dailymotion.com/video/xs1fzf) | ? | see next |
-| [Anyone for tennis](https://www.instagram.com/p/CKzD_ltBylF/) | [The Cat (see previous) at 22:55](https://www.dailymotion.com/video/xs1fzf) | ? | don't watch the rest of this movie if squeamish |
-|  | [[Common Sources: Dengeki Sentai Changeman (1985)#Low Poly]]
 | [CAD-3D National](https://www.instagram.com/p/CKzEMpIB4IM/) | [National Panasonic Video Demonstration at 2:00](https://youtu.be/JWy5qHjSJQE?t=120) | ? | different than "THEN press the play button" |
 |  | [[Vortex#Seaside]]
 |  | [[Common Sources: Ninja in the Killing Field (1984)#Suitcase bomb]]
