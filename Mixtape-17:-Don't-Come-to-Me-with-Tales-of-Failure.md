@@ -102,11 +102,14 @@ TARGA Truevision Demonstration [ProPaint and ProPaint Accessories screenshots](h
 
 [[Vortex#MY HERT]] 45s
 
-| Screenshots | Video Source | Music Source | Notes |
-|-------------|--------------|--------------|-------| 
-| [Junker v Robot](https://www.instagram.com/p/CKzE_VyhJTH/) | [Dragon Ball Korea from 84:16 til 88:50](https://youtu.be/BTZ1DPoK_OI?t=5056) |
-| [OH!](https://www.instagram.com/p/CKKp8eVhIAY) | ibid | ibid | 
-|  | [[Common Sources: Ninja American Warrior (1987)#Credits]]
-|  | [[Common Sources: Born a Ninja (1988)#Clear the shot]]
-|  | [[Common Sources: Ninja American Warrior (1987)#Car bomb]]
-| | [[Vortex#BERL]] |
+[Dragon Ball Korea at 84:16](https://youtu.be/BTZ1DPoK_OI?t=5056) [Junker v Robot screenshots](https://www.instagram.com/p/CKzE_VyhJTH/) 4:34
+
+[[Vortex#OH]] 2s
+
+[[Common Sources: Ninja American Warrior (1987)#Credits]] 3:43
+
+[[Common Sources: Born a Ninja (1988)#Clear the shot]] 3:58
+
+[[Common Sources: Ninja American Warrior (1987)#Car bomb]] (includes "Just shoot this guy") 5:30
+
+[[Vortex#BERL]] 46s
