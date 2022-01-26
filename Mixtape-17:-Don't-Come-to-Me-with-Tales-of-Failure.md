@@ -70,10 +70,12 @@ TARGA Truevision Demonstration [ProPaint and ProPaint Accessories screenshots](h
 
 [[Vortex#Slo-mo growl]] feat. Road Warriors 26s
 
+[Devil Masami vs Chigusa Nagayo April 2, 1993 at 2:40](https://youtu.be/z9CcuKAhyRg?t=160) [Fishnets vs Mario unitard screenshots](https://www.instagram.com/p/CKzDj8QhRPa/) lots of edits, cumulatively 3:50
+
+[[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#Pipes]] 3:28
+
 | Screenshots | Video Source | Music Source | Notes |
-|-------------|--------------|--------------|-------|
-| [Fishnets vs Mario unitard](https://www.instagram.com/p/CKzDj8QhRPa/) | [Devil Masami vs Chigusa Nagayo April 2, 1993 at 2:40](https://youtu.be/z9CcuKAhyRg?t=160) | | All Japan Women’s Pro Wrestling, lots of edits from start til 21:36 |
-| [Pipes](https://www.instagram.com/p/CKzDsJlh3jf/) | [BMX Freestyle Hot, Rad, & Trick at 21:00](https://youtu.be/bbYaWrOFyds?t=1260) | [Mark Hudson - Body Shop](https://www.youtube.com/watch?v=TyS1dCfSezc&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=244) | 
+|-------------|--------------|--------------|-------| 
 |  | [[Common Sources: Toshiba#Misses]] |
 | [Roof Cats](https://www.instagram.com/p/CKzD1Hyhrbx/) | [Dark Cat OVA at 5:12](https://youtu.be/BcLI9fk4n5Q?t=312) |
 | [Cat-crobatics](https://www.instagram.com/p/CKzD8sLhQjt/) | [The Cat 1992 aka 1000 Years Cat aka Wisely’s Old Cat at 42:50](https://www.dailymotion.com/video/xs1fzf) | ? | see next |
