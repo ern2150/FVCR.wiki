@@ -44,11 +44,12 @@ Contents
 
 [[Common Sources: Toshiba#VVVVVVV]] 42s
 
+[Dragon Ball Korea at 58:35](https://youtu.be/BTZ1DPoK_OI?t=3515) [(screenshots)](https://www.instagram.com/p/CKzBEtwBqYP/) 1:10
+
+[[Vortex#OH]] 2s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|  |  |
-| [Bad Guy blows up on beach](https://www.instagram.com/p/CKzBEtwBqYP/) | [Dragon Ball Korea from 58:35 til 59:45](https://youtu.be/BTZ1DPoK_OI?t=3515) |
-| [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) | 
 | [Goblin parade until stomped](https://www.instagram.com/p/CKzBKxzBQTC/) | [Yokai Monsters Spook Warfare at 68:15](https://youtu.be/c50unnENBoo?t=4095) |
 |  | [[Common Sources: Toshiba#Speed Control]] |
 |  | [[Common Sources: Battle Fever J (1979)#Closing]]
