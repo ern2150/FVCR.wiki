@@ -6,7 +6,7 @@ Other Broadcasts: (none known, not in Archive)
 
 Summary: 
 
-End of Service: (unclear, was supposed to be screened late November 2020...)
+End of Service: (unclear, was supposed to be screened late November 2020 but the tape had a broken hinge)
 
 Version studied: 20200723 (Repeat), Length: 1:19:26
 
