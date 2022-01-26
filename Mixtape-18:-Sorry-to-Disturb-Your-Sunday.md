@@ -46,3 +46,7 @@ Contents:
 [Ultraman Taro ep 29 at 21:42](https://archive.org/download/ultraman-tarosoftsubs/Ultraman%20Taro%20-%2029.mp4?start=1302) 3:15
 
 [Your Cheating He(a)rt (Karaoke Hell)](https://youtu.be/H-iNGBd8JtQ) 2:45
+
+[Ninja Condors at +24:23](https://youtu.be/nt9W-ZDiAw0?t=1623) 3:23
+
+[[Vortex#EMERGENCY]] 16s
