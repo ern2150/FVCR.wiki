@@ -282,6 +282,14 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 ### Animal
 ### Hawk
 
+### Slo-mo growl
+### 3:17 
+#### Road Warriors in Japan 19850308 00:01:07 
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+[Wrestler Wallpaper Woes](https://www.instagram.com/p/CKzDKHmBFNf/)  | [Road Warriors threaten Japan at +1:07](https://youtu.be/W2AFG94J9rU?t=67) 
+
+
 ### Message to Japanese Wrestling Fans 
 #### Road Warriors in Japan 19850308 00:02:00 
 | Screenshots | Video Source | Music Source | Notes |
@@ -289,7 +297,7 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 [(screenshots)](https://www.instagram.com/p/CK2MD47hdJx/) | [Road Warriors threaten Japan at +2:00](https://youtu.be/W2AFG94J9rU?t=120) 
 
 ### 3:56
-#### Road Warriors in Japan 19850308 00:02:00 
+#### Road Warriors in Japan 19850308 00:03:43 
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 [road warriors 3:56](https://www.instagram.com/p/CNK2crohsHC/) | [Road Warriors threaten Japan at +3:43](https://youtu.be/W2AFG94J9rU?t=223)  | [Black Sabbath - Iron Man](https://www.youtube.com/watch?v=5s7_WbiR79E&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=250)
