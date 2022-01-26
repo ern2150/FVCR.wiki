@@ -1,10 +1,12 @@
-Title (as of 20200723): Sorry to Disturb Your Sunday
+Title (as of 20200723): Sorry to Disturb Your Sunday (chat was allowed to vote on the title as it didn't have one initially)
 
 Versions: 20200105 (New), 20200723 (Repeat)
 
-Other Broadcasts: 
+Other Broadcasts: (none known, not in Archive)
 
-Summary: (retired in mid 2020)
+Summary: 
+
+End of Service: (retired in mid 2020)
 
 Version studied: 20200723 (Repeat), Length: 1:19:26
 
