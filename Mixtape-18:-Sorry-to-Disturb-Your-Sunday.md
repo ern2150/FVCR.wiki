@@ -40,3 +40,5 @@ Contents:
 [[Mixtape 17: Don't Come to Me with Tales of Failure#Let's find out]] thru Ninja Anthem, 1:47
 
 [Ninja Condors at +0:09](https://youtu.be/nt9W-ZDiAw0?t=9) 46s
+
+[Ninja the Battalion at 0:21](https://youtu.be/1xqvJa6Di7M?t=21) 54s
