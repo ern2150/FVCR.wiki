@@ -60,3 +60,7 @@ Contents:
 [Enter the Victory at 00:45](https://archive.org/details/night-of-the-ninja.-1988.-drz?start=45) aka Night of the Ninja 3:24
 
 [Scorpion Thunderbolt at 50:14](https://archive.org/download/godfreyhoninjacollectionpart3/Scorpion%20Thunderbolt%20DVD-Rip%20English%20ripped%20by%20OnkelMP.mp4?start=3014) "can you help me" 11s
+
+[[Vortex#Mexico City]] feat. Stan Hansen 2:21
+
+[[Common Sources: Kamen Rider Stronger (1975)#Cyberdemon Major Skull]] 1:16
