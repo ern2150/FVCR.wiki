@@ -6,23 +6,26 @@ Other Broadcasts: 20200121, 20200407, 20200507, 20200623, 20200804, 20201201
 
 Summary: Goblins, Goku, Guns, and g..Just shoot this Guy
 
-Version studied: 20200102 (Archive), Length: 01:21:30, contents:
+Version studied: 20200102 (Archive), Length: 01:21:30.
+
+Contents
+--------
+[[Mixtape 09: I Know What It Takes to Be Invincible#Opening]] thru VIDEWO 58s
+
+[[Vortex#Samwon]] 34s
+
+[[Common Sources: Golden Harvest#Vortex Big G]] 17s
+
+[[Mixtape 10: Everything at Once (End of 2019)#Olympic]] thru IFD, 1:00
+
+[[Mixtape 16: Surprised You're Still Alive#Caution]] thru EMOTION, 1:17
+
+[[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]] 1:05
+
+[[Common Sources: National#Vortex THEN]] 12s
 
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|  | [[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 
-|  | [[Vortex#Original]] 
-|  | [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 
-|  | [[Vortex#Samwon]] 
-|  | [[Common Sources: Golden Harvest#Vortex Big G]]
-|  | [[Vortex#Olympic]]
-|  | [[Common Sources: Ocean Shores#Vortex Ocean Wave]]
-|  | [[Vortex#IFD]]
-| [Owwoooooo](https://www.instagram.com/p/CKcc67BBx6U/?igshid=dh8nx2kbi2i9) | [Caution video logo](https://www.youtube.com/watch?v=5jIHPATiziY) |
-|  | [[Vortex#A B Collection]]
-|  | [[Vortex#EMOTION]]
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]]
-|  | [[Common Sources: National#Vortex THEN]]
 | [VCpeRv](https://www.instagram.com/p/CKy_4O1BnJ2/) | [Philips 2000 VCR Demonstration til 4:14](https://youtu.be/ZmdffoiW-GI) | | eventually presses the play button |
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
 |  | [[Common Sources: National#Vortex EZ Movie]]
