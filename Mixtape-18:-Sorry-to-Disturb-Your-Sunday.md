@@ -64,3 +64,5 @@ Contents:
 [[Vortex#Mexico City]] feat. Stan Hansen 2:21
 
 [[Common Sources: Kamen Rider Stronger (1975)#Cyberdemon Major Skull]] 1:16
+
+[Crystal Triangle at 54:12](https://youtu.be/kLfqjRQyN2s?t=3252) 40s
