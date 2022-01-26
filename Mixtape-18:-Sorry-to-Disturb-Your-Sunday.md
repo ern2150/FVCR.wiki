@@ -6,7 +6,7 @@ Other Broadcasts: (none known, not in Archive)
 
 Summary: 
 
-End of Service: (retired in mid 2020)
+End of Service: (unclear, was supposed to be screened late November 2020...)
 
 Version studied: 20200723 (Repeat), Length: 1:19:26
 
