@@ -54,3 +54,5 @@ Contents:
 [Life of Ninja at 4:01](https://youtu.be/g7Bey4sJRTU?t=241) 1:21
 
 [[Common Sources: Ninja Operation - Knight and Warrior (1987)#Rudolph Norman]] 54s
+
+[Gordon fences a dude] (skips ahead to 28:29) 1:02
