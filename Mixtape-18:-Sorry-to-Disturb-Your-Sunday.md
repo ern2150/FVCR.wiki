@@ -38,3 +38,5 @@ Contents:
 [Pagan Invasion Vol 1 at 1:16](https://youtu.be/Kiv7CQURkYg?t=76) 2:25
 
 [[Mixtape 17: Don't Come to Me with Tales of Failure#Let's find out]] thru Ninja Anthem, 1:47
+
+[Ninja Condors at +0:09](https://youtu.be/nt9W-ZDiAw0?t=9) 46s
