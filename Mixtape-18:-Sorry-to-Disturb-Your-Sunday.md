@@ -56,3 +56,5 @@ Contents:
 [[Common Sources: Ninja Operation - Knight and Warrior (1987)#Rudolph Norman]] 54s
 
 [Gordon fences a dude] (skips ahead to 28:29) 1:02
+
+[Enter the Victory at 00:45](https://archive.org/details/night-of-the-ninja.-1988.-drz?start=45) aka Night of the Ninja 3:24
