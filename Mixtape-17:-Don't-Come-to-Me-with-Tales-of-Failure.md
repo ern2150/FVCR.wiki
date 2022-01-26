@@ -84,13 +84,18 @@ TARGA Truevision Demonstration [ProPaint and ProPaint Accessories screenshots](h
 
 [[Common Sources: Dengeki Sentai Changeman (1985)#Low Poly]] 58s
 
+[[Common Sources: National#3D VHS]] 43s
+
+[[Vortex#Seaside]] 1:08
+
+[[Common Sources: Ninja in the Killing Field (1984)#Suitcase bomb]] 4:15
+
+[[Common Sources: Toshiba#Set It and Forget It]] 49s
+
+[[Common Sources: Ninja in the Killing Field (1984)#Shirtless Stu]] 1:57
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------| 
-| [CAD-3D National](https://www.instagram.com/p/CKzEMpIB4IM/) | [National Panasonic Video Demonstration at 2:00](https://youtu.be/JWy5qHjSJQE?t=120) | ? | different than "THEN press the play button" |
-|  | [[Vortex#Seaside]]
-|  | [[Common Sources: Ninja in the Killing Field (1984)#Suitcase bomb]]
-|  | [[Common Sources: Toshiba#Set It and Forget It]] |
-|  | [[Common Sources: Ninja in the Killing Field (1984)#Shirtless Stu]]
 | [Sneak attack falls flat in cave](https://www.instagram.com/p/CKzEmedBrMZ/) | [Dragon Ball Korea from 82:05 til 84:09](https://youtu.be/BTZ1DPoK_OI?t=4905) |
 | [Dear in the headlights](https://www.instagram.com/p/CKzErDUhzQU/) | [MUSE Hi-Vision Metamorphosis at 1:44](https://youtu.be/YW26YMe8iUQ?t=104) |
 |  | [[Common Sources: Ninja in the Killing Field (1984)#Sai]]
