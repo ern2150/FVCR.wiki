@@ -2,7 +2,7 @@ Title (as of 20200723): Sorry to Disturb Your Sunday (chat was allowed to vote o
 
 Versions: 20200105 (New), 20200723 (Repeat)
 
-Other Broadcasts: (none known, not in Archive)
+Other Broadcasts: 20200421 (Repeat), others not known, not in Archive
 
 Summary: 
 
