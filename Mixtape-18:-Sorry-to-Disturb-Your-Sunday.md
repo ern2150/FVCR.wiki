@@ -6,7 +6,7 @@ Other Broadcasts: (none known, not in Archive)
 
 Summary: 
 
-End of Service: Retired 12/27/2020...
+End of Service: Retired 12/27/2020 because of pacing - parts were reused in the new tape on that night, #53 (and other future tapes).
 
 Version studied: 20200723 (Repeat), Length: 1:19:26
 
