@@ -50,3 +50,5 @@ Contents:
 [Ninja Condors at +24:23](https://youtu.be/nt9W-ZDiAw0?t=1623) 3:23
 
 [[Vortex#EMERGENCY]] 16s
+
+[Life of Ninja at 4:01](https://youtu.be/g7Bey4sJRTU?t=241) 1:21
