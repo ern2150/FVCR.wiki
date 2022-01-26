@@ -6,6 +6,8 @@ Other Broadcasts: 20200121, 20200407, 20200507, 20200623, 20200804, 20201201
 
 Summary: Goblins, Goku, Guns, and g..Just shoot this Guy
 
+End of Service: Superseded by MM4 "I'm Glad to See You're Prepared to Die"
+
 Version studied: 20200102 (Archive), Length: 01:21:30.
 
 Contents
