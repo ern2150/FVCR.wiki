@@ -76,3 +76,7 @@ Contents:
 [[Common Sources: Spiderman (1978)#Creek copter]] 2:56
 
 [I Love Maria / Roboforce German opening](https://www.youtube.com/watch?v=FQx5qUhlEAM) synth cover of normal opening song 1:07
+
+[[Common Sources: Ninja Phantom Heroes (1987)#Tailed]] 3:29
+
+[[Vortex#SEASIDE]] 1:01
