@@ -6,6 +6,11 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 IFD ninja phantom heroes | [Ninja Phantom Heroes at 7:11](https://youtu.be/6pD_UqU4FaI?t=431)
 
+### Tailed
+#### Ninja Phantom Heroes 00:23:59
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|-
+| | [Ninja Phantom Heroes at 23:59](https://youtu.be/6pD_UqU4FaI?t=1439)
 
 ### Transaction failed
 #### Ninja Phantom Heroes 00:57:37
