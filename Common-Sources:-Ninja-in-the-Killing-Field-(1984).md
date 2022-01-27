@@ -1,5 +1,10 @@
 AKA Ninja Connection
 
+### Movie night
+#### Ninja in the Killing Field 00:01:40
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja in the Killing Field at 1:40](https://youtu.be/WRSCb8tn6_c?t=100)
 
 ### Suitcase bomb
 #### Ninja in the Killing Field 00:30:22
