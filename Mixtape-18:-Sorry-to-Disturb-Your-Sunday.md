@@ -74,3 +74,5 @@ Contents:
 [[Common Sources: Ninja in the Killing Field (1984)#Movie night]] 3:38
 
 [[Common Sources: Spiderman (1978)#Creek copter]] 2:56
+
+I Love Maria / Roboforce opening with replacement cover music 1:07
