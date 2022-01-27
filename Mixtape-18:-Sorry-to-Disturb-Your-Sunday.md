@@ -68,3 +68,5 @@ Contents:
 [Crystal Triangle at 54:12](https://youtu.be/kLfqjRQyN2s?t=3252) 40s
 
 [Ultraman ep 31 at 15:51](https://archive.org/download/ultraman-episode-32-english-dub/ULTRAMAN%20Episode%2031%20English%20Dub.mp4?start=951) feat. used kleenex monster 2:30
+
+[Slick Rick - Behind Bars](https://www.youtube.com/watch?v=AVRv1dA5Byc&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=104) 2:56
