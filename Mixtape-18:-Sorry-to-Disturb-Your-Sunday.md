@@ -72,3 +72,5 @@ Contents:
 [Slick Rick - Behind Bars](https://www.youtube.com/watch?v=AVRv1dA5Byc&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=104) 2:56
 
 [[Common Sources: Ninja in the Killing Field (1984)#Movie night]] 3:38
+
+[[Common Sources: Spiderman (1978)#Creek copter]] 2:56
