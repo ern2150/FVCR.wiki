@@ -19,6 +19,12 @@ aka "The Ninja Empire"
 |-------------|--------------|--------------|-------|
 [IMDblank faces](https://www.instagram.com/p/CMdAtsDhAMj/) | [Ninja Knight Thunder Fox at 68:56](https://archive.org/details/godfreyhoninjacollectionpart5/Ninja+Knight+-+Thunder+Fox+DVD-Rip+English+by+OnkelMP.avi?start=4136) | 
 
+### Headband
+#### Ninja Empire 01:17:26
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+|  | [Ninja Empire at 1:17:26](https://archive.org/download/godfreyhoninjacollectionpart5/Ninja%20Knight%20-%20Thunder%20Fox%20DVD-Rip%20English%20by%20OnkelMP.mp4?start=4646)
+
 ### Mike v Marko
 ### Bottom Gap
 ### SMG
