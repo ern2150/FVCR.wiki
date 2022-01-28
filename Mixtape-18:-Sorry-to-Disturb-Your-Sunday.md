@@ -86,3 +86,5 @@ Contents:
 [[Common Sources: Ninja Phantom Heroes (1987)#I know I did wrong]] 3:16
 
 [Ninja Condors at 1:10:12](https://youtu.be/nt9W-ZDiAw0?t=4212) feat. carousel and ice capades 2:08
+
+[[Vortex#MY HERT]] 45s
