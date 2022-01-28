@@ -80,3 +80,5 @@ Contents:
 [[Common Sources: Ninja Phantom Heroes (1987)#Tailed]] 3:29
 
 [[Vortex#SEASIDE]] 1:01
+
+[[Common Sources: Spiderman (1978)#Buffalo v Leopardon]] 1:28
