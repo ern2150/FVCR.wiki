@@ -106,3 +106,5 @@ Contents:
 [[Common Sources: Ninja Operation - Knight and Warrior (1987)#Ninja Challenge]] 5:02
 
 [[Common Sources: Ninja Phantom Heroes (1987)#I know I did wrong]] 10s
+
+[[Vortex#BERL]] 46s
