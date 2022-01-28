@@ -88,3 +88,7 @@ Contents:
 [Ninja Condors at 1:10:12](https://youtu.be/nt9W-ZDiAw0?t=4212) feat. carousel and ice capades 2:08
 
 [[Vortex#MY HERT]] 45s
+
+[Ninja Condors at 1:20:24](https://youtu.be/nt9W-ZDiAw0?t=4824) 2:50
+
+[[Vortex#OH]] 2s
