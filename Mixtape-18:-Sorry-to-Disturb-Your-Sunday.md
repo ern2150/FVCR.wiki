@@ -94,3 +94,5 @@ Contents:
 [[Vortex#OH]] 2s
 
 [Ultraman Taro ep 29 opening](https://archive.org/download/ultraman-tarosoftsubs/Ultraman%20Taro%20-%2029.mp4) 1:23
+
+[[Common Sources: Ninja Operation Knight and Warrior (1987)#Basketball drugs]] 2:47
