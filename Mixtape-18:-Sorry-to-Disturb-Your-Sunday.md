@@ -102,3 +102,7 @@ Contents:
 [[Vortex#INDY 500]] 33s
 
 [I Love Maria / Roboforce German at 1:34:28](https://youtu.be/FQx5qUhlEAM?t=5668) 1:03
+
+[[Common Sources: Ninja Operation - Knight and Warrior (1987)#Ninja Challenge]] 5:02
+
+[[Common Sources: Ninja Phantom Heroes (1987)#I know I did wrong]] 10s
