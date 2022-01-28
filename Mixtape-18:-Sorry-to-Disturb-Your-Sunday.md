@@ -82,3 +82,5 @@ Contents:
 [[Vortex#SEASIDE]] 1:01
 
 [[Common Sources: Spiderman (1978)#Buffalo v Leopardon]] 1:28
+
+[[Common Sources: Ninja Phantom Heroes (1987)#I know I did wrong]] 3:16
