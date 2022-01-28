@@ -12,6 +12,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|-
 | | [Ninja Phantom Heroes at 23:59](https://youtu.be/6pD_UqU4FaI?t=1439)
 
+### I know I did wrong
+### In the war
+#### Ninja Phantom Heroes 00:35:31
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|-
+| | [Ninja Phantom Heroes at 35:31](https://youtu.be/6pD_UqU4FaI?t=2131)
+
 ### Transaction failed
 #### Ninja Phantom Heroes 00:57:37
 Screenshot | Video Source | Music Source(s) | Notes
