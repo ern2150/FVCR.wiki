@@ -54,6 +54,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [ridin durty, leapin low](https://www.instagram.com/p/CK2M6XTBHej/) | [Ninja Operation: Knight and Warrior at 53:13](https://www.youtube.com/watch?t=3193&v=JNgfixFG6zY) | | Tattoo pervert rides on back of dirtbike to sand shack 
 
+### Basketball drugs
+#### Silent Assassin 01:00:06
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja: Silent Assassin at 1:00:06](https://youtu.be/JNgfixFG6zY?t=3606) 
+
 ### Bus window stunt
 #### Silent Assassin 01:03:08
 Screenshot | Video Source | Music Source(s) | Notes
