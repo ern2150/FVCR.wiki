@@ -96,3 +96,9 @@ Contents:
 [Ultraman Taro ep 29 opening](https://archive.org/download/ultraman-tarosoftsubs/Ultraman%20Taro%20-%2029.mp4) 1:23
 
 [[Common Sources: Ninja Operation - Knight and Warrior (1987)#Basketball drugs]] 2:47
+
+[[Common Sources: Ninja in the Killing Field (1984)#Car stuck in sand]] (starts early with Stu looking thru binoculars) 5:50
+
+[[Vortex#INDY 500]] 33s
+
+[I Love Maria / Roboforce German at 1:34:28](https://youtu.be/FQx5qUhlEAM?t=5668) 1:03
