@@ -104,3 +104,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Silent Assassin at 1:17:59](https://youtu.be/JNgfixFG6zY?t=4679)
+
+### Ninja Challenge
+#### Silent Assassin 01:24:40
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Silent Assassin at 1:24:40](https://youtu.be/JNgfixFG6zY?t=5080)
