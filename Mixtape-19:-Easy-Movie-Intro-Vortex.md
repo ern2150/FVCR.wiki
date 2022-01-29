@@ -93,7 +93,7 @@ All Japan Wrestling ‘89 Excite Series Promo 2:27 ([screen](https://www.instagr
 
 [[Common Sources: Ninja of the Magnificence (1988)#Why Ross]] 2:51 
 
-[Ultraman Leo Episode 29 Credits](https://www.youtube.com/watch?v=V6tVygF-9hw) 1:32
+[[Common Sources: Ultraman Leo (1974)#Credits]] 1:32
 
 [[Common Sources: Gary Coleman - For Safety's Sake (1986)#Control Room]] 1:47
 
