@@ -161,7 +161,7 @@ Contents:
 
 [[Common Sources: Lethal Panther (1991)#Grocery]] 4:10
 
-[1987 Ricoh Japan Bowl](https://archive.org/details/ricohjapanbowl-1987-and-various?start=8409) 1:00
+[1987 Ricoh Japan Bowl at 2:20:09](https://archive.org/details/ricohjapanbowl-1987-and-various?start=8409) 1:00
 
 [Ultraman Leo ep 29 at 17:49](https://archive.org/download/01UltramanTaro29/02%20-%20Ultraman%20Leo%2029.mp4?start=1069) feat. Uringa the spike-covered robot 4:09
 
