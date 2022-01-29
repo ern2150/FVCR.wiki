@@ -36,13 +36,7 @@ Contents:
 
 [[Vortex#Zodiac]] 00:00:51
 
-[[Common Sources: Catman in Boxer's Blow (1993)#circular tree saw]] 00:00:05
-
-[Utchan Nanchan ad feat Mamo/Meema](https://archive.org/details/JPCM90s_02_JOCX-TV_1991?start=66) 00:00:15
-
-[Devil's Dynamite at 29:41](https://youtu.be/UtYgV9habSM?t=1781) 00:02:05
-
-[Lady Oh - Aitsu Bye Bye](https://www.youtube.com/watch?v=8dVXGNHNBjQ&t=637s) 00:00:48
+[[Mixtape 16: Surprised You're Still Alive#circular tree saw]] thru Mamo/Meema, skips to Devil's Dynamite thru Lady Oh, 3:13
 
 [[Common Sources: Raiders of Galaxy (1982)#Humans enter bots leave]] 00:00:56
 
