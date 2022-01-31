@@ -261,11 +261,19 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 |-------------|--------------|--------------|-------|
 | [Boomerang](https://www.instagram.com/p/CLxZYG3hvEb/?igshid=7h7cg698hcu3) | [Hideki Saijo performance of Boomerang Street on Young Song Festival](https://www.youtube.com/watch?v=msrPlXqLJUM) 
 
+### Satan
+
 ### Satanic Calendar
 #### Law Enforcement Guide to Satanic Cults 00:48:15
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 | [Satanic Calendar brief](https://www.instagram.com/p/CKKqXWEh5il) | [Law Enforcement Guide to Satanic Cults at 48:15](https://youtu.be/IfkLxurd1ME?t=2895) |
+
+### Pagan Invasion 1
+#### Pagan Invasion Halloween Trick or Treat 00:01:16
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+|   | [Pagan Invasion Vol 1 at 1:16](https://youtu.be/Kiv7CQURkYg?t=76)
 
 ### Stan Hansen
 
