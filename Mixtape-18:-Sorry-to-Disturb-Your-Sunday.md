@@ -35,7 +35,7 @@ Contents:
 
 [[Vortex#oh THAT play button]] feat. VCpeRv 9s
 
-[Pagan Invasion Vol 1 at 1:16](https://youtu.be/Kiv7CQURkYg?t=76) 2:25
+[[Vortex#Pagan Invasion 1]] 2:25
 
 [[Mixtape 17: Don't Come to Me with Tales of Failure#Let's find out]] thru Ninja Anthem, 1:47
 
