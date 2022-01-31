@@ -15,7 +15,7 @@ Contents*:
 
 [GASP intro at 0:00:45](https://youtu.be/mU5U4L1wJfo?t=45)  0:00:23
 
-[Pagan Invasion Vol 1 at 1:16](https://youtu.be/Kiv7CQURkYg?t=76)  0:02:58
+[[Vortex#Pagan Invasion 1]]  0:02:58
 
 [Geraldo Special: Devil Worship Exposing Satan's Underground](https://youtu.be/rKT4O0KCN1c)  0:00:55
 
