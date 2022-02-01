@@ -18,4 +18,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Scorpion Thunderbolt at 50:13](https://archive.org/download/godfreyhoninjacollectionpart3/Scorpion%20Thunderbolt%20DVD-Rip%20English%20ripped%20by%20OnkelMP.mp4?start=3013) | | "can you help me"
 
-
+### Butt
+### Sports fan
+#### Scorpion Thunderbolt 01:22:34
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+Gordon's butt vs sports fan | [Scorpion Thunderbolt at 82:34](https://archive.org/download/godfreyhoninjacollectionpart3/Scorpion%20Thunderbolt%20DVD-Rip%20English%20ripped%20by%20OnkelMP.mp4?start=4954) 
