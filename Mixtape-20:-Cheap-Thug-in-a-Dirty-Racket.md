@@ -53,7 +53,7 @@ dual jetpacks | [Iron Angels 3 at 77:59](https://youtu.be/vR1xZXVSWR0?t=4679)
 |  | [[Common Sources: Venom Rangers (1984)#Credits]] 
 |  | [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Resurrection]]
 | [Projector room review](https://www.instagram.com/p/CKKxOZzB2Ro) | ? | ? | Cut off before she speaks unlike [Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751476906) |
-hector and the kick loop | [Enter the Victory at 82:10](https://archive.org/details/night-of-the-ninja.-1988.-drz?start=4930)
+|  | [[Common Sources: Official Exterminator 5 - Enter the Victory (1988)#Kick loop]]
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 | | [[Common Sources: Power of Ninjitsu (1988)#Whisper Deal]] |
 liberacelvis | [Legend of the Fist of the North Star at 74:58](https://youtu.be/Z4CcFJ40d8I?t=4498)
