@@ -51,7 +51,7 @@ Contents:
 
 [[Vortex#EMERGENCY]] 16s
 
-[Life of Ninja at 4:01](https://youtu.be/g7Bey4sJRTU?t=241) 1:21
+[[Common Sources: A Life of Ninja (1983)#Face plates]] 1:21
 
 [[Common Sources: Ninja Operation - Knight and Warrior (1987)#Rudolph Norman]] 54s
 
