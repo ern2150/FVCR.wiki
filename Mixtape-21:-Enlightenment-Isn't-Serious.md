@@ -58,7 +58,7 @@ Trigger Boss | [Yes I Can! An Asthma ... Program at 9:29](https://youtu.be/YSwdK
 |  | [[Common Sources: Haunted House Elf (1990)#Magic chainsaw]]
 |  | [[Common Sources: Fatal Command (1986)#Capitalist pig]]
 |  | [[Common Sources: Thundering Ninja (1986)#Stu vs shuriken headband]]
-Mysterious Makeout Session | [Life of Ninja at 22:28](https://youtu.be/g7Bey4sJRTU?t=1348) | [James Last - Glow](https://www.youtube.com/watch?v=j0GWzP9iWp8) 
+|  | [[Common Sources: A Life of Ninja (1983)#Makeout]]
 |  | [[Vortex#MY HERT]]
 Those guys really want his bowling ball | Fatal Glory at ?
 |  | [[Common Sources: Ninja Operation 3 - Licensed to Terminate (1987)#Ear to the ground]]
