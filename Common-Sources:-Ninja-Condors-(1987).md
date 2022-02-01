@@ -12,6 +12,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|-
 | | [Ninja Condors at +24:23](https://youtu.be/nt9W-ZDiAw0?t=1623)
 
+
+### Carousel
+#### Ninja Condors 01:10:12
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|-
+| | [Ninja Condors at +1:10:12](https://youtu.be/nt9W-ZDiAw0?t=4212) | | feat. carousel and ice capades
+
 ### Brian
 #### Ninja Condors 01:24:13
 Screenshot | Video Source | Music Source(s) | Notes
