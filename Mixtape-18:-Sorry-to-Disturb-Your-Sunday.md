@@ -57,7 +57,7 @@ Contents:
 
 [Gordon fences a dude] (skips ahead to 28:29) 1:02
 
-[Enter the Victory at 00:45](https://archive.org/details/night-of-the-ninja.-1988.-drz?start=45) aka Night of the Ninja 3:24
+[[Common Sources: Official Exterminator 5 - Enter the Victory (1988)#Jewel heist]] 3:24
 
 [Scorpion Thunderbolt at 50:14](https://archive.org/download/godfreyhoninjacollectionpart3/Scorpion%20Thunderbolt%20DVD-Rip%20English%20ripped%20by%20OnkelMP.mp4?start=3014) "can you help me" 11s
 
