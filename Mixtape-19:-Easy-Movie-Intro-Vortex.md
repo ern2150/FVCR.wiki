@@ -111,7 +111,7 @@ Contents*
 
 [[Vortex#Zodiac]] 50s
 
-Rainbow Force Credits 1:30 ([screenshots](https://www.instagram.com/p/CR8-qJILEIm/))
+[Rainbow Force Credits at +0:01:00](https://archive.org/details/rainbow-force-1982-gunbayvhsrip-cg?start=60) ([screenshots](https://www.instagram.com/p/CR8-qJILEIm/)) (Zodiac, the previous clip, is also available at the beginning of this source) 1:30 
 
 [[Common Sources: Ocean Shores#Gong Shin]] 4s (also present in below video source for Lethal Panther)
 
