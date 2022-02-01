@@ -113,11 +113,7 @@ Contents*
 
 [[Common Sources: Ninja Terminator (1985)#Vortex 2YL8RHK]] 3s (also present immediately following previous clip in Ninja Terminator source)
 
-[[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]] 1:05
-
-[[Common Sources: National#Vortex THEN]] 9s
-
-[[Common Sources: Ninja Terminator (1985)#Vortex Let's find out]] 24s
+[[Mixtape 14: ...and I'll Revenge Their Deaths#Harry LOOK]] thru Let's Find Out, 1:40
 
 [[Common Sources: National#Vortex EZ Movie]] 29s
 
