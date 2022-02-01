@@ -108,6 +108,6 @@ Contents
 
 [Duel to the Death at 71:36](https://youtu.be/5EvNlBAaBVk?t=4296) [feat. Leaf Shuriken](https://www.instagram.com/p/CLFsXzaBM10/) 2:52
 
-[Ninja Condors at 84:13](https://youtu.be/nt9W-ZDiAw0?t=5053) [feat. screaming lady](https://www.instagram.com/p/CLFsnaohExM/), [gophers](https://www.instagram.com/p/CLD_SA0BbVk/) 4:12
+[[Common Sources: Ninja Condors (1987)#Brian]] 4:12
 
 [[Vortex#BERL]] 46s
