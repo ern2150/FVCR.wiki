@@ -12,6 +12,7 @@ Version studied: 20200102 (Archive), Length: 01:21:30.
 
 Contents
 --------
+###### Opening
 [[Mixtape 09: I Know What It Takes to Be Invincible#Opening]] thru VIDEWO 58s
 
 [[Vortex#Samwon]] 34s
