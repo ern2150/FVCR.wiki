@@ -6,6 +6,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Ninja Condors at +0:09](https://youtu.be/nt9W-ZDiAw0?t=9)
 
+### Cheers
+#### Ninja Condors 00:24:23
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|-
+| | [Ninja Condors at +24:23](https://youtu.be/nt9W-ZDiAw0?t=1623)
+
 ### Brian
 #### Ninja Condors 01:24:13
 Screenshot | Video Source | Music Source(s) | Notes
