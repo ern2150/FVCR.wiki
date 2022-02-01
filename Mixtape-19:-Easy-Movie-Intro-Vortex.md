@@ -53,7 +53,7 @@ Contents*
 
 [Gunbuster Ep 2 Prologue and Opener](https://www.youtube.com/watch?v=Pa48ul8Zd9o) 3:01
 
-HiFi Video 1:08 ([screenshots](https://www.instagram.com/p/CKzowkwBphf/))
+[[Vortex#HI FI VIDEO]] 1:08 
 
 [[Common Sources: Ninja Dragon (1985)#HAH]] 2:24
 
