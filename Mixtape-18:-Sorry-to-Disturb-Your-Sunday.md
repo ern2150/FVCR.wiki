@@ -41,7 +41,7 @@ Contents:
 
 [[Common Sources: Ninja Condors (1987)#Credits]] 46s
 
-[Ninja the Battalion at 0:21](https://youtu.be/1xqvJa6Di7M?t=21) 54s
+[[Common Sources: Ninja the Battalion (1988)#Credits]] 54s
 
 [Ultraman Taro ep 29 at 21:42](https://archive.org/download/ultraman-tarosoftsubs/Ultraman%20Taro%20-%2029.mp4?start=1302) 3:15
 
