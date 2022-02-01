@@ -39,7 +39,7 @@ Contents:
 
 [[Mixtape 17: Don't Come to Me with Tales of Failure#Let's find out]] thru Ninja Anthem, 1:47
 
-[Ninja Condors at +0:09](https://youtu.be/nt9W-ZDiAw0?t=9) 46s
+[[Common Sources: Ninja Condors (1987)#Credits]] 46s
 
 [Ninja the Battalion at 0:21](https://youtu.be/1xqvJa6Di7M?t=21) 54s
 
@@ -47,7 +47,7 @@ Contents:
 
 [Your Cheating He(a)rt (Karaoke Hell)](https://youtu.be/H-iNGBd8JtQ) 2:45
 
-[Ninja Condors at +24:23](https://youtu.be/nt9W-ZDiAw0?t=1623) 3:23
+[[Common Sources: Ninja Condors (1987)#Cheers]]  3:23
 
 [[Vortex#EMERGENCY]] 16s
 
@@ -85,11 +85,11 @@ Contents:
 
 [[Common Sources: Ninja Phantom Heroes (1987)#I know I did wrong]] 3:16
 
-[Ninja Condors at +1:10:12](https://youtu.be/nt9W-ZDiAw0?t=4212) feat. carousel and ice capades 2:08
+[[Common Sources: Ninja Condors (1987)#Carousel]] 2:08
 
 [[Vortex#MY HERT]] 45s
 
-[Ninja Condors at +1:20:24](https://youtu.be/nt9W-ZDiAw0?t=4824) 2:50
+[[Common Sources: Ninja Condors (1987)#Flight or Fight]] 2:50
 
 [[Vortex#OH]] 2s
 
