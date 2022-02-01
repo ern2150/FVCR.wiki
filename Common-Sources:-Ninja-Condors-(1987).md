@@ -1,5 +1,11 @@
 aka Ninja, Condors 13 aka Knight Revenger?
 
+### Credits
+#### Ninja Condors 00:00:09
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Ninja Condors at +0:09](https://youtu.be/nt9W-ZDiAw0?t=9)
+
 ### Brian
 #### Ninja Condors 01:24:13
 Screenshot | Video Source | Music Source(s) | Notes
