@@ -19,6 +19,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|-
 | | [Ninja Condors at +1:10:12](https://youtu.be/nt9W-ZDiAw0?t=4212) | | feat. carousel and ice capades
 
+### Flight or Fight
+#### Ninja Condors 01:20:24
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|-
+| | [Ninja Condors at +1:20:24](https://youtu.be/nt9W-ZDiAw0?t=4824)
+
 ### Brian
 #### Ninja Condors 01:24:13
 Screenshot | Video Source | Music Source(s) | Notes
