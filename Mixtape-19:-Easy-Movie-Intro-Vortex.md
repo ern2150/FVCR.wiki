@@ -87,7 +87,7 @@ Contents*
 
 [[Common Sources: Salamander OVA (1988)#Dragon Credits]] 2:27
 
-All Japan Wrestling ‘89 Excite Series Promo 2:27 ([screen](https://www.instagram.com/p/CR4jTDcN3lH/) [shots](https://www.instagram.com/p/CR4jd8KNmPk/))
+[All Japan Wrestling ‘89 Excite Series Promo](https://www.nicovideo.jp/watch/sm20958216) 2:27 ([screen](https://www.instagram.com/p/CR4jTDcN3lH/) [shots](https://www.instagram.com/p/CR4jd8KNmPk/))
 
 [[Common Sources: Ninja of the Magnificence (1988)#Vortex INTERPOL WARNING]] 7s
 
