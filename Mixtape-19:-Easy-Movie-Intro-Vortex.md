@@ -19,27 +19,7 @@ Date | Version | Length (min)
 
 Contents*
 --------
-[[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 27s
-
-[[Vortex#Original]] 20s
-
-[[Common Sources: MegaKidsTV#Vortex VIDEWO]] 14s
-
-[[Vortex#Samwon]] 34s
-
-[[Common Sources: Golden Harvest#Vortex Big G]] 9s
-
-[[Vortex#Olympic]] 11s
-
-[[Common Sources: Ocean Shores#Vortex Ocean Wave]] 30s
-
-[[Vortex#IFD]] 15s
-
-[[Vortex#Caution]] 11s
-
-[[Vortex#A B Collection]] 52s
-
-[[Vortex#EMOTION]] 6s
+[[Mixtape 17: Don't Come to Me with Tales of Failure#opening]] from FOR-BIDDEN thru EMOTION (including copies of other mixtapes' sequences), 11 segments, 3:49
 
 [[Common Sources: GoLion#GOLION]] 1:25
 
