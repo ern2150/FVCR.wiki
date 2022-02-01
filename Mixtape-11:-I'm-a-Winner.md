@@ -102,7 +102,7 @@ Contents:
 
 [JVC Super VHS Demo at +3:56](https://youtu.be/PdjEEx6FFWI?t=236) [(screenshots)](https://www.instagram.com/p/CK2OLOhhFcg/) 48s
 
-[Ninja the Battalion at 82:47](https://youtu.be/1xqvJa6Di7M?t=4967) [(screenshots)](https://www.instagram.com/p/CK2OQK8hFox/) "glorious ninja death" 2:29
+[[Common Sources: Ninja the Battalion (1988)#Glorious Ninja Death]] 2:29
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 16s
 
