@@ -48,13 +48,13 @@ End Slate for FNN [screenshot](https://www.instagram.com/p/CYcDneTJ07J/) 4s
 
 [[Common Sources: Ninja Champion (1986)#trailer]] 2:34
 
-[Scorpion Thunderbolt at 46:06](https://archive.org/download/godfreyhoninjacollectionpart3/Scorpion%20Thunderbolt%20DVD-Rip%20English%20ripped%20by%20OnkelMP.mp4?start=2766) Gordon's towel ring interrogation tactics 58s
+[[Common Sources: Scorpion Thunderbolt (1988)#Towel Interrogation]] 58s
 
 [[Vortex#BOOMERANG]] 1:25
 
 [[Mixtape 06: I Don't Like Love, 'cause I Love You#Ad-block-1]] thru Boy God (13 segments) 6:26
 
-[Scorpion Thunderbolt at 47:48](https://archive.org/download/godfreyhoninjacollectionpart3/Scorpion%20Thunderbolt%20DVD-Rip%20English%20ripped%20by%20OnkelMP.mp4?start=2868) Gordon's march and Scorpion Witch Queen of the Vampires exposition 2:39
+[[Common Sources: Scorpion Thunderbolt (1988)#Scorpion Witch Queen of the Vampires]] 2:39
 
 [[Vortex#Mexico City]] feat. Stan Hansen 2:21
 
@@ -66,7 +66,7 @@ End Slate for FNN [screenshot](https://www.instagram.com/p/CYcDneTJ07J/) 4s
 
 [Weather with orange swirlies] (continues from previous source) 21s
 
-[Scorpion Thunderbolt at 82:34](https://archive.org/download/godfreyhoninjacollectionpart3/Scorpion%20Thunderbolt%20DVD-Rip%20English%20ripped%20by%20OnkelMP.mp4?start=4954) Gordon's butt vs sports fan 1:17
+[[Common Sources: Scorpion Thunderbolt (1988)#Butt]] 1:17
 
 [[Vortex#PROJECTOR]] 22s
 
