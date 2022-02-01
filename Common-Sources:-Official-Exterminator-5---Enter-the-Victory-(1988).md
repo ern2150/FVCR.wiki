@@ -5,3 +5,9 @@ aka Night of the Ninja (not to be confused with...)
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Enter the Victory at 00:45](https://archive.org/details/night-of-the-ninja.-1988.-drz?start=45) 
+
+### Kick loop
+#### Enter the Victory 01:22:10
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|-
+hector and the kick loop | [Enter the Victory at 82:10](https://archive.org/details/night-of-the-ninja.-1988.-drz?start=4930)
