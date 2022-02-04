@@ -53,10 +53,12 @@ Contents
 
 [[Common Sources: Noble War (1984)#Hanuman v Sun]] 5:13
 
+[Revenge of the Lady Fighter opening](https://youtu.be/nx2X6nD6WrE) 2:25
+
+[[Common Sources: Thunder Score (1986)#Slinky]] 2:40
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-earring revenge | [Revenge of the Lady Fighter opening](https://youtu.be/nx2X6nD6WrE)
-|  | [[Common Sources: Thunder Score (1986)#Slinky]]
 say hello to my little friend | [Legend of the Fist of the North Star 40:24](https://youtu.be/Z4CcFJ40d8I?t=2424)
 space gravity robots | [Space Thunder Kids at 40:57](https://youtu.be/nW7rsQbxujc?t=2457)
 jetpacks and mini-tanks | [Cobra Thunderbolt at 80:20](https://youtu.be/Oc5ipVlJrfk?t=4820) | "select ten volunteers... it's Michael Jam"
