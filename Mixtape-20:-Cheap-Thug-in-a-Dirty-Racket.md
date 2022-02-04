@@ -15,12 +15,12 @@ Contents
 
 [[Mixtape 17: Don't Come to Me with Tales of Failure#Samwon]] thru EMOTION, 8 segments, 3:08
 
+[[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]] 3s
+
+[[Mixtape 18: Sorry to Disturb Your Sunday#Harry LOOK]] thru oh THAT play button, 1:26
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]]
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]]
-|  | [[Common Sources: National#Vortex THEN]]
-|  | [[Vortex#VCpeRv]]
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
 |  | [[Common Sources: National#Vortex EZ Movie]]
 |  | [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]]
