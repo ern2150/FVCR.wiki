@@ -4,24 +4,19 @@ Other Broadcasts: 20200206, 20200426, 20200714, 20201015, 20201206, 20210221
 
 Summary: 
 
-Version 20200202* (Archive) Length: 01:23:42, contents:
-
+Version 20200202* (Archive) Length: 01:23:42.
 *modified 20200531
+
+Contents
+-------
+[[Mixtape 09: I Know What It Takes to Be Invincible#Opening]] thru VIDEWO 58s
+
+[[Vortex#Zodiac]] 50s
+
+[[Mixtape 17: Don't Come to Me with Tales of Failure#Samwon]] thru EMOTION, 8 segments, 3:08
 
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 
-|  | [[Vortex#Original]] 
-|  | [[Common Sources: MegaKidsTV#Vortex VIDEWO]]
-|  | [[Vortex#Zodiac]] 
-|  | [[Vortex#Samwon]] 
-|  | [[Common Sources: Golden Harvest#Vortex Big G]]
-|  | [[Vortex#Olympic]]
-|  | [[Common Sources: Ocean Shores#Vortex Ocean Wave]]
-|  | [[Vortex#IFD]]
-| [Owwoooooo](https://www.instagram.com/p/CKcc67BBx6U/?igshid=dh8nx2kbi2i9) | [Caution video logo](https://www.youtube.com/watch?v=5jIHPATiziY) |
-|  | [[Vortex#A B Collection]]
-|  | [[Vortex#EMOTION]]
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]]
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]]
 |  | [[Common Sources: National#Vortex THEN]]
