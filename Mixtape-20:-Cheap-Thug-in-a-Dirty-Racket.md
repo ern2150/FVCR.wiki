@@ -19,11 +19,10 @@ Contents
 
 [[Mixtape 18: Sorry to Disturb Your Sunday#Harry LOOK]] thru oh THAT play button, 1:26
 
+[[Mixtape 17: Don't Come to Me with Tales of Failure#Let's find out]] thru Ninja Anthem, 1:47
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
-|  | [[Common Sources: National#Vortex EZ Movie]]
-|  | [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]]
 Fright Wig v Dragon v Monkey | [Fairy and the Devil at 0:08](https://youtu.be/6Ea7VAw5Cr0?t=8) 
 |  | [[Vortex#Seaside]]
 Agitated Dragon Disaster | [Fairy and the Devil at 15:56](https://youtu.be/6Ea7VAw5Cr0?t=956)
