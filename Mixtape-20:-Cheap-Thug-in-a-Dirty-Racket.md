@@ -17,7 +17,7 @@ Contents
 
 [[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]] 3s
 
-[[Mixtape 18: Sorry to Disturb Your Sunday#Harry LOOK]] thru oh THAT play button, 1:26
+[[Mixtape 18: Sorry to Disturb Your Sunday#Harry LOOK]] thru oh THAT play button, 1:16
 
 [[Mixtape 17: Don't Come to Me with Tales of Failure#Let's find out]] thru Ninja Anthem, 1:47
 
