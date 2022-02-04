@@ -75,7 +75,7 @@ Contents
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 16
 
-[[Common Sources: Power of Ninjitsu (1988)#Whisper Deal]] 7:33 (?!)
+[[Common Sources: Power of Ninjitsu (1988)#Whisper Deal]] (at least 3 distinct scenes, including a fight sequence with non-traditional teleporting) 7:33 
 
 [Legend of the Fist of the North Star at 74:58](https://youtu.be/Z4CcFJ40d8I?t=4498) feat. LiberacElvis 5:07
 
