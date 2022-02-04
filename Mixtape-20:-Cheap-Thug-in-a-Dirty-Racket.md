@@ -35,10 +35,12 @@ Contents
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 35s
 
+[The Golden Triangle (1975) at 49:37](https://youtu.be/2DUePfywySY?t=2977) TITLE DROP 4:00
+
+[[Vortex#OH]] 2s
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-shaolin soccer prequel | Golden Triangle / Burma Connection starring Kurata [German version at 47:03](https://youtu.be/K2yAVxy2nx8?t=2823) | | TITLE DROP 
-| [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
 |  | [[Common Sources: Haunted House Elf (1990)#credits]]
 epaulettes and knives | [Iron Angels 3 at 27:45](https://youtu.be/vR1xZXVSWR0?t=1665)
 invader Zim insults | [Zhan Shen at 43:26](https://youtu.be/-6JYU8KDPCo?t=2606)
