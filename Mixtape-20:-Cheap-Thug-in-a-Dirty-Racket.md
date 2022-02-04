@@ -21,10 +21,12 @@ Contents
 
 [[Mixtape 17: Don't Come to Me with Tales of Failure#Let's find out]] thru Ninja Anthem, 1:47
 
+[Fairy and the Devil at 0:08](https://youtu.be/6Ea7VAw5Cr0?t=8) 5:00
+
+[[Vortex#Seaside]] 1:10
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-Fright Wig v Dragon v Monkey | [Fairy and the Devil at 0:08](https://youtu.be/6Ea7VAw5Cr0?t=8) 
-|  | [[Vortex#Seaside]]
 Agitated Dragon Disaster | [Fairy and the Devil at 15:56](https://youtu.be/6Ea7VAw5Cr0?t=956)
 Come fly with me | [Legend of the Fist of the North Star at 11:00](https://youtu.be/Z4CcFJ40d8I?t=660)
 |  | [[Vortex#MY HERT]]
