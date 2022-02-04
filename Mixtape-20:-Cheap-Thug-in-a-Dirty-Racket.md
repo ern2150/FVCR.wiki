@@ -57,15 +57,22 @@ Contents
 
 [[Common Sources: Thunder Score (1986)#Slinky]] 2:40
 
+[Legend of the Fist of the North Star 40:24](https://youtu.be/Z4CcFJ40d8I?t=2424) feat. lil friend 1:47
+
+[Space Thunder Kids at 40:57](https://youtu.be/nW7rsQbxujc?t=2457) feat. questionable gravity 5:20
+
+[Cobra Thunderbolt at 80:20](https://youtu.be/Oc5ipVlJrfk?t=4820) "select ten volunteers... it's Michael Jam" 2:40
+
+[Iron Angels 3 at 77:59](https://youtu.be/vR1xZXVSWR0?t=4679) feat. TWO flying men 2:34
+
+[[Common Sources: Venom Rangers (1984)#Credits]] (continues way past credits into episode) 6:18 (<3)
+
+[[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Resurrection]] 3:00
+
+[[Vortex#PROJECTOR]] 16s
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-say hello to my little friend | [Legend of the Fist of the North Star 40:24](https://youtu.be/Z4CcFJ40d8I?t=2424)
-space gravity robots | [Space Thunder Kids at 40:57](https://youtu.be/nW7rsQbxujc?t=2457)
-jetpacks and mini-tanks | [Cobra Thunderbolt at 80:20](https://youtu.be/Oc5ipVlJrfk?t=4820) | "select ten volunteers... it's Michael Jam"
-dual jetpacks | [Iron Angels 3 at 77:59](https://youtu.be/vR1xZXVSWR0?t=4679)
-|  | [[Common Sources: Venom Rangers (1984)#Credits]] 
-|  | [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Resurrection]]
-| [Projector room review](https://www.instagram.com/p/CKKxOZzB2Ro) | ? | ? | Cut off before she speaks unlike [Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751476906) |
 |  | [[Common Sources: Official Exterminator 5 - Enter the Victory (1988)#Kick loop]]
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 | | [[Common Sources: Power of Ninjitsu (1988)#Whisper Deal]] |
