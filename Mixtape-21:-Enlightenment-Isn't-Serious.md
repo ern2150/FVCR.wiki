@@ -80,15 +80,22 @@ Contents
 
 [Yes I Can! An Asthma ... Program at 9:29](https://youtu.be/YSwdKsGYUlw?t=569) 48s
 
+[[Common Sources: Thundering Ninja (1986)#Stu escapes down stairs]] 8s
+
+[[Common Sources: Ninja Showdown (1986)#Gordon hike]] 1:30
+
+[[Common Sources: Haunted House Elf (1990)#Magic chainsaw]] 2:30
+ 
+[[Common Sources: Fatal Command (1986)#Capitalist pig]] 2:52
+
+[[Common Sources: Thundering Ninja (1986)#Stu vs shuriken headband]] 1:53
+ 
+[[Common Sources: A Life of Ninja (1983)#Makeout]] 40s
+
+[[Vortex#MY HERT]] 45s
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [[Common Sources: Thundering Ninja (1986)#Stu escapes down stairs]]
-|  | [[Common Sources: Ninja Showdown (1986)#Gordon hike]]
-|  | [[Common Sources: Haunted House Elf (1990)#Magic chainsaw]]
-|  | [[Common Sources: Fatal Command (1986)#Capitalist pig]]
-|  | [[Common Sources: Thundering Ninja (1986)#Stu vs shuriken headband]]
-|  | [[Common Sources: A Life of Ninja (1983)#Makeout]]
-|  | [[Vortex#MY HERT]]
 Those guys really want his bowling ball | Fatal Glory at ?
 |  | [[Common Sources: Ninja Operation 3 - Licensed to Terminate (1987)#Ear to the ground]]
 |  | [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Smoke]]
