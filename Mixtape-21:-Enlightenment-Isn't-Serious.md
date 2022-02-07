@@ -16,9 +16,10 @@ Contents
 
 [[Vortex#Samwon]] 34s
 
+[[Vortex#VISAO]] 14s
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[VISAO Check](https://www.instagram.com/p/CMNb8NTBm9e/?igshid=14sj20lw3daw2) | [VISÃO VIDEO apresenta](https://youtu.be/we3K4KtmQzw) | 
 |  | [[Vortex#ARPA]] 
 |  | [[Vortex#Astral]]
 |  | [[Common Sources: Golden Harvest#Vortex Big G]]
