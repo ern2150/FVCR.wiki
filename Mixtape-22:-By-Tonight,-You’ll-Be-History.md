@@ -13,7 +13,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 |  | [[Common Sources: MegaKidsTV#Vortex VIDEWO]]
 |  | [[Vortex#Zodiac]] 
 |  | [[Vortex#Samwon]] 
-[VISAO Check](https://www.instagram.com/p/CMNb8NTBm9e/?igshid=14sj20lw3daw2) | [VISÃO VIDEO apresenta](https://youtu.be/we3K4KtmQzw) | 
+|  | [[Vortex#VISAO]] 
 |  | [[Vortex#ARPA]] 
 |  | [[Vortex#Astral]]
 |  | [[Common Sources: Golden Harvest#Vortex Big G]]
