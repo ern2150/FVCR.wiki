@@ -34,18 +34,16 @@ Contents
 
 [[Vortex#atlas]] 18s
 
+[[Mixtape 16: Surprised You're Still Alive#Caution]] thru EMOTION, 1:17
+
+[[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]] 3s
+
+[[Mixtape 18: Sorry to Disturb Your Sunday#Harry LOOK]] thru oh THAT play button, 1:16
+
+[[Mixtape 17: Don't Come to Me with Tales of Failure#Let's find out]] thru Ninja Anthem, 1:47
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [Owwoooooo](https://www.instagram.com/p/CKcc67BBx6U/?igshid=dh8nx2kbi2i9) | [Caution video logo](https://www.youtube.com/watch?v=5jIHPATiziY) |
-|  | [[Vortex#A B Collection]]
-|  | [[Vortex#EMOTION]]
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]]
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]]
-|  | [[Common Sources: National#Vortex THEN]]
-|  | [[Vortex#VCpeRv]]
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
-|  | [[Common Sources: National#Vortex EZ Movie]]
-|  | [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]]
 |  | [[Common Sources: Super Power (1980)#Credits]]
 |  | [[Common Sources: Ultimate Ninja (1986)#Be a good ninja]]
 |  | [[Common Sources: Ninja Demon's Massacre (1988)#News]]
