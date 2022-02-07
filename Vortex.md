@@ -77,6 +77,13 @@ Always Good | [Always Good Film logo](https://youtu.be/bTTDqX1FxxM) | [Kiss - Fa
 |-------------|--------------|--------------|-------|
 exploding Rubik's cube | [Viz Video logo](https://youtu.be/fNfwaga0vWw)
 
+### Visao
+### apresenta
+### Visao Video Logo 00:00:00
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+[VISAO Check](https://www.instagram.com/p/CMNb8NTBm9e/?igshid=14sj20lw3daw2) | [VISÃO VIDEO apresenta](https://youtu.be/we3K4KtmQzw) | 
+
 
 ### Goodtimes
 #### Goodtimes Video Logo History 00:01:17
