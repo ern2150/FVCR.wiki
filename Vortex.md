@@ -84,6 +84,11 @@ exploding Rubik's cube | [Viz Video logo](https://youtu.be/fNfwaga0vWw)
 |-------------|--------------|--------------|-------|
 [VISAO Check](https://www.instagram.com/p/CMNb8NTBm9e/?igshid=14sj20lw3daw2) | [VISÃO VIDEO apresenta](https://youtu.be/we3K4KtmQzw) | 
 
+### DOMO
+### Domo Video Logo 00:00:00
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+[Domo allegro](https://www.instagram.com/p/CMNfSkzhT3-/?igshid=v4c6xqr0lq6x) | [DOMOVIDEO warning and logo](https://youtu.be/xexqAX2ZSEc) | [Isao Tomita - Allegro Marcato](https://youtu.be/ahpVVwF9QC8?t=15), [Isao Tomita - Close Encounters at 0:45](https://youtu.be/JMhnLWthfDY?t=45) |
 
 ### Goodtimes
 #### Goodtimes Video Logo History 00:01:17
