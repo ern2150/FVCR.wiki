@@ -42,15 +42,22 @@ Contents
 
 [[Mixtape 17: Don't Come to Me with Tales of Failure#Let's find out]] thru Ninja Anthem, 1:47
 
+[[Common Sources: Super Power (1980)#Credits]] 1:23
+
+[[Common Sources: Ultimate Ninja (1986)#Be a good ninja]] 2:10
+
+[[Common Sources: Ninja Demon's Massacre (1988)#News]] 33s
+
+[[Common Sources: Maximum Force (1992)#Hey buddy]] 4:04
+
+[[Common Sources: Haunted House Elf (1990)#I want to eat their meat]] 1:36
+
+[[Common Sources: Fatal Command (1986)#Seemple]] 4:03
+
+[Yoga Moves with Alan Finger at 00:56](https://youtu.be/mZOJ2SMPovk?t=56) TITLE DROP 2:12
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [[Common Sources: Super Power (1980)#Credits]]
-|  | [[Common Sources: Ultimate Ninja (1986)#Be a good ninja]]
-|  | [[Common Sources: Ninja Demon's Massacre (1988)#News]]
-|  | [[Common Sources: Maximum Force (1992)#Hey buddy]]
-|  | [[Common Sources: Haunted House Elf (1990)#I want to eat their meat]]
-|  | [[Common Sources: Fatal Command (1986)#Seemple]]
-Trippy poses | [Yoga Moves with Alan Finger at 00:56](https://youtu.be/mZOJ2SMPovk?t=56) | | TITLE DROP
 |  | [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Hanuman Theme]]
 |  | [[Vortex#Seaside]] | | INTERRUPTED
 |  | [[Common Sources: Ninja Phantom Heroes (1987)#Transaction failed]]
