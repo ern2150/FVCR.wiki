@@ -4,17 +4,20 @@ Other Broadcasts: 20200211, 20200305, 20200503, 20200528, 20200802, 20201119, 20
 
 Summary: 
 
-Version 20200216* (Archive) Length: 01:24:14, contents:
+Version 20200216* (Archive) Length: 01:24:14
 
 *modified 20200531
 
+Contents
+--------
+[[Mixtape 09: I Know What It Takes to Be Invincible#Opening]] thru VIDEWO 58s
+
+[[Vortex#Zodiac]] 50s
+
+[[Vortex#Samwon]] 34s
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 
-|  | [[Vortex#Original]] 
-|  | [[Common Sources: MegaKidsTV#Vortex VIDEWO]]
-|  | [[Vortex#Zodiac]] 
-|  | [[Vortex#Samwon]] 
 [VISAO Check](https://www.instagram.com/p/CMNb8NTBm9e/?igshid=14sj20lw3daw2) | [VISÃO VIDEO apresenta](https://youtu.be/we3K4KtmQzw) | 
 |  | [[Vortex#ARPA]] 
 |  | [[Vortex#Astral]]
