@@ -70,13 +70,18 @@ Contents
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 35s
 
+[[Common Sources: Thundering Ninja (1986)#When the phone rings]] 32s
+
+[[Common Sources: Ninja Demon's Massacre (1988)#apPROACHing]] 4:40
+
+[[Vortex#OH]] 2s
+
+[[Common Sources: Wolfen Ninja (1982)#Wolf Trigger Boss]] 2:35
+
+[Yes I Can! An Asthma ... Program at 9:29](https://youtu.be/YSwdKsGYUlw?t=569) 48s
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [[Common Sources: Thundering Ninja (1986)#When the phone rings]]
-|  | [[Common Sources: Ninja Demon's Massacre (1988)#apPROACHing]]
-| [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
-Hanging Ninja, Conehead Wizard | [[Common Sources: Wolfen Ninja (1982)#Wolf Trigger Boss]]
-Trigger Boss | [Yes I Can! An Asthma ... Program at 9:29](https://youtu.be/YSwdKsGYUlw?t=569)
 |  | [[Common Sources: Thundering Ninja (1986)#Stu escapes down stairs]]
 |  | [[Common Sources: Ninja Showdown (1986)#Gordon hike]]
 |  | [[Common Sources: Haunted House Elf (1990)#Magic chainsaw]]
