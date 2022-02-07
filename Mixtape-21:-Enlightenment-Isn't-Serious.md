@@ -66,10 +66,12 @@ Contents
 
 [[Common Sources: Ninja Demon's Massacre (1988)#Blonde Stu]] 4:30
 
+[Virtual Assassin at 23:03](https://youtu.be/XHWxHg1rqSY?t=1383) 2:05
+
+[[Common Sources: Jerry Harris#Vortex EMERGENCY]] 35s
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-Cyberjackin | [Virtual Assassin at 23:03](https://youtu.be/XHWxHg1rqSY?t=1383)
-| [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 |  | [[Common Sources: Thundering Ninja (1986)#When the phone rings]]
 |  | [[Common Sources: Ninja Demon's Massacre (1988)#apPROACHing]]
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
