@@ -18,12 +18,16 @@ Contents
 
 [[Vortex#VISAO]] 14s
 
+[[Vortex#ARPA]] 18s
+
+[[Vortex#Astral]] 6s
+
+[[Common Sources: Golden Harvest#Vortex Big G]] 17s
+
+[[Vortex#Bhanu]] 19s
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [[Vortex#ARPA]] 
-|  | [[Vortex#Astral]]
-|  | [[Common Sources: Golden Harvest#Vortex Big G]]
-|  | [[Vortex#Bhanu]]
 |  | [[Vortex#Olympic]]
 Kodak scatter | [Kodak Video logo](https://youtu.be/v3L_D0l-o3s)
 [Domo allegro](https://www.instagram.com/p/CMNfSkzhT3-/?igshid=v4c6xqr0lq6x) | [DOMOVIDEO warning and logo](https://youtu.be/xexqAX2ZSEc) | [Isao Tomita - Allegro Marcato](https://youtu.be/ahpVVwF9QC8?t=15), [Isao Tomita - Close Encounters at 0:45](https://youtu.be/JMhnLWthfDY?t=45) |
