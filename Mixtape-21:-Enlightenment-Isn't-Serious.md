@@ -30,10 +30,12 @@ Contents
 
 [Kodak Video logo](https://youtu.be/v3L_D0l-o3s) 22s
 
+[[Vortex#DOMO]] 31s
+
+[[Vortex#atlas]] 18s
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[Domo allegro](https://www.instagram.com/p/CMNfSkzhT3-/?igshid=v4c6xqr0lq6x) | [DOMOVIDEO warning and logo](https://youtu.be/xexqAX2ZSEc) | [Isao Tomita - Allegro Marcato](https://youtu.be/ahpVVwF9QC8?t=15), [Isao Tomita - Close Encounters at 0:45](https://youtu.be/JMhnLWthfDY?t=45) |
-|  | [[Vortex#atlas]]
 | [Owwoooooo](https://www.instagram.com/p/CKcc67BBx6U/?igshid=dh8nx2kbi2i9) | [Caution video logo](https://www.youtube.com/watch?v=5jIHPATiziY) |
 |  | [[Vortex#A B Collection]]
 |  | [[Vortex#EMOTION]]
