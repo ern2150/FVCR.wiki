@@ -25,9 +25,10 @@ Contents
 
 [[Common Sources: American Commando 2 - Hunting Express (1988)#By Tonight Youll Be History]] TITLE DROP 2:26
 
+[Super Platoon at 11:02](https://youtu.be/qET370uwI3M?t=662) [(screenshots)](https://www.instagram.com/p/CMOmbFDBvVu/) 2:12
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[Steve Brule's giant tool](https://www.instagram.com/p/CMOmbFDBvVu/) | [Super Platoon at 11:02](https://youtu.be/qET370uwI3M?t=662) |
 [Paraglide into another dimension](https://www.instagram.com/p/CMOnIC3Bkfw/) | [National demonstration at 6:29](https://youtu.be/JWy5qHjSJQE?t=389) | 
 |  | [[Common Sources: Ninja USA (1985)#Mustache Meeting]]
 |  | [[Common Sources: Golden Ninja Warrior (1986)#Storm the gate]]
@@ -91,7 +92,7 @@ Medium:
 - Stuart Smith as Victor asks his friend Roger (and his wife) if he can stay with them for a couple of months.  IMDb with those character names leads to The Ultimate Ninja.  It's listed in the Codex, but the Archive dot org copy doesn't have good navigable thumbnails.  I had already found a YouTube link from mixtape 08, and forgot ha. Scrubbing through leads to [The Ultimate Ninja at 11:10](https://youtu.be/B3QnctevLPk?t=670).  This also reveals that the Bruce Baron "shit!" follows it in the source movie as well as the mixtape.
 
 Hard:  
-- Filmark movie with lots of Anglo names in credits over military action.  No entry in Codex.  
+1. Filmark movie with lots of Anglo names in credits over military action.  No entry in Codex.  
 Credits:  
 
 Name | Credit | Notes
@@ -111,6 +112,7 @@ Super Platoon Cast: https://m.imdb.com/title/tt2496166/fullcredits/cast?ref_=m_t
 
 [Super Platoon opening](https://youtu.be/qET370uwI3M)
 
-- Balcony/roof with scaffolding where man in black t-shirt is tied up, large white sub-title "HONG KONG".  Torturer (who is wearing one of the IFD Yellow Jackets of Invincibility) speaks the TITLE DROP.  Maybe given that significance someone ID'd the movie in my chat notes, which are organized by broadcast -- time to update the wiki header.  Woman higher on roof shoots torturer and then man in black's bonds, freeing him, as well as taking out another baddie in a red-paneled jacket.   He joins her and wants her to leave with him, but she tells "Hank" to just go, and that she was ordered to make him fall in love with her.  Searching for “Godfrey Ho Hank” eventually led me to [IMDb entry for Advent Commando 2: Hunting Express](https://m.imdb.com/title/tt0187976/?ref_=m_nm_knf_t2), whose cover very clearly has the mixtape scene in it.  It also has the “being attacked from behind while reading a map” scene in it.  
+
+2. Balcony/roof with scaffolding where man in black t-shirt is tied up, large white sub-title "HONG KONG".  Torturer (who is wearing one of the IFD Yellow Jackets of Invincibility) speaks the TITLE DROP.  Maybe given that significance someone ID'd the movie in my chat notes, which are organized by broadcast -- time to update the wiki header.  Woman higher on roof shoots torturer and then man in black's bonds, freeing him, as well as taking out another baddie in a red-paneled jacket.   He joins her and wants her to leave with him, but she tells "Hank" to just go, and that she was ordered to make him fall in love with her.  Searching for “Godfrey Ho Hank” eventually led me to [IMDb entry for Advent Commando 2: Hunting Express](https://m.imdb.com/title/tt0187976/?ref_=m_nm_knf_t2), whose cover very clearly has the mixtape scene in it.  It also has the “being attacked from behind while reading a map” scene in it.  
 
 Found the full movie!  [American Commando 2 Hunting Express at 13:37](https://youtu.be/V5RplmKJmLE?t=817).  It was under Helena William, who has supplied several other sources, so I could’ve looked there first, but it’s clear Google related searches are not linear.
