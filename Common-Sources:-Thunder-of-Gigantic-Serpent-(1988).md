@@ -46,8 +46,15 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Mosler vs small crowd](https://www.instagram.com/p/CKkIPs4BoWD/?igshid=1b6uqiwjie9yu) | [Thunder of Gigantic Serpent at 49:47](https://youtu.be/_gjI5SkNOB4?t=2987) |
 
+
 ### Mosler vs bridge
 #### King of Snake 01:02:20
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|-
 |  | [Thunder of Gigantic Serpent at 72:20](https://archive.org/download/KingOfSnake/King%20of%20Snake.mp4?start=3737) | | this copy has the yellow blocky "3I / 31" in the top left corner like on-stream
+
+### Hide
+#### King of Snake 01:02:43
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|-
+[Hide, Mosler](https://www.instagram.com/p/CMOk-Z4hrgv/) | [King of Snake at 82:43](https://archive.org/details/KingOfSnake?start=4963) |
