@@ -106,12 +106,16 @@ Fatal Glory at ? [(screenshots)](https://www.instagram.com/p/CZuCLD-L1Hu/) 2:00
 
 [[Vortex#OH]] 2s
 
+[[Common Sources: Wolfen Ninja (1982)#White sand gophers]] 2:14
+
+[[Common Sources: Ninja Phantom Heroes (1987)#Plates]] 7:04 
+
+[[Common Sources: Wolfen Ninja (1982)#Wolf Trigger Lair]] 3:28
+
+[Stone Cold VHS at 61:02](https://youtu.be/Qnkun6347ps?t=3662) "I'M BALD, JACKASS" 1:00
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-Wolf v Gophers | [[Common Sources: Wolfen Ninja (1982)#White sand gophers]]
-|  | [[Common Sources: Ninja Phantom Heroes (1987)#Plates]]
-Wolf in Boss' Lair | [[Common Sources: Wolfen Ninja (1982)#Wolf Trigger Lair]]
-I'm Bald Jackass | [Stone Cold VHS at 61:02](https://youtu.be/Qnkun6347ps?t=3662)
 Beach Botch | Fatal Glory at ?
 | | [[Common Sources: Ninja Operation 3 - Licensed to Terminate (1987)#White collar vs Red Ninja]] | | "Asshole"
 | | [[Vortex#BERL]] |
