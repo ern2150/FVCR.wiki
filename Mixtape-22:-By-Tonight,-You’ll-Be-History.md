@@ -19,11 +19,14 @@ Contents
 
 [[Mixtape 17: Don't Come to Me with Tales of Failure#Let's find out]] thru Ninja Anthem, 1:47
 
+[Super Platoon opening](https://youtu.be/qET370uwI3M) [(screen](https://www.instagram.com/p/CMNs37GhQ8M/)[shots)](https://www.instagram.com/p/CMNtId9B1e6/) 1:20
+
+[[Common Sources: Thunder of Gigantic Serpent (1988)#Hide]] 2:06
+
+[[Common Sources: American Commando 2 - Hunting Express (1988)#By Tonight Youll Be History]] TITLE DROP 2:26
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[Credit](https://www.instagram.com/p/CMNs37GhQ8M/) where it's [due](https://www.instagram.com/p/CMNtId9B1e6/) | [Super Platoon opening](https://youtu.be/qET370uwI3M) | 
-[Hide, Mosler](https://www.instagram.com/p/CMOk-Z4hrgv/) | [King of Snake at 82:43](https://archive.org/details/KingOfSnake?start=4963) |
-|  | [[Common Sources: American Commando 2 - Hunting Express (1988)#By Tonight Youll Be History]] | | TITLE DROP |
 [Steve Brule's giant tool](https://www.instagram.com/p/CMOmbFDBvVu/) | [Super Platoon at 11:02](https://youtu.be/qET370uwI3M?t=662) |
 [Paraglide into another dimension](https://www.instagram.com/p/CMOnIC3Bkfw/) | [National demonstration at 6:29](https://youtu.be/JWy5qHjSJQE?t=389) | 
 |  | [[Common Sources: Ninja USA (1985)#Mustache Meeting]]
