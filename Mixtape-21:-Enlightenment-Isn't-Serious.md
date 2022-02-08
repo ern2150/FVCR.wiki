@@ -94,9 +94,10 @@ Contents
 
 [[Vortex#MY HERT]] 45s
 
+Fatal Glory at ? [(screenshots)](https://www.instagram.com/p/CZuCLD-L1Hu/) 2:00
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-Those guys really want his bowling ball | Fatal Glory at ?
 |  | [[Common Sources: Ninja Operation 3 - Licensed to Terminate (1987)#Ear to the ground]]
 |  | [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Smoke]]
 Frame Explodes, Stu--hey waitaminute | (ibid)
