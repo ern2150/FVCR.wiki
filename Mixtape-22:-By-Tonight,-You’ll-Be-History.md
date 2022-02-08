@@ -6,19 +6,10 @@ Summary: The Cuts Are Coming from Inside the Film!
 
 Version 20200531 (Archive) Length: 01:24:42, contents:
 
+[[Mixtape 21: Enlightenment Isn't Serious#Opening]] thru IFD, 13 segments, 4:36
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 
-|  | [[Vortex#Original]] 
-|  | [[Common Sources: MegaKidsTV#Vortex VIDEWO]]
-|  | [[Vortex#Zodiac]] 
-|  | [[Vortex#Samwon]] 
-|  | [[Vortex#VISAO]] 
-|  | [[Vortex#ARPA]] 
-|  | [[Vortex#Astral]]
-|  | [[Common Sources: Golden Harvest#Vortex Big G]]
-|  | [[Vortex#Bhanu]]
-|  | [[Vortex#Olympic]]
 |  | [[Vortex#DOMO]]
 |  | [[Vortex#atlas]]
 | [Owwoooooo](https://www.instagram.com/p/CKcc67BBx6U/?igshid=dh8nx2kbi2i9) | [Caution video logo](https://www.youtube.com/watch?v=5jIHPATiziY) |
