@@ -6,6 +6,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 Red target practice | [Fatal Command opening](https://youtu.be/5BqfqczQ8Vc) | “seemple”
 
+### Beach Battle
+#### Fatal Command 00:06:27
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Fatal Command at 6:27](https://youtu.be/5BqfqczQ8Vc?t=387)
+
 ### Capitalist pig
 ### Hillside battle
 #### Fatal Command 00:28:17
