@@ -114,8 +114,8 @@ Fatal Glory at ? [(screenshots)](https://www.instagram.com/p/CZuCLD-L1Hu/) 2:00
 
 [Stone Cold VHS at 61:02](https://youtu.be/Qnkun6347ps?t=3662) "I'M BALD, JACKASS" 1:00
 
-Screenshot | Video Source | Music Source(s) | Notes
--|-|-|- 
-Beach Botch | Fatal Glory at ?
-| | [[Common Sources: Ninja Operation 3 - Licensed to Terminate (1987)#White collar vs Red Ninja]] | | "Asshole"
-| | [[Vortex#BERL]] |
+[[Common Sources: Fatal Command (1986)#Beach Battle]] 1:30
+
+[[Common Sources: Ninja Operation 3 - Licensed to Terminate (1987)#White collar vs Red Ninja]] (continues thru Gordon's boss not believing in ninjas) 1:40
+
+[[Vortex#BERL]] 47s
