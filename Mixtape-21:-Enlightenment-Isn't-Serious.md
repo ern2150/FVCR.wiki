@@ -10,6 +10,7 @@ Version 20200216* (Archive) Length: 01:24:14
 
 Contents
 --------
+###### Opening
 [[Mixtape 09: I Know What It Takes to Be Invincible#Opening]] thru VIDEWO 58s
 
 [[Vortex#Zodiac]] 50s
