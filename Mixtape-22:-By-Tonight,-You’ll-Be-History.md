@@ -4,23 +4,23 @@ Other Broadcasts: 20200220, 20200517, 20200609, 20201013, 20210105
 
 Summary: The Cuts Are Coming from Inside the Film!
 
-Version 20200531 (Archive) Length: 01:24:42, contents:
+Version 20200531 (Archive) Length: 01:24:42.
+
+Contents
+--------
 
 [[Mixtape 21: Enlightenment Isn't Serious#Opening]] thru IFD, 13 segments, 4:36
 
+[[Mixtape 21: Enlightenment Isn't Serious#DOMO]] thru TWO YEARS LATER HONG KONG, 6 segments, 2:09
+
+[[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]] 1:05
+
+[[Common Sources: National#Vortex THEN]] 12s
+
+[[Mixtape 17: Don't Come to Me with Tales of Failure#Let's find out]] thru Ninja Anthem, 1:47
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [[Vortex#DOMO]]
-|  | [[Vortex#atlas]]
-| [Owwoooooo](https://www.instagram.com/p/CKcc67BBx6U/?igshid=dh8nx2kbi2i9) | [Caution video logo](https://www.youtube.com/watch?v=5jIHPATiziY) |
-|  | [[Vortex#A B Collection]] 
-|  | [[Vortex#EMOTION]]
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]]
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]]
-|  | [[Common Sources: National#Vortex THEN]]
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
-|  | [[Common Sources: National#Vortex EZ Movie]]
-|  | [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]]
 [Credit](https://www.instagram.com/p/CMNs37GhQ8M/) where it's [due](https://www.instagram.com/p/CMNtId9B1e6/) | [Super Platoon opening](https://youtu.be/qET370uwI3M) | 
 [Hide, Mosler](https://www.instagram.com/p/CMOk-Z4hrgv/) | [King of Snake at 82:43](https://archive.org/details/KingOfSnake?start=4963) |
 |  | [[Common Sources: American Commando 2 - Hunting Express (1988)#By Tonight Youll Be History]] | | TITLE DROP |
