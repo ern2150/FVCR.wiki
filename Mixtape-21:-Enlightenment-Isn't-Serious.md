@@ -96,13 +96,18 @@ Contents
 
 Fatal Glory at ? [(screenshots)](https://www.instagram.com/p/CZuCLD-L1Hu/) 2:00
 
+[[Common Sources: Ninja Operation 3 - Licensed to Terminate (1987)#Ear to the ground]] 50s
+
+[[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Smoke]] 1:16
+
+[Stu escapes downstairs, again] (same source as before) 10s
+
+[[Common Sources: Wolfen Ninja (1982)#White sand decapitation]] 3:46
+
+[[Vortex#OH]] 2s
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [[Common Sources: Ninja Operation 3 - Licensed to Terminate (1987)#Ear to the ground]]
-|  | [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Smoke]]
-Frame Explodes, Stu--hey waitaminute | (ibid)
-We ride to destruction | [[Common Sources: Wolfen Ninja (1982)#White sand decapitation]]
-| [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
 Wolf v Gophers | [[Common Sources: Wolfen Ninja (1982)#White sand gophers]]
 |  | [[Common Sources: Ninja Phantom Heroes (1987)#Plates]]
 Wolf in Boss' Lair | [[Common Sources: Wolfen Ninja (1982)#Wolf Trigger Lair]]
