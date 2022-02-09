@@ -19,3 +19,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Legend of the Fist of the North Star at 21:05](https://youtu.be/Z4CcFJ40d8I?t=1265)
+
+### Little friend
+#### Legend of the Fist of the North Star 00:40:24
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Legend of the Fist of the North Star 40:24](https://youtu.be/Z4CcFJ40d8I?t=2424)
