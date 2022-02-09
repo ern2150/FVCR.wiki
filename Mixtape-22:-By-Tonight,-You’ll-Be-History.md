@@ -35,10 +35,12 @@ Contents
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 33s
 
+[Cyber Ninja at 37:29](https://archive.org/details/CYBERNINJA_201812/CYBER+NINJA.ISO?start=2249) [(screenshots)](https://www.instagram.com/p/CMPy_RNBE3I/) 4:50
+
+[[Common Sources: Ninja the Protector (1986)#Money Changer]] 3:40
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[Tron-nubis](https://www.instagram.com/p/CMPy_RNBE3I/) | [Cyber Ninja at 37:29](https://archive.org/details/CYBERNINJA_201812/CYBER+NINJA.ISO?start=2249) | 
-| | [[Common Sources: Ninja the Protector (1986)#Money Changer]] |
 [SONY CCD-TRV](https://www.instagram.com/p/CMQD_ySBMPx/) | [Sony 1998 Handycam Camcoder demo tape at 8:55](https://youtu.be/JDy4p57nUGk?t=535) |
 |  | [[Vortex#Seaside]]
 |  | [[Common Sources: Ninja USA (1985)#Gym Rats]]
