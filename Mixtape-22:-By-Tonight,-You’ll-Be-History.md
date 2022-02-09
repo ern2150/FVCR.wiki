@@ -53,9 +53,10 @@ Contents
 
 [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Dog]] 1:24
 
+[[Common Sources: Fairy and the Devil (1982)#Freeze Farewell]] 1:47
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[Three friends walk into a freeze frame](https://www.instagram.com/p/CMQUGAxBZq6/) | [The Fairy and the Devil at 87:32](https://youtu.be/6Ea7VAw5Cr0?t=5252) | 
 |  | [[Common Sources: Haunted House Elf (1990)#Exercise]]
 [Cheetah lady flees while Go-Kart boy leads baddies to spiky death](https://www.instagram.com/p/CMQTLHbhrnk/) | [Legend of the Fist of the North Star at 23:49](https://youtu.be/Z4CcFJ40d8I?t=1429)
 |  | [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI-TORQUE]] 
