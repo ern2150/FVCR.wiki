@@ -29,11 +29,11 @@ Contents
 
 [[Common Sources: Fairy and the Devil (1982)#Deluge Dragon]] 55s
 
-[Legend of the Fist of the North Star at 11:00](https://youtu.be/Z4CcFJ40d8I?t=660) 40s
+[[Common Sources: Legend of the Fist of the North Star (1993)#Fly with me]] 40s
 
 [[Vortex#MY HERT]] 45s
 
-[Legend of the Fist of the North Star at 12:16](https://youtu.be/Z4CcFJ40d8I?t=738) / House of the Rising Sun organ cover 2:10
+[[Common Sources: Legend of the Fist of the North Star (1993)#Crushing bride]] 2:10
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 35s
 
@@ -47,7 +47,7 @@ Contents
 
 [Zhan Shen at 43:26](https://youtu.be/-6JYU8KDPCo?t=2606) feat. insulting giant aliens 3:20
 
-[Legend of the Fist of the North Star at 21:05](https://youtu.be/Z4CcFJ40d8I?t=1265) 2:00
+[[Common Sources: Legend of the Fist of the North Star (1993)#Vans a rockin]] 2:00
 
 [Challenge of the Ninja opening](https://youtu.be/jV8Qq_NlpXg) 50s 
 
@@ -59,7 +59,7 @@ Contents
 
 [[Common Sources: Thunder Score (1986)#Slinky]] 2:40
 
-[Legend of the Fist of the North Star 40:24](https://youtu.be/Z4CcFJ40d8I?t=2424) feat. lil friend 1:47
+[[Common Sources: Legend of the Fist of the North Star (1993)#Little friend]] 1:47
 
 [Space Thunder Kids at 40:57](https://youtu.be/nW7rsQbxujc?t=2457) feat. questionable gravity 5:20
 
@@ -79,6 +79,6 @@ Contents
 
 [[Common Sources: Power of Ninjitsu (1988)#Whisper Deal]] (at least 3 distinct scenes, including a fight sequence with non-traditional teleporting) 7:33 
 
-[Legend of the Fist of the North Star at 74:58](https://youtu.be/Z4CcFJ40d8I?t=4498) feat. LiberacElvis 5:07
+[[Common Sources: Legend of the Fist of the North Star (1993)#LiberacElvis]] 5:07
 
 [[Vortex#BERL]] 46s
