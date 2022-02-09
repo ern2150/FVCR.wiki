@@ -43,10 +43,12 @@ Contents
 
 [[Vortex#Seaside]] 1:00
 
+[[Common Sources: Ninja USA (1985)#Gym Rats]] 3:43
+
+[[Vortex#OH]] 2s
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [[Common Sources: Ninja USA (1985)#Gym Rats]]
-| [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
 |  | [[Common Sources: Ultimate Ninja (1986)#Victor asks Roger for help]]
 |  | [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Dog]]
 [Three friends walk into a freeze frame](https://www.instagram.com/p/CMQUGAxBZq6/) | [The Fairy and the Devil at 87:32](https://youtu.be/6Ea7VAw5Cr0?t=5252) | 
