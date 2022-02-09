@@ -39,10 +39,12 @@ Contents
 
 [[Common Sources: Ninja the Protector (1986)#Money Changer]] 3:40
 
+[Sony 1998 Handycam Camcoder demo tape at 8:55](https://youtu.be/JDy4p57nUGk?t=535) [(screenshots)](https://www.instagram.com/p/CMQD_ySBMPx/) 2:35
+
+[[Vortex#Seaside]] 1:00
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[SONY CCD-TRV](https://www.instagram.com/p/CMQD_ySBMPx/) | [Sony 1998 Handycam Camcoder demo tape at 8:55](https://youtu.be/JDy4p57nUGk?t=535) |
-|  | [[Vortex#Seaside]]
 |  | [[Common Sources: Ninja USA (1985)#Gym Rats]]
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
 |  | [[Common Sources: Ultimate Ninja (1986)#Victor asks Roger for help]]
