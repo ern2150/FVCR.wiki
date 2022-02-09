@@ -25,3 +25,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Legend of the Fist of the North Star 40:24](https://youtu.be/Z4CcFJ40d8I?t=2424)
+
+### LiberacElvis
+#### Legend of the Fist of the North Star 01:14:58
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Legend of the Fist of the North Star at 74:58](https://youtu.be/Z4CcFJ40d8I?t=4498)
