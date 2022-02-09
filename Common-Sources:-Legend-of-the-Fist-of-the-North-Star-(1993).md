@@ -5,3 +5,10 @@ https://www.imdb.com/title/tt6998510/releaseinfo AKA "Fist of the North Star" (w
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Legend of the Fist of the North Star at 11:00](https://youtu.be/Z4CcFJ40d8I?t=660) 
+
+
+### Crushing Bride
+#### Legend of the Fist of the North Star 00:12:16
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Legend of the Fist of the North Star at 12:16](https://youtu.be/Z4CcFJ40d8I?t=738) | House of the Rising Sun organ cover
