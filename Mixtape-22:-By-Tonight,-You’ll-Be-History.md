@@ -55,10 +55,12 @@ Contents
 
 [[Common Sources: Fairy and the Devil (1982)#Freeze Farewell]] 1:47
 
+[[Common Sources: Haunted House Elf (1990)#Exercise]] 3:36
+
+[[Common Sources: Legend of the Fist of the North Star (1993)#Go-kart]] 1:50
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [[Common Sources: Haunted House Elf (1990)#Exercise]]
-[Cheetah lady flees while Go-Kart boy leads baddies to spiky death](https://www.instagram.com/p/CMQTLHbhrnk/) | [Legend of the Fist of the North Star at 23:49](https://youtu.be/Z4CcFJ40d8I?t=1429)
 |  | [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI-TORQUE]] 
 |  | [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Eagle]]
 |  | [[Common Sources: Ninja Strike Force (1988)#Vortex ZOO]]
