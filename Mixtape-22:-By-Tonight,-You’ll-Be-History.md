@@ -27,12 +27,16 @@ Contents
 
 [Super Platoon at 11:02](https://youtu.be/qET370uwI3M?t=662) [(screenshots)](https://www.instagram.com/p/CMOmbFDBvVu/) 2:12
 
+[[Common Sources: National#Paraglide]] 30s
+
+[[Common Sources: Ninja USA (1985)#Mustache Meeting]] 40s
+
+[[Common Sources: Golden Ninja Warrior (1986)#Storm the gate]] 2:17
+
+[[Common Sources: Jerry Harris#Vortex EMERGENCY]] 33s
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[Paraglide into another dimension](https://www.instagram.com/p/CMOnIC3Bkfw/) | [National demonstration at 6:29](https://youtu.be/JWy5qHjSJQE?t=389) | 
-|  | [[Common Sources: Ninja USA (1985)#Mustache Meeting]]
-|  | [[Common Sources: Golden Ninja Warrior (1986)#Storm the gate]]
-| [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 [Tron-nubis](https://www.instagram.com/p/CMPy_RNBE3I/) | [Cyber Ninja at 37:29](https://archive.org/details/CYBERNINJA_201812/CYBER+NINJA.ISO?start=2249) | 
 | | [[Common Sources: Ninja the Protector (1986)#Money Changer]] |
 [SONY CCD-TRV](https://www.instagram.com/p/CMQD_ySBMPx/) | [Sony 1998 Handycam Camcoder demo tape at 8:55](https://youtu.be/JDy4p57nUGk?t=535) |
