@@ -1,0 +1,7 @@
+https://www.imdb.com/title/tt6998510/releaseinfo AKA "Fist of the North Star" (which is confusing because of the anime tv show of the same name and a different release year)
+
+### Fly with me
+#### Legend of the Fist of the North Star 00:11:00
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Legend of the Fist of the North Star at 11:00](https://youtu.be/Z4CcFJ40d8I?t=660) 
