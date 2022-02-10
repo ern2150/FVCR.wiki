@@ -54,3 +54,5 @@ Contents*
 [[Common Sources: Bionic Ninja (1985)#International crisis]] 1:30
 
 [American Force 2 - Untouchable Glory at 9:18](https://youtu.be/mXSMybFBHiE?t=558) character profile: Brian O'Reilly 2:05
+
+[[Common Sources: Himitsu Sentai Gorenger (1975)#Opening]] 1:16
