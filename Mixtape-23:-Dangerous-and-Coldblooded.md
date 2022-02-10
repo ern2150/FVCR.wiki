@@ -50,3 +50,5 @@ Contents*
 [[Mixtape 17: Don't Come to Me with Tales of Failure#Let's find out]] thru Ninja Anthem, 1:47
 
 [[Common Sources: Devil's Sword (1984)#Flying rock]] 2:12
+
+[[Common Sources: Bionic Ninja (1985)#International crisis]] 1:30
