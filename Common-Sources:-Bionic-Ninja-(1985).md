@@ -1,5 +1,11 @@
 aka Ninja Eliminator aka Ninja Assassins (not that one) aka La fuerza del ninja (nope not that one either)
 
+### International Crisis
+#### Bionic Ninja 00:01:22
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Bionic Ninja at 1:22](https://youtu.be/-xatX3MsHAY?t=82)
+
 ### Sidewalk shakedown
 #### Bionic Ninja 00:21:48
 Screenshot | Video Source | Music Source(s) | Notes
