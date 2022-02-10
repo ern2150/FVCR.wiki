@@ -58,3 +58,5 @@ Contents*
 [[Common Sources: Himitsu Sentai Gorenger (1975)#Opening]] 1:16
 
 [[Common Sources: Ninja Warriors from Beyond (1987)#Engine trouble]] 1:32
+
+[Thunder Kids 2: Wonderful Mission at 6:02](https://youtu.be/Xfy-lJ-74Ws?t=242) feat. Grant Walpole as ninja master discussing "cruel killer Keith" 3:25
