@@ -19,7 +19,7 @@ Contents:
 
 [[Vortex#Original]] 29s
 
-[Meaningful Zooms](https://www.instagram.com/p/CL6zBgJBpTo/?igshid=1tsgseo1ljxuf) in [Ninja Warriors from Beyond at 78:03](https://youtu.be/teJ48iWUO48?t=4683) 11s
+[[Common Sources: Ninja Warriors from Beyond (1987)#Meaningful zooms]] 11s
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 22s
 
