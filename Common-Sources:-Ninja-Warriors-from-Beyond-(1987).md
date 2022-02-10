@@ -6,6 +6,14 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Cemetery Hostage Corridor](https://www.instagram.com/p/CL7KzQPhM1I/?igshid=1qvgn36tnns4o) | [Ninja Warriors from Beyond at 25:15](https://youtu.be/teJ48iWUO48?t=1515) | [Tangerine Dream - Horizon](https://youtu.be/I5x7wK7GDUs?t=910) 
 
+### Rapture
+### Empty Clothes
+### Naked ninja somewhere
+#### Ninja Warriors from Beyond 00:29:03
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[Ninja Teleports Clothes](https://www.instagram.com/p/CL7TjPPBvYF/?igshid=28rvk2nbgbry) | [Ninja Warriors from Beyond at 29:03](https://youtu.be/teJ48iWUO48?t=1743) | | (featuring Danny Raisebeck)
+
 ### jij
 #### Ninja Warriors from Beyond 00:35:41
 Screenshot | Video Source | Music Source(s) | Notes
