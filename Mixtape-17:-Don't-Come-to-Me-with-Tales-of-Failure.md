@@ -41,7 +41,7 @@ Contents
 
 [[Common Sources: Mission Thunderbolt (1983)#Credits]] 1:06
 
-[Boxer’s Omen at 12:44](https://youtu.be/XDCRBrogB2Q?t=764) [(screenshots)](https://www.instagram.com/p/CKzAn3GBgJj/) feat. bat 1:07
+[[Common Sources: Boxer's Omen (1983)#Bat]] 1:07
 
 [[Common Sources: Toshiba#Mary Stewardess]] 1:50
 
