@@ -52,3 +52,5 @@ Contents*
 [[Common Sources: Devil's Sword (1984)#Flying rock]] 2:12
 
 [[Common Sources: Bionic Ninja (1985)#International crisis]] 1:30
+
+[American Force 2 - Untouchable Glory at 9:18](https://youtu.be/mXSMybFBHiE?t=558) character profile: Brian O'Reilly 2:05
