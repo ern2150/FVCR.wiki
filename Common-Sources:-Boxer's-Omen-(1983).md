@@ -3,3 +3,9 @@
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [(screenshots)](https://www.instagram.com/p/CKzAn3GBgJj/) | [Boxer’s Omen at 12:44](https://youtu.be/XDCRBrogB2Q?t=764)   
+
+### Wake up skeleton
+#### Boxer’s Omen 00:17:46
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Boxer’s Omen at 17:46](https://youtu.be/RN7jG4zSRac?t=1066)
