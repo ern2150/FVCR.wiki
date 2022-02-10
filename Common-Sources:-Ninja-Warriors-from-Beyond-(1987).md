@@ -1,5 +1,12 @@
 aka Ninja Death Squad
 
+
+### Engine Trouble
+#### Ninja Warriors from Beyond 00:03:58
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Ninja Warriors from Beyond at 3:58](https://youtu.be/teJ48iWUO48?t=238)
+
 ### Cemetery
 #### Ninja Warriors from Beyond 00:25:15
 Screenshot | Video Source | Music Source(s) | Notes
