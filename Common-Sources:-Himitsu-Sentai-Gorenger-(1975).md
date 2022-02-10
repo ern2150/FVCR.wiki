@@ -1,5 +1,11 @@
 aka GoRanger aka Star Rangers
 
+### Opening
+#### GoRanger Ep 1 00:00:00
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Gorenger Ep 1 opening](https://archive.org/details/goranger-hd-english-dub-episode-01)  | | (source missing episode title narration)
+
 ### Ep 1
 
 ### Black Cross
