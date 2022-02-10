@@ -1,3 +1,11 @@
+### Flying Rock
+### Peter Loka
+### Sanjaya
+#### Devil's Sword 00:11:21
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Devil's Sword at 11:21](https://youtu.be/HoIuBebirPA?t=681)
+
 ### No Boat Here Though
 #### Devil's Sword 00:48:46
 Screenshot | Video Source | Music Source(s) | Notes
