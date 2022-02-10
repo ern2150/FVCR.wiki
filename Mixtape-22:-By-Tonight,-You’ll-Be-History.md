@@ -59,14 +59,20 @@ Contents
 
 [[Common Sources: Legend of the Fist of the North Star (1993)#Go-kart]] 1:50
 
+[[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI-TORQUE]] 17s
+
+[[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Eagle]] 2:45
+
+[[Common Sources: Ninja Strike Force (1988)#Vortex ZOO]] 1:10
+
+[[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Rogues Gallery]] 7:25
+
+[[Common Sources: Three Headed Monster (1988)#Boy Hunts Ginseng]] 4:18
+
+[[Vortex#22]] 12s
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI-TORQUE]] 
-|  | [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Eagle]]
-|  | [[Common Sources: Ninja Strike Force (1988)#Vortex ZOO]]
-|  | [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Rogues Gallery]]
-|  | [[Common Sources: Three Headed Monster (1988)#Boy Hunts Ginseng]]
-| [doot doot 22 bamboo](https://www.instagram.com/p/CKKqJMGhVfc) | [Science Show ep 22](https://archive.org/details/ScienceShow22) | ? | we sourced the bamboo! |
 |  | [[Common Sources: Three Headed Monster (1988)#Monks Hunt Ginseng]]
 | [OH lady again](https://www.instagram.com/p/CKKp8eVhIAY) | (ibid) | (ibid) |
 |  | [[Common Sources: Ninja USA (1985)#Bridge too far]]
