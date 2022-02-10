@@ -23,3 +23,16 @@ Contents*
 
 [[Vortex#Samwon]] 34s
 
+[[Vortex#ARPA]] 18s
+
+[[Common Sources: Golden Harvest#Vortex Big G]] 17s
+
+[[Vortex#Bhanu]] 19s
+
+[[Vortex#Olympic]] 10s
+
+[[Common Sources: Ocean Shores#Gong Shin]] 4s
+
+[[Common Sources: Ocean Shores#Vortex Ocean Wave]] 31s
+
+[[Vortex#IFD]] 19s
