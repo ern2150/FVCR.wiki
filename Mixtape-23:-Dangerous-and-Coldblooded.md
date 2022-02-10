@@ -17,3 +17,9 @@ Date | Version | Length (min)
 
 Contents*
 ---------
+[[Mixtape 09: I Know What It Takes to Be Invincible#Opening]] thru VIDEWO 58s
+
+[[Vortex#Zodiac]] 50s
+
+[[Vortex#Samwon]] 34s
+
