@@ -46,3 +46,5 @@ Contents*
 [[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]] 1:05
 
 [[Common Sources: National#Vortex THEN]] 12s
+
+[[Mixtape 17: Don't Come to Me with Tales of Failure#Let's find out]] thru Ninja Anthem, 1:47
