@@ -71,15 +71,19 @@ Contents
 
 [[Vortex#22]] 12s
 
-Screenshot | Video Source | Music Source(s) | Notes
--|-|-|- 
-|  | [[Common Sources: Three Headed Monster (1988)#Monks Hunt Ginseng]]
-| [OH lady again](https://www.instagram.com/p/CKKp8eVhIAY) | (ibid) | (ibid) |
-|  | [[Common Sources: Ninja USA (1985)#Bridge too far]]
-| [EMERGENCY again](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | (ibid) | (ibid) | Chorus |
-|  | [[Common Sources: Ninja USA (1985)#Chasing Waterfalls]]
-| | [[Common Sources: Ninja the Protector (1986)#Whats a ninja]] |
-| | [[Vortex#BERL]] |
+[[Common Sources: Three Headed Monster (1988)#Monks Hunt Ginseng]] 1:30
+
+[[Vortex#OH]] 2s
+
+[[Common Sources: Ninja USA (1985)#Bridge too far]] 8:20 
+
+[[Common Sources: Jerry Harris#Vortex EMERGENCY]] 7s
+
+[[Common Sources: Ninja USA (1985)#Chasing Waterfalls]] 8:00
+
+[[Common Sources: Ninja the Protector (1986)#Whats a ninja]] 5s
+ 
+[[Vortex#BERL]] 47s
 
 
 Research notes  
