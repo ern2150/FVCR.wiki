@@ -42,7 +42,7 @@ Disclaimer: OFFENSIVE TO SOME VIEWERS 10s [screenshot](https://www.instagram.com
 
 [Mazes and Monsters at 45:58](https://archive.org/details/Mazes_And_Monsters_TBS_WOC_1995-02-11?start=2758) 1:26
 
-[[Common Sources: Devil's Sword (1984)#One Eye]] 3:14
+[[Common Sources: Devil's Sword (1984)#Trap cave]] 3:14
 
 [[Common Sources: Undefeatable (1993)#Hand-eye coordination]] 33s
 
