@@ -68,3 +68,5 @@ Contents*
 [[Common Sources: Thunder Score (1986)#We'll see about that]] 3:32
 
 [Gordita G-Day from Taco Bell at 0:26](https://youtu.be/h77mKQsiMBw?t=26) "kill the king" 48s
+
+[Platoon the Warriors at 0:09](https://youtu.be/E6VLzZRWWlk?t=9) 3:52
