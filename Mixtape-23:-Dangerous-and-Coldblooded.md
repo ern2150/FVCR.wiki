@@ -70,3 +70,5 @@ Contents*
 [Gordita G-Day from Taco Bell at 0:26](https://youtu.be/h77mKQsiMBw?t=26) "kill the king" 48s
 
 [Platoon the Warriors at 0:09](https://youtu.be/E6VLzZRWWlk?t=9) 3:52
+
+[[Common Sources: Devil's Sword (1984)#One eye]] 1:05
