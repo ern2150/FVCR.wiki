@@ -64,3 +64,5 @@ Contents*
 [[Common Sources: Boxer's Omen (1983)#Wake up skeleton]] 1:54
  
 [Yoga Moves with Alan Finger part 2 at 23:23](https://youtu.be/V8RoYkuXo5k?t=1403) feat. orange chakras and "have a superwonderful day" 3:56
+
+[[Common Sources: Thunder Score (1986)#We'll see about that]] 3:32
