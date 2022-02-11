@@ -20,8 +20,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 |  | [Devil's Sword at 49:24](https://youtu.be/HoIuBebirPA?t=2964)
 
 ### Trap cave
-### One Eye
 #### Devil's Sword 01:05:50
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Devil's Sword at 1:05:50](https://youtu.be/HoIuBebirPA?t=3950)
+
+### One Eye
+#### Devil's Sword 01:08:00
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Devil's Sword at 1:08:00](https://youtu.be/HoIuBebirPA?t=4080)
