@@ -72,3 +72,5 @@ Contents*
 [Platoon the Warriors at 0:09](https://youtu.be/E6VLzZRWWlk?t=9) 3:52
 
 [[Common Sources: Devil's Sword (1984)#One eye]] 1:05
+
+[Invasion of the Robot Dinosaurs at 1:32](https://youtu.be/Xuj5v1bpCO4?t=92) egg goes pop 1:50
