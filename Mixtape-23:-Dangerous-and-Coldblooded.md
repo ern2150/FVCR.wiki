@@ -76,3 +76,5 @@ Contents*
 [Invasion of the Robot Dinosaurs at 1:32](https://youtu.be/Xuj5v1bpCO4?t=92) egg goes pop 1:50
 
 [[Common Sources: Power of Ninjitsu (1988)#Gordon stalks Cabin Boy]] 1:15
+
+[[Common Sources: Ninja Warriors from Beyond (1987)#Fence fakeout]] 1:50
