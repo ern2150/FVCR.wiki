@@ -7,6 +7,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Ninja Warriors from Beyond at 3:58](https://youtu.be/teJ48iWUO48?t=238)
 
+
+### Fence Fakeout
+#### Ninja Warriors from Beyond 00:21:46
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Ninja Warriors from Beyond at 21:46](https://youtu.be/teJ48iWUO48?t=1306)
+
 ### Cemetery
 #### Ninja Warriors from Beyond 00:25:15
 Screenshot | Video Source | Music Source(s) | Notes
