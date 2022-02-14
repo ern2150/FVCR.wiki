@@ -27,7 +27,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### GoRanger Ep 1 00:06:24
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[Gorenger introduces Kenji Asuka](https://www.instagram.com/p/CLPiqyZhYMC/?igshid=1ktyqrtwkm1ls) | [Gorenger Ep 1 at 6:24](https://archive.org/details/TVNiponGorenger01TN01EP01BDV2?start=384) |  
+[Gorenger introduces Kenji Asuka](https://www.instagram.com/p/CLPiqyZhYMC/?igshid=1ktyqrtwkm1ls) | [Gorenger Ep 1 at 6:24](https://archive.org/details/goranger-hd-english-dub-episode-01?start=384) |  
+
+### Bum in the warehouse
+#### GoRanger Ep 1 00:15:55
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Gorenger Ep 1 at 15:55](https://archive.org/details/goranger-hd-english-dub-episode-01?start=955) |  
 
 ### Ep 7
 
