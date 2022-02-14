@@ -15,4 +15,4 @@
 #### Ninja of the Magnificence 01:03:07
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[Arrow guy takes out white ninja](https://www.instagram.com/p/CV3efLUvEnG/) | [Ninja of the Magnificence at 1:03:07](archive.org/details/ninja.-of.-the.-magnificence.-vhs-rip.-xvid?start=3787)
+[Arrow guy takes out white ninja](https://www.instagram.com/p/CV3efLUvEnG/) | [Ninja of the Magnificence at 1:03:07](https://archive.org/details/ninja.-of.-the.-magnificence.-vhs-rip.-xvid?start=3787)
