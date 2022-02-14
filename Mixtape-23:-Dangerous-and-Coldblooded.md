@@ -87,4 +87,4 @@ Contents*
 
 [[Vortex#SEASIDE]] 1:00
 
-(feeding deer at Nara, same song as Snow Couple? same movie as Snow Couple?) 1:05
+(feeding deer at Nara, same song as Snow Couple? same movie as Snow Couple? Tony and ? talk about purity of snow) 1:05
