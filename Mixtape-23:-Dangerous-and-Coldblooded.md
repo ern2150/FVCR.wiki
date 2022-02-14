@@ -84,3 +84,7 @@ Contents*
 [[Common Sources: Himitsu Sentai Gorenger (1975)#Bum in the warehouse]] 6:00
 
 [Gate to the Mind's Eye at 12:07](https://archive.org/details/gatetothemindseyedvd?start=727) "neo, neo, neo" 3:15
+
+[[Vortex#SEASIDE]] 1:00
+
+(feeding deer at Nara, same song as Snow Couple? same movie as Snow Couple?) 1:05
