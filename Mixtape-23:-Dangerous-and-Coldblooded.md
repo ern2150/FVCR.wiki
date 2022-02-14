@@ -78,3 +78,7 @@ Contents*
 [[Common Sources: Power of Ninjitsu (1988)#Gordon stalks Cabin Boy]] 1:15
 
 [[Common Sources: Ninja Warriors from Beyond (1987)#Fence fakeout]] 1:50
+
+[Thunder Kids 2: Wonderful Mission at 1:26:54](https://youtu.be/Xfy-lJ-74Ws?t=5214) 3:10
+
+[[Common Sources: Himitsu Sentai Gorenger (1975)#Bum in the warehouse]] 6:00
