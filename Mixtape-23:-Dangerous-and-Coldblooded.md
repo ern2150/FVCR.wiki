@@ -82,3 +82,5 @@ Contents*
 [Thunder Kids 2: Wonderful Mission at 1:26:54](https://youtu.be/Xfy-lJ-74Ws?t=5214) 3:10
 
 [[Common Sources: Himitsu Sentai Gorenger (1975)#Bum in the warehouse]] 6:00
+
+[Gate to the Mind's Eye at 12:07](https://archive.org/details/gatetothemindseyedvd?start=727) "neo, neo, neo" 3:15
