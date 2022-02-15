@@ -13,6 +13,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Thundering Ninja / Ninja La Conquista Del Mondo at 8:20](https://youtu.be/9nQFjyzVWdU?t=500) | [Genesis - Tonight](https://www.youtube.com/watch?v=X400gbiscbA&list=PLlW6-KX5Nzeo9WnW27O1n2cQ4uHqQRkUJ&index=665) | 
 
+
+### Stop the tape
+#### Thundering Ninja 00:24:28
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Thundering Ninja at 24:28](https://youtu.be/9nQFjyzVWdU?t=1468)
+
 ### Parking Garage fight
 #### Thundering Ninja 00:30:12
 Screenshot | Video Source | Music Source(s) | Notes
