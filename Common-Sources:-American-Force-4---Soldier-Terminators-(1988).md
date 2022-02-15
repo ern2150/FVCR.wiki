@@ -55,6 +55,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 | | [Soldier Terminators at 1:14:27](https://youtu.be/JoUH3apz5RE?t=4467)
 
 ### Sneak up
+### Donkey Kong strat
 #### Soldier Terminators 01:22:16
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
