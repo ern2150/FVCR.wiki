@@ -21,7 +21,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 
 ### Flyday Chinatown
 ### Mustard vs Oreo
-#### Power of Ninjitsu 01:29:06
+#### Power of Ninjitsu 01:24:06
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| | [Power of Ninjitsu at 1:29:06](https://youtu.be/EJfAcG_n0oI?t=5046) | (for the FVCR music video: [Yasuha - Flyday Chinatown](https://www.youtube.com/watch?v=dun9m6ryB_I) usually found in Intros)
+| | [Power of Ninjitsu at 1:24:06](https://youtu.be/EJfAcG_n0oI?t=5046) | (for the FVCR music video: [Yasuha - Flyday Chinatown](https://www.youtube.com/watch?v=dun9m6ryB_I) usually found in Intros)
+
+### Death of Gordon
+#### Power of Ninjitsu 01:29:43
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Power of Ninjitsu at 1:29:43](https://youtu.be/EJfAcG_n0oI?t=5383)
