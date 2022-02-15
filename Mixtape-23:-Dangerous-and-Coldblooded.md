@@ -99,7 +99,7 @@ Contents*
 
 [[Vortex#OH]] 2s
 
-(Mark w Greek subtitles drops empties on victim) 1:35
+[Platoon the Warrior at 22:11](https://youtu.be/E6VLzZRWWlk?t=1331) 1:35
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 20s
 
