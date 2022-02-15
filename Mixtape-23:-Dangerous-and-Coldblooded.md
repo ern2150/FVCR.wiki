@@ -91,7 +91,7 @@ Contents*
 
 ("you know kung-fu" several minutes into a fight on an island near a dilapidated house with dutch "Smeerlap" subtitles, Master Cheng and Robert Pau) 5:30
 
-(Stu with very blue shirt becomes very red ninja) 2:02
+[[Common Sources: Thundering Ninja (1986)#Stop the tape]] 2:02
 
 [[Common Sources: American Force 4 - Soldier Terminators (1988)#sneak up]] 4:00
 
