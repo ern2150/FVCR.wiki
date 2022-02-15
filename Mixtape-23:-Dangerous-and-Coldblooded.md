@@ -95,7 +95,7 @@ Contents*
 
 [[Common Sources: American Force 4 - Soldier Terminators (1988)#sneak up]] 4:00
 
-(Mark columns meets contact who sells out) 3:40
+[Angel's Blood Mission at 12:43](https://youtu.be/oWxm2Nuwya4?t=763) 3:40
 
 [[Vortex#OH]] 2s
 
