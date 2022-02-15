@@ -88,3 +88,5 @@ Contents*
 [[Vortex#SEASIDE]] 1:00
 
 (feeding deer at Nara, same song as Snow Couple? same movie as Snow Couple? Tony and ? talk about purity of snow) 1:05
+
+("so you know kung-fu" several minutes into a fight on an island near a dilapidated house with dutch "Smeerlap" subtitles, Master Cheng and Robert Pau) 5:30
