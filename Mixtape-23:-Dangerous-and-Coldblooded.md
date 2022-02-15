@@ -59,7 +59,7 @@ Contents*
 
 [[Common Sources: Ninja Warriors from Beyond (1987)#Engine trouble]] 1:32
 
-[Thunder Kids 2: Wonderful Mission at 6:02](https://youtu.be/Xfy-lJ-74Ws?t=242) feat. Grant Walpole as ninja master discussing "cruel killer Keith" 3:25
+[Thunder Kids 2: Wonderful Mission at 6:02](https://youtu.be/Xfy-lJ-74Ws?t=242) feat. Grant Walpole as ninja master discussing "cruel killer Keith" TITLE DROP 3:25
 
 [[Common Sources: Boxer's Omen (1983)#Wake up skeleton]] 1:54
  
