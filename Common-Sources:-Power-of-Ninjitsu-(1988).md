@@ -12,6 +12,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Power of Ninjitsu at 52:02](https://youtu.be/EJfAcG_n0oI?t=3122)
 
+### It's Your Turn to Die
+### Death Call
+#### Power of Ninjitsu 01:15:30
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Power of Ninjitsu at 1:15:30](https://youtu.be/EJfAcG_n0oI?t=4530)
+
 ### Flyday Chinatown
 ### Mustard vs Oreo
 #### Power of Ninjitsu 01:29:06
