@@ -102,3 +102,5 @@ Contents*
 (Mark w Greek subtitles drops empties on victim) 1:35
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 20s
+
+[[Common Sources: Power of Ninjitsu (1988)#Death call]] 45s
