@@ -106,3 +106,11 @@ Contents*
 [[Common Sources: Power of Ninjitsu (1988)#Death call]] 45s
 
 [Ninja Knight Brothers of Blood 1988 at 1:19:37](https://youtu.be/d5cC7BvvxVY?t=4777) 5:08
+
+[[Common Sources: Power of Ninjitsu (1988)#Mustard vs Oreo]] 5:43
+
+[[Vortex#BERL]] INTERRUPTED 15s
+
+[[Common Sources: Power of Ninjitsu (1988)#Death of Gordon]] 10s
+
+[[Vortex#BERL]] Continues 30s
