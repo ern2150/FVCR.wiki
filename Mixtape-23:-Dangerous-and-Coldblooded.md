@@ -94,3 +94,7 @@ Contents*
 (Stu with very blue shirt becomes very red ninja) 2:02
 
 [[Common Sources: American Force 4 - Soldier Terminators (1988)#sneak up]] 4:00
+
+(Mark columns meets contact who sells out) 3:40
+
+[[Vortex#OH]] 2s
