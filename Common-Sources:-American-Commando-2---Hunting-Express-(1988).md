@@ -13,7 +13,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Hunting Express 00:22:05
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| | [American Commando 2 Hunting Express at 22:05](https://youtu.be/V5RplmKJmLE?t=1325)
+| | [American Commando 2 Hunting Express at 22:05](https://youtu.be/V5RplmKJmLE?t=1325) | **argh
 
 ### Overlook Ambush
 ### Yellow Jacket
@@ -22,3 +22,6 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [jacket overlook](https://www.instagram.com/p/CL0QFkGhJK1/?igshid=pl2xjdnzxt95) | [American Commando 2: Hunting Express at 54:20](https://youtu.be/V5RplmKJmLE?t=3260)
 
+Music Research
+--------------
+**This "happy synth music" is not picked up by YouTube content ID in either the main source, or [this one](https://www.youtube.com/watch?v=WgpzhQlCEMg), but both are keen to pick up Tangerine Dream, Dif Juz, Sky, and London Boys lol.
