@@ -17,3 +17,8 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Empire of the spiritual ninja at 36:49](https://youtu.be/kePQtU3BiuI?t=2209) | | "Someone's killed him!" "...Ninjas." 
+
+
+Subtitles
+---------
+White, Dutch, bottom, left.
