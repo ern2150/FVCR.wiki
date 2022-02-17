@@ -30,3 +30,8 @@ Failed Car transaction becomes motorcycle stunt show then knife fight | [Ninja P
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 Isgar has a lot on his plate(s) | [Ninja Phantom Heroes at 81:35](https://youtu.be/6pD_UqU4FaI?t=4895)
+
+
+Subtitles
+---------
+White, Japanese, bottom, center.
