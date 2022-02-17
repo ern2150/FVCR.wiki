@@ -40,3 +40,6 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |[Meaningful Zooms](https://www.instagram.com/p/CL6zBgJBpTo/?igshid=1tsgseo1ljxuf) | [Ninja Warriors from Beyond at 78:03](https://youtu.be/teJ48iWUO48?t=4683)
 
+Subtitles
+---------
+Yellow, Dutch, bottom, centered.
