@@ -26,7 +26,7 @@ Contents
 
 [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
 
-[Hard Justice at 45:31](https://youtu.be/yk7lE2HPA9A?t=2731) [(screenshots)](https://www.instagram.com/p/CNK07PhhpbZ/) 1:39
+[Hard Justice at 45:31](https://youtu.be/yk7lE2HPA9A?t=2731) [(screenshots)](https://www.instagram.com/p/CNK07PhhpbZ/) (white dutch subtitles at bottom) 1:39
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 11s
 
