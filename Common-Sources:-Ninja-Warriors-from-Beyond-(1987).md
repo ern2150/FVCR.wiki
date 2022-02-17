@@ -42,4 +42,4 @@ Screenshot | Video Source | Music Source(s) | Notes
 
 Subtitles
 ---------
-Yellow, Dutch, bottom, centered.
+Yellow, Dutch, bottom, centered (sometimes looks like left-justified).
