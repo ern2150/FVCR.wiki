@@ -5,7 +5,7 @@
 #### Rage of a Ninja 00:00:29
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-mike demands handbook | [Rage of a Ninja at 0:29](https://youtu.be/Ou9gsMfp46k?t=29) | [Clan of Xymox - A Day](https://www.youtube.com/watch?v=x3fsh8JefvM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=279)
+mike demands handbook | [Rage of a Ninja at 0:29](https://youtu.be/kP2RhC5SHeA?t=29) | [Clan of Xymox - A Day](https://www.youtube.com/watch?v=x3fsh8JefvM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=279)
 
 ### Storm the gate
 #### Rage of a Ninja 01:23:55
@@ -19,4 +19,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Rage of a Ninja 01:26:12
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-final showdown | [Rage of a Ninja at 86:12](https://youtu.be/Ou9gsMfp46k?t=5172)
+final showdown | [Rage of a Ninja at 86:12](https://youtu.be/kP2RhC5SHeA?t=5172)
+
+
+Subtitles
+---------
+White, Dutch, bottom, left justified
