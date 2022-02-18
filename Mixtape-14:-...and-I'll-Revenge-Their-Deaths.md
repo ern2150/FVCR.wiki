@@ -47,7 +47,7 @@ Mystery Mountain Credits ([screenshots](https://www.instagram.com/p/CL0RbrRhXvo/
 
 [[Vortex#Hanabi]] (Pre-aside in the twilight) 1:04 
 
-[American Force 2 - Untouchable Glory at 1:18:05](https://youtu.be/mXSMybFBHiE?t=4685)  ([screenshots](https://www.instagram.com/p/CL0UgL8hZKS/)) 6:00 (!)
+[[Common Sources: American Force 2 - Untouchable Glory (1988)#Boat party]] 6:00 (!)
 
 [[Common Sources: Crocodile Fury (1988)#Croc Wrasslin]] 1:33
 
