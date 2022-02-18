@@ -6,3 +6,9 @@ Somehow IMDb thinks this movie was released _after_ Official Exterminator 2 (198
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Ninja Knight Brothers of Blood 1988 at 1:19:37](https://youtu.be/d5cC7BvvxVY?t=4777)
+
+### Mark v Mike
+#### Brothers of Blood 01:22:52
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Ninja Knight Brothers of Blood 1988 at 1:22:52](https://youtu.be/d5cC7BvvxVY?t=4972)
