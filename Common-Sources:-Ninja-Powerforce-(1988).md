@@ -7,13 +7,20 @@ Screenshot | Video Source | Music Source(s) | Notes
 |  | [Ninja Powerforce Credits](https://youtu.be/S3_FHgiD3qs) | that font | 
 
 ### Gordon vs Red Ninja
-#### Golden Ninja Invasion 00:37:07
+#### Ninja Powerforce 00:37:07
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Red Ninja defeated quickly by Gordon](https://www.instagram.com/p/CKKoR9xhjWQ) | [Ninja Powerforce at 37:07](https://youtu.be/S3_FHgiD3qs?t=2227) |
 
+
+### Jimmy Bridge
+#### Ninja Powerforce 00:56:56
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja Powerforce at 56:56](https://youtu.be/S3_FHgiD3qs?t=3416)
+
 ### Gordon vs Red and Silver Ninja
-#### Golden Ninja Invasion 01:25:40
+#### Ninja Powerforce 01:25:40
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ninja Powerforce at 85:40](https://youtu.be/S3_FHgiD3qs?t=5140) | | 
