@@ -6,6 +6,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Thundering Ninja / Ninja La Conquista Del Mondo Credits](https://www.youtube.com/watch?v=9nQFjyzVWdU) | | 
 
+### I'm not afraid
+#### Thundering Ninja 00:08:03
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Thundering Ninja at 8:03](https://youtu.be/eiNWF4Et13E?t=483) | | Yellow dutch subs on this source
+
 ### Stu Jogs
 ### Tonight Tonight Tonight
 #### Thundering Ninja 00:08:20
@@ -62,3 +68,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Thundering Ninja at 80:35](https://youtu.be/9nQFjyzVWdU?t=4835)
+
+Subtitles
+---------
+Yellow, Dutch, bottom, left justified.
