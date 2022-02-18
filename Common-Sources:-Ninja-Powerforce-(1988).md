@@ -19,6 +19,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ninja Powerforce at 56:56](https://youtu.be/S3_FHgiD3qs?t=3416)
 
+
+### Bridge emotion
+#### Ninja Powerforce 00:57:27
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja Powerforce at 57:27](https://youtu.be/S3_FHgiD3qs?t=3447)
+
 ### Gordon vs Red and Silver Ninja
 #### Ninja Powerforce 01:25:40
 Screenshot | Video Source | Music Source(s) | Notes
