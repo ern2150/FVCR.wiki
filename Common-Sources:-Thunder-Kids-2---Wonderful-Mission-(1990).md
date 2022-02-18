@@ -1,3 +1,10 @@
+### Cruel Killer Keith
+### Top Tech Ninja Lee
+### Dangerous and Coldblooded
+#### Thunder Kids 2 00:06:02
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Thunder Kids 2: Wonderful Mission at 6:02](https://youtu.be/Xfy-lJ-74Ws?t=242) | | feat. Grant Walpole as ninja master discussing "cruel killer Keith"
 
 ### Teleportation
 #### Thunder Kids 2 01:04:00
