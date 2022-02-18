@@ -64,7 +64,7 @@ See the world through Amber glasses | [Silver Dragon Ninja at 36:54](https://you
 Sheriff on the Beach | [[Common Sources: Space Sheriff Shaider (1984)#Sheriff in the Twilight]]
 |  | [[Vortex#Seaside]]
 Gettin Shiggy widdit, egg | [[Common Sources: Space Sheriff Shaider (1984)#Shiggy]]
-Egg goes POP | [Invasion of the Robot Dinosaurs at 1:35](https://youtu.be/Xuj5v1bpCO4?t=95)
+|  | [[Vortex#POP]]
 T-Rex v Triceratops | [The Last Dinosaur 1977 at 49:09](https://archive.org/details/TheLastDinosaur_201701?start=2949)
 They got Yoko? | [[Common Sources: Space Sheriff Shaider (1984)#Yoko]]
 |  | [[Common Sources: Ninja American Warrior (1987)#Target practice]]
