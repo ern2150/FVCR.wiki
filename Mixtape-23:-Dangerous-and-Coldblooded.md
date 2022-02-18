@@ -89,7 +89,7 @@ Contents*
 
 [[Common Sources: American Commando 2 - Hunting Express (1988)#Deer park]] 1:05
 
-("you know kung-fu" several minutes into a fight on an island near a dilapidated house with dutch "Smeerlap" subtitles, Master Cheng and Robert Pau) 5:30
+("you know kung-fu" several minutes into a fight on an island near a dilapidated house with dutch "Smeerlap" subtitles, Master Cheng and Robert Pau) [(screenshots)](https://www.instagram.com/p/CaHv4xiLyp2/) 5:30
 
 [[Common Sources: Thundering Ninja (1986)#Bees Knees]] 2:02
 
