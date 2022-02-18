@@ -46,7 +46,7 @@ Version 20200423 (Archive) Length: 01:08:50, contents:
 |  | [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]]
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]]
 |  | [[Common Sources: Ninja Strike Force (1988)#Vortex SWOLEDON]]
-| [Tiny Ninja v Everyone](https://www.instagram.com/p/CKfbPtChXPk/?igshid=1v8gg0qz3qoj9) | [Thunder Kids 2: Wonderful Mission at 81:35](https://youtu.be/Xfy-lJ-74Ws?t=4895) | 
+|  | [[Common Sources: Thunder Kids 2 - Wonderful Mission (1990)#Tiny ninja]]
 |  | [[Common Sources: Ninja Strike Force (1988)#Balloons for Mickey]]
 | [T](https://www.instagram.com/p/CKfcKUyhM3N/?igshid=yg72l0cix6r2)[O](https://www.instagram.com/p/CKfcTRUhQNs/?igshid=cwxlja1vil1c) [P Mission](https://www.instagram.com/p/CKfc1-0BJ4Y/?igshid=1izqfc4fmsg0d) | [Top Mission til 1:46](https://youtu.be/2xacHh7r4og) |
 |  | [[Common Sources: Thunder of Gigantic Serpent (1988)#Finish him off]]
@@ -60,7 +60,7 @@ Version 20200423 (Archive) Length: 01:08:50, contents:
 | [Projector room review](https://www.instagram.com/p/CKKxOZzB2Ro) | ? | ? | Cut off before she speaks unlike [Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751476906) |
 | [Not Catman Grandpa](https://www.instagram.com/p/CKkHgwTBhCK/?igshid=10l2wtrvwh3f7) and [Grandson fend off Ninja](https://www.instagram.com/p/CKkHsRMhLh_/?igshid=1462z724o2obt) | [Thunder Kids Golden Adventure at 2:28](https://youtu.be/Z4xIVGsImNw?t=148) |
 |  | [[Common Sources: Thunder of Gigantic Serpent (1988)#Mosler vs small crowd]]
-| [Tiny Ninja Teleportation Trouble](https://www.instagram.com/p/CKkIXjPBdTs/?igshid=rkl7c37nxu07) | [Thunder Kids 2: Wonderful Mission at 64:00](https://youtu.be/Xfy-lJ-74Ws?t=3840) |
+|  | [[Common Sources: Thunder Kids 2 - Wonderful Mission (1990)#Teleportation]]
 |  | [[Common Sources: Ninja Strike Force (1988)#Gordon recovers sword]]
 |  | [[Vortex#INDY 500]]
 | [Hert plate Satanist vs Canadian Gi](https://www.instagram.com/p/CKkJTHKhqni/?igshid=i2zodzs6915v) | [Thunder Kids 3 at end](https://youtu.be/dfN7ABB16zY?t=4369) |
