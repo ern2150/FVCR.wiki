@@ -107,7 +107,7 @@ Contents*
 
 [Heroic Trio 1993 at 1:17:23](https://youtu.be/Fk2Rie0qwYc?t=4643) 4:03
 
-[Ninja Knight Brothers of Blood 1988 at 1:22:52](https://youtu.be/d5cC7BvvxVY?t=4972) 1:48
+[[Common Sources: Official Exterminator - Kill for Love (1988)#Mark v Mike]] 1:48
 
 [[Common Sources: Hanuman vs 7 Ultramen (1974)#Kids spot Hanuman]] 1:24
 
