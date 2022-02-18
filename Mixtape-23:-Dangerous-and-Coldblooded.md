@@ -2,6 +2,8 @@ Title: Dangerous and Coldblooded
 
 Summary: Death of Gordon?
 
+End of Service: Superseded by MM6 "It's Your Turn to Die", which is from a clip on this mixtape (Power of Ninjitsu).
+
 Broadcasts
 ----------
 Date | Version | Length (min)
