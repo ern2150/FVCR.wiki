@@ -3,3 +3,10 @@
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Yoga Moves with Alan Finger part 1 at 00:56](https://youtu.be/mZOJ2SMPovk?t=56) 
+
+
+### Chakra Rainbow
+#### Yoga Moves 2 00:23:23
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Yoga Moves with Alan Finger part 2 at 23:23](https://youtu.be/V8RoYkuXo5k?t=1403) | | feat. orange chakras and "have a superwonderful day"
