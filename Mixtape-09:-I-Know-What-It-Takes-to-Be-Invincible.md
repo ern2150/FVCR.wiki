@@ -123,7 +123,7 @@ Contents:
 
 [I Can't Do That reality show cartoony promo] (continues from previous source) 15s
 
-[Angel's Blood Mission at 65:17](https://youtu.be/oWxm2Nuwya4?t=3917) feat. knife juggler 2:03
+[[Common Sources: American Commando - Angel's Blood Mission (1987)#knife juggler]] 2:03
 
 [[Vortex#22]] 13s
 
