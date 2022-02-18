@@ -58,7 +58,7 @@ Contents
 
 [[Common Sources: Fatal Command (1986)#Seemple]] 4:03
 
-[Yoga Moves with Alan Finger part 1 at 00:56](https://youtu.be/mZOJ2SMPovk?t=56) TITLE DROP 2:12
+[[Common Sources: Yoga Moves with Alan Finger (1983)#enlightenment isnt serious]] TITLE DROP 2:12
 
 [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Hanuman Theme]] 33s
 
