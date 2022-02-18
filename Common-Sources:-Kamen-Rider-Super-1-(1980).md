@@ -8,4 +8,4 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Kamen Rider Super 1 Ep 7 00:10:39
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| | [Kamen Rider Super 1 Ep 7 at 10:39](https://ia801609.us.archive.org/21/items/01KamenRiderSuper107/01%20-%20Kamen%20Rider%20Super-1%2007.mp4?start=639)
+| | [Kamen Rider Super 1 Ep 7 at 10:39](https://archive.org/details/01KamenRiderSuper107/01+-+Kamen+Rider+Super-1+07.mp4?start=639)
