@@ -97,7 +97,7 @@ Contents*
 
 [[Common Sources: American Force 4 - Soldier Terminators (1988)#sneak up]] 4:00
 
-[Angel's Blood Mission at 12:43](https://youtu.be/oWxm2Nuwya4?t=763) 3:40
+[[Common Sources: American Commando - Angel's Blood Mission (1987)#columns]] 3:40
 
 [[Vortex#OH]] 2s
 
