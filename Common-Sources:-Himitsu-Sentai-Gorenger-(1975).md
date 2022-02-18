@@ -16,6 +16,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Gorenger introduces Tsuyoshi Kaijou](https://www.instagram.com/p/CLDE9VmBGB5/?igshid=1lxtx4r390jpa) | [Gorenger Ep 1 at 1:22](https://archive.org/details/goranger-hd-english-dub-episode-01?start=82)  
 
+### Daita
+#### GoRanger Ep 1 00:04:22
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Gorenger Ep1 at 4:22](https://archive.org/details/goranger-hd-english-dub-episode-01?start=262) |  
+
 ### Peggy
 #### GoRanger Ep 1 00:05:44
 Screenshot | Video Source | Music Source(s) | Notes
