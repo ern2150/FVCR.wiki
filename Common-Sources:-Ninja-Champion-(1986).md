@@ -25,6 +25,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 Bridge semaphore | [Ninja Champion at 52:00](https://youtu.be/BeA8taFIA6I?t=3120)
 
+
+### Held at swordpoint
+#### Ninja Champion 01:12:09
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja Champion at 1:12:09](https://youtu.be/BeA8taFIA6I?t=4329)
+
 ### Complicated
 ### Robert Larry Rose George
 ### Many Thanks
