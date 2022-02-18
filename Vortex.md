@@ -407,6 +407,13 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 |-------------|--------------|--------------|-------|
 | [April O’Neil wins](https://www.instagram.com/p/CKKw7sDBW8J) | [JOKR-TV Signoff](https://archive.org/details/JOKRTVSignOff19880539) | [David Sanborn - The Dream](https://open.spotify.com/track/2mJ7KstZWE9LBtJwB4CLNT?si=PacsM9BITZS578_kdVXwdg) | Indy 500 [also in Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751827257) |
 
+
+### POP
+#### Invasion of the Robot Dinosaurs 00:01:32
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Invasion of the Robot Dinosaurs at 1:32](https://youtu.be/Xuj5v1bpCO4?t=92)
+
 ### BERL
 #### GREATEST SPORTS LEGENDS
 | Screenshots | Video Source | Music Source | Notes |
