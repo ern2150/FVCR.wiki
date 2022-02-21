@@ -12,6 +12,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Born a Ninja at 46:27](https://youtu.be/jeul6BeOrhc?t=2787)
 
+### Shotgun loop
+### Gopher Camo Ninja vs Mustard Doctor Who
+#### Born a Ninja 00:48:27
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Born a Ninja at 48:27](https://youtu.be/jeul6BeOrhc?t=2907)
+
 ### Boing
 #### Born a Ninja 01:05:29
 Screenshot | Video Source | Music Source(s) | Notes
