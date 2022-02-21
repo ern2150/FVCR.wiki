@@ -96,3 +96,7 @@ Contents*
 (skips ahead to 54:11) 1:30
 
 [[Vortex#INDY 500]] (extends beyond the race to ads, same source as TBS above) 1:39
+
+[[Common Sources: Ninja Champion (1986)#Held at swordpoint]] 5:07
+
+[[Vortex#OH]] 2s
