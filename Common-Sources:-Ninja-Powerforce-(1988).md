@@ -12,6 +12,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Red Ninja defeated quickly by Gordon](https://www.instagram.com/p/CKKoR9xhjWQ) | [Ninja Powerforce at 37:07](https://youtu.be/S3_FHgiD3qs?t=2227) |
 
+### McDonalds
+### Mai munny
+#### Ninja Powerforce 00:47:39
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja Powerforce at 47:39](https://youtu.be/S3_FHgiD3qs?t=2859)
 
 ### Jimmy Bridge
 #### Ninja Powerforce 00:56:56
