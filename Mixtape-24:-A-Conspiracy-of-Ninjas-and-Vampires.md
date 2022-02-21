@@ -8,53 +8,13 @@ Version 20200308 (Archive) Length: 01:19:27.
 
 Contents:
 ---------
-[[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 22s
-
-[[Vortex#Original]] 21s
-
-[[Common Sources: MegaKidsTV#Vortex VIDEWO]] 11s
-
-[[Vortex#Zodiac]] 48s
-
-[[Vortex#Samwon]] 24s
-
-[[Vortex#ARPA]] 20s
-
-[[Common Sources: Golden Harvest#Vortex Big G]] 17s
-
-[[Vortex#Bhanu]] 19s
-
-[[Vortex#Olympic]] 10s
-
-[[Common Sources: Ocean Shores#Vortex Gong Shin]] 4s
-
-[[Common Sources: Ocean Shores#Vortex Ocean Wave]] 31s
-
-[[Vortex#IFD]] 19s
+[[Mixtape 23: Dangerous and Coldblooded#Opening]] thru IFD, 12 segments, 4:06
 
 [[Vortex#JM Chair]] 20s
 
 [[Vortex#Chaiyo]] 31s
 
-[[Vortex#Atlas]] 17s
-
-[[Vortex#Caution]] 11s
-
-[[Vortex#A B Collection]] 44s
-
-[[Vortex#EMOTION]] 19s
-
-[[Vortex#2YL8RHK]] 3s
-
-[[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]] 1:05
-
-[[Common Sources: National#Vortex THEN]] 9s
-
-[[Common Sources: Ninja Terminator (1985)#Vortex Let's find out]] 24s
-
-[[Common Sources: National#Vortex EZ Movie]] 29s
-
-[[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
+[[Mixtape 23: Dangerous and Coldblooded#atlas]] thru Ninja Anthem, 10 segments, 4:29
 
 [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#SHADDAP]] 2:05
 
