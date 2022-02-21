@@ -47,4 +47,4 @@ Contents*
 
 [How to Score More Points... (1988)](https://youtu.be/GjBOqmpf11U) "Sports... Comedy"  1:24
 
-[[Vortex#isnt red isnt real]] 1:16
+[[Vortex#isnt red isnt real]] 46s
