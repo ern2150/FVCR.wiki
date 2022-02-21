@@ -48,3 +48,5 @@ Contents*
 [How to Score More Points... (1988)](https://youtu.be/GjBOqmpf11U) "Sports... Comedy"  1:24
 
 [[Vortex#isnt red isnt real]] 46s
+
+[Decline of Western Civilization (1981) at 1:08:55](https://youtu.be/j0GFOUPsv34?t=4135) 1:02
