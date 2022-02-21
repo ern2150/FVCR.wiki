@@ -70,3 +70,5 @@ Contents*
 [[Common Sources: Born a Ninja (1988)#whats the matter with you then]] 1:05
 
 [How to Score More Points... (1988) at 8:20](https://youtu.be/GjBOqmpf11U?t=500) Skip's Tips - "Use your fighter's best move" 10s
+
+[[Common Sources: Ninja USA (1985)#Training flashback]] 4:30
