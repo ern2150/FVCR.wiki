@@ -43,6 +43,11 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Gym Rats](https://www.instagram.com/p/CMQGq0fhj8k/) | [Ninja in the USA at 55:50](https://youtu.be/sbsIuwWd0O8?t=3350) |
 
+### Training flashback
+#### Ninja USA 01:04:09
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Ninja in the USA at 1:04:09](https://youtu.be/sbsIuwWd0O8?t=3849)
 
 ### Bridge too far
 #### Ninja USA 01:08:48
