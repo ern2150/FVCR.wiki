@@ -116,3 +116,7 @@ Contents*
 [[Common Sources: Jerry Harris#Goin crazy]] 37s
 
 [[Common Sources: Ninja Operation - Knight and Warrior (1987)#Youre a friend]] 2:08
+
+[[Common Sources: Kamen Rider Super 1 (1980)#Dogma]] (credits leading up to episode opener as well) 1:53
+
+[[Vortex#SEASIDE]] 1:03
