@@ -40,3 +40,5 @@ Contents*
 [[Vortex#atlas]] 18s
 
 [[Mixtape 16: Surprised You're Still Alive#Caution]] thru EMOTION, 1:17
+
+[[Common Sources: Ninja Operation - Knight and Warrior (1987)#Calculator]] 1:18
