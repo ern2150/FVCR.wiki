@@ -120,3 +120,5 @@ Contents*
 [[Common Sources: Kamen Rider Super 1 (1980)#Dogma]] (credits leading up to episode opener as well) 1:53
 
 [[Vortex#SEASIDE]] 1:03
+
+[[Common Sources: Robowar (1988)#I Trust]] 4:11
