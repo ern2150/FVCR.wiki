@@ -90,3 +90,7 @@ Contents*
 [[Common Sources: Robowar (1988)#Mist Monkey Music]] 2:18
 
 [How to Score More Points... (1988) at 14:09](https://youtu.be/GjBOqmpf11U?t=850) Skip's Tips - "Watch for the P pills" 10s
+
+[[Common Sources: Ninja Powerforce (1988)#Mai munny]] 54s
+
+(skips ahead to 54:11) 1:30
