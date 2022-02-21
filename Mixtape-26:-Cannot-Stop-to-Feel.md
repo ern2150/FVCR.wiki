@@ -106,3 +106,11 @@ Contents*
 [[Common Sources: Mission Thunderbolt (1983)#Reps]] 9s
 
 [[Common Sources: Rock's Winning Workout Without Weights (1990)#put your arms in front of you]] 20s
+
+[[Common Sources: Ninja Powerforce (1988)#Jimmy bridge]] 30s
+
+[[Vortex#MY HERT]] 1:24s
+
+[[Common Sources: Ninja Powerforce (1988)#Bridge emotion]] 2:00
+
+[[Common Sources: Jerry Harris#Goin crazy]] 37
