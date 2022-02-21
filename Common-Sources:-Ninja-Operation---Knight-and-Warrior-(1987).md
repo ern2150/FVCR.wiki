@@ -88,6 +88,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [jun ko](https://www.instagram.com/p/CK2NCgkBJfD/) | [Ninja Operation: Knight and Warrior at 65:49](https://youtu.be/JNgfixFG6zY?t=3949) | [Genesis - Tonight, Tonight, Tonight (Instrumental)](https://www.youtube.com/watch?v=dGYz2E7kTFo&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=35), ? | Jun-car pulls up and brawl ensues til sunglasses buys it
 
+### Cop agape
+### Object permanence
+#### Silent Assassin 01:08:29
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Ninja: Silent Assassin at 1:08:29](https://youtu.be/JNgfixFG6zY?t=4109)
+
 ### Darts
 ### Ninja Vice
 ### NinJan Hammer
