@@ -5,6 +5,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Rock's Winning Workout without Weights Credits](https://youtu.be/cyV-X6fP9wU?t=24) |  | 
 
+### put your arms in front of you
+#### Rock's Winning Workout Without Weights 00:00:24
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Rock's Winning Workout without Weights at 1:36](https://youtu.be/cyV-X6fP9wU?t=96)
+
 ### ZAR Vertical
 ### ZAR vs Big Zaddy
 #### Rock's Winning Workout Without Weights 00:14:04
