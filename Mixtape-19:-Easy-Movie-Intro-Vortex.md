@@ -55,7 +55,7 @@ Contents*
 
 [[Common Sources: Ninja Powerforce (1988)#Credits]] 2:30
 
-[If it isn't Red, it isn't Real.](https://www.youtube.com/watch?v=ioVgd2cewZ4) 1:16
+[[Vortex#isnt red isnt real]] 1:16
 
 [[Common Sources: Kamen Rider Stronger (1975)#Credits]] 1:24 
 
