@@ -104,3 +104,5 @@ Contents*
 [Mike Christian's Iron Warrior Workout at 18:52](https://archive.org/details/IronWarrior?start=1132) "enough fun and games" 1:00
 
 [[Common Sources: Mission Thunderbolt (1983)#Reps]] 9s
+
+[[Common Sources: Rock's Winning Workout Without Weights (1990)#put your arms in front of you]] 20s
