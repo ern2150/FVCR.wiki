@@ -19,6 +19,7 @@ Date | Version | Length (min)
 
 Contents*
 ---------
+###### Opening
 [[Mixtape 09: I Know What It Takes to Be Invincible#Opening]] thru VIDEWO 58s
 
 [[Vortex#Zodiac]] 50s
