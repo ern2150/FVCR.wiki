@@ -71,4 +71,4 @@ Contents*
 
 [How to Score More Points... (1988) at 8:20](https://youtu.be/GjBOqmpf11U?t=500) Skip's Tips - "Use your fighter's best move" 10s
 
-[[Common Sources: Ninja USA (1985)#Training flashback]] 4:30
+[[Common Sources: Ninja USA (1985)#Training flashback]] TITLE DROP 4:30
