@@ -76,3 +76,7 @@ Contents*
 [[Common Sources: Born a Ninja (1988)#Shotgun loop]] 1:50
 
 [How to Score More Points... (1988) at 1:40](https://youtu.be/GjBOqmpf11U?t=100) (Soccer) 12s
+
+[[Common Sources: Ninja Operation - Knight and Warrior (1987)#wheres the stuff]] 2:20
+
+[[Common Sources: Jerry Harris#Vortex EMERGENCY]] 17s
