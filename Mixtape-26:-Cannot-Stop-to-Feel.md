@@ -46,3 +46,5 @@ Contents*
 [JOKR-TV Signoff 19880529 at 1:40](https://archive.org/details/JOKRTVSignOff19880539?start=100) (same source as Indy 500, later) TBS ident 30s
 
 [How to Score More Points... (1988)](https://youtu.be/GjBOqmpf11U) "Sports... Comedy"  1:24
+
+[[Vortex#isnt red isnt real]] 1:16
