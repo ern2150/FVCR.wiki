@@ -1,6 +1,6 @@
 Title: Cannot Stop to Feel
 
-Summary: 
+Summary: _Can_ change big feelings abruptly, however.
 
 End of Service: Superseded by MM12 "Evil Is Never Invincible".
 
@@ -19,7 +19,7 @@ Date | Version | Length (min)
 20210311 | repeat | "
 20210509 | repeat | "
 
-+(pauses during Commando Ninja fighting/roommates transition)
++(pauses during Commando Ninja fighting/roommates quick transition as well as Jimmy umbrella's quick change of hert under the bridge)
 
 Contents*
 --------
