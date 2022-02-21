@@ -63,6 +63,6 @@ Contents*
 
 [[Common Sources: National#Vortex EZ Movie]] 30s
 
-[[Common Sources: Marshall Sylver#Scam Lord]] 13s
+[[Common Sources: Marshall Sylver#Vortex Scam Lord]] 13s
 
 [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
