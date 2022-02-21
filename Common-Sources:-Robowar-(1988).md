@@ -4,6 +4,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Robowar at 0:17:21](https://youtu.be/n973Nxqb5Ts?t=1041)
 
+
+### I Trust
+#### Robowar 00:31:35
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Robowar at 0:31:35](https://youtu.be/n973Nxqb5Ts?t=1895)
+
 ### End
 ### Finish me off Marphy
 #### Robowar 01:28:39
