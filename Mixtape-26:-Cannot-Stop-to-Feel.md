@@ -50,3 +50,8 @@ Contents*
 [[Vortex#isnt red isnt real]] 46s
 
 [Decline of Western Civilization (1981) at 1:08:55](https://youtu.be/j0GFOUPsv34?t=4135) 1:02
+
+[[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]] 3s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]] 1:05
+
