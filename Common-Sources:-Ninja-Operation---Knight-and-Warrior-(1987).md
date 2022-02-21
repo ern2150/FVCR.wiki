@@ -54,6 +54,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [ridin durty, leapin low](https://www.instagram.com/p/CK2M6XTBHej/) | [Ninja Operation: Knight and Warrior at 53:13](https://www.youtube.com/watch?t=3193&v=JNgfixFG6zY) | | Tattoo pervert rides on back of dirtbike to sand shack 
 
+### Calculator
+#### Silent Assassin 00:54:53
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja: Silent Assassin at 54:53](https://youtu.be/JNgfixFG6zY?t=3293)
+
 ### You're a friend
 ### Playground 
 ### Tu too
