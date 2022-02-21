@@ -23,6 +23,12 @@ Date | Version | Length (min)
 
 Contents*
 --------
-[[Vortex#FOR-BIDDEN]] 20s
+[[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 20s
 
 [[Common Sources: Thundering Ninja (1986)#I'm not afraid]] 35s
+
+[[Vortex#Original]] 25s
+
+[[Common Sources: MegaKidsTV#Vortex VIDEWO]] 11s
+
+[[Mixtape 23: Dangerous and Coldblooded#Zodiac]] thru IFD, 9 segments, 3:22
