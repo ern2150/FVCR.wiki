@@ -31,7 +31,7 @@ Contents
 
 [[Mixtape 10: Everything at Once (End of 2019)#Olympic]] thru IFD, 1:00
 
-[Kodak Video logo](https://youtu.be/v3L_D0l-o3s) 22s
+[Kodak Video logo](https://youtu.be/v3L_D0l-o3s) (also available in Roller Coaster Thrills source) 22s
 
 ###### DOMO
 [[Vortex#DOMO]] 31s
