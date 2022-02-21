@@ -86,3 +86,7 @@ Contents*
 [How to Score More Points... (1988) at 11:30](https://youtu.be/GjBOqmpf11U?t=690) Skip's Tips - "Have patience with Adobo" 10s
 
 [[Common Sources: Ninja Operation - Knight and Warrior (1987)#cop agape]] 50s
+
+[[Common Sources: Robowar (1988)#Mist Monkey Music]] 2:18
+
+[How to Score More Points... (1988) at 14:09](https://youtu.be/GjBOqmpf11U?t=850) Skip's Tips - "Watch for the P pills" 10s
