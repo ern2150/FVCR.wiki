@@ -55,3 +55,14 @@ Contents*
 
 [[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]] 1:05
 
+[[Common Sources: Asimov Robots#Vortex Man in a Robot Suit]] 11s
+
+[[Common Sources: National#Vortex THEN]] 9s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 26s
+
+[[Common Sources: National#Vortex EZ Movie]] 30s
+
+[[Common Sources: Marshall Sylver#Scam Lord]] 13s
+
+[[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
