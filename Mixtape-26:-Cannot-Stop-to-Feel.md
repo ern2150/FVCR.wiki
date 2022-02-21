@@ -114,3 +114,5 @@ Contents*
 [[Common Sources: Ninja Powerforce (1988)#Bridge emotion]] 2:00
 
 [[Common Sources: Jerry Harris#Goin crazy]] 37s
+
+[[Common Sources: Ninja Operation - Knight and Warrior (1987)#Youre a friend]] 2:08
