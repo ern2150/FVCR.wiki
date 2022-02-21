@@ -82,7 +82,7 @@ Contents:
 
 [[Common Sources: Zombie vs. Ninja (1989)#Stay in frame]] 2:02
 
-Killer threads [Swordsman II at 88:53](https://youtu.be/S_GB4lE01Gs?t=5333) 6:55
+Killer threads [Swordsman II at 88:53](https://youtu.be/WY4TdLc6vas?t=5333) 6:55
 
 [[Vortex#BERL]] 14s INTERRUPTED
 
