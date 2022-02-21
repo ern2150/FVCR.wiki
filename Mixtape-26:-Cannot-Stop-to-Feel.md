@@ -84,3 +84,5 @@ Contents*
 [[Common Sources: American Commando Ninja (1988)#Soft treatment]] 6:50
 
 [How to Score More Points... (1988) at 11:30](https://youtu.be/GjBOqmpf11U?t=690) Skip's Tips - "Have patience with Adobo" 10s
+
+[[Common Sources: Ninja Operation - Knight and Warrior (1987)#cop agape]] 50s
