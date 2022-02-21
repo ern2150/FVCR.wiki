@@ -94,3 +94,5 @@ Contents*
 [[Common Sources: Ninja Powerforce (1988)#Mai munny]] 54s
 
 (skips ahead to 54:11) 1:30
+
+[[Vortex#INDY 500]] (extends beyond the race to ads, same source as TBS above) 1:39
