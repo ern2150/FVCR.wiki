@@ -66,3 +66,7 @@ Contents*
 [[Common Sources: Marshall Sylver#Vortex Scam Lord]] 13s
 
 [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
+
+[[Common Sources: Born a Ninja (1988)#whats the matter with you then]] 1:05
+
+[How to Score More Points... (1988) at 8:20](https://youtu.be/GjBOqmpf11U?t=500) Skip's Tips - "Use your fighter's best move" 10s
