@@ -1,5 +1,7 @@
 Summary: Thunderbolts and Lady Ninja
 
+End of Service: Retired early 2021 (not explicitly absorbed by a Megamix).
+
 Broadcasts
 ----------
 Date | Version | Length (min)
