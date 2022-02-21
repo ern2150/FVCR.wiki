@@ -23,3 +23,6 @@ Date | Version | Length (min)
 
 Contents*
 --------
+[[Vortex#FOR-BIDDEN]] 20s
+
+[[Common Sources: Thundering Ninja (1986)#I'm not afraid]] 35s
