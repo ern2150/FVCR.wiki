@@ -44,3 +44,4 @@ Contents*
 [[Common Sources: Ninja Operation - Knight and Warrior (1987)#Calculator]] 1:18
 
 [JOKR-TV Signoff 19880529 at 1:40](https://archive.org/details/JOKRTVSignOff19880539?start=100) (same source as Indy 500, later) TBS ident 30s
+
