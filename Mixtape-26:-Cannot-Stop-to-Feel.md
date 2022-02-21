@@ -5,7 +5,7 @@ Broadcasts
 Date | Version | Length (min)
 --|--|--
 20200303 | new | 72?
-20200305 | repeat | 72
+20200305 | repeat+ | 72
 20200330 | archive* | 71
 20200505 | repeat | ?
 20200611 | repeat | ?
@@ -15,5 +15,5 @@ Date | Version | Length (min)
 20210311 | repeat | "
 20210509 | repeat | "
 
-Contents*
+Contents+
 --------
