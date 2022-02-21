@@ -113,4 +113,4 @@ Contents*
 
 [[Common Sources: Ninja Powerforce (1988)#Bridge emotion]] 2:00
 
-[[Common Sources: Jerry Harris#Goin crazy]] 37
+[[Common Sources: Jerry Harris#Goin crazy]] 37s
