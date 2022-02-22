@@ -90,12 +90,16 @@ Contents
 
 [[Vortex#OH]] 2s
 
+[[Common Sources: Thundering Ninja (1986)#Betrayal by buyer]] 2:44
+
+[[Common Sources: Space Sheriff Shaider (1984)#Stronger in the Strange Realm]] 2:50
+
+[[Common Sources: Rage of a Ninja (1988)#Storm the gate]] 2:30
+
+[[Vortex#10 YEARS LATER]] 3s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|  | [[Common Sources: Thundering Ninja (1986)#Betrayal by buyer]]
-| [Strange Realm strength](https://www.instagram.com/p/CKkQhKVhQj7/?igshid=1j831r6jekp0m) | [[Common Sources: Space Sheriff Shaider (1984)#Stronger in the Strange Realm]] |
-|  | [[Common Sources: Rage of a Ninja (1988)#Storm the gate]]
-| 10y l8r |
 |  | [[Common Sources: Official Exterminator 4 - Goddess Mission (1988)#Mike Scream Floats]]
 |  | [[Vortex#Seaside]]
 |  | [[Common Sources: Official Exterminator 4 - Goddess Mission (1988)#Fila Fight]]
