@@ -2,7 +2,7 @@ Title (as of 20210124): Forget about Luck
 Versions: 2020315 (New), 20200317 (Repeat), 20200423 (Archive)  
 Other Broadcasts: 20200621, 20200806, 20201110, 20210218
 
-Summary: THUNDER
+Summary: THUNDER!  Mary opens the vortex for the first time!
 
 End of Service: Superseded by MM8 "The Sword of Catastrophe".
 
