@@ -122,3 +122,8 @@ Contents*
 [[Vortex#SEASIDE]] 1:03
 
 [[Common Sources: Robowar (1988)#I Trust]] 4:11
+
+[[Vortex#OH]] 2s
+
+[[Common Sources: Ninja Operation - Knight and Warrior (1987)#cop agape]] 2s
+
