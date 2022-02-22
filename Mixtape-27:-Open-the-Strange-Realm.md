@@ -88,7 +88,7 @@ Contents*
 
 [Animal and Hawk blue/red mat, red ref at 4:02?](https://youtu.be/rp4Bri7uH80?t=1922) (Iron Man) 44s (+skips this)
 
-[[Common Sources: Orochi (1994)#Out of this world]] 7:26 (!)
+[[Common Sources: Orochi (1994)#Out of this world]] 7:26 (!) (+starts later, cuts off earlier, 5:43)
 
 [[Vortex#MY HERT]] 1:26
 
