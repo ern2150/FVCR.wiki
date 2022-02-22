@@ -172,6 +172,12 @@ exploding Rubik's cube | [Viz Video logo](https://youtu.be/fNfwaga0vWw)
 |-------------|--------------|--------------|-------|
 | [5th Channel](https://www.instagram.com/p/CKeFlu6hO6j/?igshid=yxl7dgcqmg8) | [arcade attack](https://www.youtube.com/watch?v=5cWbG4ovfzw) | ? | high pitched rapid overlapping bleeps |
 
+### Embassy
+#### Embassy Video Logo 00:00:11
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [Embassy](https://www.instagram.com/p/CKccvaGh8Iv/?igshid=1pjs2fwqiad) | [Embassy Home Entertainment video logo](https://youtu.be/1nAd07HFPbo?t=11) |
+
 ### GRANDO FAIR
 #### JONH January 1985 Commercials 00:03:32
 | Screenshots | Video Source | Music Source | Notes |
