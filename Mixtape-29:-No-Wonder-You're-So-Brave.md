@@ -27,7 +27,7 @@ Version 20200501* (Archive) Length: 01:04:43, contents:
 | [JM Chair](https://www.instagram.com/p/CKccU6bhk5n/?igshid=e366z5odmkqt) | [Johnny Mak video logo](https://youtu.be/2-zVMuj9yRU?t=19) |
 |  | [[Vortex#Chaiyo]]
 |  | [[Vortex#atlas]]
-| [Embassy](https://www.instagram.com/p/CKccvaGh8Iv/?igshid=1pjs2fwqiad) | [Embassy Home Entertainment video logo](https://youtu.be/1nAd07HFPbo?t=11) |
+|  | [[Vortex#Embassy]]
 |  | [[Vortex#Hollywood Electric]] |
 |  | [[Vortex#5th Channel]] |
 | [Owwoooooo](https://www.instagram.com/p/CKcc67BBx6U/?igshid=dh8nx2kbi2i9) | [Caution video logo](https://www.youtube.com/watch?v=5jIHPATiziY) |
