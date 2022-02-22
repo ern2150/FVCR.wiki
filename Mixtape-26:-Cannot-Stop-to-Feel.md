@@ -134,3 +134,9 @@ Contents*
 [[Common Sources: Thundering Ninja (1986)#jij hier]] 1:30
 
 [[Common Sources: Ninja USA (1985)#Bridge too far]] (starts early out of focus) 20s
+
+[[Common Sources: Ninja Masters of Death (1985)#I'm not afraid of anyone]] 1:28
+
+[[Common Sources: Robowar (1988)#Scream at boat]] 5:53
+
+[[Vortex#BERL]] 47s
