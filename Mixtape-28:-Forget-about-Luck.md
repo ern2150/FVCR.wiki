@@ -1,12 +1,15 @@
 Title (as of 20210124): Forget about Luck  
-Versions: 2020315 (New), 20200423 (Archive), 20200621 (Repeat)  
-Other Broadcasts: 20200806, 20201110
+Versions: 2020315 (New), 20200317 (Repeat), 20200423 (Archive)  
+Other Broadcasts: 20200621, 20200806, 20201110, 20210218
 
 Summary: THUNDER
 
 End of Service: Superseded by MM8 "The Sword of Catastrophe".
 
-Version 20200423 (Archive) Length: 01:08:50, contents:
+Version 20200423 (Archive) Length: 01:08:50.
+
+Contents
+--------
 
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
