@@ -38,19 +38,7 @@ Contents*
 
 [[Common Sources: Space Sheriff Shaider (1984)#Open the Strange Realm]] 21s TITLE DROP
 
-[[Vortex#2YL8RHK]] 3s
-
-[[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]] 1:05
-
-[[Common Sources: Asimov Robots#Vortex Man in a robot suit]] 11s
-
-[[Common Sources: National#Vortex THEN]] 9s
-
-[[Common Sources: Ninja Terminator (1985)#Vortex Let's find out]] 24s
-
-[[Common Sources: National#Vortex EZ Movie]] 29s
-
-[[Common Sources: Marshall Sylver#Vortex Scam Lord]] 12s
+[[Mixtape 26: Cannot Stop to Feel#TWO YEARS LATER]] thru Scam Lord, 7 segments, 2:34
 
 [[Common Sources: Orochi (1994)#Vortex Chikara]] 20s
 
