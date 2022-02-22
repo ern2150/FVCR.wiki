@@ -34,7 +34,7 @@ Contents*
 
 [[Common Sources: Space Sheriff Shaider (1984)#Credits]] 1:19
 
-VHD fair? 55s [screenshots](https://www.instagram.com/p/CVi1oOzP9w8/)
+[[Common Sources: National#Stonks]] 55s 
 
 [[Common Sources: Space Sheriff Shaider (1984)#Open the Strange Realm]] 21s TITLE DROP
 
