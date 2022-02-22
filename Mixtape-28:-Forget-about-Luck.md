@@ -50,10 +50,13 @@ Contents
 
 [[Common Sources: Ninja Strike Force (1988)#Vortex SWOLEDON]] 30s
 
+[[Common Sources: Thunder Kids 2 - Wonderful Mission (1990)#Tiny ninja]] 2:44
+
+[[Common Sources: Ninja Strike Force (1988)#Balloons for Mickey]] 2:10
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|  | [[Common Sources: Thunder Kids 2 - Wonderful Mission (1990)#Tiny ninja]]
-|  | [[Common Sources: Ninja Strike Force (1988)#Balloons for Mickey]]
+|  | 
 | [T](https://www.instagram.com/p/CKfcKUyhM3N/?igshid=yg72l0cix6r2)[O](https://www.instagram.com/p/CKfcTRUhQNs/?igshid=cwxlja1vil1c) [P Mission](https://www.instagram.com/p/CKfc1-0BJ4Y/?igshid=1izqfc4fmsg0d) | [Top Mission til 1:46](https://youtu.be/2xacHh7r4og) |
 |  | [[Common Sources: Thunder of Gigantic Serpent (1988)#Finish him off]]
 |  | [[Common Sources: Ninja Knight Thunder Fox (1990)#Forget about Luck]]
