@@ -10,26 +10,16 @@ Version 20200423 (Archive) Length: 01:08:50.
 
 Contents
 --------
+[[Common Sources: Toshiba#Vortex Mary]] 1:00
+
+[[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 23s
+
+[[Common Sources: Madballs#Vortex Lawn Ornaments]] 35s
+
+[[Mixtape 26: Cannot Stop to Feel#Original]] thru atlas, 14 segments, 5:05
 
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|  | [[Common Sources: Toshiba#Vortex Mary]] |
-|  | [[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 
-|  | [[Common Sources: Madballs#Vortex Lawn Ornaments]]
-|  | [[Vortex#Original]] 
-|  | [[Common Sources: MegaKidsTV#Vortex VIDEWO]]
-|  | [[Vortex#Zodiac]] 
-|  | [[Vortex#Samwon]] 
-|  | [[Vortex#ARPA]] 
-|  | [[Common Sources: Golden Harvest#Vortex Big G]]
-|  | [[Vortex#Bhanu]]
-|  | [[Vortex#Olympic]]
-|  | [[Common Sources: Ocean Shores#Vortex GONG SHIN]]
-|  | [[Common Sources: Ocean Shores#Vortex Ocean Wave]]
-|  | [[Vortex#IFD]]
-| [JM Chair](https://www.instagram.com/p/CKccU6bhk5n/?igshid=e366z5odmkqt) | [Johnny Mak video logo](https://youtu.be/2-zVMuj9yRU?t=19) |
-|  | [[Vortex#Chaiyo]]
-|  | [[Vortex#atlas]]
 | [Embassy](https://www.instagram.com/p/CKccvaGh8Iv/?igshid=1pjs2fwqiad) | [Embassy Home Entertainment video logo](https://youtu.be/1nAd07HFPbo?t=11) |
 |  | [[Vortex#Hollywood Electric]] |
 |  | [[Vortex#5th Channel]] |
