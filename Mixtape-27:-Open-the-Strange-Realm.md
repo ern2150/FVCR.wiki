@@ -16,7 +16,7 @@ Date | Version | Length (min)
 20200719 | repeat | 72
 20201004 | repeat | "
 20201222 | repeat | "
-20210425 | update | 59
+20210425 | update+ | 59
 
 Contents*
 --------
@@ -52,7 +52,7 @@ Contents*
 
 [Slim Suit](https://www.youtube.com/watch?v=Pij33oHFyT0) 1:21
 
-[Vindicator at 1:20:37](https://youtu.be/KwGH1KIErG4?t=4837) 3:54 "Karl"
+[Vindicator at 1:20:37](https://youtu.be/KwGH1KIErG4?t=4837) "Karl" 3:54 
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 20s
 
@@ -60,17 +60,17 @@ Contents*
 
 [[Vortex#Seaside]] 1:10
 
-[[Common Sources: Orochi (1994)#Hot tub]] 22s
+[[Common Sources: Orochi (1994)#Hot tub]] 22s? (+2:32)
 
-[superBeta at 25s](https://youtu.be/M-YHVk7FWFE?t=25) 41s 
+[superBeta at 25s](https://youtu.be/M-YHVk7FWFE?t=25) 41s (+10s)
 
-[Last Dinosaur at 40:17](https://archive.org/details/TheLastDinosaur_201701?start=2417) 4:11 "the GUN is JAMMED" 
+[Last Dinosaur at 40:17](https://archive.org/details/TheLastDinosaur_201701?start=2417) "the GUN is JAMMED" 4:11 
 
-[[Common Sources: Space Sheriff Shaider (1984)#Stop Stoning Dog]] 13s
+[[Common Sources: Space Sheriff Shaider (1984)#Stop Stoning Dog]] 13s (+40s)
 
-[War of the Robots at 11:29](https://youtu.be/CSYJlSVFIxI?t=689) 45s 
+[War of the Robots at 11:29](https://youtu.be/CSYJlSVFIxI?t=689) 45s (+50s)
 
-[[Common Sources: Space Sheriff Shaider (1984)#Peto Peto]] 2:04
+[[Common Sources: Space Sheriff Shaider (1984)#Peto Peto]] 2:04 
 
 [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#It's RAD]] 1:32 
 
@@ -78,15 +78,15 @@ Contents*
 
 [[Common Sources: Space Sheriff Shaider (1984)#Moon dance]] 41s DOOT begins
 
-[[Common Sources: Orochi (1994)#Castle collapse]] 4:39
+[[Common Sources: Orochi (1994)#Castle collapse]] 4:39 (+skips this)
 
-[War of the Robots at 1:38:00](https://youtu.be/CSYJlSVFIxI?t=5880) 2:06 "When I think of all that's happened..."
+[War of the Robots at 1:38:00](https://youtu.be/CSYJlSVFIxI?t=5880) 2:06 "When I think of all that's happened..." (+39s)
 
-[[Common Sources: Space Sheriff Shaider (1984)#DOOT]] 41s DOOT continues
+[[Common Sources: Space Sheriff Shaider (1984)#DOOT]] 41s DOOT continues (+2:50)
 
-[American Commando 4 - Dressed to Fire at 1:21:13](https://youtu.be/QcvSROB-7YE?t=4873) 3:31 
+[American Commando 4 - Dressed to Fire at 1:21:13](https://youtu.be/QcvSROB-7YE?t=4873) 3:31 (+skips this)
 
-[Animal and Hawk blue/red mat, red ref at 4:02?](https://youtu.be/rp4Bri7uH80?t=1922) 44s (Iron Man) 
+[Animal and Hawk blue/red mat, red ref at 4:02?](https://youtu.be/rp4Bri7uH80?t=1922) (Iron Man) 44s (+skips this)
 
 [[Common Sources: Orochi (1994)#Out of this world]] 7:26 (!)
 
