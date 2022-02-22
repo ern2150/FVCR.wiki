@@ -37,6 +37,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [gesture at product](https://www.instagram.com/p/CYmUPmoJ5ri/) | [National VHD vol 1](https://www.youtube.com/watch?v=tx7zqAb3lJ0)
 
+### Stonks
+#### National VHD Vol 1 00:02:18
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[screenshots](https://www.instagram.com/p/CVi1oOzP9w8/) | [National VHD vol 1 at 2:18](https://youtu.be/tx7zqAb3lJ0?t=138)
+
+
 ### Panasonic J23 Karaoke
 
 ### Hallelujah
