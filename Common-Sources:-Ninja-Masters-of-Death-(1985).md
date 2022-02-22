@@ -6,6 +6,14 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ninja Masters of Death at 5:15](https://youtu.be/MjG8GybZaaM?t=315)
 
+
+### I'm not afraid of anyone
+### We're retreating now
+#### Ninja Masters of Death 00:20:26
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja Masters of Death at 20:26](https://youtu.be/MjG8GybZaaM?t=1226)
+
 ### Yellow v Purple
 #### Ninja Masters of Death 00:27:13
 Screenshot | Video Source | Music Source(s) | Notes
