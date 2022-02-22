@@ -2,7 +2,7 @@ Title (as of 20210124): Forget about Luck
 Versions: 2020315 (New), 20200317 (Repeat), 20200423 (Archive)  
 Other Broadcasts: 20200621, 20200806, 20201110, 20210218
 
-Summary: THUNDER!  Mary opens the vortex for the first time!
+Summary: THUNDER!  Mary opens the vortex for the first time!  Several new long-running additions to the Vortex, including TWE!
 
 End of Service: Superseded by MM8 "The Sword of Catastrophe".
 
@@ -20,28 +20,38 @@ Contents
 
 [[Vortex#Embassy]] 6s
 
+[[Vortex#Hollywood Electric]] 10s
+
+[[Vortex#5th Channel]] 10s
+
+[[Vortex#Caution]] 11s
+
+[[Vortex#A B Collection]] 44s
+
+[[Vortex#TWE]] 9s
+
+[[Vortex#EMOTION]] 19s
+
+[[Mixtape 26: Cannot Stop to Feel#TWO YEARS LATER]] thru EZ Movie, 6 segments, 2:21
+
+[[Common Sources: National#Vortex National Grid]]
+
+[[Common Sources: Marshall Sylver#Vortex Scam Lord]] 13s
+
+[[Common Sources: Orochi (1994)#Vortex Chikara]] 20s
+
+[[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
+
+[[Vortex#10 YEARS LATER]] 3s
+
+[[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 32s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]] 3s
+
+[[Common Sources: Ninja Strike Force (1988)#Vortex SWOLEDON]] 1:02
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|  | [[Vortex#Hollywood Electric]] |
-|  | [[Vortex#5th Channel]] |
-| [Owwoooooo](https://www.instagram.com/p/CKcc67BBx6U/?igshid=dh8nx2kbi2i9) | [Caution video logo](https://www.youtube.com/watch?v=5jIHPATiziY) |
-|  | [[Vortex#A B Collection]]
-|  | [[Vortex#TWE]]
-|  | [[Vortex#EMOTION]]
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]]
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]]
-| [Man in a Robot Suit?](https://www.instagram.com/p/CKcei9RBvIo/?igshid=1vszp5cyg3akl) | [Asimov’s Robots VHS commercial](https://youtu.be/z6r5o8csocE) |
-|  | [[Common Sources: National#Vortex THEN]]
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
-|  | [[Common Sources: National#Vortex EZ Movie]]
-|  | [[Common Sources: National#Vortex National Grid]]
-|  | [[Common Sources: Marshall Sylver#Vortex Scam Lord]]
-|  | [[Common Sources: Orochi (1994)#Vortex Chikara]] |
-|  | [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]]
-|  | [[Common Sources: Ninja Squad (1986)#Vortex 10 YEARS LATER]]
-|  | [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]]
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]]
-|  | [[Common Sources: Ninja Strike Force (1988)#Vortex SWOLEDON]]
 |  | [[Common Sources: Thunder Kids 2 - Wonderful Mission (1990)#Tiny ninja]]
 |  | [[Common Sources: Ninja Strike Force (1988)#Balloons for Mickey]]
 | [T](https://www.instagram.com/p/CKfcKUyhM3N/?igshid=yg72l0cix6r2)[O](https://www.instagram.com/p/CKfcTRUhQNs/?igshid=cwxlja1vil1c) [P Mission](https://www.instagram.com/p/CKfc1-0BJ4Y/?igshid=1izqfc4fmsg0d) | [Top Mission til 1:46](https://youtu.be/2xacHh7r4og) |
