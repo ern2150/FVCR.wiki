@@ -4,7 +4,7 @@ Versions: 20191229 (New), 20200102 (Archive), 20200310 (Repeat)
 
 Other Broadcasts: 20200121, 20200407, 20200507, 20200623, 20200804, 20201201
 
-Summary: Goblins, Goku, Guns, and g..Just shoot this Guy
+Summary: Goblins, Goku, Guns, and g..Just shoot this Guy!  Mary's story plays throughout this tape.
 
 End of Service: Superseded by MM4 "I'm Glad to See You're Prepared to Die"
 
