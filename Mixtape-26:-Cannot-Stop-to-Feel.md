@@ -130,3 +130,5 @@ Contents*
 [[Common Sources: Himitsu Sentai Gorenger (1975)#Daita]] 1:00
 
 [[Vortex#SEGATA]] 9s
+
+[[Common Sources: Thundering Ninja (1986)#jij hier]] 1:30
