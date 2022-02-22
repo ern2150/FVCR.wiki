@@ -4,7 +4,7 @@ Other Broadcasts: 20200621, 20200806, 20201110, 20210218
 
 Summary: THUNDER!  Mary opens the vortex for the first time!  Several new long-running additions to the Vortex, including TWE!
 
-End of Service: Superseded by MM8 "The Sword of Catastrophe".
+End of Service: Superseded by MM8 "The Sword of Catastrophe", whose title comes from a clip on this mixtape!
 
 Version 20200423 (Archive) Length: 01:08:50.
 
@@ -64,11 +64,14 @@ Contents
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 35s
 
+[[Common Sources: Ninja Strike Force (1988)#Credits]] (continues through the sword of catastrophe) 3:20
+
+[Thunder Kids 3: Hunt for the Devil Boxer at 69:44](https://youtu.be/dfN7ABB16zY?t=4184) screenshots: [Canadian Gi](https://www.instagram.com/p/CKkFyb2hLHn/?igshid=1qbt6jpyswgj7) vs [Pink Ninja](https://www.instagram.com/p/CKkF8-vhW-6/?igshid=15wbvlgxa2yj) 3:00
+
+(skips backward to 23:54) screenshots: [Yellow tracksuit vs Red Ninjas](https://www.instagram.com/p/CKkGSW5Bf4T/?igshid=1wii3spoxpa88) 2:32
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|  | [[Common Sources: Ninja Strike Force (1988)#Credits]]
-| [Canadian Gi](https://www.instagram.com/p/CKkFyb2hLHn/?igshid=1qbt6jpyswgj7) vs [Pink Ninja](https://www.instagram.com/p/CKkF8-vhW-6/?igshid=15wbvlgxa2yj) | [Thunder Kids 3: Hunt for the Devil Boxer at 69:44](https://youtu.be/dfN7ABB16zY?t=4184) |
-| [Yellow tracksuit vs Red Ninjas](https://www.instagram.com/p/CKkGSW5Bf4T/?igshid=1wii3spoxpa88) | [Thunder Kids 3: Hunt for the Devil Boxer at 23:54](https://youtu.be/dfN7ABB16zY?t=1434) |
 | [Alphonse and partner in the grasslands](https://www.instagram.com/p/CKkGo1SB-jK/?igshid=1t88opne2lqw7) | [Top Mission at 34:25](https://youtu.be/2xacHh7r4og?t=2065) |
 | [Projector room review](https://www.instagram.com/p/CKKxOZzB2Ro) | ? | ? | Cut off before she speaks unlike [Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751476906) |
 | [Not Catman Grandpa](https://www.instagram.com/p/CKkHgwTBhCK/?igshid=10l2wtrvwh3f7) and [Grandson fend off Ninja](https://www.instagram.com/p/CKkHsRMhLh_/?igshid=1462z724o2obt) | [Thunder Kids Golden Adventure at 2:28](https://youtu.be/Z4xIVGsImNw?t=148) |
