@@ -60,10 +60,12 @@ Contents
 
 [[Common Sources: Ninja Knight Thunder Fox (1990)#Forget about Luck]] TITLE DROP 1:03
 
+[Thunder Kids Golden Adventure at 25:11](https://youtu.be/Z4xIVGsImNw?t=1511) / [Yellow Magic Orchestra - La femme Chinoise](https://www.youtube.com/watch?v=dKW6eqlPcBY&list=PLJtR8g5T43rswvQtnj7YwHNckhZT8oMXc&index=364) screenshots: [Delicious](https://www.instagram.com/p/CKfegpZBnli/?igshid=1cvuz7s4ehmmg) [Buns](https://www.instagram.com/p/CKfeoclB_0i/?igshid=1fnnnda2vba2g) 1:30
+
+[[Common Sources: Jerry Harris#Vortex EMERGENCY]] 35s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Delicious](https://www.instagram.com/p/CKfegpZBnli/?igshid=1cvuz7s4ehmmg) [Buns](https://www.instagram.com/p/CKfeoclB_0i/?igshid=1fnnnda2vba2g) | [Thunder Kids Golden Adventure at 25:11](https://youtu.be/Z4xIVGsImNw?t=1511) | [Yellow Magic Orchestra - La femme Chinoise](https://www.youtube.com/watch?v=dKW6eqlPcBY&list=PLJtR8g5T43rswvQtnj7YwHNckhZT8oMXc&index=364) |
-| [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 |  | [[Common Sources: Ninja Strike Force (1988)#Credits]]
 | [Canadian Gi](https://www.instagram.com/p/CKkFyb2hLHn/?igshid=1qbt6jpyswgj7) vs [Pink Ninja](https://www.instagram.com/p/CKkF8-vhW-6/?igshid=15wbvlgxa2yj) | [Thunder Kids 3: Hunt for the Devil Boxer at 69:44](https://youtu.be/dfN7ABB16zY?t=4184) |
 | [Yellow tracksuit vs Red Ninjas](https://www.instagram.com/p/CKkGSW5Bf4T/?igshid=1wii3spoxpa88) | [Thunder Kids 3: Hunt for the Devil Boxer at 23:54](https://youtu.be/dfN7ABB16zY?t=1434) |
