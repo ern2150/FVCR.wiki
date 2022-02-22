@@ -4,7 +4,7 @@ AKA Ninja Project Daredevils
 #### Ninja Masters of Death 00:05:15
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Ninja Masters of Death at 5:15](https://youtu.be/MjG8GybZaaM?t=315)
+|  | [Ninja Masters of Death at 5:15](https://youtu.be/MjG8GybZaaM?t=315) | | "Andy Poehler" smiles creepily at Danny Raisebeck's economic problems
 
 
 ### I'm not afraid of anyone
