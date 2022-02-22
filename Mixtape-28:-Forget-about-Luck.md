@@ -98,9 +98,10 @@ Contents
 
 [[Vortex#10 YEARS LATER]] 3s
 
-| Screenshots | Video Source | Music Source | Notes |
-|-------------|--------------|--------------|-------|
-|  | [[Common Sources: Official Exterminator 4 - Goddess Mission (1988)#Mike Scream Floats]]
-|  | [[Vortex#Seaside]]
-|  | [[Common Sources: Official Exterminator 4 - Goddess Mission (1988)#Fila Fight]]
-| | [[Vortex#BERL]] |
+[[Common Sources: Official Exterminator 4 - Goddess Mission (1988)#Mike Scream Floats]] 5:30
+
+[[Vortex#Seaside]] 1:00
+
+[[Common Sources: Official Exterminator 4 - Goddess Mission (1988)#Fila Fight]] 2:10
+
+[[Vortex#BERL]] 47s
