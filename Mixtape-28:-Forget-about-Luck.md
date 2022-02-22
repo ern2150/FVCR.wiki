@@ -34,7 +34,7 @@ Contents
 
 [[Mixtape 26: Cannot Stop to Feel#TWO YEARS LATER]] thru EZ Movie, 6 segments, 2:21
 
-[[Common Sources: National#Vortex National Grid]]
+[[Common Sources: National#Vortex National Grid]] 5s
 
 [[Common Sources: Marshall Sylver#Vortex Scam Lord]] 13s
 
@@ -48,7 +48,7 @@ Contents
 
 [[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]] 3s
 
-[[Common Sources: Ninja Strike Force (1988)#Vortex SWOLEDON]] 1:02
+[[Common Sources: Ninja Strike Force (1988)#Vortex SWOLEDON]] 30s
 
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
