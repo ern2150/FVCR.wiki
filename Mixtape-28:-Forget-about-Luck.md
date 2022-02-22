@@ -84,11 +84,14 @@ Contents
 
 [[Vortex#INDY 500]] 30s
 
+[Thunder Kids 3 at 1:12:49](https://youtu.be/dfN7ABB16zY?t=4369) screenshots: [Hert plate Satanist vs Canadian Gi](https://www.instagram.com/p/CKkJTHKhqni/?igshid=i2zodzs6915v) 2:30
+
+[Thunder Kids Golden Adventure at 20:24](https://youtu.be/Z4xIVGsImNw?t=1224) screenshots: [Bun Bois Beat Butt (but flee females)](https://www.instagram.com/p/CKkJ9AKhRbv/?igshid=kmah3bmf9tgk) 1:53
+
+[[Vortex#OH]] 2s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Hert plate Satanist vs Canadian Gi](https://www.instagram.com/p/CKkJTHKhqni/?igshid=i2zodzs6915v) | [Thunder Kids 3 at end](https://youtu.be/dfN7ABB16zY?t=4369) |
-| [Bun Bois Beat Butt (but flee females)](https://www.instagram.com/p/CKkJ9AKhRbv/?igshid=kmah3bmf9tgk) | [Thunder Kids Golden Adventure at 20:24](https://youtu.be/Z4xIVGsImNw?t=1224) |
-| [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [reacts](https://youtu.be/0wuMrjnLMdE?t=6) | ibid | Y'know from the billiards thing earlier |
 |  | [[Common Sources: Thundering Ninja (1986)#Betrayal by buyer]]
 | [Strange Realm strength](https://www.instagram.com/p/CKkQhKVhQj7/?igshid=1j831r6jekp0m) | [[Common Sources: Space Sheriff Shaider (1984)#Stronger in the Strange Realm]] |
 |  | [[Common Sources: Rage of a Ninja (1988)#Storm the gate]]
