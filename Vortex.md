@@ -23,6 +23,12 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 |-------------|--------------|--------------|-------|
 | [Hi Fi Video](https://www.instagram.com/p/CKzowkwBphf/) | (video link since taken down) | [Thus Spoke Zarathustra](https://youtu.be/WufKsOhkTL8?t=57) | WOO |
 
+### SEGATA
+#### Sega Bomberman ad 00:00:00
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Segata Sanshiro Soccer Sega Saturn ad](https://youtu.be/otXeC5Fstzo)
+
 ### Samwon
 #### Samwon Video Logo 00:00:52
 | Screenshots | Video Source | Music Source | Notes |
