@@ -1,5 +1,8 @@
+Title: Open the Strange Realm
+
 Summary: Shaider, Orochi, Boiler Suits, BIRTH OF MADBALLS WARNING!
 
+End of Service: Retired mid 2021 (not explicitly absorbed by a Megamix).
 Broadcasts
 ----------
 Date | Version | Length (min)
