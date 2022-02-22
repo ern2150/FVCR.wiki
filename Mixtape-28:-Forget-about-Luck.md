@@ -74,13 +74,18 @@ Contents
 
 [[Vortex#PROJECTOR]] 15s
 
+[Thunder Kids Golden Adventure at 2:28](https://youtu.be/Z4xIVGsImNw?t=148) screenshots: [Not Catman Grandpa](https://www.instagram.com/p/CKkHgwTBhCK/?igshid=10l2wtrvwh3f7) and [Grandson fend off Ninja](https://www.instagram.com/p/CKkHsRMhLh_/?igshid=1462z724o2obt) 3:40
+
+[[Common Sources: Thunder of Gigantic Serpent (1988)#Mosler vs small crowd]] 1:15
+
+[[Common Sources: Thunder Kids 2 - Wonderful Mission (1990)#Teleportation]] 2:50
+
+[[Common Sources: Ninja Strike Force (1988)#Gordon recovers sword]] 3:55
+
+[[Vortex#INDY 500]] 30s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Not Catman Grandpa](https://www.instagram.com/p/CKkHgwTBhCK/?igshid=10l2wtrvwh3f7) and [Grandson fend off Ninja](https://www.instagram.com/p/CKkHsRMhLh_/?igshid=1462z724o2obt) | [Thunder Kids Golden Adventure at 2:28](https://youtu.be/Z4xIVGsImNw?t=148) |
-|  | [[Common Sources: Thunder of Gigantic Serpent (1988)#Mosler vs small crowd]]
-|  | [[Common Sources: Thunder Kids 2 - Wonderful Mission (1990)#Teleportation]]
-|  | [[Common Sources: Ninja Strike Force (1988)#Gordon recovers sword]]
-|  | [[Vortex#INDY 500]]
 | [Hert plate Satanist vs Canadian Gi](https://www.instagram.com/p/CKkJTHKhqni/?igshid=i2zodzs6915v) | [Thunder Kids 3 at end](https://youtu.be/dfN7ABB16zY?t=4369) |
 | [Bun Bois Beat Butt (but flee females)](https://www.instagram.com/p/CKkJ9AKhRbv/?igshid=kmah3bmf9tgk) | [Thunder Kids Golden Adventure at 20:24](https://youtu.be/Z4xIVGsImNw?t=1224) |
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [reacts](https://youtu.be/0wuMrjnLMdE?t=6) | ibid | Y'know from the billiards thing earlier |
