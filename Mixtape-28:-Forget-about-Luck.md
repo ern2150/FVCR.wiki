@@ -70,10 +70,12 @@ Contents
 
 (skips backward to 23:54) screenshots: [Yellow tracksuit vs Red Ninjas](https://www.instagram.com/p/CKkGSW5Bf4T/?igshid=1wii3spoxpa88) 2:32
 
+[Top Mission at 34:25](https://youtu.be/2xacHh7r4og?t=2065) screenshots: [Alphonse and partner in the grasslands](https://www.instagram.com/p/CKkGo1SB-jK/?igshid=1t88opne2lqw7) 30s
+
+[[Vortex#PROJECTOR]] 15s
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Alphonse and partner in the grasslands](https://www.instagram.com/p/CKkGo1SB-jK/?igshid=1t88opne2lqw7) | [Top Mission at 34:25](https://youtu.be/2xacHh7r4og?t=2065) |
-| [Projector room review](https://www.instagram.com/p/CKKxOZzB2Ro) | ? | ? | Cut off before she speaks unlike [Mixtape 10](https://github.com/ern2150/FVCR/issues/4#issuecomment-751476906) |
 | [Not Catman Grandpa](https://www.instagram.com/p/CKkHgwTBhCK/?igshid=10l2wtrvwh3f7) and [Grandson fend off Ninja](https://www.instagram.com/p/CKkHsRMhLh_/?igshid=1462z724o2obt) | [Thunder Kids Golden Adventure at 2:28](https://youtu.be/Z4xIVGsImNw?t=148) |
 |  | [[Common Sources: Thunder of Gigantic Serpent (1988)#Mosler vs small crowd]]
 |  | [[Common Sources: Thunder Kids 2 - Wonderful Mission (1990)#Teleportation]]
