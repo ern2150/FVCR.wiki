@@ -26,7 +26,7 @@ Contents
 
 [Carranger Sausage 1996 ad](https://youtu.be/JbYZXn-id7o) 13s
 
-[Segata Sanshiro Soccer Sega Saturn ad](https://youtu.be/otXeC5Fstzo) 29s
+[[Vortex#SEGATA]] 29s
 
 [[Common Sources: Himitsu Sentai Gorenger (1975)#Black Cross]] 57s
 
