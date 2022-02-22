@@ -127,3 +127,6 @@ Contents*
 
 [[Common Sources: Ninja Operation - Knight and Warrior (1987)#cop agape]] 2s
 
+[[Common Sources: Himitsu Sentai Gorenger (1975)#Daita]] 1:00
+
+[[Vortex#SEGATA]] 9s
