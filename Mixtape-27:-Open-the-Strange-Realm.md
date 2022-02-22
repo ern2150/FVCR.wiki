@@ -24,43 +24,13 @@ Contents*
 
 [[Common Sources: Madballs#Vortex Lawn Ornaments]] 35s
 
-[[Vortex#Original]] 24s
-
-[[Common Sources: MegaKidsTV#Vortex VIDEWO]] 11s
-
-[[Vortex#Zodiac]] 49s
-
-[[Vortex#Samwon]] 24s
-
-[[Vortex#ARPA]] 20s
-
-[[Common Sources: Golden Harvest#Vortex Big G]] 17s
-
-[[Vortex#Bhanu]] 19s
-
-[[Vortex#Olympic]] 10s
-
-[[Common Sources: Ocean Shores#Vortex Gong Shin]] 4s
-
-[[Common Sources: Ocean Shores#Vortex Ocean Wave]] 31s
-
-[[Vortex#IFD]] 19s
-
-[[Vortex#JM Chair]] 20s
-
-[[Vortex#Chaiyo]] 31s
-
-[[Vortex#Atlas]] 17s
+[[Mixtape 26: Cannot Stop to Feel#Original]] thru atlas, 14 segments, 5:05
 
 [[Vortex#Hollywood Electric]] 10s
 
 [[Vortex#5th Channel]] 10s
 
-[[Vortex#Caution]] 11s
-
-[[Vortex#A B Collection]] 44s
-
-[[Vortex#EMOTION]] 19s
+[[Mixtape 16: Surprised You're Still Alive#Caution]] thru EMOTION, 1:17
 
 [[Common Sources: Space Sheriff Shaider (1984)#Credits]] 1:19
 
