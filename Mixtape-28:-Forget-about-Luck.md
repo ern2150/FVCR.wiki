@@ -4,6 +4,8 @@ Other Broadcasts: 20200806, 20201110
 
 Summary: THUNDER
 
+End of Service: Superseded by MM8 "The Sword of Catastrophe".
+
 Version 20200423 (Archive) Length: 01:08:50, contents:
 
 | Screenshots | Video Source | Music Source | Notes |
