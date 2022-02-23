@@ -10,33 +10,10 @@ Version *updated 20200512 (Archive) Length: 01:04:43.
 
 Contents
 --------
+[[Mixtape 28: Forget about Luck#Opening]] thru EMOTION, 24 segments, 9:02 
 
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|  | [[Common Sources: Toshiba#Vortex Mary]] |
-|  | [[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 
-|  | [[Common Sources: Madballs#Vortex Lawn Ornaments]]
-|  | [[Vortex#Original]] 
-|  | [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 
-|  | [[Vortex#Zodiac]] 
-|  | [[Vortex#Samwon]] 
-|  | [[Vortex#ARPA]] 
-|  | [[Common Sources: Golden Harvest#Vortex Big G]]
-|  | [[Vortex#Bhanu]]
-|  | [[Vortex#Olympic]]
-|  | [[Common Sources: Ocean Shores#Vortex GONG SHIN]]
-|  | [[Common Sources: Ocean Shores#Vortex Ocean Wave]]
-|  | [[Vortex#IFD]]
-| [JM Chair](https://www.instagram.com/p/CKccU6bhk5n/?igshid=e366z5odmkqt) | [Johnny Mak video logo](https://youtu.be/2-zVMuj9yRU?t=19) |
-|  | [[Vortex#Chaiyo]]
-|  | [[Vortex#atlas]]
-|  | [[Vortex#Embassy]]
-|  | [[Vortex#Hollywood Electric]] |
-|  | [[Vortex#5th Channel]] |
-| [Owwoooooo](https://www.instagram.com/p/CKcc67BBx6U/?igshid=dh8nx2kbi2i9) | [Caution video logo](https://www.youtube.com/watch?v=5jIHPATiziY) |
-|  | [[Vortex#A B Collection]]
-|  | [[Vortex#TWE]]
-|  | [[Vortex#EMOTION]]
 Brews and Satellite Views | [Terrorvision at 6:55](https://youtu.be/F_5TUg9GOCo?t=415)
 Open the Strange Realm | [[Common Sources: Space Sheriff Shaider (1984)#Vortex Open the Strange Realm]]
 Terror from above | [Terrorvision at 7:34](https://youtu.be/F_5TUg9GOCo?t=454)
