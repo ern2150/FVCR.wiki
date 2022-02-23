@@ -60,13 +60,13 @@ Contents
 
 [[Vortex#POP]] 1:43
 
-[[Common Sources: The Last Dinosaur (1977)#Triceratops]]
+[[Common Sources: The Last Dinosaur (1977)#Triceratops]] 1:58
 
-[[Common Sources: Space Sheriff Shaider (1984)#Yoko]]
+[[Common Sources: Space Sheriff Shaider (1984)#Yoko]] 1:14
 
-[[Common Sources: Ninja American Warrior (1987)#Target practice]]
+[[Common Sources: Ninja American Warrior (1987)#Target practice]] 45s
 
-[[Vortex#OH]]
+[[Vortex#OH]] 2s
 
 [[Common Sources: Ninja American Warrior (1987)#White Ninja v guards]]
 
