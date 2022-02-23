@@ -68,17 +68,17 @@ Contents
 
 [[Vortex#OH]] 2s
 
-[[Common Sources: Ninja American Warrior (1987)#White Ninja v guards]]
+[[Common Sources: Ninja American Warrior (1987)#White Ninja v guards]] 1:40
 
-[[Common Sources: Ninja Champion (1986)#Bridge semaphore]]
+[[Common Sources: Ninja Champion (1986)#Bridge semaphore]] 1:50
 
-[[Common Sources: Ninja Masters of Death (1985)#Shiatsu]]
+[[Common Sources: Ninja Masters of Death (1985)#Shiatsu]] 1:10
 
-[[Common Sources: Ninja Squad (1986)#Everyone starts shooting]]
+[[Common Sources: Ninja Squad (1986)#Everyone starts shooting]] 1:50
 
-[[Common Sources: Ninja Operation - Knight and Warrior (1987)#them fuckin cars man]]
+[[Common Sources: Ninja Operation - Knight and Warrior (1987)#them fuckin cars man]] 55s
 
-[[Common Sources: Ninja vs Ninja (1987)#Roof fight]]
+[[Common Sources: Ninja vs Ninja (1987)#Roof fight]] 4:00
 
 [[Common Sources: Wolfen Ninja (1982)#NO WONDER YOURE SO BRAVE]] TITLE DROP
 
