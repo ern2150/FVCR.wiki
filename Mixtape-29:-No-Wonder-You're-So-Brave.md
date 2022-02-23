@@ -33,7 +33,7 @@ Contents
 |  | [[Common Sources: Bionic Ninja (1985)#Sidewalk shakedown]]
 |  | [[Common Sources: Ninja vs Ninja (1987)#Late credits]]
 |  | [[Common Sources: Ninja in the Killing Field (1984)#Frog]]
-See the world through Amber glasses | [Silver Dragon Ninja at 36:54](https://youtu.be/sEk_X9wotqM?t=2214) | "My boss doesn't like nosey guys"
+|  | [[Common Sources: Silver Dragon Ninja (1986)#Nosey guys]]
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
 |  | [[Common Sources: Ninja Showdown (1986)#Purple ninjas spot Gordon]]
 Sheriff on the Beach | [[Common Sources: Space Sheriff Shaider (1984)#Sheriff in the Twilight]]
