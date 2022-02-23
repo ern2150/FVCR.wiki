@@ -40,7 +40,7 @@ Sheriff on the Beach | [[Common Sources: Space Sheriff Shaider (1984)#Sheriff in
 |  | [[Vortex#Seaside]]
 Gettin Shiggy widdit, egg | [[Common Sources: Space Sheriff Shaider (1984)#Shiggy]]
 |  | [[Vortex#POP]]
-T-Rex v Triceratops | [The Last Dinosaur 1977 at 49:09](https://archive.org/details/TheLastDinosaur_201701?start=2949)
+|  | [[Common Sources: The Last Dinosaur (1977)#Triceratops]]
 They got Yoko? | [[Common Sources: Space Sheriff Shaider (1984)#Yoko]]
 |  | [[Common Sources: Ninja American Warrior (1987)#Target practice]]
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [reacts](https://youtu.be/0wuMrjnLMdE?t=6) | ibid | Y'know from the billiards thing earlier |
