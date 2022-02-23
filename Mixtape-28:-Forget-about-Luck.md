@@ -10,6 +10,7 @@ Version 20200423 (Archive) Length: 01:08:50.
 
 Contents
 --------
+###### Opening
 [[Common Sources: Toshiba#Vortex Mary]] 1:00
 
 [[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 23s
