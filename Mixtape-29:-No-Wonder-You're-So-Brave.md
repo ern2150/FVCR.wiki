@@ -80,10 +80,10 @@ Contents
 
 [[Common Sources: Ninja vs Ninja (1987)#Roof fight]] 4:00
 
-[[Common Sources: Wolfen Ninja (1982)#NO WONDER YOURE SO BRAVE]] TITLE DROP
+[[Common Sources: Wolfen Ninja (1982)#NO WONDER YOURE SO BRAVE]] TITLE DROP 4:03
 
-[[Common Sources: Space Sheriff Shaider (1984)#Wheres The Data]]
+[[Common Sources: Space Sheriff Shaider (1984)#Wheres The Data]] 4:15
 
-[[Common Sources: Full Metal Ninja (1989)#Invention of Guns]]
+[[Common Sources: Full Metal Ninja (1989)#Invention of Guns]] 2:15
 
-[[Vortex#BERL]] 
+[[Vortex#BERL]] 47s
