@@ -50,15 +50,15 @@ Contents
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 35s
 
-[[Common Sources: Ninja Showdown (1986)#Purple ninjas spot Gordon]]
+[[Common Sources: Ninja Showdown (1986)#Purple ninjas spot Gordon]] 2:27
 
-[[Common Sources: Space Sheriff Shaider (1984)#Sheriff in the Twilight]]
+[[Common Sources: Space Sheriff Shaider (1984)#Sheriff in the Twilight]] 19s
 
-[[Vortex#Seaside]]
+[[Vortex#Seaside]] 1:00
 
-[[Common Sources: Space Sheriff Shaider (1984)#Shiggy]]
+[[Common Sources: Space Sheriff Shaider (1984)#Shiggy]] 2:34
 
-[[Vortex#POP]]
+[[Vortex#POP]] 1:43
 
 [[Common Sources: The Last Dinosaur (1977)#Triceratops]]
 
