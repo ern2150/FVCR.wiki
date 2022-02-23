@@ -12,23 +12,18 @@ Contents
 --------
 [[Mixtape 28: Forget about Luck#Opening]] thru EMOTION, 24 segments, 9:02 
 
+[Terrorvision at 6:55](https://youtu.be/F_5TUg9GOCo?t=415) "guzzle my heinies..." 38s
+
+[[Common Sources: Space Sheriff Shaider (1984)#Vortex Open the Strange Realm]] 20s
+
+[Terrorvision at 7:34](https://youtu.be/F_5TUg9GOCo?t=454) "jeez-us!" 40s
+
+[[Mixtape 26: Cannot Stop to Feel#TWO YEARS LATER]] thru EZ Movie, 6 segments, 2:21
+
+[[Mixtape 28: Forget about Luck#National Grid]] thru STEVE, 6 segments, 2:11
+
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-Brews and Satellite Views | [Terrorvision at 6:55](https://youtu.be/F_5TUg9GOCo?t=415)
-Open the Strange Realm | [[Common Sources: Space Sheriff Shaider (1984)#Vortex Open the Strange Realm]]
-Terror from above | [Terrorvision at 7:34](https://youtu.be/F_5TUg9GOCo?t=454)
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]]
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]]
-| [Man in a Robot Suit?](https://www.instagram.com/p/CKcei9RBvIo/?igshid=1vszp5cyg3akl) | [Asimov’s Robots VHS commercial](https://youtu.be/z6r5o8csocE) |
-|  | [[Common Sources: National#Vortex THEN]]
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
-|  | [[Common Sources: National#Vortex EZ Movie]]
-|  | [[Common Sources: National#Vortex National Grid]]
-|  | [[Common Sources: Marshall Sylver#Vortex Scam Lord]]
-|  | [[Common Sources: Orochi (1994)#Vortex Chikara]] |
-|  | [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]]
-|  | [[Common Sources: Ninja Squad (1986)#Vortex 10 YEARS LATER]]
-|  | [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]]
 |  | [[Common Sources: Ninja American Warrior (1987)#Cardiac]]
 |  | [[Vortex#MY HERT]] |  | Interrupted...
 |  | [[Common Sources: Ninja American Warrior (1987)#Faker]]
