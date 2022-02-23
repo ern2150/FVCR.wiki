@@ -28,29 +28,27 @@ Contents
 
 [[Mixtape 28: Forget about Luck#National Grid]] thru STEVE, 6 segments, 2:11
 
+[[Common Sources: Ninja American Warrior (1987)#Cardiac]] 1:40
 
+[[Vortex#MY HERT]] Interrupted... 17s
 
-[[Common Sources: Ninja American Warrior (1987)#Cardiac]]
+[[Common Sources: Ninja American Warrior (1987)#Faker]] 1:17
 
-[[Vortex#MY HERT]] Interrupted...
+[[Common Sources: Ninja in the Killing Field (1984)#Pool]] 1:10
 
-[[Common Sources: Ninja American Warrior (1987)#Faker]]
+[[Vortex#MY HERT]] ...continues 28s
 
-[[Common Sources: Ninja in the Killing Field (1984)#Pool]]
+[[Common Sources: Ninja Champion (1986)#Blunt]] 1:08
 
-[[Vortex#MY HERT]] ...continues
+[[Common Sources: Bionic Ninja (1985)#Sidewalk shakedown]] feat. disapproving ninjas 3:02
 
-[[Common Sources: Ninja Champion (1986)#Blunt]]
+[[Common Sources: Ninja vs Ninja (1987)#Late credits]] 1:57
 
-[[Common Sources: Bionic Ninja (1985)#Sidewalk shakedown]]
+[[Common Sources: Ninja in the Killing Field (1984)#Frog]] 35s
 
-[[Common Sources: Ninja vs Ninja (1987)#Late credits]]
+[[Common Sources: Silver Dragon Ninja (1986)#Nosey guys]] feat. disapproving ninjas 1:06
 
-[[Common Sources: Ninja in the Killing Field (1984)#Frog]]
-
-[[Common Sources: Silver Dragon Ninja (1986)#Nosey guys]]
-
-[[Common Sources: Jerry Harris#Vortex EMERGENCY]]
+[[Common Sources: Jerry Harris#Vortex EMERGENCY]] 35s
 
 [[Common Sources: Ninja Showdown (1986)#Purple ninjas spot Gordon]]
 
