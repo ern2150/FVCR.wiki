@@ -64,7 +64,7 @@ Contents*
 
 [superBeta at 25s](https://youtu.be/M-YHVk7FWFE?t=25) 41s (+10s)
 
-[Last Dinosaur at 40:17](https://archive.org/details/TheLastDinosaur_201701?start=2417) "the GUN is JAMMED" 4:11 
+[[Common Sources: The Last Dinosaur (1977)#Gun is jammed]] 4:11 
 
 [[Common Sources: Space Sheriff Shaider (1984)#Stop Stoning Dog]] 13s (+40s)
 
