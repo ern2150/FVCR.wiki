@@ -33,3 +33,5 @@ Contents*
 [[Vortex#Zodiac]] 50s
 
 [[Vortex#Samwon]] 34s
+
+[Kung Fu Warrior at 1:31](https://youtu.be/pmsb4LRFg8s?t=91) SPECIAL EFFECTS OF HELICOPTER "you're talented / that's my job / heh thank you" 1:02
