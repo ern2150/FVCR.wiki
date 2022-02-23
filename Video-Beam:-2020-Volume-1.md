@@ -1,6 +1,6 @@
 Title: Video Beam Vol 1 (as of yet there hasn't been a Vol 2)
 
-Summary: Palate cleanser before beginning the mixtapes numbered in the 30s.
+Summary: Palate cleanser before beginning the mixtapes numbered in the 30s.  The general idea was to run back through recently used sources and pick up content that just didn't fit in previous mixtapes, but as it happens, it ends up being just as entertaining as any other mixtape, and you don't necessarily need that context.  "Decade starters" like 30 should feel like milestones, so this tape was unnumbered / special.
 
 End of Service: Superseded by MM7 "I'd Like to See You Try and Hurt Me".
 
