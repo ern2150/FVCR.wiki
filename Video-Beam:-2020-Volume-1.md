@@ -111,3 +111,5 @@ Contents*
 [Ninja Heat (1972) at 37:18](https://youtu.be/38BGEvc8Nsw?t=2238) sunset 1:15
 
 [[Vortex#SEASIDE]] 1:00
+
+[[Common Sources: Devil's Sword (1984)#Jagger]] au france 3:10
