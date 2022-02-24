@@ -10,3 +10,10 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ninja Kids (and the Samurai Sword) at 1:04](https://youtu.be/wbWXIPadaY0?t=64) 
+
+
+### Monkeybars
+#### Ninja Kids and the Samurai Sword 0:37:31
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja Kids (and the Samurai Sword) at 37:31](https://youtu.be/wbWXIPadaY0?t=2251) 
