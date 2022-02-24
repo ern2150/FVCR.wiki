@@ -58,4 +58,42 @@ Contents*
 
 [[Vortex#atlas]] 18s
 
-[[Vortex#Rapi]] 9s
+[[Vortex#Rapi]] 9s (also present in some sources for next segment)
+
+[[Common Sources: Devil's Sword (1984)#Opening]] 56s
+
+[[Vortex#Embassy]] 6s
+
+[[Vortex#Hollywood Electric]] 10s
+
+[[Vortex#5th Channel]] 10s
+
+[[Vortex#Caution]] 11s
+
+[[Vortex#A B Collection]] 44s
+
+[[Vortex#TWE]] 9s
+
+[[Vortex#EMOTION]] 19s
+
+[[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]] 40s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]] 3s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]] 1:05
+
+[[Common Sources: Asimov Robots#Vortex Man in a Robot Suit]] 11s
+
+[[Common Sources: National#Vortex THEN]] 9s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 26s
+
+[[Common Sources: National#Vortex EZ Movie]] 30s
+
+[[Common Sources: National#Vortex National Grid]] 5s
+
+[[Common Sources: Marshall Sylver#Vortex Scam Lord]] 13s
+
+[[Common Sources: Orochi (1994)#Vortex Chikara]] 20s
+
+[[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
