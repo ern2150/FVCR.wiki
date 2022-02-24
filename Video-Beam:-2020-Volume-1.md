@@ -141,3 +141,5 @@ Contents*
 [[Vortex#22]] 13s
 
 [Lethal Ninja (1992) at 46:48](https://archive.org/details/lethal.ninja.-1993.-dvdrip.-xvid-cg?start=2808) ninja skate spotlight 3:02
+
+[[Common Sources: Ninja Kids and the Samurai Sword (1986)#Monkeybars]] 2:07
