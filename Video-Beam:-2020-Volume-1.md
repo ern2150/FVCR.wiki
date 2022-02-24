@@ -114,4 +114,4 @@ Contents*
 
 [[Common Sources: Devil's Sword (1984)#Jagger]] au france 3:10
 
-bumblebee lady? (mostly yellow outfit) chased by car that crashes through brick wall then motorcycles which keep wiping out 2:23
+[Impossible Woman / Ninja Avenger / Ninja Apocalypse at +3:26](https://youtu.be/w7kw8LPGMuQ?t=206) bumblebee lady? (mostly yellow outfit) chased by car that crashes through brick wall then motorcycles which keep wiping out 2:23
