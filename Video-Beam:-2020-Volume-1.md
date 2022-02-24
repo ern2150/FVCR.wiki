@@ -135,3 +135,5 @@ Contents*
 (Impossible Woman continues) 40s
 
 [How to Score More Points... (1988) at 20:30](https://youtu.be/GjBOqmpf11U?t=1230) Skip's Tips - Use Holy Water 11s
+
+[[Common Sources: Devil's Sword (1984)#Unholy water]] 4:03
