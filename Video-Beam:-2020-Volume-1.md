@@ -114,4 +114,12 @@ Contents*
 
 [[Common Sources: Devil's Sword (1984)#Jagger]] au france 3:10
 
-[Impossible Woman / Ninja Avenger / Ninja Apocalypse at +3:26](https://youtu.be/w7kw8LPGMuQ?t=206) bumblebee lady? (mostly yellow outfit) chased by car that crashes through brick wall then motorcycles which keep wiping out 2:23
+[Impossible Woman / Ninja Avenger / Ninja Apocalypse (1982) at +3:26 (part 2)](https://youtu.be/w7kw8LPGMuQ?t=206) Queenie Yang vs vehicles 2:23
+
+...
+
+[Impossible Woman (1982) at 32:12](https://youtu.be/TDmWvM1ftQI?t=1932) Don Wong vs Queenie Yang RC Model Plane vs police cars 2:30
+
+(Hanuman interrupts)
+
+(Impossible Woman continues) 40s
