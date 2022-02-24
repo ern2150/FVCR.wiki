@@ -34,7 +34,7 @@ Contents*
 
 [[Vortex#Samwon]] 34s
 
-[Kung Fu Warrior at 1:31](https://youtu.be/pmsb4LRFg8s?t=91) SPECIAL EFFECTS OF HELICOPTER "you're talented / that's my job / heh thank you" 1:02
+[Kung Fu Warrior at 1:31](https://youtu.be/pmsb4LRFg8s?t=91) SPECIAL EFFECTS OF HELICOPTER "you're talented / that's my job / heh thank you" / [Earth Wind Fire - Boogie Wonderland](https://www.youtube.com/watch?v=god7hAPv8f0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=234) 1:02
 
 [[Vortex#ARPA]] 18s
 
@@ -102,3 +102,4 @@ Contents*
 
 [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 32s
 
+[Ninja Heat at 2:45](https://youtu.be/38BGEvc8Nsw?t=165) / [Simon and Garfunkel - El Condor Pasa](https://www.youtube.com/watch?v=i6d3yVq1Xtw) 2:10
