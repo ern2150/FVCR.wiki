@@ -1,3 +1,9 @@
+### Opening
+#### Devil's Sword 00:00:10
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Devil's Sword opening](https://youtu.be/HoIuBebirPA?t=10)
+
 ### Flying Rock
 ### Peter Loka
 ### Sanjaya
