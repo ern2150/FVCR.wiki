@@ -34,11 +34,11 @@ Contents*
 
 [[Vortex#Samwon]] 34s
 
-[Kung Fu Warrior at 1:31](https://youtu.be/pmsb4LRFg8s?t=91) SPECIAL EFFECTS OF HELICOPTER "you're talented / that's my job / heh thank you" / [Earth Wind Fire - Boogie Wonderland](https://www.youtube.com/watch?v=god7hAPv8f0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=234) 1:02
+[Kung Fu Warrior (1980) at 1:31](https://youtu.be/pmsb4LRFg8s?t=91) SPECIAL EFFECTS OF HELICOPTER "you're talented / that's my job / heh thank you" / [Earth Wind Fire - Boogie Wonderland](https://www.youtube.com/watch?v=god7hAPv8f0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=234) 1:02
 
 [[Vortex#ARPA]] 18s
 
-[Lethal Ninja at 1:00](https://archive.org/details/lethal.ninja.-1993.-dvdrip.-xvid-cg?start=60) 36s
+[Lethal Ninja (1992) at 1:00](https://archive.org/details/lethal.ninja.-1993.-dvdrip.-xvid-cg?start=60) 36s
 
 [[Common Sources: Golden Harvest#Vortex Big G]] 17s
 
@@ -102,4 +102,8 @@ Contents*
 
 [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 32s
 
-[Ninja Heat at 2:45](https://youtu.be/38BGEvc8Nsw?t=165) / [Simon and Garfunkel - El Condor Pasa](https://www.youtube.com/watch?v=i6d3yVq1Xtw) 2:10
+[Ninja Heat (1972) at 2:45](https://youtu.be/38BGEvc8Nsw?t=165) / [Simon and Garfunkel - El Condor Pasa](https://www.youtube.com/watch?v=i6d3yVq1Xtw) 2:10
+
+[Mafia vs Ninja (1985) at 20:40](https://youtu.be/fhbV9hXqI-w?t=1240) Bike away! 3:02
+
+[[Vortex#OH]] 2s
