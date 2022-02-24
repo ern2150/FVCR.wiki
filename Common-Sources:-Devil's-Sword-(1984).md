@@ -12,6 +12,14 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Devil's Sword at 11:21](https://youtu.be/HoIuBebirPA?t=681)
 
+
+### Jagger
+### French weapons circle
+#### Koral le Justicier 00:34:19
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Koral le Justicier at 34:19](https://youtu.be/WyQ3RF1rb04?t=2059)
+
 ### No Boat Here Though
 #### Devil's Sword 00:48:46
 Screenshot | Video Source | Music Source(s) | Notes
