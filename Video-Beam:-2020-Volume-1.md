@@ -145,3 +145,7 @@ Contents*
 [[Common Sources: Ninja Kids and the Samurai Sword (1986)#Monkeybars]] 2:07
 
 [Lethal Ninja (1992) at 1:16:16](https://archive.org/details/lethal.ninja.-1993.-dvdrip.-xvid-cg?start=4576) climb the rig 3:26
+
+[[Common Sources: Ninja Kids and the Samurai Sword (1986)#Red vs kids]] 2:36
+
+[[Vortex#BERL]] 47s
