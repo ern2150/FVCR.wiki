@@ -116,6 +116,10 @@ Contents*
 
 [Impossible Woman / Ninja Avenger / Ninja Apocalypse (1982) at +3:26 (part 2)](https://youtu.be/w7kw8LPGMuQ?t=206) Queenie Yang vs vehicles 2:23
 
+[[Common-Sources: Space Sheriff Shaider (1984)#Vortex Video Beam]] (starts 10 seconds or so early) TITLE DROP 27s
+
+[Kung Fu Warrior (1980) Opening](https://youtu.be/pmsb4LRFg8s) (cuts out movie title) 1:06
+
 ...
 
 [Impossible Woman (1982) at 32:12](https://youtu.be/TDmWvM1ftQI?t=1932) Don Wong vs Queenie Yang RC Model Plane vs police cars 2:30
