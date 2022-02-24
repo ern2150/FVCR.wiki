@@ -133,3 +133,5 @@ Contents*
 [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Hanuman theme]] 19s
 
 (Impossible Woman continues) 40s
+
+[How to Score More Points... (1988) at 20:30](https://youtu.be/GjBOqmpf11U?t=1230) Skip's Tips - Use Holy Water 11s
