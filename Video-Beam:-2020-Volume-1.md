@@ -120,6 +120,7 @@ Contents*
 
 [Kung Fu Warrior (1980) Opening](https://youtu.be/pmsb4LRFg8s) (cuts out movie title) 1:06
 
+[9 Deaths of the Ninja at 5:51](https://youtu.be/GlRXLTrNU-Y?t=351) James Bond-style credits 2:48
 ...
 
 [Impossible Woman (1982) at 32:12](https://youtu.be/TDmWvM1ftQI?t=1932) Don Wong vs Queenie Yang RC Model Plane vs police cars 2:30
