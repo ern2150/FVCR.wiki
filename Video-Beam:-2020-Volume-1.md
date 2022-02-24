@@ -14,7 +14,7 @@ Date | Version | Length (min)
 20200618 | Repeat | "
 20200816 | Repeat | "
 20200920 | Repeat | ?
-20201216 | Repeat* | 61
+20201217 | Repeat* | 61
 20210214 | Repeat | "
 20210613 | Archive+ | 60
 
