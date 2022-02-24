@@ -107,3 +107,7 @@ Contents*
 [Mafia vs Ninja (1985) at 20:40](https://youtu.be/fhbV9hXqI-w?t=1240) Bike away! 3:02
 
 [[Vortex#OH]] 2s
+
+[Ninja Heat (1972) at 37:18](https://youtu.be/38BGEvc8Nsw?t=2238) sunset 1:15
+
+[[Vortex#SEASIDE]] 1:00
