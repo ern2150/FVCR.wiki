@@ -130,6 +130,6 @@ Contents*
 
 [Impossible Woman (1982) at 31:05](https://youtu.be/TDmWvM1ftQI?t=1865) Don Wong vs Queenie Yang RC Model Plane vs police cars 2:30
 
-(Hanuman interrupts)
+[[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Hanuman theme]] 19s
 
 (Impossible Woman continues) 40s
