@@ -35,3 +35,7 @@ Contents*
 [[Vortex#Samwon]] 34s
 
 [Kung Fu Warrior at 1:31](https://youtu.be/pmsb4LRFg8s?t=91) SPECIAL EFFECTS OF HELICOPTER "you're talented / that's my job / heh thank you" 1:02
+
+[[Vortex#ARPA]] 18s
+
+[Lethal Ninja at 1:00](https://archive.org/details/lethal.ninja.-1993.-dvdrip.-xvid-cg?start=60) 36s
