@@ -139,3 +139,5 @@ Contents*
 [[Common Sources: Devil's Sword (1984)#Unholy water]] 4:03
 
 [[Vortex#22]] 13s
+
+[Lethal Ninja (1992) at 46:48](https://archive.org/details/lethal.ninja.-1993.-dvdrip.-xvid-cg?start=2808) ninja skate spotlight 3:02
