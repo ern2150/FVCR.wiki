@@ -128,7 +128,7 @@ Contents*
 
 [[Common Sources: Ninja Kids and the Samurai Sword (1986)#Guard the credits]] 1:27
 
-[Impossible Woman (1982) at 32:12](https://youtu.be/TDmWvM1ftQI?t=1932) Don Wong vs Queenie Yang RC Model Plane vs police cars 2:30
+[Impossible Woman (1982) at 31:05](https://youtu.be/TDmWvM1ftQI?t=1865) Don Wong vs Queenie Yang RC Model Plane vs police cars 2:30
 
 (Hanuman interrupts)
 
