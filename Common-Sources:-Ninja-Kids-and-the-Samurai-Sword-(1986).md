@@ -17,3 +17,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ninja Kids (and the Samurai Sword) at 37:31](https://youtu.be/wbWXIPadaY0?t=2251) 
+
+### Red vs Kids
+#### Ninja Kids and the Samurai Sword 1:29:26
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja Kids (and the Samurai Sword) at 1:29:26](https://youtu.be/wbWXIPadaY0?t=5366) 
