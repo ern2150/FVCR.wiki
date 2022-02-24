@@ -113,3 +113,5 @@ Contents*
 [[Vortex#SEASIDE]] 1:00
 
 [[Common Sources: Devil's Sword (1984)#Jagger]] au france 3:10
+
+bumblebee lady? (mostly yellow outfit) chased by car that crashes through brick wall then motorcycles which keep wiping out 2:23
