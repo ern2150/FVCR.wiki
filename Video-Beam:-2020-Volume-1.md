@@ -39,3 +39,15 @@ Contents*
 [[Vortex#ARPA]] 18s
 
 [Lethal Ninja at 1:00](https://archive.org/details/lethal.ninja.-1993.-dvdrip.-xvid-cg?start=60) 36s
+
+[[Common Sources: Golden Harvest#Vortex Big G]] 17s
+
+[[Vortex#Bhanu]] 19s
+
+[[Vortex#Olympic]] 10s
+
+[[Common Sources: Ocean Shores#Gong Shin]] 4s
+
+[[Common Sources: Ocean Shores#Vortex Ocean Wave]] 31s
+
+[[Vortex#IFD]] 19s
