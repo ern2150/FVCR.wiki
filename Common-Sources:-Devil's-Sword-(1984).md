@@ -44,3 +44,10 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Devil's Sword at 1:08:00](https://youtu.be/HoIuBebirPA?t=4080)
+
+### Unholy water
+### French acid bath
+#### Koral le Justicier 01:31:09
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Koral le Justicier at 1:31:09](https://youtu.be/WyQ3RF1rb04?t=5469)
