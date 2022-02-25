@@ -84,3 +84,4 @@ Contents*
 
 [[Common Sources: National#Vortex THEN]] 9s
 
+[Bloodfight at 10:34](https://youtu.be/3FwbjYzgvQc?t=604) 1:52
