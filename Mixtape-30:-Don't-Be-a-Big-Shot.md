@@ -105,3 +105,5 @@ Contents*
 [Blazin' (2001) movie trailer](https://youtu.be/SpiLsX0cCRI?t=9) 1:16
 
 [Warriors of the Wasteland at 4:23](https://youtu.be/dAEamWMzhBI?t=263) 4:03
+
+[[Common Sources: Doberman Cop (1977)#Cycle]] 40s
