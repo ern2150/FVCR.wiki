@@ -65,3 +65,22 @@ Contents*
 [[Vortex#Rapi]] 9s
 
 [Mike Christian's Iron Warrior Workout opening](https://archive.org/details/IronWarrior) 1:00
+
+[[Vortex#Caution]] 11s
+
+[[Vortex#A B Collection]] 44s
+
+[[Vortex#TWE]] 9s
+
+[[Vortex#EMOTION]] 19s
+
+[[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]] 40s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]] 3s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]] 1:05
+
+[[Common Sources: Asimov Robots#Vortex Man in a Robot Suit]] 11s
+
+[[Common Sources: National#Vortex THEN]] 9s
+
