@@ -33,3 +33,33 @@ Contents*
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 11s
 
 [Sister Street Fighter at 3:45](https://tubitv.com/movies/563376/sister-street-fighter-fifth-level-fist) 1:53
+
+[[Vortex#Zodiac]] 50s
+
+[[Vortex#Samwon]] 34s
+
+[[Vortex#ARPA]] 18s
+
+[[Vortex#Media Asia]] 19s
+
+[[Common Sources: Doberman Cop (1977)#Vortex Toei]] 13s
+
+[[Common Sources: Golden Harvest#Vortex Big G]] 17s
+
+[[Vortex#Bhanu]] 19s
+
+[[Vortex#Olympic]] 10s
+
+[[Common Sources: Ocean Shores#Vortex Gong Shin]] 4s
+
+[[Common Sources: Ocean Shores#Vortex Ocean Wave]] 31s
+
+[[Vortex#IFD]] 19s
+
+[[Vortex#JM Chair]] 20s
+
+[[Vortex#Chaiyo]] 31s
+
+[[Vortex#atlas]] 17s
+
+[[Vortex#Rapi]] 9s
