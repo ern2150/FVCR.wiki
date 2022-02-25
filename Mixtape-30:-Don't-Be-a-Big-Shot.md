@@ -63,3 +63,5 @@ Contents*
 [[Vortex#atlas]] 17s
 
 [[Vortex#Rapi]] 9s
+
+[Mike Christian's Iron Warrior Workout opening](https://archive.org/details/IronWarrior) 1:00
