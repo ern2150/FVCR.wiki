@@ -85,3 +85,20 @@ Contents*
 [[Common Sources: National#Vortex THEN]] 9s
 
 [Bloodfight at 10:34](https://youtu.be/3FwbjYzgvQc?t=604) 1:52
+
+[[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 26s
+
+[[Common Sources: National#Vortex EZ Movie]] 30s
+
+[[Common Sources: National#Vortex National Grid]] 5s
+
+[[Common Sources: Marshall Sylver#Vortex Scam Lord]] 13s
+
+[[Common Sources: Orochi (1994)#Vortex Chikara]] 20s
+
+[[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
+
+[[Vortex#10 YEARS LATER]] 3s
+
+[[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 32s
+
