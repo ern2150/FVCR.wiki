@@ -103,3 +103,5 @@ Contents*
 [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 32s
 
 [Blazin' (2001) movie trailer](https://youtu.be/SpiLsX0cCRI?t=9) 1:16
+
+[Warriors of the Wasteland at 4:23](https://youtu.be/dAEamWMzhBI?t=263) 4:03
