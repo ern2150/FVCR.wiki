@@ -3,3 +3,9 @@
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Funky Toei](https://www.instagram.com/p/CLWvOvYBD5U/?igshid=deesmrtyzfqh) | [Doberman Cop 1977 til 0:17](https://youtu.be/A3D18qEvrl8) | 
+
+### Cycle
+#### Doberman Cop 1:08:34
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Doberman Cop 1977 at 1:08:34](https://youtu.be/A3D18qEvrl8?t=4114)
