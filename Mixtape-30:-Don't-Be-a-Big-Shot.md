@@ -116,4 +116,8 @@ Contents*
 
 [Expert Weapon (1983) at 0:50](https://youtu.be/uM5igjnrZTM?t=50) 2:51
 
-[L.A. Street Fighters (1985) opening](https://youtu.be/JsU2P-tMxgI) 4:58
+[L.A. Street Fighters (1985) opening](https://youtu.be/JsU2P-tMxgI) TITLE DROP 4:58
+
+[[Vortex#OH]] 2s
+
+(Breathing Fire skips ahead to 1:20:34) 1:45
