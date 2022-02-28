@@ -143,3 +143,5 @@ Contents*
 [[Vortex#SEASIDE]] 1:00
 
 (Warriors of the Wasteland skips ahead to 28:26) 1:26
+
+(L.A. Streetfighters skips ahead to 1:04:52) "I liiiiiive" "oh, my knee" 5:44
