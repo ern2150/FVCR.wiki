@@ -107,3 +107,9 @@ Contents*
 [Warriors of the Wasteland at 4:23](https://youtu.be/dAEamWMzhBI?t=263) 4:03
 
 [[Common Sources: Doberman Cop (1977)#Cycle]] 40s
+
+[Breathing Fire (1991) at 21:12](https://youtu.be/FZOHpA9xU18?t=1272) 58s
+
+[[Common Sources: Jerry Harris#Vortex EMERGENCY]] 33s
+
+(Breathing Fire continues) 1:15
