@@ -133,3 +133,5 @@ Contents*
 (Iron Warrior skips ahead to 43:15) 30s
 
 (China O'Brien continues) 20s
+
+(Warriors of the Wasteland skips ahead to 8:39) 36s
