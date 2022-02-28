@@ -126,4 +126,4 @@ Contents*
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] "when the phone rings" 22s
 
-(red knit telephone cover toku show) 21s
+(Sister Street Fighter skips ahead to 30:09) 21s
