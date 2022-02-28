@@ -125,3 +125,5 @@ Contents*
 [[Common Sources: Doberman Cop (1977)#Rappel]] 2:46
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] "when the phone rings" 22s
+
+(red knit telephone cover toku show) 21s
