@@ -78,7 +78,7 @@ Screenshots | Video Source | Music Source | Notes
 |  | [[Vortex#Seaside]]
 |  | [[Common Sources: Mission Thunderbolt (1983)#Roadside Assassin]]
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
-[shadowy title](https://www.instagram.com/p/CMxpBlYhGvr/) | [Shadow Ninja intro](https://www.youtube.com/watch?v=5WZbabatWtI)
+|  | [[Common Sources: Shadow Ninja (1980)#Credits]]
 |  | [[Common-Sources: Ninja's Extreme Weapons (1988)#massage boss]]
 [some musicians, an atari st](https://www.instagram.com/p/CMxpNLYBDAH/) | [Musicians and the Atari ST at 5:09](https://youtu.be/3jsU_C8eraE?t=309)
 | | [[Common Sources: Ninja the Protector (1986)#Blue blocks]] |
