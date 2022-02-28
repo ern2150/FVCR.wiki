@@ -23,7 +23,7 @@ Cupid or Killer | Evil Cat at ??
 |  | [[Vortex#Samwon]] 
 Angry Title | [Angry Ranger Credits](https://ok.ru/video/1768313653895)
 |  | [[Vortex#Always Good]] 
-Broad Strokes | [Three Swordsmen Credits](https://www.youtube.com/watch?v=Txw_22dxc70)
+Broad Strokes | [Three Swordsmen Credits](https://youtu.be/mD-CT7He_90)
 Great Balls o Fire | [Saga of the Phoenix opening](https://www.youtube.com/watch?v=nDPOYV-wSII) | squee
 |  | [[Vortex#ARPA]] 
 Stormy Skies | [Saga of the Phoenix at 3:56](https://youtu.be/nDPOYV-wSII?t=236)
@@ -54,7 +54,7 @@ look back on this movie you didn't watch | [The Contract at 94:10](https://www.d
 |  | [[Vortex#TWE]]
 |  | [[Vortex#EMOTION]]
 |  | [[Vortex#Viz]]
-split this sword into titles | [Three Swordsmen 83:58](https://youtu.be/Txw_22dxc70?t=5038)
+split this sword into titles | [Three Swordsmen 83:58](https://youtu.be/mD-CT7He_90?t=5038)
 I'll just hide in this haunted museum | [Unforgettable Fantasy at 43:34](https://youtu.be/aJBX77-CKBA?t=2614)
 |  | [[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]]   
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]]
