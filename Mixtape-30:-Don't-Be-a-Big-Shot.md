@@ -121,3 +121,7 @@ Contents*
 [[Vortex#OH]] 2s
 
 (Breathing Fire skips ahead to 1:20:34) 1:45
+
+[[Common Sources: Doberman Cop (1977)#Rappel]] 2:46
+
+[[Common Sources: Jerry Harris#Vortex EMERGENCY]] 33s
