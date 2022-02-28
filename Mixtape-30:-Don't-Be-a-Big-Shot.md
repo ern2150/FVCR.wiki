@@ -135,3 +135,5 @@ Contents*
 (China O'Brien continues) 20s
 
 (Warriors of the Wasteland skips ahead to 8:39) 36s
+
+[[Common Sources: Doberman Cop (1977)#My Memory]] 2:57
