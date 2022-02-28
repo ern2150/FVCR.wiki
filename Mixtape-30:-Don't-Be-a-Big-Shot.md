@@ -141,3 +141,5 @@ Contents*
 (China O'Brien skips ahead to 1:23:30) 29s
 
 [[Vortex#SEASIDE]] 1:00
+
+(Warriors of the Wasteland skips ahead to 28:26) 1:26
