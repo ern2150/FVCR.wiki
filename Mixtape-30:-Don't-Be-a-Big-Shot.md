@@ -113,3 +113,7 @@ Contents*
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 33s
 
 (Breathing Fire continues) 1:15
+
+[Expert Weapon (1983) at 0:50](https://youtu.be/uM5igjnrZTM?t=50) 2:51
+
+[L.A. Street Fighters (1985) opening](https://youtu.be/JsU2P-tMxgI) 4:58
