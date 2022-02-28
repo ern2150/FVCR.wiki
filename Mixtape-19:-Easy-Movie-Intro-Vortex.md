@@ -49,7 +49,7 @@ Contents*
 
 [[Vortex#Seaside]] 1:08
 
-[Strike Commando Credits](https://youtu.be/uwGDyDL4fiM?t=451) 2:30
+[Strike Commando Credits](https://youtu.be/QtLWzBfT16s?t=451) 2:30
 
 [Kimengumi Opener 2 Credits](https://www.youtube.com/watch?v=4-x40hqapFA) 1:32
 
