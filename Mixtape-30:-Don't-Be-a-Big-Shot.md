@@ -137,3 +137,7 @@ Contents*
 (Warriors of the Wasteland skips ahead to 8:39) 36s
 
 [[Common Sources: Doberman Cop (1977)#My Memory]] 2:57
+
+(China O'Brien skips ahead to 1:23:30) 29s
+
+[[Vortex#SEASIDE]] 1:00
