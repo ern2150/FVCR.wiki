@@ -8,7 +8,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 
 
 ### White Killer
-#### Shadow Ninja 01:21:13
+#### Shadow Ninja 01:24:35
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[White Killer(s)](https://www.instagram.com/p/CMdPTF8B4kb/) | [Shadow Ninja at ~81:13](https://archive.org/details/Shadow_Ninja?start=4873)
+[White Killer(s)](https://www.instagram.com/p/CMdPTF8B4kb/) | [Shadow Ninja at 84:35](https://archive.org/details/Shadow_Ninja?start=5075)
