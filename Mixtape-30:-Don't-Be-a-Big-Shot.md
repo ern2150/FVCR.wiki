@@ -129,3 +129,7 @@ Contents*
 (Sister Street Fighter skips ahead to 30:09) 21s
 
 [China O'Brien (1990) at 1:04:40](https://archive.org/details/ChinaOBrien1?start=3880) 3:35
+
+(Iron Warrior skips ahead to 43:15) 30s
+
+(China O'Brien continues) 20s
