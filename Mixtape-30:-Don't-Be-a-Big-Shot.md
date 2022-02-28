@@ -124,4 +124,4 @@ Contents*
 
 [[Common Sources: Doberman Cop (1977)#Rappel]] 2:46
 
-[[Common Sources: Jerry Harris#Vortex EMERGENCY]] 33s
+[[Common Sources: Jerry Harris#Vortex EMERGENCY]] "when the phone rings" 22s
