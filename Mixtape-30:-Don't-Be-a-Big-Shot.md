@@ -22,7 +22,7 @@ date | version | duration
 
 Contents*
 --------
-[[Common Sources: Toshiba#Vortex Mary]] 1:00
+[[Common Sources: Toshiba#Vortex Mary]] 1:00 (+begins with Colorbars/Countdown/Jack Ready first)
 
 [[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 23s
 
@@ -42,7 +42,7 @@ Contents*
 
 [[Vortex#Media Asia]] 19s
 
-[[Common Sources: Doberman Cop (1977)#Vortex Toei]] 13s
+[[Common Sources: Doberman Cop (1977)#Vortex Toei]] 13s (+adds racecar trials first)
 
 [[Common Sources: Golden Harvest#Vortex Big G]] 17s
 
@@ -50,7 +50,7 @@ Contents*
 
 [[Vortex#Olympic]] 10s
 
-[[Common Sources: Ocean Shores#Vortex Gong Shin]] 4s
+[[Common Sources: Ocean Shores#Vortex Gong Shin]] 4s (+adds guy in Ernie shirt asking "Who do you think you are?" first)
 
 [[Common Sources: Ocean Shores#Vortex Ocean Wave]] 31s
 
@@ -60,15 +60,15 @@ Contents*
 
 [[Vortex#Chaiyo]] 31s
 
-[[Vortex#atlas]] 17s
+[[Vortex#atlas]] 17s (+adds lady drift racing first)
 
-[[Vortex#Rapi]] 9s
+[[Vortex#Rapi]] 9s 
 
 [Mike Christian's Iron Warrior Workout opening](https://archive.org/details/IronWarrior) 1:00
 
-[[Vortex#Caution]] 11s
+[[Vortex#Caution]] 11s 
 
-[[Vortex#A B Collection]] 44s
+[[Vortex#A B Collection]] 44s (+adds "Get a chance!" parts first)
 
 [[Vortex#TWE]] 9s
 
@@ -104,7 +104,7 @@ Contents*
 
 [Blazin' (2001) movie trailer](https://youtu.be/SpiLsX0cCRI?t=9) 1:16
 
-[Warriors of the Wasteland at 4:23](https://youtu.be/dAEamWMzhBI?t=263) 4:03
+[Warriors of the Wasteland at 4:23](https://youtu.be/dAEamWMzhBI?t=263) 4:03 (+removes this)
 
 [[Common Sources: Doberman Cop (1977)#Cycle]] 40s
 
@@ -120,9 +120,9 @@ Contents*
 
 [[Vortex#OH]] 2s
 
-(Breathing Fire skips ahead to 1:20:34) 1:45
+(Breathing Fire skips ahead to 1:20:34) 1:45 
 
-[[Common Sources: Doberman Cop (1977)#Rappel]] 2:46
+[[Common Sources: Doberman Cop (1977)#Rappel]] 2:46 (+adds OH, drifting first)
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] "when the phone rings" 22s
 
@@ -134,7 +134,7 @@ Contents*
 
 (China O'Brien continues) 20s
 
-(Warriors of the Wasteland skips ahead to 8:39) 36s
+(Warriors of the Wasteland skips ahead to 8:39) 36s (+removes this)
 
 [[Common Sources: Doberman Cop (1977)#My Memory]] 2:57
 
@@ -142,10 +142,10 @@ Contents*
 
 [[Vortex#SEASIDE]] 1:00
 
-(Warriors of the Wasteland skips ahead to 28:26) 1:26
+(Warriors of the Wasteland skips ahead to 28:26) 1:26 (+drifting instead)
 
-(L.A. Streetfighters skips ahead to 1:04:52) "I liiiiiive" "oh, my knee" 5:44
+(L.A. Streetfighters skips ahead to 1:04:52) "I liiiiiive" "oh, my knee" 5:44 
 
-(Bloodfight skips ahead to final fight at 1:30:00) 3:45
+(Bloodfight skips ahead to final fight at 1:30:00) 3:45 (+adds drifting before)
 
 [[Vortex#BERL]] 47s
