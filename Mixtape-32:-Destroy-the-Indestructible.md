@@ -67,3 +67,8 @@ Contents*
 
 [[Vortex#Rapi]] 9s
 
+[American National Enterprises video logo](https://youtu.be/v2RLF6sOg8I) 20s
+
+[U.S. Manga Corps video logo](https://youtu.be/XWdpqSaNDow) 10s
+
+[[Vortex#Goodtimes]] 13s
