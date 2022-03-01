@@ -29,4 +29,8 @@ Contents*
 
 [[Vortex#Original]] 24s
 
+[[Common Sources: MegaKidsTV#Vortex VIDEWO]] 11s
+
 [Ninjas vs Bruce Le (Concord of Bruce) (1977) at 1:15:00](https://youtu.be/NdRkszUSCFs?t=4500) "THE END" 2:34
+
+[[Vortex#Zodiac]] 49s
