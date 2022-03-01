@@ -36,3 +36,5 @@ Contents*
 [[Vortex#Zodiac]] 49s
 
 [[Vortex#Samwon]] 24s
+
+(wrestling promo with gradient frame) [(screenshots)](https://www.instagram.com/p/CakxEaQJhcm/) 43s
