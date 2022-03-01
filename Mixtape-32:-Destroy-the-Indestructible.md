@@ -90,3 +90,21 @@ Contents*
 [[Vortex#2YL8RHK]] 3s
 
 [[Vortex#HONG KONG]] (continues beyond normal cut from Super Ninja) through TITLE DROP 48s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]] 1:05
+
+[[Common Sources: Asimov Robots#Vortex Man in a robot suit]] 11s
+
+[[Common Sources: National#Vortex THEN]] 9s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex Let's find out]] 24s
+
+[[Common Sources: National#Vortex EZ Movie]] 29s
+
+[[Common Sources: National#Vortex National Grid]] 5s
+
+[[Common Sources: Marshall Sylver#Vortex Scam Lord]] 12s
+
+[[Common Sources: Orochi (1994)#Vortex Chikara]] 20s
+
+[[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
