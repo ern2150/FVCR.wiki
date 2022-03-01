@@ -145,3 +145,7 @@ Contents*
 (Warriors of the Wasteland skips ahead to 28:26) 1:26
 
 (L.A. Streetfighters skips ahead to 1:04:52) "I liiiiiive" "oh, my knee" 5:44
+
+(Bloodfight skips ahead to final fight at 1:30:00) 3:45
+
+[[Vortex#BERL]] 47s
