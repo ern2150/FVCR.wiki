@@ -1,0 +1,23 @@
+Title: Destroy the Indestructible
+
+Summary: 
+
+End of Service: Superseded by MM10 "The Splatter and Gore Department".
+
+Broadcasts
+----------
+Date | Version | Length (min)
+--|--|--
+20200426 | New | ?
+20200428 | Repeat | ?
+20200517 | Repeat | ?
+20200531 | Archive* | 68
+20200621 | Repeat | ?
+20200728 | Repeat | 
+20201001 | Repeat | ?
+20201129 | Repeat | 
+20210117 | Repeat |  
+20210408 | Repeat | 
+
+Contents*
+--------
