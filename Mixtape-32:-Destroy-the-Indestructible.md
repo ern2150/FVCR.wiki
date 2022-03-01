@@ -13,11 +13,11 @@ Date | Version | Length (min)
 20200517 | Repeat | ?
 20200531 | Archive* | 68
 20200621 | Repeat | ?
-20200728 | Repeat | 
+20200728 | Repeat+ | 69
 20201001 | Repeat | ?
-20201129 | Repeat | 
-20210117 | Repeat |  
-20210408 | Repeat | 
+20201129 | Repeat | 69
+20210117 | Repeat | 69
+20210408 | Repeat | 69
 
-Contents*
+Contents+
 --------
