@@ -2,7 +2,7 @@ Title: Destroy the Indestructible
 
 Summary: 
 
-End of Service: Superseded by MM10 "The Splatter and Gore Department".
+End of Service: Superseded by MM10 "The Splatter and Gore Department", whose title comes from a clip on this tape!
 
 Broadcasts
 ----------
