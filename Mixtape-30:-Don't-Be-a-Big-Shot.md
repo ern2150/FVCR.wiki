@@ -1,6 +1,6 @@
 Title: Don't Be a Big Shot
 
-Summary: 
+Summary: Birth of Bloodfight! No (non-Vortex) IFD footage!
 
 End of Service: Superseded by MM8 "The Sword of Catastrophe".
 
