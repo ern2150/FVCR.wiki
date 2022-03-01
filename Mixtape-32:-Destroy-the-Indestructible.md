@@ -110,3 +110,12 @@ Contents*
 [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
 
 [Bergola Ijo (1983) at 37:33](https://youtu.be/XYSEerd1PHg?t=2253) 1:45
+
+[Janet Jackson / maclord ad](https://archive.org/details/NationalMacLord_Janet_1985) 15s
+
+[JOAX-TV 19820808 at 1:05](https://archive.org/details/JPCM_43_1982) slate, NNN '82 15s
+
+[diamond] (skips ahead to 1:35) 15s
+
+[caloriemate astronauts ad](https://archive.org/details/CalorieMate_85) 30s
+
