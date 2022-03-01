@@ -76,3 +76,17 @@ Contents*
 [[Vortex#SCF]] 17s
 
 [[Vortex#Caution]] 11s
+
+[Evil Ed (1995) opening](https://youtu.be/TaG_oBGGC4E?t=19) 2:17
+
+[[Vortex#A B Collection]] 44s
+
+[[Vortex#TWE]] 9s
+
+[[Vortex#EMOTION]] 19s
+
+[[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]] 40s
+
+[[Vortex#2YL8RHK]] 3s
+
+[[Vortex#HONG KONG]] (continues beyond normal cut from Super Ninja) through TITLE DROP 48s
