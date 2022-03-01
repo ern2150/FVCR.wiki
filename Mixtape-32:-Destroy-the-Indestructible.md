@@ -72,3 +72,7 @@ Contents*
 [U.S. Manga Corps video logo](https://youtu.be/XWdpqSaNDow) 10s
 
 [[Vortex#Goodtimes]] 13s
+
+[[Vortex#SCF]] 17s
+
+[[Vortex#Caution]] 11s
