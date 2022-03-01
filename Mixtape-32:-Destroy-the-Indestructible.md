@@ -38,3 +38,32 @@ Contents*
 [[Vortex#Samwon]] 24s
 
 (wrestling promo with gradient frame) [(screenshots)](https://www.instagram.com/p/CakxEaQJhcm/) 43s
+
+[[Vortex#ARPA]] 20s
+
+[[Vortex#Media Asia]] 19s
+
+[[Vortex#Noel]] 28s
+
+[[Common Sources: Doberman Cop (1977)#Vortex Toei]] 13s
+
+[[Common Sources: Golden Harvest#Vortex Big G]] 17s
+
+[[Vortex#Bhanu]] 19s
+
+[[Vortex#Olympic]] 10s
+
+[[Common Sources: Ocean Shores#Vortex Gong Shin]] 4s
+
+[[Common Sources: Ocean Shores#Vortex Ocean Wave]] 31s
+
+[[Vortex#IFD]] 19s
+
+[[Vortex#JM Chair]] 20s
+
+[[Vortex#Chaiyo]] 31s
+
+[[Vortex#atlas]] 17s
+
+[[Vortex#Rapi]] 9s
+
