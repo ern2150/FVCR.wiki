@@ -11,7 +11,7 @@ Date | Version | Length (min)
 20200426 | New | ?
 20200428 | Repeat | ?
 20200517 | Repeat | ?
-20200531 | Archive* | 68
+20200531 | Archive* | 69
 20200621 | Repeat | ?
 20200728 | Repeat+ | 69
 20201001 | Repeat | ?
@@ -19,5 +19,12 @@ Date | Version | Length (min)
 20210117 | Repeat | 69
 20210408 | Repeat | 69
 
-Contents+
+Contents*
 --------
+[[Common Sources: Toshiba#Vortex Mary]] 60s
+
+[[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 23s
+
+[[Common Sources: Madballs#Vortex Lawn Ornaments]] 35s
+
+[[Vortex#Original]] 24s
