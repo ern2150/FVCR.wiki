@@ -168,3 +168,5 @@ Contents*
 [[Common Sources: Ninja the Protector (1986)#Credits]] 1:38
 
 [[Vortex#SEASIDE]] 1:08
+
+[[Common Sources: Hanuman vs 7 Ultramen (1974)#Kaiju Conga]] 3:00
