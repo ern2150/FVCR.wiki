@@ -29,3 +29,9 @@
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 [restore buddha statue](https://www.instagram.com/p/CLWzTvchd5o/) | [Hanuman and the 7 Ultra-Brothers at 00:42:31](https://youtu.be/ujP7DICUu20?t=2551)
+
+### Kaiju Conga
+#### Hanuman vs 7 Ultramen 00:42:31
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+[restore buddha statue](https://www.instagram.com/p/CLWzTvchd5o/) | [Hanuman and the 7 Ultra-Brothers at 00:42:31](https://youtu.be/ujP7DICUu20?t=2551)
