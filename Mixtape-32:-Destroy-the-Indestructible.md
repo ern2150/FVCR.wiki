@@ -170,3 +170,7 @@ Contents*
 [[Vortex#SEASIDE]] 1:08
 
 [[Common Sources: Hanuman vs 7 Ultramen (1974)#Kaiju Conga]] 3:00
+
+(Bruce Lee the Invincible continues) rip Gorilla brains 2:57
+
+[[Vortex#PROJECTOR]] 17s
