@@ -126,3 +126,7 @@ Contents*
 (Bergola Ijo continues) (cartoon noises) 3:03
 
 (Evil Ed skips ahead to 5:44) "Splatter and Gore department" 1:49
+
+(Ninjas vs Bruce Le skips back to opening) Transaction failed: buyer forgot payment "meow" 4:23
+
+[[Vortex#OH]] 2s
