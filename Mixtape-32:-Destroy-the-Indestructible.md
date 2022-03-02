@@ -158,3 +158,5 @@ Contents*
 [Eccentric Shonen Boy](https://www.youtube.com/watch?v=9PtpgmX-3Kc&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=72) 2:40
 
 [Commando premiere on Japan TBS](https://youtu.be/mIsBlyS7CSI?t=16) 38s
+
+[ROM-ROM ad](https://archive.org/details/PCEngineRomRom_1990) 27s
