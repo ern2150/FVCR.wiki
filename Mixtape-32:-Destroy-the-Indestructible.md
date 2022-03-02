@@ -132,3 +132,25 @@ Contents*
 [[Vortex#OH]] 2s
 
 [YMO - Kimi ni Mune kyun](https://www.youtube.com/watch?v=VDtXzU_t4ds&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=57) 3:06
+
+[L.A. Crackdown at 9:42](https://archive.org/details/la.-crackdown.-1988.dvdrip?start=582) 48s
+
+[[Common Sources: Jerry Harris#Vortex EMERGENCY]] 16s
+
+(L.A. Crackdown continues) 58s
+
+(EMERGENCY continues) 18s
+
+(Evil Ed skips ahead to 11:10) 24s
+
+[[Common Sources: Ninja Strike Force (1988)#Vortex ZOO]] 1:12
+
+(Evil Ed skips ahead to 11:56) 2s
+
+[JOCX-TV 19890113 signoff](https://archive.org/details/1989_1_13_Fuji_TV_Sign_Off_13_1_89) 1:40
+
+[Ninja Wars (1982) trailer](https://youtu.be/KJEzGvBMLH4) 1:45
+
+(L.A. Crackdown skips back to 6:23) (L-cut to next segment to make it seem like...) 1:24
+
+(Evil Ed skips ahead to 21:13) ...Ed is editing that movie? 53s
