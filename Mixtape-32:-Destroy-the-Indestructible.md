@@ -130,3 +130,5 @@ Contents*
 (Ninjas vs Bruce Le skips back to opening) Transaction failed: buyer forgot payment "meow" 4:23
 
 [[Vortex#OH]] 2s
+
+[YMO - Kimi ni Mune kyun](https://www.youtube.com/watch?v=VDtXzU_t4ds&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=57) 3:06
