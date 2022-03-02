@@ -124,3 +124,5 @@ Contents*
 [[Common Sources: Ninja Avengers (1987)#A dead man will never be a problem]] 1:15
 
 (Bergola Ijo continues) (cartoon noises) 3:03
+
+(Evil Ed skips ahead to 5:44) "Splatter and Gore department" 1:49
