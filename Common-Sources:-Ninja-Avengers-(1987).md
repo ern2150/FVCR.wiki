@@ -1,5 +1,10 @@
 aka Ninja Operation 6: Champion on Fire
 
+### A dead man will never be a problem
+#### Ninja Avengers 00:00:18
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja Avengers (1987) at 0:18](https://youtu.be/crKne1uUO_I?t=18)
 
 ### Gordon's Hill Meditations
 #### Ninja Avengers 00:42:57
