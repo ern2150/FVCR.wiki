@@ -1,6 +1,6 @@
 Title: Destroy the Indestructible
 
-Summary: 
+Summary: Birth of Evil Ed and Future Cops!
 
 End of Service: Superseded by MM10 "The Splatter and Gore Department", whose title comes from a clip on this tape!
 
