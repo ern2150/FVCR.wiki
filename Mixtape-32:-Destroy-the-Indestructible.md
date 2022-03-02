@@ -174,3 +174,7 @@ Contents*
 (Bruce Lee the Invincible continues) rip Gorilla brains 2:57
 
 [[Vortex#PROJECTOR]] 17s
+
+[Future Cops (1993) at 1:29:57](https://youtu.be/gJF76IqE3ec?t=5397) 1:22
+
+[[Vortex#BERL]] 47s
