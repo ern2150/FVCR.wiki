@@ -119,3 +119,4 @@ Contents*
 
 [caloriemate astronauts ad](https://archive.org/details/CalorieMate_85) 30s
 
+(bald guy copies fighting styles from desert animals) 2:24
