@@ -119,4 +119,4 @@ Contents*
 
 [caloriemate astronauts ad](https://archive.org/details/CalorieMate_85) 30s
 
-(bald guy copies fighting styles from desert animals) 2:24
+[Bruce Lee the Invincible (1978) at 9:53](https://youtu.be/qnOiLYoHNkg?t=593) bald Grand Master copies fighting styles from desert animals 2:24
