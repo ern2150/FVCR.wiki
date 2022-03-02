@@ -154,3 +154,5 @@ Contents*
 (L.A. Crackdown skips back to 6:23) (L-cut to next segment to make it seem like...) 1:24
 
 (Evil Ed skips ahead to 21:13) ...Ed is editing that movie? 53s
+
+[Eccentric Shonen Boy](https://www.youtube.com/watch?v=9PtpgmX-3Kc&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=72) 2:40
