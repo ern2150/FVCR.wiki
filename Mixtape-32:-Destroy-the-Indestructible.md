@@ -160,3 +160,7 @@ Contents*
 [Commando premiere on Japan TBS](https://youtu.be/mIsBlyS7CSI?t=16) 38s
 
 [ROM-ROM ad](https://archive.org/details/PCEngineRomRom_1990) 27s
+
+(Bruce Lee the Invincible skips ahead to 1:08:44) rip Gorilla eyes 1:24
+
+(Evil Ed skips back to 18:13) 1:30
