@@ -122,7 +122,7 @@ Contents:
 
 [The Hi-Fi Dream ad at +00:14:28](https://youtu.be/3MXWhdlAzIg?t=868) 15s
 
-Floor Stereo guy roots for cycles ?? 30s [screen](https://www.instagram.com/p/CLWya1ZhBmX/) [shots](https://www.instagram.com/p/CLWyfTuBD7w/)
+[[Common Sources: National#Yay motorcycles]] 30s
 
 [Kamen Rider J at 00:44:41](https://youtu.be/Z2c_lSPSlPk?t=2681) 2:13
 
