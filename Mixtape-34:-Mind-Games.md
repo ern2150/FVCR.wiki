@@ -135,11 +135,14 @@ Glamorous Street Water [(screenshots)](https://www.instagram.com/p/CMdBG7uBmWi/)
 
 (Job related commercials skips back to 7:00) [(QJIN Rentals)](https://www.instagram.com/p/CMdBLjchTpE/) 14s (missing from "New")
 
+[ECWeezer](https://youtu.be/7Worj_jgjDA) [(screenshots)](https://www.instagram.com/p/CMdBR7fB8WG/) / [Weezer - Say It Ain't So](https://www.youtube.com/watch?v=ENXvZ9YRjbo) 4:32
+
+[[Common Sources: Golden Ninja Warrior (1986)#Chivalry]] 1:03
+
+[[Vortex#MY HERT]] 1:25
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[Say it ain’t so](https://www.instagram.com/p/CMdBR7fB8WG/) | [ECWeezer](https://youtu.be/7Worj_jgjDA) | [Weezer - Say It Ain't So](https://www.youtube.com/watch?v=ENXvZ9YRjbo)
-[Chivalry ain’t dead](https://www.instagram.com/p/CMdBX92B1EE/) | [Golden Ninja Warrior at 31:11](https://youtu.be/NY05mY0Bxz4?t=1871)
-|  | [[Vortex#MY HERT]]
 |  | [[Common Sources: Kamen Rider Black (1987)#Mob]]
 |  | [[Common Sources: Ninja Force of Assassins (1988)#Credits]]
 [big wrestlers in Japan](https://www.instagram.com/p/CMdMdd1Bjcx/) | [1985 Super Power Wars promo](https://youtu.be/-HHR5e1s9_o) | [Meco - Star Wars Disco](https://www.youtube.com/watch?v=a3w6j-jOOXU&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=56) | missing from "New"
