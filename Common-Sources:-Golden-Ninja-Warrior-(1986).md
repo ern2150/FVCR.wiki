@@ -2,7 +2,7 @@
 #### Golden Ninja Warrior 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|  | [Golden Ninja Warrior trailer](https://www.youtube.com/watch?v=YM6VZhovmDw)
+[Golden Ninja Warrior](https://www.instagram.com/p/CMc3xJohoQ9/) | [Golden Ninja Warrior titles](https://youtu.be/lOTmB9E127c) | [LOUDNESS - ERUPTION](https://youtu.be/mfp5BekJ9FE) 
 
 ### Storm the gate
 #### Golden Ninja Warrior 01:08:41
