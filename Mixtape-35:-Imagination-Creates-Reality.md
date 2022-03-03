@@ -46,14 +46,20 @@ Art-Wise ep 7 at 2:29 [(screenshots)](https://www.instagram.com/p/CMw4DfOhqeh/) 
 
 [[Vortex#Olympic]] 10s
 
+[Laurie Anderson - O Superman video](https://youtu.be/Vkfpi2H8tOE) [(Hi, Laurie)](https://www.instagram.com/p/CMxPiDvBlC0/) / [Laurie Anderson - O Superman (spotify)](https://open.spotify.com/track/421Gp1eSmOIcD6alTWowFR?si=7a87d7e067eb46fd) 2:57
+
+[[Common Sources: Ocean Shores#Vortex Gong Shin]] 4s
+
+[[Common Sources: Ocean Shores#Vortex Ocean Wave]] 31s
+
+[[Vortex#IFD]] 19s
+
+[[Vortex#JM Chair]] 20s
+
+[[Vortex#Chaiyo]] 31s
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[Hi, Laurie](https://www.instagram.com/p/CMxPiDvBlC0/) | [Laurie Anderson - O Superman video](https://youtu.be/Vkfpi2H8tOE) | [Laurie Anderson - O Superman (spotify)](https://open.spotify.com/track/421Gp1eSmOIcD6alTWowFR?si=7a87d7e067eb46fd)
-|  | [[Common Sources: Ocean Shores#Vortex GONG SHIN]]
-|  | [[Common Sources: Ocean Shores#Vortex Ocean Wave]]
-|  | [[Vortex#IFD]]
-| [JM Chair](https://www.instagram.com/p/CKccU6bhk5n/?igshid=e366z5odmkqt) | [Johnny Mak video logo](https://youtu.be/2-zVMuj9yRU?t=19) |
-|  | [[Vortex#Chaiyo]]
 [JOCX Midnight](https://www.instagram.com/p/CMxQX4_hNas/) | [Stray Sheep 3](https://youtu.be/D_c903fbjZU)
 [AJWPW](https://www.instagram.com/p/CMxQfLYBCJe/) | [All Japan Women’s 1994 10 31](https://youtu.be/6pH03IT-c3c) | | video source has MANSELL and JOCX Sheep also
 [Scratchin](https://www.instagram.com/p/CMxQ6XwhTdX/) | [Malcom McLaren - Duck Rock](https://youtu.be/0k1HCsQW028?t=13)
