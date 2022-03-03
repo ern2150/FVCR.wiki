@@ -78,24 +78,37 @@ Contents
 
 [[Vortex#Caution]] 11s
 
+[MACW 19831105 intro](https://youtu.be/djTefR_iZgE?t=12) [(Mid-Atlantic Championship Wrestling)](https://www.instagram.com/p/CMc4co_BnLx/) / [Seymour Milton - Manila Skies](https://www.youtube.com/watch?v=dy7yX2gA2_g&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=281) 28s
+[[Vortex#A B Collection]] 44s
+
+[[Vortex#TWE]] 9s
+
+[[Vortex#EMOTION]] 19s
+
+[[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]] 40s
+
+[[Vortex#2YL8RHK]] 3s
+
+[[Vortex#HONG KONG]] 6s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]] 1:05
+
+[[Common Sources: Asimov Robots#Vortex Man in a robot suit]] 11s
+
+[[Common Sources: National#Vortex THEN]] 9s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex Let's find out]] 24s
+
+[[Common Sources: National#Vortex EZ Movie]] 29s
+
+[[Common Sources: National#Vortex National Grid]] 5s
+
+[[Common Sources: Marshall Sylver#Vortex Scam Lord]] 12s
+
+[[Common Sources: Orochi (1994)#Vortex Chikara]] 20s
 
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[Mid-Atlantic Championship Wrestling](https://www.instagram.com/p/CMc4co_BnLx/) | [MACW 19831105 intro](https://youtu.be/djTefR_iZgE?t=12) | [Seymour Milton - Manila Skies](https://www.youtube.com/watch?v=dy7yX2gA2_g&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=281)
-|  | [[Vortex#A B Collection]]
-|  | [[Vortex#TWE]]
-|  | [[Vortex#EMOTION]]
-|  | [[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]] |  
-|  | [[Vortex#2YL8RHK]] ​|  
-|  | [[Vortex#HONG KONG]] ​|  
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]]
-| [Man in a Robot Suit?](https://www.instagram.com/p/CKcei9RBvIo/?igshid=1vszp5cyg3akl) | [Asimov’s Robots VHS commercial](https://youtu.be/z6r5o8csocE) |
-|  | [[Common Sources: National#Vortex THEN]]
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
-|  | [[Common Sources: National#Vortex EZ Movie]]
-|  | [[Common Sources: National#Vortex National Grid]]
-|  | [[Common Sources: Marshall Sylver#Vortex Scam Lord]]
-|  | [[Common Sources: Orochi (1994)#Vortex Chikara]] |
 [Helluva tattoo parlor](https://www.instagram.com/p/CMdAWadBOoo/?igshid=5tgbd4mew8q3) | [Boxer’s Omen at 36:27](https://youtu.be/XDCRBrogB2Q?t=2186) 
 |  | [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]]
 |  | [[Vortex#10 YEARS LATER]]
