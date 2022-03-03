@@ -23,11 +23,16 @@ Contents
 
 [NWA WWW 19860802 (first use of this theme)](https://www.youtube.com/watch?v=GVFIslTQjlc&list=PL8nGDVt1GoAST_Nfvwsj3cXYR6M-cJUbu&index=36) [(screenshots)](https://www.instagram.com/p/CMc3UpjBFxm) / [World Wide Wrestling 1986 Theme Full](https://www.youtube.com/watch?v=tTDmHN-_ytc) 28s
 
+[[Common Sources: Dr. Slump Arale Chan (1981)#Lariato]] 15s
+
+[[Common Sources: Dr. Slump Arale Chan (1981)#Intro]] 1:08
+
+[[Vortex#Samwon]] 24s
+
+[WWF Spectrum 19830219](https://www.youtube.com/watch?v=xLIl2pNHdIM) [(screenshot)](https://www.instagram.com/p/CMc3mR6ByJd/) / [David Arnold & Simon Chamberlain - Afternoon TV](https://www.youtube.com/watch?v=g5UMj0rc-OY) [(Spectrum has had several themes...)](https://xylotthemes.com/#!/themes/wwe/atthespectrum) 1:50
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [[Common Sources: Dr. Slump Arale Chan (1981)#Lariato]],[[Common Sources: Dr. Slump Arale Chan (1981)#Intro]]
-|  | [[Vortex#Samwon]] 
-[Spectrum Wrestling](https://www.instagram.com/p/CMc3mR6ByJd/) | [WWF Spectrum 19830219](https://www.youtube.com/watch?v=xLIl2pNHdIM) | [David Arnold & Simon Chamberlain - Afternoon TV](https://www.youtube.com/watch?v=g5UMj0rc-OY) | [Spectrum has had several themes...](https://xylotthemes.com/#!/themes/wwe/atthespectrum)
 |  | [[Vortex#ARPA]] 
 | [Media Asia](https://www.instagram.com/p/CLWvDGkBFRB/?igshid=szpecng1k8c5) | [Media Asia Group video logo](https://youtu.be/p6Ol9qyDpBY) | 
 |  | [[Vortex#Noel]] | 
