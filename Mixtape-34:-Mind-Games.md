@@ -2,7 +2,6 @@ Title (as of 20210313): Mind Games
 Versions: 20200510 (New) 01:01:59, 20200616 (Archive) 01:05:20, 20200702 (Updated)  
 Other Broadcasts: 20200512 01:05:22, 20200531, 20200730, 20200908, 20201027, 20201222, 20210218 01:05:21
 
-
 Summary: Wrestle with your conscience
 
 Version 20200616 (Archive) Length: 01:05:20 
@@ -71,12 +70,17 @@ Contents
 
 [[Vortex#AIP]] 9s
 
+[AJPW 19850314 at +11:34](https://youtu.be/oElBDZ0jjQ0?t=694) [(Damn you Blue Animask)](https://www.instagram.com/p/CMc4VkEhIMa/) / [Black Sabbath - Iron Man](https://youtu.be/5s7_WbiR79E) 23s (New/premiere version doesn't include this)
+
+[[Vortex#Goodtimes]] 13s
+
+[[Vortex#SCF]] 17s
+
+[[Vortex#Caution]] 11s
+
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[Damn you Blue Animask](https://www.instagram.com/p/CMc4VkEhIMa/) | [AJPW 19850314 at +11:34](https://youtu.be/oElBDZ0jjQ0?t=694) | [Black Sabbath - Iron Man](https://youtu.be/5s7_WbiR79E) | missing from "New"
-|  | [[Vortex#Goodtimes]] |
-| [SCF](https://www.instagram.com/p/CLWwM-Hh8fj/?igshid=1rh8qhhyecrgr) | [Shochiku CBS Fox video logo](https://youtu.be/jvhAUcVUNpg) |
-| [Owwoooooo](https://www.instagram.com/p/CKcc67BBx6U/?igshid=dh8nx2kbi2i9) | [Caution video logo](https://www.youtube.com/watch?v=5jIHPATiziY) |
 [Mid-Atlantic Championship Wrestling](https://www.instagram.com/p/CMc4co_BnLx/) | [MACW 19831105 intro](https://youtu.be/djTefR_iZgE?t=12) | [Seymour Milton - Manila Skies](https://www.youtube.com/watch?v=dy7yX2gA2_g&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=281)
 |  | [[Vortex#A B Collection]]
 |  | [[Vortex#TWE]]
