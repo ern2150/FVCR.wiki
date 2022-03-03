@@ -58,16 +58,23 @@ Art-Wise ep 7 at 2:29 [(screenshots)](https://www.instagram.com/p/CMw4DfOhqeh/) 
 
 [[Vortex#Chaiyo]] 31s
 
+[Stray Sheep 3](https://youtu.be/D_c903fbjZU) [(JOCX Midnight)](https://www.instagram.com/p/CMxQX4_hNas/) 14s
+
+[All Japan Women’s 19941031](https://youtu.be/6pH03IT-c3c) [(AJWPW)](https://www.instagram.com/p/CMxQfLYBCJe/) 27s
+
+[Malcom McLaren - Duck Rock](https://youtu.be/0k1HCsQW028?t=13) [(Scratchin)](https://www.instagram.com/p/CMxQ6XwhTdX/) 2:11
+
+[Musicians and the Atari ST](https://youtu.be/3jsU_C8eraE) [(Atari Musicians)](https://www.instagram.com/p/CMxR4zgBTim/) / [Moody Blues - Nights in White Satin](https://www.youtube.com/watch?v=9muzyOd4Lh8&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=292) 1:33
+
+[[Vortex#atlas]] 17s
+
+[Kiseki Films, KSS Films](https://youtu.be/Usl8Gzhxqis) [(Kissy ](https://www.instagram.com/p/CMxSeUdBIzb/) [KiSSy)](https://www.instagram.com/p/CMxSiM_BBd7/) 34s
+
+[[Vortex#Rapi]] 9s
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[JOCX Midnight](https://www.instagram.com/p/CMxQX4_hNas/) | [Stray Sheep 3](https://youtu.be/D_c903fbjZU)
-[AJWPW](https://www.instagram.com/p/CMxQfLYBCJe/) | [All Japan Women’s 1994 10 31](https://youtu.be/6pH03IT-c3c) | | video source has MANSELL and JOCX Sheep also
-[Scratchin](https://www.instagram.com/p/CMxQ6XwhTdX/) | [Malcom McLaren - Duck Rock](https://youtu.be/0k1HCsQW028?t=13)
-[Atari Musicians](https://www.instagram.com/p/CMxR4zgBTim/) | [Musicians and the Atari ST](https://youtu.be/3jsU_C8eraE)
-|  | [[Vortex#atlas]]
-[Kiseki](https://www.instagram.com/p/CMxSeUdBIzb/) [KiSSy](https://www.instagram.com/p/CMxSiM_BBd7/) | [Kiseki Films, KSS Films](https://youtu.be/Usl8Gzhxqis)
-| [Rapi Films](https://www.instagram.com/p/CLWvnc6B-J4/) | [Rapi Films logo](https://youtu.be/Q0MMgzEwoKY) |
-[BIGFOOT](https://www.instagram.com/p/CMzV91UhpV7/) | [Monster Trucks in Action at 26:48](archive.org/details/MonsterTrucksInAction?start=1608) (Thanks, FlemishDog!) [Bigfoot in Action (alt title) at 25:22](https://youtu.be/XJ87MnsP5bY?t=1522) (Has music ID)
+[BIGFOOT](https://www.instagram.com/p/CMzV91UhpV7/) | [Monster Trucks in Action at 26:48](archive.org/details/MonsterTrucksInAction?start=1608) [Bigfoot in Action (alt title) at 25:22](https://youtu.be/XJ87MnsP5bY?t=1522) (Has music ID)
 |  | [[Vortex#FUN]] 
 |  | [[Vortex#Goodtimes]] |
 | [SCF](https://www.instagram.com/p/CLWwM-Hh8fj/?igshid=1rh8qhhyecrgr) | [Shochiku CBS Fox video logo](https://youtu.be/jvhAUcVUNpg) |
