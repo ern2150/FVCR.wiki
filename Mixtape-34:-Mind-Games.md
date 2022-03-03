@@ -153,12 +153,16 @@ Japan Good Trip ep ? [(mama cats and milking challenge)](https://www.instagram.c
 
 [[Common Sources: Ninja Avengers (1987)#Gordons hill meditations]] 2:35
 
+[JOTX airing of Good Trip ep ? at +12:18](https://archive.org/details/JPCM_52_1988?start=738) [(Yamato, KURE, et catera)](https://www.instagram.com/p/CMdMz_8ho6l/) 24s
+
+(follows from previous source, skips one commercial to bepis) [(Toyota rental)](https://www.instagram.com/p/CMdOaRzBcNY/) "You are da fish!" 31s
+
+[MACW 19830122 at 46:57](https://youtu.be/u9EJlXbFVyQ?t=2817) [(Wrestlers post-game, freeze frame, who’s to blame?)](https://www.instagram.com/p/CMdOieBBuoa/) TITLE DROP 1:17
+
+[[Common Sources: Ninja the Protector (1986)#Gordon shorts]] 2:01
+
 Screenshot | Video Source | Music Source(s) | Notes
--|-|-|- 
-[Yamato, KURE, et catera](https://www.instagram.com/p/CMdMz_8ho6l/) | [JOTX airing of Good Trip ep ? at +12:18](https://archive.org/details/JPCM_52_1988?start=738)
-[Toyota rental, Pepsi](https://www.instagram.com/p/CMdOaRzBcNY/) | (follows from previous source, skips one commercial to bepis) | | You are da fish!
-[Wrestlers post-game, freeze frame, who’s to blame?](https://www.instagram.com/p/CMdOieBBuoa/) | [MACW 19830122 at 46:57](https://youtu.be/u9EJlXbFVyQ?t=2817) | (ibid) | TITLE DROP
-| | [[Common Sources: Ninja the Protector (1986)#Gordon shorts]] |
+-|-|-|-  
 [Meiji Slate](https://www.instagram.com/p/CMdO0cxhi8x/) | [JOTX 1988 Commercials at +9:27](https://archive.org/details/JPCM_51_1988?start=567) | Same music as Food Quiz hmmmm
 [Amazon prices](https://www.instagram.com/p/CMdPCNahsUy/) | [Kamen Rider Amazon ep ? at ?]()
 | [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) | Chorus |
