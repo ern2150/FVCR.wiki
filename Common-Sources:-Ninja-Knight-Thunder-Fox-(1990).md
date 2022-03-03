@@ -17,7 +17,7 @@ aka "The Ninja Empire"
 #### Ninja Knight Thunder Fox 01:08:56
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[IMDblank faces](https://www.instagram.com/p/CMdAtsDhAMj/) | [Ninja Knight Thunder Fox at 68:56](https://archive.org/details/godfreyhoninjacollectionpart5/Ninja+Knight+-+Thunder+Fox+DVD-Rip+English+by+OnkelMP.avi?start=4136) | 
+[IMDblank faces](https://www.instagram.com/p/CMdAtsDhAMj/) | [Ninja Knight Thunder Fox at 68:56](https://archive.org/details/godfreyhoninjacollectionpart5/Ninja+Knight+-+Thunder+Fox+DVD-Rip+English+by+OnkelMP.avi?start=4136) | | [HKDb](http://hkmdb.com/db/movies/view.mhtml?id=15153&display_set=eng) has faces
 
 ### Headband
 #### Ninja Empire 01:17:26
