@@ -43,6 +43,11 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [screenshots](https://www.instagram.com/p/CVi1oOzP9w8/) | [National VHD vol 1 at 2:18](https://youtu.be/tx7zqAb3lJ0?t=138)
 
+### High Grade AV
+#### National VHD Vol 1 00:37:45
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[screenshots](https://www.instagram.com/p/CLWsfgqBUvl/) | [National VHD vol 1 at 37:45](https://youtu.be/tx7zqAb3lJ0?t=2265)
 
 ### Panasonic J23 Karaoke
 
