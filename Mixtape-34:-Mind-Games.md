@@ -5,17 +5,26 @@ Other Broadcasts: 20200512 01:05:22, 20200531, 20200730, 20200908, 20201027, 202
 
 Summary: Wrestle with your conscience
 
-Version 20200616 (Archive) Length: 01:05:20, contents:
+Version 20200616 (Archive) Length: 01:05:20 
+
+Contents
+--------
+[[Common Sources: Toshiba#Vortex Mary]] 1:01
+
+[[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 22s
+
+[[Common Sources: Madballs#Vortex Lawn Ornaments]] 40s
+
+[[Vortex#Original]] 21s
+
+[[Common Sources: MegaKidsTV#Vortex VIDEWO]] 11s
+
+[[Vortex#Zodiac]] 48s
+
+[NWA WWW 19860802 (first use of this theme)](https://www.youtube.com/watch?v=GVFIslTQjlc&list=PL8nGDVt1GoAST_Nfvwsj3cXYR6M-cJUbu&index=36) [(screenshots)](https://www.instagram.com/p/CMc3UpjBFxm) / [World Wide Wrestling 1986 Theme Full](https://www.youtube.com/watch?v=tTDmHN-_ytc) 28s
 
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [[Common Sources: Toshiba#Vortex Mary]] |
-|  | [[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 
-|  | [[Common Sources: Madballs#Vortex Lawn Ornaments]]
-|  | [[Vortex#Original]] 
-|  | [[Common Sources: MegaKidsTV#Vortex VIDEWO]]
-|  | [[Vortex#Zodiac]] 
-[World Wide Wrestling](https://www.instagram.com/p/CMc3UpjBFxm) | [NWA WWW 19860802 (first use of this theme)](https://www.youtube.com/watch?v=GVFIslTQjlc&list=PL8nGDVt1GoAST_Nfvwsj3cXYR6M-cJUbu&index=36) | [World Wide Wrestling 1986 Theme Full](https://www.youtube.com/watch?v=tTDmHN-_ytc) | 
 |  | [[Common Sources: Dr. Slump Arale Chan (1981)#Lariato]],[[Common Sources: Dr. Slump Arale Chan (1981)#Intro]]
 |  | [[Vortex#Samwon]] 
 [Spectrum Wrestling](https://www.instagram.com/p/CMc3mR6ByJd/) | [WWF Spectrum 19830219](https://www.youtube.com/watch?v=xLIl2pNHdIM) | [David Arnold & Simon Chamberlain - Afternoon TV](https://www.youtube.com/watch?v=g5UMj0rc-OY) | [Spectrum has had several themes...](https://xylotthemes.com/#!/themes/wwe/atthespectrum)
