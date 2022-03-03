@@ -18,7 +18,7 @@ Contents:
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 11s
 
-Floor Stereo begins ?? [screenshots](https://www.instagram.com/p/CLWsfgqBUvl/) 23s
+[[Common Sources: National#High Grade AV]] 23s
 
 [Kamen Rider ZO](https://youtu.be/upcblw15yqc) 12s
 
