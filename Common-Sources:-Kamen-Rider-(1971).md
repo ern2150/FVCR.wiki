@@ -7,6 +7,14 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 Kamen Rider Blood Toad monster | [Kamen Rider ep 34 at 9:21](https://archive.org/details/01KamenRider34/01+-+Kamen+Rider+34.mp4?start=561)
 
+### Episode 81
+
+### Sinks
+#### Kamen Rider Ep 81 00:01:25
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[Kamen Rider sinks](https://www.instagram.com/p/CMdAeC0B4rK/) |  [Kamen Rider ep 81 at 1:25](https://archive.org/download/01KamenRider81/01%20-%20Kamen%20Rider%2081.mp4?start=85) |
+
 
 ### Episode 82
 
