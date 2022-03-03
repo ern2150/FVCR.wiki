@@ -37,7 +37,7 @@ Contents*
 
 [[Vortex#Samwon]] 24s
 
-(wrestling promo with gradient frame) [(screenshots)](https://www.instagram.com/p/CakxEaQJhcm/) 43s
+(wrestling promo for [this event](https://www.wrestlingdata.com/index.php?befehl=shows&show=219464) with gradient frame) [(screenshots)](https://www.instagram.com/p/CakxEaQJhcm/) 43s
 
 [[Vortex#ARPA]] 20s
 
