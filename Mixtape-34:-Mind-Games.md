@@ -61,13 +61,18 @@ Contents
 
 [[Common Sources: Kamen Rider Amazon (1974)#Opener]] 1:07
 
+[[Vortex#Rapi]] 9s
+
+[International World Class Championship Wrestling logo](https://youtu.be/5OE1sGbXyA4) [(wc I cw)](https://www.instagram.com/p/CMc4BoAhih9/) 30s
+
+[(Food) Quiz Chikyu Marukajiri intro](https://archive.org/details/FoodQuiz_11_88) [(Worldwide Hair)](https://www.instagram.com/p/CMc4Kk9h2xO/) "Margaty" 28s
+
+[[Vortex#TIGA]] 13s
+
+[[Vortex#AIP]] 9s
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [Rapi Films](https://www.instagram.com/p/CLWvnc6B-J4/) | [Rapi Films logo](https://youtu.be/Q0MMgzEwoKY) |
-[wc I cw](https://www.instagram.com/p/CMc4BoAhih9/) | [International World Class Championship Wrestling logo](https://youtu.be/5OE1sGbXyA4)
-[Worldwide Hair](https://www.instagram.com/p/CMc4Kk9h2xO/) | [(Food) Quiz Chikyu Marukajiri intro](https://archive.org/details/FoodQuiz_11_88) | ? |
-|  | [[Vortex#TIGA]] |
-|  | [[Vortex#AIP]] |
 [Damn you Blue Animask](https://www.instagram.com/p/CMc4VkEhIMa/) | [AJPW 19850314 at +11:34](https://youtu.be/oElBDZ0jjQ0?t=694) | [Black Sabbath - Iron Man](https://youtu.be/5s7_WbiR79E) | missing from "New"
 |  | [[Vortex#Goodtimes]] |
 | [SCF](https://www.instagram.com/p/CLWwM-Hh8fj/?igshid=1rh8qhhyecrgr) | [Shochiku CBS Fox video logo](https://youtu.be/jvhAUcVUNpg) |
