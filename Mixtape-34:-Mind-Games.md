@@ -147,11 +147,14 @@ Glamorous Street Water [(screenshots)](https://www.instagram.com/p/CMdBG7uBmWi/)
 
 [[Common Sources: Ninja Force of Assassins (1988)#Credits]] "I can stand the pain" "I like honest guys" 2:19
 
+[1985 Super Power Wars promo](https://youtu.be/-HHR5e1s9_o) [(big wrestlers in Japan)](https://www.instagram.com/p/CMdMdd1Bjcx/) / [Meco - Star Wars Disco](https://www.youtube.com/watch?v=a3w6j-jOOXU&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=56) 1:45 (missing from "New")
+
+Japan Good Trip ep ? [(mama cats and milking challenge)](https://www.instagram.com/p/CMdMklchziL/) 1:02 
+
+[[Common Sources: Ninja Avengers (1987)#Gordons hill meditations]] 2:35
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[big wrestlers in Japan](https://www.instagram.com/p/CMdMdd1Bjcx/) | [1985 Super Power Wars promo](https://youtu.be/-HHR5e1s9_o) | [Meco - Star Wars Disco](https://www.youtube.com/watch?v=a3w6j-jOOXU&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=56) | missing from "New"
-[Jeep sponsored by Mama Cats](https://www.instagram.com/p/CMdMklchziL/) | Japan Good Trip ep ?
-|  | [[Common Sources: Ninja Avengers (1987)#Gordons hill meditations]]
 [Yamato, KURE, et catera](https://www.instagram.com/p/CMdMz_8ho6l/) | [JOTX airing of Good Trip ep ? at +12:18](https://archive.org/details/JPCM_52_1988?start=738)
 [Toyota rental, Pepsi](https://www.instagram.com/p/CMdOaRzBcNY/) | (follows from previous source, skips one commercial to bepis) | | You are da fish!
 [Wrestlers post-game, freeze frame, who’s to blame?](https://www.instagram.com/p/CMdOieBBuoa/) | [MACW 19830122 at 46:57](https://youtu.be/u9EJlXbFVyQ?t=2817) | (ibid) | TITLE DROP
