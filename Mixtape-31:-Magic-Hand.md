@@ -29,7 +29,7 @@ Contents*
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 11s
 
-[Mysterious Lady of Hats](https://www.instagram.com/p/CPA6cactNl6/) from [Ninja Fist of Fire](https://www.youtube.com/watch?v=5lrHshv-HJ0) / [Yang Xiao Ping - Lovely Today](https://www.youtube.com/watch?v=5009v5FnriQ) 2:08
+[Ninja Fist of Fire opening](https://www.youtube.com/watch?v=5lrHshv-HJ0) [(screenshots)](https://www.instagram.com/p/CPA6cactNl6/)   / [Yang Xiao Ping - Lovely Today](https://www.youtube.com/watch?v=5009v5FnriQ) 2:08
 
 [[Vortex#Zodiac]] 49s
 
@@ -63,7 +63,7 @@ Contents*
 
 [[Common Sources: Golden Queen's Commando (1984)#Opening]] 7s
 
-[Mysterious car and hats](https://www.instagram.com/p/CPBY1XDNSrZ/) from ?? / ?? 23s
+Mysterious car and hats [(screenshots)](https://www.instagram.com/p/CPBY1XDNSrZ/) from ?? / ?? 23s
 
 [[Vortex#SCF]] 17s
 
@@ -77,7 +77,7 @@ Contents*
 
 [[Common Sources: Daicon#IV]] 4:14
 
-[Profiles in Interpol](https://www.instagram.com/p/CPB7tY_NHPN/) from Interpol (1982) opening credits / [Bill Conti - Runaway](https://m.youtube.com/watch?v=ax5scn5KhOY&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=27) 2:47
+Profiles in Interpol [(screenshots)](https://www.instagram.com/p/CPB7tY_NHPN/) from Interpol (1982) opening credits / [Bill Conti - Runaway](https://m.youtube.com/watch?v=ax5scn5KhOY&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=27) 2:47
 
 [[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]] 40s
 
@@ -121,25 +121,25 @@ Contents*
 
 [[Common Sources: Golden Ninja Invasion (1987)#Hi Ninjas]] 1:30
 
-[Beach Couple splash and workout](https://www.instagram.com/p/CPMLC-jNIGy/) from Interpol at ?? / [Bill Wyman - Si Si](https://youtu.be/JmgFrIFtIAc) 54s
+Beach Couple splash and workout [(screenshots)](https://www.instagram.com/p/CPMLC-jNIGy/) from Interpol at ?? / [Bill Wyman - Si Si](https://youtu.be/JmgFrIFtIAc) 54s
 
 [[Common Sources: Kickboxer from Hell (1990)#EVIL MARY]]  1:54
 
 [[Vortex#Seaside]] 1:10
 
-TITLE DROP [[Common Sources: Golden Ninja Invasion (1987)#Magic Hand]] 40s
+[[Common Sources: Golden Ninja Invasion (1987)#Magic Hand]] TITLE DROP 40s
 
 [Ultracop 2000 (1992) at 51:14](https://youtu.be/k7x4-5Lgxvs?t=3074) 3:29
 
 [[Common Sources: Ninja Avengers (1987)#Crossfire]] 2:15
 
-Wedding Drama, Airplane Drama, Weather Drama [JOAX-TV 19820808 at +2:20](https://archive.org/details/JPCM_43_1982?start=140) 39s
+[JOAX-TV 19820808 at +2:20](https://archive.org/details/JPCM_43_1982?start=140) Wedding Drama, Airplane Drama, Weather Drama 39s
 
-Ninja Avengers (1987) continues 3:44
+(Ninja Avengers continues) 3:44
 
 [Kindergarten Ninja (1994) at 1:49](https://youtu.be/IcFcg0wGXOE?t=109) 1:22
 
-Ninja Avengers (1987) continues 50s
+(Ninja Avengers continues) 50s
 
 [[Vortex#PROJECTOR]] 17s
 
@@ -149,7 +149,7 @@ Ninja Avengers (1987) continues 50s
 
 [[Common Sources: Ninja Warriors (1985)#Tightrope Blindfold]] 1:06
 
-[Mysterious Datsun Parking Lot fight](https://www.instagram.com/p/CPS8O9mNehn/) from ?? 1:38
+Mysterious Datsun Parking Lot fight [(screenshots)](https://www.instagram.com/p/CPS8O9mNehn/) from Interpol?? 1:38
 
 [[Common Sources: Golden Ninja Invasion (1987)#Face Crush]] 3:04
 
