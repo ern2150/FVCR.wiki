@@ -107,12 +107,16 @@ Contents
 
 [[Common Sources: Orochi (1994)#Vortex Chikara]] 20s
 
+[[Common Sources: Boxer's Omen (1983)#Living Tattoos]] 1:27
+
+[[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
+
+[[Vortex#10 YEARS LATER]] 3s
+
+[[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 32s
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[Helluva tattoo parlor](https://www.instagram.com/p/CMdAWadBOoo/?igshid=5tgbd4mew8q3) | [Boxer’s Omen at 36:27](https://youtu.be/XDCRBrogB2Q?t=2186) 
-|  | [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]]
-|  | [[Vortex#10 YEARS LATER]]
-|  | [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]]
 [Kamen Rider sinks](https://www.instagram.com/p/CMdAeC0B4rK/) | [Kamen Rider ep 81 after intro](https://shoutfactorytv.com/kamen-rider/kamen-rider-s1-e81-kamen-rider-dies-twice/5e732c70d157bc0001d1a175)
 |  | [[Vortex#Seaside]]
 [Kamen Rider condolences](https://www.instagram.com/p/CMdAlFyh9lw/) | [Kamen Rider ep 81 at 2:09](https://shoutfactorytv.com/kamen-rider/kamen-rider-s1-e81-kamen-rider-dies-twice/5e732c70d157bc0001d1a175)
