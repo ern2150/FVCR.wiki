@@ -150,13 +150,15 @@ Good Trip, Dream Mood ep ? intro [(mountain flowers)](https://www.instagram.com/
 
 [[Common-Sources: Ninja's Extreme Weapons (1988)#massage boss]] 3:12
 
-Screenshots | Video Source | Music Source | Notes
--- | -- | -- | --
-[some musicians, an atari st](https://www.instagram.com/p/CMxpNLYBDAH/) | [Musicians and the Atari ST at 5:09](https://youtu.be/3jsU_C8eraE?t=309)
-| | [[Common Sources: Ninja the Protector (1986)#Blue blocks]] |
-| [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | [Jerry Harris - Bachelor Life](https://www.youtube.com/watch?v=jaccK9Qf8AM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=148) |
-| | [[Common Sources: Ninja the Protector (1986)#Blow gun]] |
-| | [[Vortex#BERL]] |
+[Musicians and the Atari ST at 5:09](https://youtu.be/3jsU_C8eraE?t=309) [(some musicians, an atari st)](https://www.instagram.com/p/CMxpNLYBDAH/) 40s
+ 
+[[Common Sources: Ninja the Protector (1986)#Blue blocks]] 1:20
+
+[[Common Sources: Jerry Harris#Vortex EMERGENCY]] 32s
+
+[[Common Sources: Ninja the Protector (1986)#Blow gun]] 1:30
+
+[[Vortex#BERL]] 47s
 
 
 
