@@ -70,8 +70,7 @@ Contents
 
 [[Vortex#AIP]] 9s
 
-[AJPW 19850314 at +11:34](https://youtu.be/oElBDZ0jjQ0?t=694) [(Damn you Blue Animask)](https://www.instagram.com/p/CMc4VkEhIMa/) / [Black Sabbath - Iron Man](https://youtu.be/5s7_WbiR79E) 23s (New/premiere version doesn't include this)
-
+[AJPW 19850314 at +11:34](https://youtu.be/oElBDZ0jjQ0?t=694) [(Damn you Blue Animask)](https://www.instagram.com/p/CMc4VkEhIMa/) / [Black Sabbath - Iron Man](https://youtu.be/5s7_WbiR79E) 23s (missing from "New")
 [[Vortex#Goodtimes]] 13s
 
 [[Vortex#SCF]] 17s
@@ -79,6 +78,7 @@ Contents
 [[Vortex#Caution]] 11s
 
 [MACW 19831105 intro](https://youtu.be/djTefR_iZgE?t=12) [(Mid-Atlantic Championship Wrestling)](https://www.instagram.com/p/CMc4co_BnLx/) / [Seymour Milton - Manila Skies](https://www.youtube.com/watch?v=dy7yX2gA2_g&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=281) 28s
+
 [[Vortex#A B Collection]] 44s
 
 [[Vortex#TWE]] 9s
@@ -125,13 +125,18 @@ Contents
 
 [[Vortex#OH]] 2s
 
+[Kobe Fair promo 1982?](https://youtu.be/osMq_nLYumo?t=25) [(Kobe Tilt)](https://www.instagram.com/p/CMdA15UB1sJ/)  (missing from "New") 14s
+
+[Pokka commercial](https://www.youtube.com/watch?v=wu7yx-WFYm4) [(Pokka Mr Coffee mini scooter)](https://www.instagram.com/p/CMdA7LXhNH9/) / [Saburo Tokito - BAY SIDE STREET](https://youtu.be/NuMqzrLck1w) 13s (missing from "New")
+
+[Job related commercials at +11:44](https://m.youtube.com/watch?v=BmFGHkUbQIM&t=704s) [(Green pages flying off the shelves)](https://www.instagram.com/p/CMdBBachuMx/) 14s (missing from "New")
+
+Glamorous Street Water [(screenshots)](https://www.instagram.com/p/CMdBG7uBmWi/) 13s (missing from "New")
+
+(Job related commercials skips back to 7:00) [(QJIN Rentals)](https://www.instagram.com/p/CMdBLjchTpE/) 14s (missing from "New")
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[Kobe Tilt](https://www.instagram.com/p/CMdA15UB1sJ/) | [Kobe Fair promo 1982?](https://youtu.be/osMq_nLYumo?t=25) | | missing from "New"
-[Pokka Mr Coffee mini scooter](https://www.instagram.com/p/CMdA7LXhNH9/) | [Pokka commercial](https://www.youtube.com/watch?v=wu7yx-WFYm4) | Saburo Tokitou - BAY SIDE STREET | missing from "New"
-[Green pages flying off the shelves](https://www.instagram.com/p/CMdBBachuMx/) | [Job related commercials at +11:44](https://m.youtube.com/watch?v=BmFGHkUbQIM&t=704s) | | missing from "New"
-[Glamorous Street Water](https://www.instagram.com/p/CMdBG7uBmWi/) | ?? | | missing from "New"
-[QJIN Rentals](https://www.instagram.com/p/CMdBLjchTpE/) | [Job related commercials at +7:00](https://m.youtube.com/watch?v=BmFGHkUbQIM&t=420s) | | missing from "New"
 [Say it ain’t so](https://www.instagram.com/p/CMdBR7fB8WG/) | [ECWeezer](https://youtu.be/7Worj_jgjDA) | [Weezer - Say It Ain't So](https://www.youtube.com/watch?v=ENXvZ9YRjbo)
 [Chivalry ain’t dead](https://www.instagram.com/p/CMdBX92B1EE/) | [Golden Ninja Warrior at 31:11](https://youtu.be/NY05mY0Bxz4?t=1871)
 |  | [[Vortex#MY HERT]]
