@@ -53,12 +53,16 @@ Contents
 
 [[Common Sources: Golden Ninja Warrior (1986)#Trailer]] 1:32
 
+[[Vortex#JM Chair]] 20s
+
+[[Vortex#Chaiyo]] 31s
+
+[[Vortex#atlas]] 17s
+
+[[Common Sources: Kamen Rider Amazon (1974)#Opener]] 1:07
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [JM Chair](https://www.instagram.com/p/CKccU6bhk5n/?igshid=e366z5odmkqt) | [Johnny Mak video logo](https://youtu.be/2-zVMuj9yRU?t=19) |
-|  | [[Vortex#Chaiyo]]
-|  | [[Vortex#atlas]]
-|  | [[Common Sources: Kamen Rider Amazon (1974)#Opener]]
 | [Rapi Films](https://www.instagram.com/p/CLWvnc6B-J4/) | [Rapi Films logo](https://youtu.be/Q0MMgzEwoKY) |
 [wc I cw](https://www.instagram.com/p/CMc4BoAhih9/) | [International World Class Championship Wrestling logo](https://youtu.be/5OE1sGbXyA4)
 [Worldwide Hair](https://www.instagram.com/p/CMc4Kk9h2xO/) | [(Food) Quiz Chikyu Marukajiri intro](https://archive.org/details/FoodQuiz_11_88) | ? |
