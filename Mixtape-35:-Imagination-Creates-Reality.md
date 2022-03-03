@@ -134,12 +134,16 @@ Art-Wise ep 7 at 2:29 [(screenshots)](https://www.instagram.com/p/CMw4DfOhqeh/) 
 
 [[Common Sources: Ninja Champion (1986)#Complicated]] 2:40
 
+Nigel Mansell racing ad [(screenshots)](https://www.instagram.com/p/CMxn0HjB_5M/) 14s
+
+[All Japan Women’s 19941031 at 41:03](https://youtu.be/6pH03IT-c3c?t=2463) [(catch the big egg wave)](https://www.instagram.com/p/CMxoPzAhpJJ/) 7:37
+
+Good Trip, Dream Mood ep ? intro [(mountain flowers)](https://www.instagram.com/p/CMxopE8hWyv/) 1:10
+
+[[Vortex#Seaside]] 1:00
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[NIGEL MANSELL](https://www.instagram.com/p/CMxn0HjB_5M/) |
-[catch the big egg wave](https://www.instagram.com/p/CMxoPzAhpJJ/) | [All Japan Women’s 1994 10 31 at 41:03](https://youtu.be/6pH03IT-c3c?t=2463) 
-[lewd clay travel](https://www.instagram.com/p/CMxopE8hWyv/) | | | not exactly [34](https://github.com/ern2150/FVCR/wiki/Mixtape-34:-Mind-Games#research-notes)’s find
-|  | [[Vortex#Seaside]]
 |  | [[Common Sources: Mission Thunderbolt (1983)#Roadside Assassin]]
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
 |  | [[Common Sources: Shadow Ninja (1980)#Credits]]
