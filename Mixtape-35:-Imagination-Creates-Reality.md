@@ -82,15 +82,22 @@ Art-Wise ep 7 at 2:29 [(screenshots)](https://www.instagram.com/p/CMw4DfOhqeh/) 
 
 [[Vortex#Caution]] 11s
 
+[Colby's Place: Skateboard for Christ at 1:23](https://youtu.be/PKdaV-X9V0U?t=83) [(Colby's PlaGe)](https://www.instagram.com/p/CMxgbvrhko-/) 56s
+
+[[Vortex#A B Collection]] 44s
+
+[[Vortex#TWE]] 9s
+
+[[Vortex#EMOTION]] 19s
+
+[Laurie Anderson Collected Music Videos at 0:36](https://archive.org/details/laurieandersoncollectedvideosvhsrip?start=36) [(Don't beat yourself up Laurie)](https://www.instagram.com/p/CMxgwbKBoUm/) 23s
+
+[Thames Video Collection logo at 0:15](https://youtu.be/oKzcBgJ1qEg?t=14) [(Ephemeral Thames)](https://www.instagram.com/p/CMxg2CbhfMX/) 10s 
+
+[Thames Rainbow intro 1973](https://youtu.be/j6KxYyJPees) [(rainbow)](https://www.instagram.com/p/CMxg92lBmgQ/) 21s
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[Colby's PlaGe](https://www.instagram.com/p/CMxgbvrhko-/) | [Colby's Place: Skateboard for Christ at 1:23](https://youtu.be/PKdaV-X9V0U?t=83)
-|  | [[Vortex#A B Collection]]
-|  | [[Vortex#TWE]]
-|  | [[Vortex#EMOTION]]
-[Don't beat yourself up Laurie](https://www.instagram.com/p/CMxgwbKBoUm/) | [Laurie Anderson Collected Music Videos at 0:36](https://archive.org/details/laurieandersoncollectedvideosvhsrip?start=36)
-[Ephemeral Thames](https://www.instagram.com/p/CMxg2CbhfMX/) | [Thames Video Collection logo at 0:15](https://youtu.be/oKzcBgJ1qEg?t=14)
-[rainbow](https://www.instagram.com/p/CMxg92lBmgQ/) | [Thames Rainbow intro 1973](https://youtu.be/j6KxYyJPees)
 |  | [[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]]   
 |  | [[Common Sources: Ninja Demon's Massacre (1988)#The Gift]]
 |  | [[Vortex#2YL8RHK]] |  
