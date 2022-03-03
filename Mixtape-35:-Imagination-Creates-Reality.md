@@ -72,13 +72,18 @@ Art-Wise ep 7 at 2:29 [(screenshots)](https://www.instagram.com/p/CMw4DfOhqeh/) 
 
 [[Vortex#Rapi]] 9s
 
+[Monster Trucks in Action at 26:48](archive.org/details/MonsterTrucksInAction?start=1608) [(BIGFOOT)](https://www.instagram.com/p/CMzV91UhpV7/) / [Andy Clark - Baby Dance](https://www.youtube.com/watch?v=1tasBB44xq0) 1:13
+
+[[Vortex#FUN]] 17s
+
+[[Vortex#Goodtimes]] 13s
+
+[[Vortex#SCF]] 17s
+
+[[Vortex#Caution]] 11s
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[BIGFOOT](https://www.instagram.com/p/CMzV91UhpV7/) | [Monster Trucks in Action at 26:48](archive.org/details/MonsterTrucksInAction?start=1608) [Bigfoot in Action (alt title) at 25:22](https://youtu.be/XJ87MnsP5bY?t=1522) (Has music ID)
-|  | [[Vortex#FUN]] 
-|  | [[Vortex#Goodtimes]] |
-| [SCF](https://www.instagram.com/p/CLWwM-Hh8fj/?igshid=1rh8qhhyecrgr) | [Shochiku CBS Fox video logo](https://youtu.be/jvhAUcVUNpg) |
-| [Owwoooooo](https://www.instagram.com/p/CKcc67BBx6U/?igshid=dh8nx2kbi2i9) | [Caution video logo](https://www.youtube.com/watch?v=5jIHPATiziY) |
 [Colby's PlaGe](https://www.instagram.com/p/CMxgbvrhko-/) | [Colby's Place: Skateboard for Christ at 1:23](https://youtu.be/PKdaV-X9V0U?t=83)
 |  | [[Vortex#A B Collection]]
 |  | [[Vortex#TWE]]
