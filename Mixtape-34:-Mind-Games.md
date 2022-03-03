@@ -31,19 +31,30 @@ Contents
 
 [WWF Spectrum 19830219](https://www.youtube.com/watch?v=xLIl2pNHdIM) [(screenshot)](https://www.instagram.com/p/CMc3mR6ByJd/) / [David Arnold & Simon Chamberlain - Afternoon TV](https://www.youtube.com/watch?v=g5UMj0rc-OY) [(Spectrum has had several themes...)](https://xylotthemes.com/#!/themes/wwe/atthespectrum) 1:50
 
+[[Vortex#ARPA]] 20s
+
+[[Vortex#Media Asia]] 19s
+
+[[Vortex#Noel]] 28s
+
+[[Common Sources: Doberman Cop (1977)#Vortex Toei]] 13s
+
+[[Common Sources: Golden Harvest#Vortex Big G]] 17s
+
+[[Vortex#Bhanu]] 19s
+
+[[Vortex#Olympic]] 10s
+
+[[Common Sources: Ocean Shores#Vortex Gong Shin]] 4s
+
+[[Common Sources: Ocean Shores#Vortex Ocean Wave]] 31s
+
+[[Vortex#IFD]] 19s
+
+[[Common Sources: Golden Ninja Warrior (1986)#Trailer]] 1:32
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [[Vortex#ARPA]] 
-| [Media Asia](https://www.instagram.com/p/CLWvDGkBFRB/?igshid=szpecng1k8c5) | [Media Asia Group video logo](https://youtu.be/p6Ol9qyDpBY) | 
-|  | [[Vortex#Noel]] | 
-| [Funky Toei](https://www.instagram.com/p/CLWvOvYBD5U/?igshid=deesmrtyzfqh) | [Doberman Cop 1977 til 0:17](https://youtu.be/A3D18qEvrl8) | 
-|  | [[Common Sources: Golden Harvest#Vortex Big G]]
-|  | [[Vortex#Bhanu]]
-|  | [[Vortex#Olympic]]
-|  | [[Common Sources: Ocean Shores#Vortex GONG SHIN]]
-|  | [[Common Sources: Ocean Shores#Vortex Ocean Wave]]
-|  | [[Vortex#IFD]]
-[Golden Ninja Warrior](https://www.instagram.com/p/CMc3xJohoQ9/) | [Golden Ninja Warrior titles](https://youtu.be/lOTmB9E127c) | [LOUDNESS - ERUPTION](https://youtu.be/mfp5BekJ9FE) 
 | [JM Chair](https://www.instagram.com/p/CKccU6bhk5n/?igshid=e366z5odmkqt) | [Johnny Mak video logo](https://youtu.be/2-zVMuj9yRU?t=19) |
 |  | [[Vortex#Chaiyo]]
 |  | [[Vortex#atlas]]
