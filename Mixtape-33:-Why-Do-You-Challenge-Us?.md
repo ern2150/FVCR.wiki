@@ -144,7 +144,7 @@ Julio Iglesias concert commercials at [00:00:48](https://archive.org/details/TBS
 
 Vader vs Inoki? 44s [screen](https://www.instagram.com/p/CLW9c12hrBY/) [shots](https://www.instagram.com/p/CLW9hjIhYCU/), unsure what date [this aired](http://murasakilg.blog64.fc2.com/blog-entry-1129.html)
 
-Elegance on [Shougeki Gouraigan ep 7 at 00:03:27](https://www.dailymotion.com/video/x17gs9x?start=207) 1:25
+[Shougeki Gouraigan ep 7 at 00:03:27](https://www.dailymotion.com/video/x17gs9x?start=207) "Elegance" 1:25
 
 [Kamen Rider ZO at 00:11:04](https://youtu.be/upcblw15yqc?t=664) 1:29
 
