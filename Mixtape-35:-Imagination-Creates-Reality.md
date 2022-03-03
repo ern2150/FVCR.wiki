@@ -96,19 +96,30 @@ Art-Wise ep 7 at 2:29 [(screenshots)](https://www.instagram.com/p/CMw4DfOhqeh/) 
 
 [Thames Rainbow intro 1973](https://youtu.be/j6KxYyJPees) [(rainbow)](https://www.instagram.com/p/CMxg92lBmgQ/) 21s
 
+[[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]] 40s
+
+[[Common Sources: Ninja Demon's Massacre (1988)#The Gift]] 48s
+
+[[Vortex#2YL8RHK]] 3s
+
+[[Vortex#HONG KONG]] 6s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]] 1:05
+
+[[Common Sources: Asimov Robots#Vortex Man in a robot suit]] 11s
+
+[[Common Sources: National#Vortex THEN]] 9s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex Let's find out]] 24s
+
+[[Common Sources: National#Vortex EZ Movie]] 29s
+
+[[Common Sources: National#Vortex National Grid]] 5s
+
+[[Common Sources: Marshall Sylver#Vortex Scam Lord]] 12s
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-|  | [[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]]   
-|  | [[Common Sources: Ninja Demon's Massacre (1988)#The Gift]]
-|  | [[Vortex#2YL8RHK]] |  
-|  | [[Vortex#HONG KONG]] ​|  
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]]
-| [Man in a Robot Suit?](https://www.instagram.com/p/CKcei9RBvIo/?igshid=1vszp5cyg3akl) | [Asimov’s Robots VHS commercial](https://youtu.be/z6r5o8csocE) |
-|  | [[Common Sources: National#Vortex THEN]]
-|  | [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 
-|  | [[Common Sources: National#Vortex EZ Movie]]
-|  | [[Common Sources: National#Vortex National Grid]]
-|  | [[Common Sources: Marshall Sylver#Vortex Scam Lord]]
 [o7](https://www.instagram.com/p/CMxiOODB_wE/) | [Devo Corporate Anthem](https://youtu.be/k1OLla3_hnM)
 |  | [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]]
 |  | [[Vortex#10 YEARS LATER]]
