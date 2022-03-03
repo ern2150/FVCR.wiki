@@ -52,9 +52,9 @@ Contents:
 
 [[Vortex#Chaiyo]] 31s
 
-[[Vortex#Atlas]] 17s
+[[Vortex#atlas]] 17s
 
-Floor stereo guy finds a friend ?? 34s [screenshots](https://www.instagram.com/p/CLWvcqEB0rQ/)
+[[Common Sources: National#Floor Friend]] 34s 
 
 [[Vortex#Rapi]] 9s
 
