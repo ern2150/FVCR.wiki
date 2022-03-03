@@ -115,10 +115,12 @@ Contents
 
 [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 32s
 
+[[Common Sources: Kamen Rider (1971)#Sinks]] 42s
+
+[[Vortex#Seaside]] 1:01
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[Kamen Rider sinks](https://www.instagram.com/p/CMdAeC0B4rK/) | [Kamen Rider ep 81 after intro](https://shoutfactorytv.com/kamen-rider/kamen-rider-s1-e81-kamen-rider-dies-twice/5e732c70d157bc0001d1a175)
-|  | [[Vortex#Seaside]]
 [Kamen Rider condolences](https://www.instagram.com/p/CMdAlFyh9lw/) | [Kamen Rider ep 81 at 2:09](https://shoutfactorytv.com/kamen-rider/kamen-rider-s1-e81-kamen-rider-dies-twice/5e732c70d157bc0001d1a175)
 |  | [[Common Sources: Ninja Knight Thunder Fox (1990)#IFnoboDies]]
 | [HKDb](http://hkmdb.com/db/movies/view.mhtml?id=15153&display_set=eng) has faces
