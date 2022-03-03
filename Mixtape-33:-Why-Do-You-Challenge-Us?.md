@@ -4,6 +4,8 @@ Other Broadcasts: 20200526, 20200630, 20200816, 20201220 (weirdly more like the 
 
 Summary: Fakeout city
 
+End of Service: Last Seen 20201220.
+
 Version 20200531 (Archive) Length: 01:09:40 
 
 Contents:
