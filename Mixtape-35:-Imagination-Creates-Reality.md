@@ -6,21 +6,32 @@ It appears (according to the Codex) the Archive version is missing a Green Range
 
 Summary: First Jack Ready
 
-Version 20200804 (Archive) Length: 00:57:15, contents:
+End of Service: Superseded by MM12 "Evil Is Never Invincible".
+
+Version 20200804 (Archive) Length: 00:57:15 
+
+Contents
+--------
+[[Vortex#Colorbars]], [[Vortex#Countdown]], [[Vortex#Jack Ready]] 17s
+
+[[Common Sources: Toshiba#Vortex Mary]] 1:00
+
+[[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 34s
+
+[[Common Sources: Madballs#Vortex Lawn Ornaments]] 25s
+
+[[Vortex#Original]] 29s
+
+[[Common Sources: MegaKidsTV#Vortex VIDEWO]] 22s
+
+[[Vortex#Zodiac]] 44s
+
+Art-Wise ep 7 at 2:29 [(screenshots)](https://www.instagram.com/p/CMw4DfOhqeh/) / [David Sancious - Suite Cassandra](https://youtu.be/uQfuUag74g8) 43s
+
+[[Vortex#Samwon]] 22s
 
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-|  | [[Vortex#Colorbars]]
-|  | [[Vortex#Countdown]]
-|  | [[Vortex#Jack Ready]]
-|  | [[Common Sources: Toshiba#Vortex Mary]] |
-|  | [[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 
-|  | [[Common Sources: Madballs#Vortex Lawn Ornaments]]
-|  | [[Vortex#Original]] 
-|  | [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 
-|  | [[Vortex#Zodiac]] 
-[Jack, thou Art Wise](https://www.instagram.com/p/CMw4DfOhqeh/) | | [David Sancious - Suite Cassandra](https://youtu.be/uQfuUag74g8)
-|  | [[Vortex#Samwon]] 
 [It's a series of Tubes](https://www.instagram.com/p/CMw41vuhBgh/) | [Tubes - Completion Backwards Principle til ](https://youtu.be/Rbrprqzz0IU) | [Tubes - Think about Me](https://youtu.be/8biM3mlDFAI) | TITLE DROP
 |  | [[Vortex#ARPA]] 
 | [Media Asia](https://www.instagram.com/p/CLWvDGkBFRB/?igshid=szpecng1k8c5) | [Media Asia Group video logo](https://youtu.be/p6Ol9qyDpBY) | 
