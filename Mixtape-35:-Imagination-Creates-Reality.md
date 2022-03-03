@@ -118,12 +118,18 @@ Art-Wise ep 7 at 2:29 [(screenshots)](https://www.instagram.com/p/CMw4DfOhqeh/) 
 
 [[Common Sources: Marshall Sylver#Vortex Scam Lord]] 12s
 
+[[Common Sources: Orochi (1994)#Vortex Chikara]] 20s
+
+[Devo Corporate Anthem](https://youtu.be/k1OLla3_hnM) [(o7)](https://www.instagram.com/p/CMxiOODB_wE/) 54s
+
+[[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
+
+[[Vortex#10 YEARS LATER]] 3s
+
+[[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 32s
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[o7](https://www.instagram.com/p/CMxiOODB_wE/) | [Devo Corporate Anthem](https://youtu.be/k1OLla3_hnM)
-|  | [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]]
-|  | [[Vortex#10 YEARS LATER]]
-|  | [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]]
 [cars n hair](https://www.instagram.com/p/CMxnMuAhzZr/) | [Gone in 60 Seconds garage scene](https://youtu.be/rkurZWm52Uc) | [Phil Kachaturian - Lois Lane Blues](https://youtu.be/wFF1xBweMno)
 |  | [[Vortex#MY HERT]]
 |  | [[Common Sources: Ninja Champion (1986)#Complicated]]
