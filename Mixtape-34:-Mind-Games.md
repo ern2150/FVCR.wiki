@@ -4,6 +4,8 @@ Other Broadcasts: 20200512 01:05:22, 20200531, 20200730, 20200908, 20201027, 202
 
 Summary: Wrestle with your conscience
 
+End of Service: Superseded by MM11 "I Can Stand the Pain", whose title comes from a clip on this mixtape!
+
 Version 20200616 (Archive) Length: 01:05:20 
 
 Contents
@@ -141,10 +143,12 @@ Glamorous Street Water [(screenshots)](https://www.instagram.com/p/CMdBG7uBmWi/)
 
 [[Vortex#MY HERT]] 1:25
 
+[[Common Sources: Kamen Rider Black (1987)#Mob]] 2:31
+
+[[Common Sources: Ninja Force of Assassins (1988)#Credits]] "I can stand the pain" "I like honest guys" 2:19
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [[Common Sources: Kamen Rider Black (1987)#Mob]]
-|  | [[Common Sources: Ninja Force of Assassins (1988)#Credits]]
 [big wrestlers in Japan](https://www.instagram.com/p/CMdMdd1Bjcx/) | [1985 Super Power Wars promo](https://youtu.be/-HHR5e1s9_o) | [Meco - Star Wars Disco](https://www.youtube.com/watch?v=a3w6j-jOOXU&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=56) | missing from "New"
 [Jeep sponsored by Mama Cats](https://www.instagram.com/p/CMdMklchziL/) | Japan Good Trip ep ?
 |  | [[Common Sources: Ninja Avengers (1987)#Gordons hill meditations]]
