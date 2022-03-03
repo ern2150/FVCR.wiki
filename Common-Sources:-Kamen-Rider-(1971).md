@@ -15,6 +15,11 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Kamen Rider sinks](https://www.instagram.com/p/CMdAeC0B4rK/) |  [Kamen Rider ep 81 at 1:25](https://archive.org/download/01KamenRider81/01%20-%20Kamen%20Rider%2081.mp4?start=85) |
 
+### Condolences
+#### Kamen Rider Ep 81 00:02:09
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+[Kamen Rider condolences](https://www.instagram.com/p/CMdAlFyh9lw/) | [Kamen Rider ep 81 at 2:09](https://archive.org/download/01KamenRider81/01%20-%20Kamen%20Rider%2081.mp4?start=129) |
 
 ### Episode 82
 
