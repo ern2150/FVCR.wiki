@@ -119,12 +119,14 @@ Contents
 
 [[Vortex#Seaside]] 1:01
 
+[[Common Sources: Kamen Rider (1971)#Condolences]] 26s
+
+[[Common Sources: Ninja Knight Thunder Fox (1990)#IFnoboDies]] 1:16
+
+[[Vortex#OH]] 2s
+
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[Kamen Rider condolences](https://www.instagram.com/p/CMdAlFyh9lw/) | [Kamen Rider ep 81 at 2:09](https://shoutfactorytv.com/kamen-rider/kamen-rider-s1-e81-kamen-rider-dies-twice/5e732c70d157bc0001d1a175)
-|  | [[Common Sources: Ninja Knight Thunder Fox (1990)#IFnoboDies]]
-| [HKDb](http://hkmdb.com/db/movies/view.mhtml?id=15153&display_set=eng) has faces
-| [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
 [Kobe Tilt](https://www.instagram.com/p/CMdA15UB1sJ/) | [Kobe Fair promo 1982?](https://youtu.be/osMq_nLYumo?t=25) | | missing from "New"
 [Pokka Mr Coffee mini scooter](https://www.instagram.com/p/CMdA7LXhNH9/) | [Pokka commercial](https://www.youtube.com/watch?v=wu7yx-WFYm4) | Saburo Tokitou - BAY SIDE STREET | missing from "New"
 [Green pages flying off the shelves](https://www.instagram.com/p/CMdBBachuMx/) | [Job related commercials at +11:44](https://m.youtube.com/watch?v=BmFGHkUbQIM&t=704s) | | missing from "New"
