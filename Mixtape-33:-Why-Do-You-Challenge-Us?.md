@@ -128,7 +128,7 @@ Contents:
 
 [Tentacle Face Cartoon intro](https://youtu.be/_gvhj2pJamg) 27s [music](https://youtu.be/XUzj6JQjK-8)
 
-Julio Iglesias concert commercials at [00:00:48](https://archive.org/details/TBSJulioIglesiasConcertJP?start=48) (TBS write-in), [00:02:09](https://archive.org/details/TBSJulioIglesiasConcertJP?start=129) (eye polish), [00:02:39](https://archive.org/details/TBSJulioIglesiasConcertJP?start=159) (Turbo), [00:08:57](https://archive.org/details/TBSJulioIglesiasConcertJP?start=537) (Technics slate), [00:48:31](https://archive.org/details/TBSJulioIglesiasConcertJP?start=2911) (Technics Sunset), [00:54:13](https://archive.org/details/TBSJulioIglesiasConcertJP?start=3253) (sponsors) 3:08 (cumulative)
+[Julio Iglesias concert 19850903 commercials at 00:00:48](https://archive.org/details/TBSJulioIglesiasConcertJP?start=48) (TBS write-in), [00:02:09](https://archive.org/details/TBSJulioIglesiasConcertJP?start=129) (eye polish), [00:02:39](https://archive.org/details/TBSJulioIglesiasConcertJP?start=159) (Turbo), [00:08:57](https://archive.org/details/TBSJulioIglesiasConcertJP?start=537) (Technics slate), [00:48:31](https://archive.org/details/TBSJulioIglesiasConcertJP?start=2911) (Technics Sunset), [00:54:13](https://archive.org/details/TBSJulioIglesiasConcertJP?start=3253) (sponsors) 3:08 (cumulative)
 
 [[Common Sources: Hanuman vs 7 Ultramen (1974)#Restore buddha statue]] 25s
 
