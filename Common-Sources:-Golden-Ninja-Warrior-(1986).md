@@ -4,6 +4,12 @@
 |-------------|--------------|--------------|-------|
 [Golden Ninja Warrior](https://www.instagram.com/p/CMc3xJohoQ9/) | [Golden Ninja Warrior titles](https://youtu.be/lOTmB9E127c) | [LOUDNESS - ERUPTION](https://youtu.be/mfp5BekJ9FE) 
 
+### Chivalry
+#### Golden Ninja Warrior 00:31:11
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+[Chivalry ain’t dead](https://www.instagram.com/p/CMdBX92B1EE/) | [Golden Ninja Warrior at 31:11](https://youtu.be/NY05mY0Bxz4?t=1871)
+
 ### Storm the gate
 #### Golden Ninja Warrior 01:08:41
 | Screenshots | Video Source | Music Source | Notes |
