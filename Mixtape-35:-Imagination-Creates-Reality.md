@@ -30,16 +30,24 @@ Art-Wise ep 7 at 2:29 [(screenshots)](https://www.instagram.com/p/CMw4DfOhqeh/) 
 
 [[Vortex#Samwon]] 22s
 
+[Tubes - Completion Backwards Principle til ](https://youtu.be/Rbrprqzz0IU) [(It's a series of Tubes)](https://www.instagram.com/p/CMw41vuhBgh/) / [Tubes - Think about Me](https://youtu.be/8biM3mlDFAI) TITLE DROP 1:45
+
+[[Vortex#ARPA]] 20s
+
+[[Vortex#Media Asia]] 19s
+
+[[Vortex#Noel]] 28s
+
+[[Common Sources: Doberman Cop (1977)#Vortex Toei]] 13s
+
+[[Common Sources: Golden Harvest#Vortex Big G]] 17s
+
+[[Vortex#Bhanu]] 19s
+
+[[Vortex#Olympic]] 10s
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[It's a series of Tubes](https://www.instagram.com/p/CMw41vuhBgh/) | [Tubes - Completion Backwards Principle til ](https://youtu.be/Rbrprqzz0IU) | [Tubes - Think about Me](https://youtu.be/8biM3mlDFAI) | TITLE DROP
-|  | [[Vortex#ARPA]] 
-| [Media Asia](https://www.instagram.com/p/CLWvDGkBFRB/?igshid=szpecng1k8c5) | [Media Asia Group video logo](https://youtu.be/p6Ol9qyDpBY) | 
-|  | [[Vortex#Noel]] | 
-| [Funky Toei](https://www.instagram.com/p/CLWvOvYBD5U/?igshid=deesmrtyzfqh) | [Doberman Cop 1977 til 0:17](https://youtu.be/A3D18qEvrl8) | 
-|  | [[Common Sources: Golden Harvest#Vortex Big G]]
-|  | [[Vortex#Bhanu]]
-|  | [[Vortex#Olympic]]
 [Hi, Laurie](https://www.instagram.com/p/CMxPiDvBlC0/) | [Laurie Anderson - O Superman video](https://youtu.be/Vkfpi2H8tOE) | [Laurie Anderson - O Superman (spotify)](https://open.spotify.com/track/421Gp1eSmOIcD6alTWowFR?si=7a87d7e067eb46fd)
 |  | [[Common Sources: Ocean Shores#Vortex GONG SHIN]]
 |  | [[Common Sources: Ocean Shores#Vortex Ocean Wave]]
