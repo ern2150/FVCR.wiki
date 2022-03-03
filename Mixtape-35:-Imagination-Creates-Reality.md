@@ -128,11 +128,14 @@ Art-Wise ep 7 at 2:29 [(screenshots)](https://www.instagram.com/p/CMw4DfOhqeh/) 
 
 [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 32s
 
+[Gone in 60 Seconds garage scene](https://youtu.be/rkurZWm52Uc) [(cars n hair)](https://www.instagram.com/p/CMxnMuAhzZr/) / [Phil Kachaturian - Lois Lane Blues](https://youtu.be/wFF1xBweMno) 2:33
+
+[[Vortex#MY HERT]] 46s
+
+[[Common Sources: Ninja Champion (1986)#Complicated]] 2:40
+
 Screenshots | Video Source | Music Source | Notes
 -- | -- | -- | --
-[cars n hair](https://www.instagram.com/p/CMxnMuAhzZr/) | [Gone in 60 Seconds garage scene](https://youtu.be/rkurZWm52Uc) | [Phil Kachaturian - Lois Lane Blues](https://youtu.be/wFF1xBweMno)
-|  | [[Vortex#MY HERT]]
-|  | [[Common Sources: Ninja Champion (1986)#Complicated]]
 [NIGEL MANSELL](https://www.instagram.com/p/CMxn0HjB_5M/) |
 [catch the big egg wave](https://www.instagram.com/p/CMxoPzAhpJJ/) | [All Japan Women’s 1994 10 31 at 41:03](https://youtu.be/6pH03IT-c3c?t=2463) 
 [lewd clay travel](https://www.instagram.com/p/CMxopE8hWyv/) | | | not exactly [34](https://github.com/ern2150/FVCR/wiki/Mixtape-34:-Mind-Games#research-notes)’s find
