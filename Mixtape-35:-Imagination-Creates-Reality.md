@@ -62,8 +62,7 @@ Art-Wise ep 7 at 2:29 [(screenshots)](https://www.instagram.com/p/CMw4DfOhqeh/) 
 
 [All Japan Women’s 19941031](https://youtu.be/6pH03IT-c3c) [(AJWPW)](https://www.instagram.com/p/CMxQfLYBCJe/) 27s
 
-###### Scratchin
-[Malcom McLaren - Duck Rock](https://youtu.be/0k1HCsQW028?t=13) [(Scratchin)](https://www.instagram.com/p/CMxQ6XwhTdX/) 2:11
+[[Vortex#Do you like]] 2:11
 
 [Musicians and the Atari ST](https://youtu.be/3jsU_C8eraE) [(Atari Musicians)](https://www.instagram.com/p/CMxR4zgBTim/) / [Moody Blues - Nights in White Satin](https://www.youtube.com/watch?v=9muzyOd4Lh8&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=292) 1:33
 
