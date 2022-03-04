@@ -432,6 +432,20 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 |-------------|--------------|--------------|-------|
 | | [Invasion of the Robot Dinosaurs at 1:32](https://youtu.be/Xuj5v1bpCO4?t=92)
 
+### MCLAREN
+
+### Do you like
+#### Duck Rock 00:00:13
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+[(Scratchin)](https://www.instagram.com/p/CMxQ6XwhTdX/) | [Malcom McLaren - Duck Rock](https://youtu.be/0k1HCsQW028?t=13) 
+
+### SCRATCHIN
+#### Duck Rock 00:02:00
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+|  | [Malcom McLaren - Duck Rock](https://youtu.be/0k1HCsQW028?t=120) 
+
 ### BERL
 #### GREATEST SPORTS LEGENDS
 | Screenshots | Video Source | Music Source | Notes |
