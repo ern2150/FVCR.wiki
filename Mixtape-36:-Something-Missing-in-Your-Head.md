@@ -37,3 +37,6 @@ Contents*
 
 [[Vortex#SCRATCHIN]] 20s
 
+[[Common Sources: Thundering Ninja (1986)#Yer Pas Botherin Me]] 1:02
+
+[[Vortex#Zodiac]] 44s
