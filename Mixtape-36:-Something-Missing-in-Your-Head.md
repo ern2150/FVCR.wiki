@@ -43,3 +43,9 @@ Contents*
 
 [[Common Sources: Crocodile Fury (1988)#Credits]] 2:26
 
+[[Vortex#Samwon]] 22s
+
+[[Vortex#ARPA]] 20s
+
+[[Vortex#Media Asia]] 19s
+
