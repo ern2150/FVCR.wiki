@@ -40,3 +40,6 @@ Contents*
 [[Common Sources: Thundering Ninja (1986)#Yer Pas Botherin Me]] 1:02
 
 [[Vortex#Zodiac]] 44s
+
+[[Common Sources: Crocodile Fury (1988)#Credits]] 2:26
+
