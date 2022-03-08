@@ -38,7 +38,11 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Thundering Ninja at 30:12](https://youtu.be/9nQFjyzVWdU?t=1812) | | Stu watches at post 408 410
 
-“Yer pa’s botherin’ me.. he should get over his wife’s death.. SOON” at 35-36 min
+### Yer Pas Botherin Me
+#### Thundering Ninja 00:35:00
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Thundering Ninja at 35:00](https://youtu.be/9nQFjyzVWdU?t=2100)| | “Yer pa’s botherin’ me.. he should get over his wife’s death.. SOON”
 
 ### When the phone rings
 #### Thundering Ninja 00:43:56
