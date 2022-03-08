@@ -1,3 +1,9 @@
+### Credits
+#### Crocodile Fury 00:00:00
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Crocodile Fury opening](https://youtu.be/z8U2VB5sX_U)
+
 ### Interrupting Croc
 #### Crocodile Fury 00:06:53
 Screenshot | Video Source | Music Source(s) | Notes
