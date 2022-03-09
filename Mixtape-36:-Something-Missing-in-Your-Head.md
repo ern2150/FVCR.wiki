@@ -49,4 +49,10 @@ Contents*
 
 [[Vortex#Media Asia]] 19s
 
-[[Common Sources: National#2 AV]] 3:25
+[[Common Sources: National#2 AV]] 2:00
+
+(button press causes explosion) 15s
+
+(2 AV / VHD continues from prior source) 1:10
+
+[[Common Sources: Doberman Cop (1977)#Vortex Toei]] 13s
