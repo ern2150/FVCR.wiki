@@ -13,7 +13,7 @@ date | version | duration
 20200623 | (Repeat)  | 1:03:03^ 
 20200805 | (Archive) | 1:03:23*
 20200816 | (Repeat)  | "
-20201026 | (Repeat)  | "
+20201027 | (Repeat)  | "
 20201203 | (Repeat)  | "
 20210211 | (Update)  | 55:57+
 20210422 | (Update)  | "
