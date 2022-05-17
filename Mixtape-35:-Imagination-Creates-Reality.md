@@ -68,7 +68,7 @@ Art-Wise ep 7 at 2:29 [(screenshots)](https://www.instagram.com/p/CMw4DfOhqeh/) 
 
 [[Vortex#atlas]] 17s
 
-[Kiseki Films, KSS Films](https://youtu.be/Usl8Gzhxqis) [(Kissy ](https://www.instagram.com/p/CMxSeUdBIzb/) [KiSSy)](https://www.instagram.com/p/CMxSiM_BBd7/) 34s
+[[Vortex#KSS]] 34s
 
 [[Vortex#Rapi]] 9s
 
