@@ -135,3 +135,15 @@ Ninja Warriors from Beyond at 1:11:17ish? 39s
 
 [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
 
+[[Vortex#10 YEARS LATER]] 3s
+
+[[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 32s
+
+(black flag face discusses thunder kid?) 49:08-51:56 TITLE DROP
+
+[[Vortex#Seaside]] 1:00
+
+(croc fury parting red sea?) 3:40
+
+[[Vortex#OH]] 2s
+
