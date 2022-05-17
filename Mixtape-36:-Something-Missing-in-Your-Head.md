@@ -74,3 +74,8 @@ Contents*
 [[Vortex#JM Chair]] 20s
 
 [[Vortex#Chaiyo]] 31s
+
+("pray to the gods" yellow dutch subs same movie as remote bomb?) 1:50
+
+[[Vortex#atlas]] 17s
+
