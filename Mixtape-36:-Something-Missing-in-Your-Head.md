@@ -75,7 +75,7 @@ Contents*
 
 [[Vortex#Chaiyo]] 31s
 
-("pray to the gods" yellow dutch subs same movie as remote bomb?) 1:50
+Ninja Warriors from Beyond at 49:50ish? 1:50
 
 [[Vortex#atlas]] 17s
 
@@ -92,3 +92,7 @@ Contents*
 [[Vortex#SCF]] 17s
 
 [[Vortex#Caution]] 11s
+
+Knight and Warrior around 40:55ish? 48s
+
+[[Vortex#A B Collection]] 44s
