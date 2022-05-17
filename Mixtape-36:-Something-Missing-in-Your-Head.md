@@ -129,7 +129,7 @@ Ninja Warriors from Beyond at 1:11:17ish? 39s
 
 (stuart in red vs bricks?) 19s
 
-(black ninja headbands and anime hell music?) 6s
+Ninja Operation: Knight and Warrior at ? 6s
 
 (stu in yellow/blue with white dutch subs ninja kill?) 32s
 
