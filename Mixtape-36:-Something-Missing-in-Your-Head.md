@@ -160,3 +160,9 @@ Ninja Warriors from Beyond at 1:11:17ish? 39s
 (jiangshi card game?) 2:56
 
 [[Vortex#CHAMP]] 15s
+
+(betrayal to cats?) 42s
+
+(nigel mansell, JAX, globe dancer, robo chicken news, game show lamp?) 2:31
+
+[[Vortex#MY HERT]] 46s
