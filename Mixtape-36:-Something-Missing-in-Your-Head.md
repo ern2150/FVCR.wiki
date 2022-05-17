@@ -83,7 +83,7 @@ Ninja Warriors from Beyond at 49:50ish? 1:50
 
 [[Vortex#Rapi]] 9s
 
-(gambler knife lady?) 30s
+Ninja the Violent Sorcerer at 8:26ish? 30s
 
 [[Vortex#FUN]] 17s
 
