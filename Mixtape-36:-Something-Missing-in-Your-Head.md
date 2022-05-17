@@ -80,3 +80,15 @@ Contents*
 [[Vortex#atlas]] 17s
 
 [[Vortex#KSS]] 34s
+
+[[Vortex#Rapi]] 9s
+
+(gambler knife lady?) 30s
+
+[[Vortex#FUN]] 17s
+
+[[Vortex#Goodtimes]] 13s
+
+[[Vortex#SCF]] 17s
+
+[[Vortex#Caution]] 11s
