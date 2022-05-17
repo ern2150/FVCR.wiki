@@ -196,6 +196,12 @@ Grando Fair | [JONH January 1985 Commercials ~3:32](https://archive.org/details/
 |-------------|--------------|--------------|-------|
 | [SCF](https://www.instagram.com/p/CLWwM-Hh8fj/?igshid=1rh8qhhyecrgr) | [Shochiku CBS Fox video logo](https://youtu.be/jvhAUcVUNpg) |
 
+### KSS
+#### Kiseki Films Logo 00:00:00
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [(Kissy ](https://www.instagram.com/p/CMxSeUdBIzb/) [KiSSy)](https://www.instagram.com/p/CMxSiM_BBd7/) | [Kiseki Films, KSS Films](https://youtu.be/Usl8Gzhxqis)
+
 ### isn't red isn't real
 #### RCA warning 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
