@@ -147,3 +147,12 @@ Ninja Warriors from Beyond at 1:11:17ish? 39s
 
 [[Vortex#OH]] 2s
 
+(stu in blue and then red?) 38s
+
+(dragonball p?) 3:13
+
+[[Vortex#OH]] 2s
+
+(ninja warriors from beyond D-fence?) 2:56
+
+(robo chicken news?) 8s
