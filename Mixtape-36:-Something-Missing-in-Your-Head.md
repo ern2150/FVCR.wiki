@@ -156,3 +156,7 @@ Ninja Warriors from Beyond at 1:11:17ish? 39s
 (ninja warriors from beyond D-fence?) 2:56
 
 (robo chicken news?) 8s
+
+(jiangshi card game?) 2:56
+
+[[Vortex#CHAMP]] 15s
