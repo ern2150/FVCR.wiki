@@ -127,4 +127,11 @@ Ninja Warriors from Beyond at 1:11:17ish? 39s
 
 [[Common Sources: Orochi (1994)#Vortex Chikara]] 20s
 
+(stuart in red vs bricks?) 19s
+
+(black ninja headbands and anime hell music?) 6s
+
+(stu in yellow/blue with white dutch subs ninja kill?) 47:11-47:43
+
+[[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
 
