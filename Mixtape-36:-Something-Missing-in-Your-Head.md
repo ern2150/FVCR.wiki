@@ -96,3 +96,8 @@ Ninja Warriors from Beyond at 49:50ish? 1:50
 Knight and Warrior around 40:55ish? 48s
 
 [[Vortex#A B Collection]] 44s
+
+[[Vortex#TWE]] 9s
+
+[[Vortex#EMOTION]] 19s
+
