@@ -101,3 +101,6 @@ Knight and Warrior around 40:55ish? 48s
 
 [[Vortex#EMOTION]] 19s
 
+Ninja Warriors from Beyond at 1:11:17ish? 39s
+
+[[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]] 40s
