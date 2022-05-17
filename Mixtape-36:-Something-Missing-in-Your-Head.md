@@ -51,7 +51,7 @@ Contents*
 
 [[Common Sources: National#2 AV]] 2:00
 
-Ninja the Violent Sorcerer at 42:39ish? 15s
+Ninja the Violent Sorcerer at 42:50ish? (cuts back and forth out of order where remote is repeated) 15s
 
 (2 AV / VHD continues from prior source) 1:10
 
