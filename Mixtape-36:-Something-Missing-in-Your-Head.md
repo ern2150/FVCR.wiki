@@ -63,7 +63,7 @@ Contents*
 
 [[Vortex#Olympic]] 10s
 
-(?gambler glasses juggles dice other guy knifes own arm?) 1:47
+Ninja the Violent Sorcerer at 6:38ish? 1:47
 
 [[Common Sources: Ocean Shores#Vortex Gong Shin]] 4s
 
