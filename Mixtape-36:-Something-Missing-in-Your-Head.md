@@ -166,3 +166,15 @@ Ninja Warriors from Beyond at 1:11:17ish? 39s
 (nigel mansell, JAX, globe dancer, robo chicken news, game show lamp?) 2:31
 
 [[Vortex#MY HERT]] 46s
+
+(weird bald and vw bus?) 3:19
+
+[[Common Sources: Jerry Harris#Vortex EMERGENCY]] 32s
+
+(baron explains to billy?) 36s
+
+(wrestling announcers?) 1:26
+
+(croc fury witch?) 3:55
+
+[[Vortex#BERL]] 47s
