@@ -131,7 +131,7 @@ Ninja Warriors from Beyond at 1:11:17ish? 39s
 
 (black ninja headbands and anime hell music?) 6s
 
-(stu in yellow/blue with white dutch subs ninja kill?) 47:11-47:43
+(stu in yellow/blue with white dutch subs ninja kill?) 32s
 
 [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
 
@@ -139,11 +139,11 @@ Ninja Warriors from Beyond at 1:11:17ish? 39s
 
 [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 32s
 
-(black flag face discusses thunder kid?) 49:08-51:56 TITLE DROP
+Thunder Kids 2 41:05ish? 2:48 TITLE DROP
 
 [[Vortex#Seaside]] 1:00
 
-(croc fury parting red sea?) 3:40
+Crocodile Fury 67:13ish? 3:40
 
 [[Vortex#OH]] 2s
 
