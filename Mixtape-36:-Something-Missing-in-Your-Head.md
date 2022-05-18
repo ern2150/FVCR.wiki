@@ -161,7 +161,7 @@ Ninja Warriors from Beyond at 10:26ish? 2:56
 
 [[Vortex#CHAMP]] 15s
 
-(betrayal to cats?) 42s
+Ninja Operation Knight and Warrior at 12:11ish? 42s
 
 Nigel Mansell racing ad (can't find complete source?) [(screenshots)](https://www.instagram.com/p/CMxn0HjB_5M/) 14s
 
@@ -171,11 +171,11 @@ Nigel Mansell racing ad (can't find complete source?) [(screenshots)](https://ww
 
 [[Vortex#MY HERT]] 46s
 
-(weird bald and vw bus?) 3:19
+Ninja the Violent Sorcerer 27:23ish? 3:19
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 32s
 
-(baron explains to billy?) 36s
+Challenge the Ninja at 19:39/59ish? 36s
 
 (wrestling announcers?) 1:26
 
