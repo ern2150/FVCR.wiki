@@ -179,6 +179,6 @@ Challenge the Ninja at 19:39/59ish? 36s
 
 (wrestling announcers?) 1:26
 
-(croc fury witch?) 3:55
+Crocodile Fury at 1:22:35ish? 3:55
 
 [[Vortex#BERL]] 47s
