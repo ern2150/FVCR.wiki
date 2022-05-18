@@ -167,7 +167,7 @@ Nigel Mansell racing ad (can't find complete source?) [(screenshots)](https://ww
 
 [19820808 JOAX-TV](https://archive.org/details/JPCM_43_1982) at 4:40ish? (JAX, globe dancer, robo chicken news)
 
-(game show lamp?) 
+(Food) Quiz Chikyu Marukajiri ep ?? at ? (nice lamp, fades into couple hugging on a bench) 
 
 [[Vortex#MY HERT]] 46s
 
