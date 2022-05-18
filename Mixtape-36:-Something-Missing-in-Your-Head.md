@@ -153,17 +153,21 @@ Korean Dragon Ball at 34:21ish? 3:13
 
 [[Vortex#OH]] 2s
 
-(ninja warriors from beyond D-fence?) 2:56
+Ninja Warriors from Beyond at 51:34ish? 2:56
 
-(robo chicken news?) 8s
+(robo chicken news with blue highlight 8?) 8s
 
-(jiangshi card game?) 2:56
+Ninja Warriors from Beyond at 10:26ish? 2:56
 
 [[Vortex#CHAMP]] 15s
 
 (betrayal to cats?) 42s
 
-(nigel mansell, JAX, globe dancer, robo chicken news, game show lamp?) 2:31
+(nigel mansell?) 
+
+[19820808 JOAX-TV](https://archive.org/details/JPCM_43_1982) at 4:40ish? (JAX, globe dancer, robo chicken news)
+
+(game show lamp?) 
 
 [[Vortex#MY HERT]] 46s
 
