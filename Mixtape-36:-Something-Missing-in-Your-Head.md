@@ -147,9 +147,9 @@ Crocodile Fury 67:13ish? 3:40
 
 [[Vortex#OH]] 2s
 
-(stu in blue and then red?) 38s
+Thundering Ninja/Conquista at 25:16ish? 38s
 
-(dragonball p?) 3:13
+Korean Dragon Ball at 34:21ish? 3:13
 
 [[Vortex#OH]] 2s
 
