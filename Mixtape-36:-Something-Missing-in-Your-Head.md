@@ -127,11 +127,11 @@ Ninja Warriors from Beyond at 1:11:17ish? 39s
 
 [[Common Sources: Orochi (1994)#Vortex Chikara]] 20s
 
-(stuart in red vs bricks?) 19s
+Thundering Ninja/Conquista at 56:43ish? 19s
 
-Ninja Operation: Knight and Warrior at ? 6s
+Ninja Operation: Knight and Warrior at 9:11ish? 6s
 
-(stu in yellow/blue with white dutch subs ninja kill?) 32s
+Ninja Kill at 22:39ish? 32s
 
 [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
 
