@@ -179,6 +179,6 @@ Challenge the Ninja at 19:39/59ish? 36s
 
 (?All Japan Women's match with Announcers and Recap and samba music?) 1:26
 
-Crocodile Fury at 1:22:35ish? 3:55
+[[Common Sources: Crocodile Fury (1988)#Beaded Curtain]] 3:55
 
 [[Vortex#BERL]] 47s
