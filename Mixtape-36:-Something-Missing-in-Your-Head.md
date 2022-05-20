@@ -129,7 +129,7 @@ Contents*
 
 Thundering Ninja/Conquista at 56:43ish? 19s
 
-Ninja Operation: Knight and Warrior at 9:11ish? 6s
+[[Common Sources: Ninja Operation - Knight and Warrior (1987)#roll call]]  6s
 
 Ninja Kill at 22:39ish? 32s
 
@@ -161,7 +161,7 @@ Korean Dragon Ball at 34:21ish? 3:13
 
 [[Vortex#CHAMP]] 15s
 
-Ninja Operation Knight and Warrior at 12:11ish? 42s
+[[Common Sources: Ninja Operation - Knight and Warrior (1987)#traitors must die]] 42s
 
 Nigel Mansell racing ad (can't find complete source?) [(screenshots)](https://www.instagram.com/p/CMxn0HjB_5M/) 14s
 
