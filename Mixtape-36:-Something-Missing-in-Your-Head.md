@@ -143,7 +143,7 @@ Contents*
 
 [[Vortex#Seaside]] 1:00
 
-Crocodile Fury 67:13ish? 3:40
+[[Common Sources: Crocodile Fury (1988)#Part the Red Sea]] 3:40
 
 [[Vortex#OH]] 2s
 
