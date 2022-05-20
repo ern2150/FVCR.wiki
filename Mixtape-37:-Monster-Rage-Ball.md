@@ -127,3 +127,12 @@ UGM Twangy Credits 49s
 
 [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 32s
 
+?Spider-Christ? 1:00
+
+?Voltes V Training? 1:50
+
+?gyuutiful CM? 45s
+
+?UGM Car Acting Strangely? 1:51
+
+[[Vortex#OH]] 2s
