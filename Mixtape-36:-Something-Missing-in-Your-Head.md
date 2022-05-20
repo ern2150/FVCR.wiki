@@ -101,7 +101,7 @@ Knight and Warrior around 40:55ish? 48s
 
 [[Vortex#EMOTION]] 19s
 
-Ninja Warriors from Beyond at 1:11:17ish? 39s
+[[Common Sources: Ninja Warriors from Beyond (1987)#Approaching]] 39s
 
 [[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]] 40s
 
@@ -153,7 +153,7 @@ Korean Dragon Ball at 34:21ish? 3:13
 
 [[Vortex#OH]] 2s
 
-Ninja Warriors from Beyond at 51:34ish? 2:56
+[[Common Sources: Ninja Warriors from Beyond (1987)#D-fence]] 2:56
 
 [19820808 JOAX-TV](https://archive.org/details/JPCM_43_1982) at 2:50ish? 8s
 
