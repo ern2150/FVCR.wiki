@@ -62,6 +62,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Thundering Ninja at 46:18](https://youtu.be/9nQFjyzVWdU?t=2778)
 
+### Stu v Bricks
+#### Thundering Ninja 00:56:42
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Thundering Ninja at 56:42](https://youtu.be/9nQFjyzVWdU?t=3402)
+
 ### Stu garden meeting
 #### Thundering Ninja 00:58:53
 Screenshot | Video Source | Music Source(s) | Notes
