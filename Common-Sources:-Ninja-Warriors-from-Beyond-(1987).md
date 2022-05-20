@@ -34,6 +34,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|-
 [Wat doe jij hier](https://www.instagram.com/p/CL7SEXSh0j0/?igshid=94k9mn3m50yb) | [Ninja Warriors from Beyond at 35:41](https://youtu.be/teJ48iWUO48?t=2141)
 
+### papieren graag
+#### Ninja Warriors from Beyond 00:49:44
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|-
+ | [Ninja Warriors from Beyond at 49:44](https://youtu.be/teJ48iWUO48?t=2984)
+
 ### Meaningful Zooms
 #### Ninja Warriors from Beyond 01:18:03
 Screenshot | Video Source | Music Source(s) | Notes
