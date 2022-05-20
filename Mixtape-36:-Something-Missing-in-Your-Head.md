@@ -155,7 +155,7 @@ Contents*
 
 [[Common Sources: Ninja Warriors from Beyond (1987)#D-fence]] 2:56
 
-[19820808 JOAX-TV](https://archive.org/details/JPCM_43_1982) at 2:50ish? 8s
+[19820808 JOAX-TV at 2:50](https://archive.org/download/JPCM_43_1982/JPCM_43_1982.mp4?start=170) 8s
 
 [Ninja the Violent Sorcerer at 10:35](https://archive.org/download/godfreyhoninjacollectionpart6/ninja%20violent%20sorceror.mp4?start=635) 2:56
 
@@ -165,7 +165,7 @@ Contents*
 
 Nigel Mansell racing ad (can't find complete source?) [(screenshots)](https://www.instagram.com/p/CMxn0HjB_5M/) 14s
 
-[19820808 JOAX-TV](https://archive.org/details/JPCM_43_1982) at 4:40ish? (JAX, globe dancer, robo chicken news)
+[19820808 JOAX-TV at 4:40](https://archive.org/download/JPCM_43_1982/JPCM_43_1982.mp4?start=520) (JAX, globe dancer, robo chicken news)
 
 (Food) Quiz Chikyu Marukajiri ep ?? at ? (nice lamp, fades into couple hugging on a bench) 
 
@@ -175,7 +175,7 @@ Nigel Mansell racing ad (can't find complete source?) [(screenshots)](https://ww
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 32s
 
-Challenge the Ninja at 19:39/59ish? 36s
+[Challenge the Ninja at 19:39](https://archive.org/download/godfreyhoninjacollectionpart6/Godfrey%20Ho%20-%20Ninja%20Ultimate%20Challenge%20-%20%28FadeDVDRip%29%201986.mp4?start=1199) 36s
 
 (?All Japan Women's match with Announcers and Recap and samba music?) 1:26
 
