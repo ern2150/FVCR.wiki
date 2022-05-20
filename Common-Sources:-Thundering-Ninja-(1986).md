@@ -32,6 +32,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Thundering Ninja at 24:28](https://youtu.be/9nQFjyzVWdU?t=1468)
 
+### Stu Tree Henshin
+#### Thundering Ninja 00:25:16
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Thundering Ninja at 25:16](https://youtu.be/9nQFjyzVWdU?t=1516)
+
 ### Parking Garage fight
 #### Thundering Ninja 00:30:12
 Screenshot | Video Source | Music Source(s) | Notes
