@@ -10,6 +10,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [INTERRUPTING CROC](https://www.instagram.com/p/CL0XyljBGap/) | [Crocodile Fury at 6:53](https://youtu.be/z8U2VB5sX_U?t=413)
 
+### Part the red sea
+#### Crocodile Fury 01:07:12
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Crocodile Fury at 67:12](https://youtu.be/z8U2VB5sX_U?t=4032)
+
 ### Croc Wrasslin
 #### Crocodile Fury 01:11:11
 Screenshot | Video Source | Music Source(s) | Notes
