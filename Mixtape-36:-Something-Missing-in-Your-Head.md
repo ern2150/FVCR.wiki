@@ -63,7 +63,7 @@ Contents*
 
 [[Vortex#Olympic]] 10s
 
-Ninja the Violent Sorcerer at 6:38ish? 1:47
+[Ninja the Violent Sorcerer at 6:38](https://archive.org/download/godfreyhoninjacollectionpart6/ninja%20violent%20sorceror.mp4?start=398) 1:47
 
 [[Common Sources: Ocean Shores#Vortex Gong Shin]] 4s
 
