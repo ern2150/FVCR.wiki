@@ -75,7 +75,7 @@ Contents*
 
 [[Vortex#Chaiyo]] 31s
 
-Ninja Warriors from Beyond at 49:50ish? 1:50
+[[Common Sources: Ninja Warriors from Beyond (1987)#papieren-graag]] 1:50
 
 [[Vortex#atlas]] 17s
 
