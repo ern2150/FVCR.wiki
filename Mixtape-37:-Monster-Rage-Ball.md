@@ -8,7 +8,7 @@ Broadcasts
 ----------
 date | version | duration
 -- | -- | --
-20200531 | New | ? (starts 15:50 in, recording incomplete)
+20200531 | New | ? 
 20200604 | Repeat | ?
 20200625 | Update* | 59:03
 20200809 | " | "
