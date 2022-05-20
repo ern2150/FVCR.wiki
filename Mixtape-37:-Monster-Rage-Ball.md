@@ -91,3 +91,25 @@ UGM Twangy Credits 49s
 
 [[Vortex#EMOTION]] 19s
 
+?UGM Balls T3M? 34s
+
+[[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]] 40s
+
+[[Vortex#2YL8RHK]] 3s
+
+[[Vortex#HONG KONG]] 6s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]] 1:05
+
+[[Common Sources: Asimov Robots#Vortex Man in a robot suit]] 2s (may need a new anchor for this short version)
+
+[[Common Sources: National#Vortex THEN]] 9s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex Let's find out]] 24s
+
+[[Common Sources: National#Vortex EZ Movie]] 29s
+
+[[Common Sources: National#Vortex National Grid]] 5s
+
+[[Common Sources: Marshall Sylver#Vortex Scam Lord]] 12s
+
