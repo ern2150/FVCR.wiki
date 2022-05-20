@@ -38,7 +38,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Ninja Warriors from Beyond 00:49:44
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|-
- | [Ninja Warriors from Beyond at 49:44](https://youtu.be/teJ48iWUO48?t=2984)
+| | [Ninja Warriors from Beyond at 49:44](https://youtu.be/teJ48iWUO48?t=2984)
+
+### Approaching
+#### Ninja Warriors from Beyond 01:11:17
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Ninja Warriors from Beyond at 71:17](https://youtu.be/teJ48iWUO48?t=4277)
 
 ### Meaningful Zooms
 #### Ninja Warriors from Beyond 01:18:03
