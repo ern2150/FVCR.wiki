@@ -51,7 +51,7 @@ Contents*
 
 [[Common Sources: National#2 AV]] 2:00
 
-Ninja the Violent Sorcerer at 42:50ish? (cuts back and forth out of order where remote is repeated) 15s
+[Ninja the Violent Sorcerer at 42:49](https://archive.org/download/godfreyhoninjacollectionpart6/ninja%20violent%20sorceror.mp4?start=2569) (cuts back and forth out of order where remote is repeated) 15s
 
 (2 AV / VHD continues from prior source) 1:10
 
