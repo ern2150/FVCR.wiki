@@ -60,3 +60,14 @@ UGM Twangy Credits 49s
 [[Vortex#Olympic]] 10s
 
 [[Common Sources: Ocean Shores#Vortex Gong Shin]] 4s
+
+?"He's a total bastard, he'll do anything to win"? 1:56
+
+[[Common Sources: Ocean Shores#Vortex Ocean Wave]] 31s
+
+[[Vortex#IFD]] 19s
+
+[[Vortex#JM Chair]] 20s
+
+[[Vortex#Chaiyo]] 31s
+
