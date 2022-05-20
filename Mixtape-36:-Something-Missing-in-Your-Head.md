@@ -83,7 +83,7 @@ Ninja Warriors from Beyond at 49:50ish? 1:50
 
 [[Vortex#Rapi]] 9s
 
-Ninja the Violent Sorcerer at 8:26ish? 30s
+[Ninja the Violent Sorcerer at 8:36](https://archive.org/download/godfreyhoninjacollectionpart6/ninja%20violent%20sorceror.mp4?start=516) 30s
 
 [[Vortex#FUN]] 17s
 
