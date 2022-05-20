@@ -93,7 +93,7 @@ Contents*
 
 [[Vortex#Caution]] 11s
 
-Knight and Warrior around 40:55ish? 48s
+[[Common Sources: Ninja Operation - Knight and Warrior (1987)#practice stu temple]] 48s
 
 [[Vortex#A B Collection]] 44s
 
