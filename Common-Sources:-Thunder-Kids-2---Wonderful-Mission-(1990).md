@@ -6,6 +6,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Thunder Kids 2: Wonderful Mission at 6:02](https://youtu.be/Xfy-lJ-74Ws?t=242) | | feat. Grant Walpole as ninja master discussing "cruel killer Keith"
 
+### Something Missing in Your Head
+#### Thunder Kids 2 00:41:06
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Thunder Kids 2: Wonderful Mission at 41:06](https://youtu.be/Xfy-lJ-74Ws?t=2466
+
 ### Teleportation
 #### Thunder Kids 2 01:04:00
 Screenshot | Video Source | Music Source(s) | Notes
