@@ -131,7 +131,7 @@ Contents*
 
 [[Common Sources: Ninja Operation - Knight and Warrior (1987)#roll call]]  6s
 
-Ninja Kill at 22:39ish? 32s
+[[Common Sources: Ninja Kill (1987)#Ninja Challenge]] 32s
 
 [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
 
