@@ -40,6 +40,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|-
 | | [Ninja Warriors from Beyond at 49:44](https://youtu.be/teJ48iWUO48?t=2984)
 
+### D-Fence
+#### Ninja Warriors from Beyond 00:51:34
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|-
+| | [Ninja Warriors from Beyond at 51:34](https://youtu.be/teJ48iWUO48?t=3094)
+
 ### Approaching
 #### Ninja Warriors from Beyond 01:11:17
 Screenshot | Video Source | Music Source(s) | Notes
