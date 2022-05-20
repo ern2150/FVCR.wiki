@@ -149,7 +149,7 @@ Contents*
 
 [[Common Sources: Thundering Ninja (1986)#Stu Tree Henshin]] 38s
 
-Korean Dragon Ball at 34:21ish? 3:13
+[Korean Dragon Ball at 34:21](https://youtu.be/BTZ1DPoK_OI?t=2061) 3:13
 
 [[Vortex#OH]] 2s
 
