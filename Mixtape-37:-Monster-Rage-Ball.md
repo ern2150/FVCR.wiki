@@ -179,3 +179,20 @@ We're Going to Eat You at end? 43s
 
 [[Vortex#CHAMP]] 15s
 
+?NNN 82? 34s
+
+?Supaidaman Credits? 1:37
+
+Ninja Thunderbolt Discharge Couple at ? 1:26
+
+?UGM Balls v Planes? 4:08
+
+[[Vortex#BERL]] INTERRRUPTED 13s
+
+?UGM Balls v Ultra elbow ray? 7s
+
+[[Vortex#BERL]] continues 9s
+
+?UGM Balls v Space Ultra? 25s
+
+[[Vortex#BERL]] continues 19s
