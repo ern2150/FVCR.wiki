@@ -120,3 +120,10 @@ UGM Twangy Credits 49s
 ?Blue Gordon de-shirts and swooshes? 1:04
 
 [[Common Sources: Orochi (1994)#Vortex Chikara]] 20s
+
+[[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
+
+[[Vortex#10 YEARS LATER]] 3s
+
+[[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 32s
+
