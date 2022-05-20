@@ -18,6 +18,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Silent Assassin at 9:10](https://youtu.be/JNgfixFG6zY?t=550)
 
+### Traitors must die
+#### Silent Assassin 00:12:10
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Silent Assassin at 12:10](https://youtu.be/JNgfixFG6zY?t=730)
+
 ### Rudolph Norman 
 ### Stuart Grant
 #### Silent Assassin 00:22:09
