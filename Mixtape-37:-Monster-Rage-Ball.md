@@ -144,3 +144,16 @@ UGM Twangy Credits 49s
 ?slip n splash continues? 10s
 
 [[Vortex#MY HERT]] 46s
+
+We're Going to Eat You at end? 43s
+
+?UGM Aliens after our herts? 17s
+
+?Ron Marchini vs Hair? 1:54
+
+[[Vortex#Seaside]] 1:00 (starts early)
+
+?Tiger jogging and ring training? 1:10
+
+[[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI-TORQUE]] 19s
+
