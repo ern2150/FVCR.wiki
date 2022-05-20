@@ -1,6 +1,6 @@
 Title: Something Missing in Your Head
 
-Summary: 
+Summary: Violence!  Sorcery!  Explosions!
 
 End of Service: Superseded by MM10 "The Splatter and Gore Department".
 
