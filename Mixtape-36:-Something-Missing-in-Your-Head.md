@@ -157,7 +157,7 @@ Ninja Warriors from Beyond at 51:34ish? 2:56
 
 [19820808 JOAX-TV](https://archive.org/details/JPCM_43_1982) at 2:50ish? 8s
 
-Ninja Warriors from Beyond at 10:26ish? 2:56
+[Ninja the Violent Sorcerer at 10:35](https://archive.org/download/godfreyhoninjacollectionpart6/ninja%20violent%20sorceror.mp4?start=635) 2:56
 
 [[Vortex#CHAMP]] 15s
 
@@ -171,7 +171,7 @@ Nigel Mansell racing ad (can't find complete source?) [(screenshots)](https://ww
 
 [[Vortex#MY HERT]] 46s
 
-Ninja the Violent Sorcerer 27:23ish? 3:19
+[Ninja the Violent Sorcerer at 27:34](https://archive.org/download/godfreyhoninjacollectionpart6/ninja%20violent%20sorceror.mp4?start=1654) 3:19
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 32s
 
