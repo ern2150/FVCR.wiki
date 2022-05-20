@@ -168,3 +168,14 @@ We're Going to Eat You at end? 43s
 ?Croc Fury apologize to Maria for not giving up mortality? 1:34
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 32s
+
+?UGM Phone Rings? 2:07
+
+[[Vortex#OH]] 2s
+
+?Monkey Magic Season Preview? 3:40
+
+?Kirby Purple Tint Invention of Guns? 2:23
+
+[[Vortex#CHAMP]] 15s
+
