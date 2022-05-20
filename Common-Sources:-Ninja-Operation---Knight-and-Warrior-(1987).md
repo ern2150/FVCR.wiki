@@ -12,6 +12,11 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Silent Assassin at 1:45](https://youtu.be/JNgfixFG6zY?t=105)
 
+### Roll Call
+#### Silent Assassin 00:09:10
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Silent Assassin at 9:10](https://youtu.be/JNgfixFG6zY?t=550)
 
 ### Rudolph Norman 
 ### Stuart Grant
