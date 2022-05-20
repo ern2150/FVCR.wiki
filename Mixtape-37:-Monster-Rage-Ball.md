@@ -136,3 +136,11 @@ UGM Twangy Credits 49s
 ?UGM Car Acting Strangely? 1:51
 
 [[Vortex#OH]] 2s
+
+?Ninja Thunderbolt beach slip and splash? 40s
+
+?Emergency Alert Interrupts? 2s
+
+?slip n splash continues? 10s
+
+[[Vortex#MY HERT]] 46s
