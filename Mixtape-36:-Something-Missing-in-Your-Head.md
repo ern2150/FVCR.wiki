@@ -139,7 +139,7 @@ Contents*
 
 [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 32s
 
-Thunder Kids 2 41:05ish? 2:48 TITLE DROP
+[[Common Sources: Thunder Kids 2 - Wonderful Mission (1990)#Something Missing in Your Head]] 2:48 TITLE DROP
 
 [[Vortex#Seaside]] 1:00
 
