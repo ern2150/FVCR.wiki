@@ -36,3 +36,27 @@ Contents*
 [[Vortex#Zodiac]] 44s
 
 [Mimi Video Logo](https://youtu.be/Gg8omVs9RIk) 14s
+
+UGM Twangy Credits 49s
+
+[[Vortex#Samwon]] 22s
+
+?Voltes V Skull ship? 32s
+
+[[Vortex#ARPA]] 20s
+
+[[Vortex#Media Asia]] 19s
+
+[avatar communications logo](https://youtu.be/LI9YgcXWUD8?t=10) 20s
+
+[Key Video Production logo](https://youtu.be/gaTshsmikXs) 25s
+
+[[Common Sources: Doberman Cop (1977)#Vortex Toei]] 13s
+
+[[Common Sources: Golden Harvest#Vortex Big G]] 17s
+
+[[Vortex#Bhanu]] 19s
+
+[[Vortex#Olympic]] 10s
+
+[[Common Sources: Ocean Shores#Vortex Gong Shin]] 4s
