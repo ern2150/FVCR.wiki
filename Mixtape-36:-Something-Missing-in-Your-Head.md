@@ -127,7 +127,7 @@ Contents*
 
 [[Common Sources: Orochi (1994)#Vortex Chikara]] 20s
 
-Thundering Ninja/Conquista at 56:43ish? 19s
+[[Common Sources: Thundering Ninja (1986)#Stu v Bricks]] 19s
 
 [[Common Sources: Ninja Operation - Knight and Warrior (1987)#roll call]]  6s
 
@@ -147,7 +147,7 @@ Crocodile Fury 67:13ish? 3:40
 
 [[Vortex#OH]] 2s
 
-Thundering Ninja/Conquista at 25:16ish? 38s
+[[Common Sources: Thundering Ninja (1986)#Stu Tree Henshin]] 38s
 
 Korean Dragon Ball at 34:21ish? 3:13
 
