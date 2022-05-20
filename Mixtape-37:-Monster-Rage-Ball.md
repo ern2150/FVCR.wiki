@@ -71,3 +71,23 @@ UGM Twangy Credits 49s
 
 [[Vortex#Chaiyo]] 31s
 
+?JNN logo and older guy at desk i've found before? 24s
+
+[[Vortex#atlas]] 17s
+
+[[Vortex#FUN]] 17s
+
+[[Vortex#Goodtimes]] 13s
+
+[[Vortex#SCF]] 17s
+
+[[Vortex#Caution]] 11s
+
+?Ultraman SEVEN Lost Identity? 1:40
+
+[[Vortex#A B Collection]] 44s
+
+[[Vortex#TWE]] 9s
+
+[[Vortex#EMOTION]] 19s
+
