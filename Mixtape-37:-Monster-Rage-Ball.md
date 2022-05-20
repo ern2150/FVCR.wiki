@@ -113,3 +113,10 @@ UGM Twangy Credits 49s
 
 [[Common Sources: Marshall Sylver#Vortex Scam Lord]] 12s
 
+?Sweaty beer CM? 14s
+
+?ON STAGE guy runs and swooshes? 31s
+
+?Blue Gordon de-shirts and swooshes? 1:04
+
+[[Common Sources: Orochi (1994)#Vortex Chikara]] 20s
