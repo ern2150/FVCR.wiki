@@ -36,6 +36,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 Dance moves and Toyotas | [Ninja Operation: Knight and Warrior at 34:23](https://youtu.be/JNgfixFG6zY?t=2063) | "WHACH WRONG WIDDEM FUGGIN CARZH MAN"
 
+### Practice Stu Temple
+#### Silent Assassin 00:40:55
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Ninja Operation: Knight and Warrior at 40:55](https://youtu.be/JNgfixFG6zY?t=2455)
+
 ### Alphonse and friend v black ninjas
 #### Silent Assassin 00:48:21
 Screenshot | Video Source | Music Source(s) | Notes
