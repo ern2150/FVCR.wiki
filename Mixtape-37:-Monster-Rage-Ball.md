@@ -185,14 +185,14 @@ We're Going to Eat You at end? 43s
 
 Ninja Thunderbolt Discharge Couple at ? 1:26
 
-?UGM Balls v Planes? 4:08
+[[Common Sources: Ultraman 80 (1980)#Plane String]] 4:08 (includes Ball Monster)
 
-[[Vortex#BERL]] INTERRRUPTED 13s
+[[Vortex#BERL]] 12s Interrupted once
 
-?UGM Balls v Ultra elbow ray? 7s
+[[Common Sources: Ultraman 80 (1980)#Lone ball]] 7s
 
-[[Vortex#BERL]] continues 9s
+[[Vortex#BERL]] 9s Interrupted twice
 
-?UGM Balls v Space Ultra? 25s
+[[Common Sources: Ultraman 80 (1980)#Space ball]] 23s
 
 [[Vortex#BERL]] continues 19s
