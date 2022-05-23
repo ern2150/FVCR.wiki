@@ -147,7 +147,7 @@ Contents*
 
 We're Going to Eat You at end? 43s
 
-?UGM Aliens after our herts? 17s
+[[Common Sources: Ultraman 80 (1980)#Evil Aliens After Herts]] 17s
 
 ?Ron Marchini vs Hair? 1:54
 
