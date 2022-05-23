@@ -10,8 +10,14 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Voltes V Episode 1 at 1:18](https://archive.org/download/voltes-v-chou-denji-machine-voltes-v-1977/Chou%20Denji%20Machine%20Voltes%20V%20%281977%29%28web%29%5Bscs%5D/%5Bscs%5DVoltes_V_01.mp4?start=78)
 
+### Training Montage
+#### Voltes V Ep 1 00:05:15
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Voltes V Episode 1 at 5:15](https://archive.org/download/voltes-v-chou-denji-machine-voltes-v-1977/Chou%20Denji%20Machine%20Voltes%20V%20%281977%29%28web%29%5Bscs%5D/%5Bscs%5DVoltes_V_01.mp4?start=315)
+
 ### V Formation
-#### Voltes V Ep 1 00:02:01
+#### Voltes V Ep 1.5 00:02:01
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Voltes V Formation](https://www.instagram.com/p/CL7cZKWBDcn/?igshid=17fx0m23f63k0) | [Voltes V Episode 1 at +2:01](https://youtu.be/qvjf4ejEVg0?t=121) | 
