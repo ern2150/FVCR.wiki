@@ -4,6 +4,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ultraman 80 Episode 20 Credits](https://www.youtube.com/watch?v=VmQWWcf9mHY) | | 
 
+
+### Plane String
+#### Ultraman 80 Ep 20 00:17:20
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ultraman 80 Episode 20 at 17:20](https://youtu.be/VmQWWcf9mHY?t=1040)
+
 ### Ball Monster
 #### Ultraman 80 Ep 20 00:21:25
 Screenshot | Video Source | Music Source(s) | Notes
