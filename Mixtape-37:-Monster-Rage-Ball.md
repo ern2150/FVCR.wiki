@@ -41,7 +41,7 @@ Contents*
 
 [[Vortex#Samwon]] 22s
 
-?Voltes V Skull ship? 32s
+[[Common Sources: Voltes V (1977)#Skull ship]] 32s
 
 [[Vortex#ARPA]] 20s
 
@@ -129,7 +129,7 @@ Contents*
 
 ?Spider-Christ? 1:00
 
-?Voltes V Training? 1:50
+[[Common Sources: Voltes V (1977)]] 1:50
 
 ?gyuutiful CM? 45s
 
