@@ -183,7 +183,7 @@ We're Going to Eat You at end? 43s
 
 ?Supaidaman Credits? 1:37
 
-Ninja Thunderbolt Discharge Couple at ? 1:26
+Hunting Express Discharge Couple at ? 1:26
 
 [[Common Sources: Ultraman 80 (1980)#Plane String]] 4:08 (includes Ball Monster)
 
