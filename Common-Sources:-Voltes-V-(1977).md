@@ -4,6 +4,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Voltes V](https://www.instagram.com/p/CL7JQfxhhRE/?igshid=19m9ajqgyadto) | [Voltes V intro](https://www.youtube.com/watch?v=1d13yuELnx8) | [Voltes V Theme](https://youtu.be/AL7ZEw-LKMI)
 
+### Skull Ship
+#### Voltes V Ep 1 00:01:18
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Voltes V Episode 1 at 1:18](https://archive.org/download/voltes-v-chou-denji-machine-voltes-v-1977/Chou%20Denji%20Machine%20Voltes%20V%20%281977%29%28web%29%5Bscs%5D/%5Bscs%5DVoltes_V_01.mp4?start=78)
+
 ### V Formation
 #### Voltes V Ep 1 00:02:01
 Screenshot | Video Source | Music Source(s) | Notes
