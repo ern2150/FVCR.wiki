@@ -16,6 +16,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ultraman 80 Episode 20 at 3:33](https://youtu.be/VmQWWcf9mHY?t=213)
 
+### When the phone rings
+#### Ultraman 80 Ep 20 00:07:53
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ultraman 80 Episode 20 at 7:53](https://youtu.be/VmQWWcf9mHY?t=473)
+
 ### Plane String
 #### Ultraman 80 Ep 20 00:17:20
 Screenshot | Video Source | Music Source(s) | Notes
