@@ -91,7 +91,7 @@ Contents*
 
 [[Vortex#EMOTION]] 19s
 
-?UGM Balls T3M? 34s
+[[Common Sources: Ultraman 80 (1980)#T3M]] 34s
 
 [[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]] 40s
 
@@ -133,7 +133,7 @@ Contents*
 
 ?gyuutiful CM? 45s
 
-?UGM Car Acting Strangely? 1:51
+[[Common Sources: Ultraman 80 (1980)#Car acting strangely]] 1:51
 
 [[Vortex#OH]] 2s
 
