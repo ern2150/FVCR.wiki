@@ -37,7 +37,7 @@ Contents*
 
 [Mimi Video Logo](https://youtu.be/Gg8omVs9RIk) 14s
 
-?UGM Twangy Credits? 49s
+[[Common Sources: Ultraman 80 (1980)#ED 2]] 49s
 
 [[Vortex#Samwon]] 22s
 
