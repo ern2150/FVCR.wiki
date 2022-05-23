@@ -129,7 +129,7 @@ Contents*
 
 ?Spider-Christ? 1:00
 
-[[Common Sources: Voltes V (1977)]] 1:50
+[[Common Sources: Voltes V (1977)#Training Montage]] 1:50
 
 ?gyuutiful CM? 45s
 
