@@ -32,4 +32,4 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Ultraman 80 Ep xx 00:00:00
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Ultraman 80 Ep 45 at 0:40](https://youtu.be/k9U6OOCWjSw)
+|  | [Ultraman 80 ED 2](https://youtu.be/k9U6OOCWjSw)
