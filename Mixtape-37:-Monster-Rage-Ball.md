@@ -83,7 +83,7 @@ Contents*
 
 [[Vortex#Caution]] 11s
 
-?Ultraman SEVEN Lost Identity? 1:40
+[Ultraseven Lost Identity credits](https://archive.org/download/01DanVs.Ultraseven/02%20-%20The%20Lost%20Identity.mp4) 1:40
 
 [[Vortex#A B Collection]] 44s
 
