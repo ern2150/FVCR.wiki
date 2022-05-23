@@ -10,6 +10,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ultraman 80 Episode 20 at 2:59](https://youtu.be/VmQWWcf9mHY?t=179)
 
+### Car acting strangely
+#### Ultraman 80 Ep 20 00:03:33
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ultraman 80 Episode 20 at 3:33](https://youtu.be/VmQWWcf9mHY?t=213)
+
 ### Plane String
 #### Ultraman 80 Ep 20 00:17:20
 Screenshot | Video Source | Music Source(s) | Notes
