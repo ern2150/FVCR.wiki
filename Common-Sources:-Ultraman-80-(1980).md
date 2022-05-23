@@ -4,6 +4,11 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ultraman 80 Episode 20 Credits](https://www.youtube.com/watch?v=VmQWWcf9mHY) | | 
 
+### T3M
+#### Ultraman 80 Ep 20 00:02:59
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ultraman 80 Episode 20 at 2:59](https://youtu.be/VmQWWcf9mHY?t=179)
 
 ### Plane String
 #### Ultraman 80 Ep 20 00:17:20
