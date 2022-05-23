@@ -169,7 +169,7 @@ We're Going to Eat You at end? 43s
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 32s
 
-?UGM Phone Rings? 2:07
+[[Common Sources: Ultraman 80 (1980)#When the phone rings]] 2:07
 
 [[Vortex#OH]] 2s
 
