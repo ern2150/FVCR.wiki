@@ -27,3 +27,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Ultra-Mad at Baltan](https://www.instagram.com/p/CL7SSRNhEcx/?igshid=f9o60g4ofq7h) | [Ultraman 80 Ep 45 at 0:40](https://youtu.be/m2Tbbpnd08s?t=40) 
+
+### ED 2
+#### Ultraman 80 Ep xx 00:00:00
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ultraman 80 Ep 45 at 0:40](https://youtu.be/k9U6OOCWjSw)
