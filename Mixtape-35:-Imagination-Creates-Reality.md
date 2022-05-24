@@ -72,7 +72,7 @@ Art-Wise ep 7 at 2:29 [(screenshots)](https://www.instagram.com/p/CMw4DfOhqeh/) 
 
 [[Vortex#Rapi]] 9s
 
-[Monster Trucks in Action at 26:48](archive.org/details/MonsterTrucksInAction?start=1608) [(BIGFOOT)](https://www.instagram.com/p/CMzV91UhpV7/) / [Andy Clark - Baby Dance](https://www.youtube.com/watch?v=1tasBB44xq0) 1:13
+[Monster Trucks in Action at 26:48](https://archive.org/details/MonsterTrucksInAction?start=1608) [(BIGFOOT)](https://www.instagram.com/p/CMzV91UhpV7/) / [Andy Clark - Baby Dance](https://www.youtube.com/watch?v=1tasBB44xq0) 1:13
 
 [[Vortex#FUN]] 17s
 
