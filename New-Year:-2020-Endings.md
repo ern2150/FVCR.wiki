@@ -95,7 +95,7 @@ Contents*
 
 [[Vortex#GRANDO FAIR]] 18s
 
-[Tower of Death 1980 at 92:38](www.dailymotion.com/video/x7mrfkl?start=2420) 50s (source is part 2 of 2 so timing is approximate)
+[Tower of Death 1980 at 92:38](https://www.dailymotion.com/video/x7mrfkl?start=2420) 50s (source is part 2 of 2 so timing is approximate)
 
 [Hangman end credits (all eps)](https://www.youtube.com/watch?v=wAG3nZ-C-lQ) 1:38
 
