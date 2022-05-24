@@ -165,7 +165,7 @@ Contents*
 
 Nigel Mansell racing ad (can't find complete source?) [(screenshots)](https://www.instagram.com/p/CMxn0HjB_5M/) 14s
 
-[19820808 JOAX-TV at 4:40](https://archive.org/download/JPCM_43_1982/JPCM_43_1982.mp4?start=520) (JAX, globe dancer, robo chicken news)
+[19820808 JOAX-TV at 4:40](https://archive.org/download/JPCM_43_1982/JPCM_43_1982.mp4?start=320) (JAX, globe dancer, robo chicken news)
 
 (Food) Quiz Chikyu Marukajiri ep ?? at ? (nice lamp, fades into couple hugging on a bench) 
 
