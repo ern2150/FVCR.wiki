@@ -56,7 +56,7 @@ Contents:
 
 [Breakdance album ad](https://youtu.be/qgZfH5xKWc4) 29s
 
-[Australian Kmart Sega ad](https://fxtwitter.com/FlemishDog/status/1165646557980442624) 29s
+[Australian Kmart Sega ad](https://twitter.com/FlemishDog/status/1165646557980442624) 29s
 
 [Loughrans ad](https://archive.org/details/Loughrans_1984) 29s
 
