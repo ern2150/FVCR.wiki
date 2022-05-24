@@ -32,13 +32,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Arale Chan Ep 211 00:21:08
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|-
-|  | [Dr Slump 211 at 21:08](https://github.com/ern2150/FVCR/wiki/archive.org/details/vintage-anime-original-broadcasts/%5BNantoRaws+-+Dougo13+Beta+HiFi+rip%5D+Dr.+Slump+%26+Arale-chan+211+(original+Japanese+broadcast)+%5B76CEE020%5D.mp4?start=1268)
+|  | [Dr Slump 211 at 21:08](https://archive.org/details/vintage-anime-original-broadcasts/%5BNantoRaws+-+Dougo13+Beta+HiFi+rip%5D+Dr.+Slump+%26+Arale-chan+211+(original+Japanese+broadcast)+%5B76CEE020%5D.mp4?start=1268)
 
 ### Lariato
 #### Arale Chan Ep 211 00:24:19
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|-
-| [Lariato](https://www.instagram.com/p/CMc3bhShVg5/) | [Dr Slump 211 at 24:19](https://github.com/ern2150/FVCR/wiki/archive.org/details/vintage-anime-original-broadcasts/%5BNantoRaws+-+Dougo13+Beta+HiFi+rip%5D+Dr.+Slump+%26+Arale-chan+211+(original+Japanese+broadcast)+%5B76CEE020%5D.mp4?start=1459)
+| [Lariato](https://www.instagram.com/p/CMc3bhShVg5/) | [Dr Slump 211 at 24:19](https://archive.org/details/vintage-anime-original-broadcasts/%5BNantoRaws+-+Dougo13+Beta+HiFi+rip%5D+Dr.+Slump+%26+Arale-chan+211+(original+Japanese+broadcast)+%5B76CEE020%5D.mp4?start=1459)
 
 ### Ra men
 ### AAAAAHHHH
