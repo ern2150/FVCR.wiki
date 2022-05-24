@@ -71,7 +71,7 @@ Contents*
 
 [[Vortex#Chaiyo]] 31s
 
-?JNN logo and older guy at desk i've found before? 24s
+[JNN 19870111](https://archive.org/download/JNN_1987_1_11_JNN_Newscope_TBS_11_1_87/JNNNewsscope.mp4) 24s
 
 [[Vortex#atlas]] 17s
 
