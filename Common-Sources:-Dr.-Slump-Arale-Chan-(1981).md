@@ -2,7 +2,7 @@
 #### Arale Chan Ep 211 00:01:09
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [intro](https://archive.org/details/vintage-anime-original-broadcasts/%5BNantoRaws+-+Dougo13+Beta+HiFi+rip%5D+Dr.+Slump+%26+Arale-chan+211+(original+Japanese+broadcast)+%5B76CEE020%5D.mp4) | [Marching Intro "Waiwai Koushinkyoku"](https://www.youtube.com/watch?v=eQtdpenKC-A) 
+|  | [intro](https://9anime.vc/watch/dr-slump-arale-chan-2906?ep=81410) 
 
 ### Miki House Slate
 #### Arale Chan Ep 211 00:01:09
