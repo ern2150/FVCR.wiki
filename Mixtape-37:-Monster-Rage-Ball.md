@@ -113,9 +113,9 @@ Contents*
 
 [[Common Sources: Marshall Sylver#Vortex Scam Lord]] 12s
 
-?Sweaty beer CM? 14s
+[JOEX-TV 19800729 at +2:54](https://archive.org/details/jpcm35_1980?start=174) Energy Drink arm-wrestling 14s
 
-?ON STAGE guy runs and swooshes? 31s
+Bionic Ninja at ? (jogging, sword swooshing) 31s
 
 ?Blue Gordon de-shirts and swooshes? 1:04
 
