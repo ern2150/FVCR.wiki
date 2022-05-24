@@ -2,7 +2,7 @@
 #### Arale Chan Ep 211 00:01:09
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [intro](https://9anime.vc/watch/dr-slump-arale-chan-2906?ep=81410) 
+|  | [intro](https://9anime.vc/watch/dr-slump-arale-chan-2906?ep=81410) | [Marching Intro "Waiwai Koushinkyoku"](https://www.youtube.com/watch?v=eQtdpenKC-A) 
 
 ### Miki House Slate
 #### Arale Chan Ep 211 00:01:09
