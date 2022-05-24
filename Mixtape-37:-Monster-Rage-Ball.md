@@ -131,7 +131,9 @@ Bionic Ninja at ? (jogging, sword swooshing) 31s
 
 [[Common Sources: Voltes V (1977)#Training Montage]] 1:50
 
-?gyuutiful CM? 45s
+[JOCH-TV 19850105 at +16:35](https://archive.org/details/JPCM16?start=995) Ham robot 15s
+
+?cowboy hamburger steaky gyutiful? 29s
 
 [[Common Sources: Ultraman 80 (1980)#Car acting strangely]] 1:51
 
