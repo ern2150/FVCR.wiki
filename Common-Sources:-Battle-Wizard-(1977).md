@@ -12,4 +12,4 @@ slap queen v snake | [Battle Wizard at 38:00](https://vimeo.com/314919481#t=38m)
 
 
 _Battle Wizard_
-  - Hat tip to Fl3tch a Sk3tch and DPalmz for recognizing this movie and providing the [vimeo link](vimeo.com/314919481#t=26m37s), respectively.  It's cool that vimeo also has timecode linking.
+  - Hat tip to Fl3tch a Sk3tch and DPalmz for recognizing this movie and providing the [vimeo link](https://vimeo.com/314919481#t=26m37s), respectively.  It's cool that vimeo also has timecode linking.
