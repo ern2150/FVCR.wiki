@@ -77,6 +77,6 @@ Contents*:
 
 [Jason on Arsenio at +0:00:14](https://youtu.be/09yOZsZuxMY?t=14)  0:01:32
 
-[W*ing champ forum intro at +0:00:13](https://youtu.be/9IuntNl0uSU?t=13)  0:00:17
+[W*ing champ forum intro at +0:00:13](https://archive.org/details/m-pro-1993-various-cards?t=13)  0:00:17 (might need to dig)
 
 Music Video: Jason vs New Jason at IWA 1994 / [Misfits - Last Caress](https://youtu.be/F39UP1mjAnc)  0:03:51 [screenshots](https://www.instagram.com/p/CTFIyLnLeeZ/)
