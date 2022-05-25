@@ -6,7 +6,7 @@
 ### 19900415 8:30 00:00:09
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[karaoke 8:30-1](https://www.instagram.com/p/CNK1zbrB6g8/) | [MegaKidsTV ep 19900415 at 0:09](https://youtu.be/UbGXUP15Q-I?t=9) | Hiroko Moriguchi covering [Seiko Matsuda - Angel’s Wink](https://youtu.be/izVEEL9Oxus) | 
+[karaoke 8:30-1](https://www.instagram.com/p/CNK1zbrB6g8/) | [MegaKidsTV ep 19900415 at 0:09](https://youtu.be/UbGXUP15Q-I?t=9) | Hiroko Moriguchi covering [Seiko Matsuda - Angel’s Wink]  | 
 
 ### Dating Style
 ### 19900415 8:31 00:01:15
