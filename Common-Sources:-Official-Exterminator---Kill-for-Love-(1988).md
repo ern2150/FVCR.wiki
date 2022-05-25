@@ -5,10 +5,10 @@ Somehow IMDb thinks this movie was released _after_ Official Exterminator 2 (198
 #### Brothers of Blood 01:19:37
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| | [Ninja Knight Brothers of Blood 1988 at 1:19:37](https://youtu.be/d5cC7BvvxVY?t=4777)
+| | [Ninja Knight Brothers of Blood 1988 at 1:19:37](https://archive.org/details/godfreyhoninjacollectionpart7/Official+Exterminator+Kill+for+Love.mp4?t=4777)
 
 ### Mark v Mike
 #### Brothers of Blood 01:22:52
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| | [Ninja Knight Brothers of Blood 1988 at 1:22:52](https://youtu.be/d5cC7BvvxVY?t=4972)
+| | [Ninja Knight Brothers of Blood 1988 at 1:22:52](https://archive.org/details/godfreyhoninjacollectionpart7/Official+Exterminator+Kill+for+Love.mp4?t=4972)
