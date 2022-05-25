@@ -4,42 +4,42 @@ AKA Ninja Connection
 #### Ninja in the Killing Field 00:01:40
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Ninja in the Killing Field at 1:40](https://youtu.be/WRSCb8tn6_c?t=100)
+|  | [Ninja in the Killing Field at 1:40](https://archive.org/details/godfreyhoninjacollectionpart5/Ninja.in.the.Killing.Field.1984.HongKong.DvDRip.XViD.xDagger-CG.avi?t=100)
 
 ### Suitcase bomb
 #### Ninja in the Killing Field 00:30:22
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [Suitcase bombs, flaming arrows, ninja Stu](https://www.instagram.com/p/CKzEWIRBsc8/) | [Ninja in the Killing Fields at 30:22](https://youtu.be/WRSCb8tn6_c?t=1822) | ?,[Stop - Wake Up](https://www.youtube.com/watch?v=QuOQkvTgX1U&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=50) |
+| [Suitcase bombs, flaming arrows, ninja Stu](https://www.instagram.com/p/CKzEWIRBsc8/) | [Ninja in the Killing Fields at 30:22](https://archive.org/details/godfreyhoninjacollectionpart5/Ninja.in.the.Killing.Field.1984.HongKong.DvDRip.XViD.xDagger-CG.avi?t=1822) | ?,[Stop - Wake Up](https://www.youtube.com/watch?v=QuOQkvTgX1U&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=50) |
 
 ### Shirtless Stu
 ### YESCHIEF
 #### Ninja in the Killing Field 00:34:39
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [Shirtless Stu](https://www.instagram.com/p/CKzEhKmhAjk/) | [Ninja in the Killing Fields at 34:39](https://youtu.be/WRSCb8tn6_c?t=2079) | ? | YESCHIEF |
+| [Shirtless Stu](https://www.instagram.com/p/CKzEhKmhAjk/) | [Ninja in the Killing Fields at 34:39](https://archive.org/details/godfreyhoninjacollectionpart5/Ninja.in.the.Killing.Field.1984.HongKong.DvDRip.XViD.xDagger-CG.avi?t=2079) | ? | YESCHIEF |
 
 ### Sai
 ### Double Hert Attack
 #### Ninja in the Killing Field 00:44:17
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [Herts Sai](https://www.instagram.com/p/CKzEvVyBjIo/) | [Ninja in the Killing Fields at 44:17](https://youtu.be/WRSCb8tn6_c?t=2657) |
+| [Herts Sai](https://www.instagram.com/p/CKzEvVyBjIo/) | [Ninja in the Killing Fields at 44:17](https://archive.org/details/godfreyhoninjacollectionpart5/Ninja.in.the.Killing.Field.1984.HongKong.DvDRip.XViD.xDagger-CG.avi?t=2657) |
 
 ### Pool
 #### Ninja in the Killing Field 00:50:46
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-Pool Humans | [Ninja in the Killing Fields at 50:46](https://youtu.be/jkgc4Q0pM9A?t=3046) | [Human League - Human (instrumental?)](https://www.youtube.com/watch?v=s1ysoohV_zA&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=301)
+Pool Humans | [Ninja in the Killing Fields at 50:46](https://archive.org/details/godfreyhoninjacollectionpart5/Ninja.in.the.Killing.Field.1984.HongKong.DvDRip.XViD.xDagger-CG.avi?t=3046) | [Human League - Human (instrumental?)](https://www.youtube.com/watch?v=s1ysoohV_zA&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=301)
 
 ### Car stuck in sand
 #### Ninja in the Killing Field 01:24:05
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [Stuart v stuck car](https://www.instagram.com/p/CKKwu2GB5HZ), [Stu tills and battles red ninja](https://www.instagram.com/p/CKKw2GaB4gw) | [Ninja in the Killing Fields at 84:05](https://youtu.be/WRSCb8tn6_c?t=5045) | ? | "Hey, we're missing a ninja" |
+| [Stuart v stuck car](https://www.instagram.com/p/CKKwu2GB5HZ), [Stu tills and battles red ninja](https://www.instagram.com/p/CKKw2GaB4gw) | [Ninja in the Killing Fields at 84:05](https://archive.org/details/godfreyhoninjacollectionpart5/Ninja.in.the.Killing.Field.1984.HongKong.DvDRip.XViD.xDagger-CG.avi?t=5045) | ? | "Hey, we're missing a ninja" |
 
 ### Frog
 #### Ninja in the Killing Field 01:29:19
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-Camo Stu surprised by frog | [Ninja in the Killing Fields at 89:19](https://youtu.be/jkgc4Q0pM9A?t=5359)
+Camo Stu surprised by frog | [Ninja in the Killing Fields at 89:19](https://archive.org/details/godfreyhoninjacollectionpart5/Ninja.in.the.Killing.Field.1984.HongKong.DvDRip.XViD.xDagger-CG.avi?t=5359)
