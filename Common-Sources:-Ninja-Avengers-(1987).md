@@ -10,7 +10,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Ninja Avengers 00:42:57
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[Hillbilly challenges Master Gordon](https://www.instagram.com/p/CMdMuFwhngY/) | [Ninja Operation 6 Champion on Fire at 42:57](https://youtu.be/crKne1uUO_I?t=2577) | [Joy Division - Wilderness](https://www.youtube.com/watch?v=tZhKV32Vf7U)
+[Hillbilly challenges Master Gordon](https://www.instagram.com/p/CMdMuFwhngY/) | [Ninja Operation 6 Champion on Fire at 42:57](https://youtu.be/crKne1uUO_I?t=2577) | [Joy Division - Wilderness] 
 
 ### Crossfire
 #### Ninja Avengers 01:09:39
