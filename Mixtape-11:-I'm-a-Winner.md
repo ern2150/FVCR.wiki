@@ -32,7 +32,7 @@ Contents:
 
 [[Vortex#HI FI VIDEO]] 1:18
 
-[Young Ones episode Bambi at 15:17](https://youtu.be/GTd1SSYYyss) / [Motörhead - The Ace of Spades](https://www.youtube.com/watch?v=J-QAKCP8ong&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=16) [(screen](https://www.instagram.com/p/CKzpR-ShAPZ/)[shots)](https://www.instagram.com/p/CKzpY2OhoYY/) 2:50
+[Young Ones episode Bambi at 15:17](https://youtu.be/GTd1SSYYyss) / [Motörhead - The Ace of Spades] [(screen](https://www.instagram.com/p/CKzpR-ShAPZ/)[shots)](https://www.instagram.com/p/CKzpY2OhoYY/) 2:50
 
 [JORX-TV 19890129 at 2:30](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=150) Isuzu Gemini ad / [Percy Faith - Fascination](https://www.youtube.com/watch?v=zD34V3ZNUAc&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=64) [(screenshots)](https://www.instagram.com/p/CKzpv3whbAe/) 29s
 
@@ -92,7 +92,7 @@ Contents:
 
 [Master of Flying Guillotine at 50:03](https://youtu.be/sTRXDrdR3zI?t=3003) [(screenshots)](https://www.instagram.com/p/CK2NoboBlZM/) 9s
 
-[Gazebo - Lunatic](https://www.youtube.com/watch?v=PzGUbTTa4Rk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=279) 1:48
+[Gazebo - Lunatic](https://archive.org/details/Gazebo_Lunatic_From_Peters_Pop_Show) 1:48
 
 [[Common Sources: Kamen Rider Black (1987)#Hopper]] 2:13
 
