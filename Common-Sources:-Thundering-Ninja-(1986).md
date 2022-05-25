@@ -10,7 +10,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Thundering Ninja 00:08:03
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Thundering Ninja at 8:03](https://youtu.be/eiNWF4Et13E?t=483) | | Yellow dutch subs on this source
+|  | [Thundering Ninja at 8:03](https://archive.org/download/godfreyhoninjacollectionpart3/The.Thundering.Ninja.Xvid.VHSrip.DJ-Poney.mp4?t=483) | |  dutch subs on this source
 
 ### Stu Jogs
 ### Tonight Tonight Tonight
@@ -23,7 +23,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Thundering Ninja 00:12:39
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Thundering Ninja at 12:39](https://youtu.be/eiNWF4Et13E?t=759)| | dutch subs on this source
+|  | [Thundering Ninja at 12:39](https://archive.org/download/godfreyhoninjacollectionpart3/The.Thundering.Ninja.Xvid.VHSrip.DJ-Poney.mp4?t=759)| | dutch subs on this source
 
 ### Stop the tape
 ### Bees Knees
@@ -84,7 +84,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Thundering Ninja 01:09:22
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [Stu vs Camo Redband](https://www.instagram.com/p/CKkQRpZB7gG/?igshid=130r7cllxnvqt) | [Thundering Ninja at 69:22](https://youtu.be/9nQFjyzVWdU?t=4162) | [Joy Division - Atrocity Exhibition](https://www.youtube.com/watch?v=VnM9X0IgUmg&list=PLlW6-KX5Nzeo9WnW27O1n2cQ4uHqQRkUJ&index=20) | 
+| [Stu vs Camo Redband](https://www.instagram.com/p/CKkQRpZB7gG/?igshid=130r7cllxnvqt) | [Thundering Ninja at 69:22](https://youtu.be/9nQFjyzVWdU?t=4162) | [Joy Division - Atrocity Exhibition] | 
 
 ### Ambush Stu
 #### Thundering Ninja 01:20:35
