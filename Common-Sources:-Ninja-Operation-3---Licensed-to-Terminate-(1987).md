@@ -39,4 +39,5 @@ believe me | [Ninja Operation 3: Licensed to Terminate at 46:30](https://youtu.b
 #### Ninja Operation 3 - Licensed to Terminate 01:27:20
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[Death Challenge Devil Rock](https://www.instagram.com/p/CLFsRt_BmCn/?igshid=z9qyrhr3qkns) | [Ninja Operation 3: Licensed to Terminate at 87:20](https://youtu.be/7J7Ge73C4DE?t=5240) | [Dead Can Dance - Threshold](https://www.youtube.com/watch?v=Z8wMnvfVic8&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=28)
+[Death Challenge Devil Rock](https://www.instagram.com/p/CLFsRt_BmCn/?igshid=z9qyrhr3qkns) | [Ninja Operation 3: Licensed to Terminate at 87:20](https://youtu.be/7J7Ge73C4DE?t=5240) | [Dead Can Dance - Threshold]
+
