@@ -2,7 +2,7 @@
 #### Golden Ninja Warrior 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[Golden Ninja Warrior](https://www.instagram.com/p/CMc3xJohoQ9/) | [Golden Ninja Warrior titles](https://youtu.be/NY05mY0Bxz4) | [LOUDNESS - ERUPTION](https://youtu.be/mfp5BekJ9FE) 
+[Golden Ninja Warrior](https://www.instagram.com/p/CMc3xJohoQ9/) | [Golden Ninja Warrior titles](https://youtu.be/NY05mY0Bxz4) | [LOUDNESS - ERUPTION]
 
 ### Chivalry
 #### Golden Ninja Warrior 00:31:11
