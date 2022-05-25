@@ -53,22 +53,22 @@
 #### Ninja the Protector 00:46:59
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[Cuffed Fancy Dress "Ninja"](https://www.instagram.com/p/CL7bjFgBALE/?igshid=s8i08aqtmacy) | [Ninja The Protector at 46:59](https://youtu.be/YT2yIPj0jhs?t=2819) | | "only a ninja can defeat another ninja, see?" "have you heard that line before somewhere?"
+[Cuffed Fancy Dress "Ninja"](https://www.instagram.com/p/CL7bjFgBALE/?igshid=s8i08aqtmacy) | [Ninja The Protector at 46:59](https://youtu.be/EEhsUOTodYg?t=2819) | | "only a ninja can defeat another ninja, see?" "have you heard that line before somewhere?"
 
 ### Dining Room Fight
 #### Ninja the Protector 01:15:57
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[Dining Room Fight 1](https://www.instagram.com/p/CL7Xo4ihN-R/?igshid=upcdgs7aeupw) | [Ninja The Protector at 75:57](https://youtu.be/YT2yIPj0jhs?t=4557) | 
+[Dining Room Fight 1](https://www.instagram.com/p/CL7Xo4ihN-R/?igshid=upcdgs7aeupw) | [Ninja The Protector at 75:57](https://youtu.be/EEhsUOTodYg?t=4557) | 
 
 ### Floating Gun
 #### Ninja the Protector 01:18:20
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[Dining Room Fight 2](https://www.instagram.com/p/CL7X5HNBMNj/?igshid=kfod0b859klf) | [Ninja The Protector at 78:20](https://youtu.be/YT2yIPj0jhs?t=4700) |  [Herbie Hancock - Death Wish Soundtrack at 7:42](https://youtu.be/918PitSYsOI?t=462) | 
+[Dining Room Fight 2](https://www.instagram.com/p/CL7X5HNBMNj/?igshid=kfod0b859klf) | [Ninja The Protector at 78:20](https://youtu.be/EEhsUOTodYg?t=4700) |  [Herbie Hancock - Death Wish Soundtrack at 7:42](https://youtu.be/918PitSYsOI?t=462) | 
 
 ### Good Looking Swords
 #### Ninja the Protector 01:20:35
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| | [Ninja the Protector at 1:20:35](https://youtu.be/YT2yIPj0jhs?t=4835) | | "say those are some good looking swords", "you are a ninja, aren't you?"
+| | [Ninja the Protector at 1:20:35](https://youtu.be/EEhsUOTodYg?t=4835) | | "say those are some good looking swords", "you are a ninja, aren't you?"
