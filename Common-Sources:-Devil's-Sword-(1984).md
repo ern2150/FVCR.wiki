@@ -18,7 +18,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Koral le Justicier 00:34:19
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Koral le Justicier at 34:19](https://youtu.be/WyQ3RF1rb04?t=2059)
+|  | [Koral le Justicier at 34:19] 
 
 ### No Boat Here Though
 #### Devil's Sword 00:48:46
@@ -50,4 +50,4 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Koral le Justicier 01:31:09
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Koral le Justicier at 1:31:09](https://youtu.be/WyQ3RF1rb04?t=5469)
+|  | [Koral le Justicier at 1:31:09] 
