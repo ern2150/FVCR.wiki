@@ -3,7 +3,7 @@
 #### Diamond Ninja Force 00:34:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [GARPHONE HELLO](https://www.instagram.com/p/CK2MVcmBQ_v/) | [Diamond Ninja Force at 34:00](https://youtu.be/WUcr2l4zwSk?t=2040) |
+| [GARPHONE HELLO](https://www.instagram.com/p/CK2MVcmBQ_v/) | [Diamond Ninja Force at 34:00](https://archive.org/details/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.avi?t=2040) |
 
 ### Bye-bye Daddy
 #### Diamond Ninja Force 00:34:52
@@ -15,16 +15,16 @@ bye-bye daddy | [Diamond Ninja Force at 34:52](https://archive.org/details/godfr
 #### Diamond Ninja Force 00:41:06
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|  | [Diamond Ninja Force at 41:06](https://youtu.be/WUcr2l4zwSk?t=2466)
+|  | [Diamond Ninja Force at 41:06](https://archive.org/details/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.avi?t=2466)
 
 ### Tai Chi vs Red Blur
 #### Diamond Ninja Force 01:13:11
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Tai Chi vs Red Blur](https://www.instagram.com/p/CK7m888hAgE/) | [Diamond Ninja Force at 73:11](https://youtu.be/WUcr2l4zwSk?t=4391) | 
+| [Tai Chi vs Red Blur](https://www.instagram.com/p/CK7m888hAgE/) | [Diamond Ninja Force at 73:11](https://archive.org/details/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.avi?t=4391) | 
 
 ### Shuriken Death
 #### Diamond Ninja Force 01:29:07
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Die? Sure I can](https://www.instagram.com/p/CK7n6Y9BKYh/) | [Diamond Ninja Force at 89:07](https://youtu.be/WUcr2l4zwSk?t=5347) |
+| [Die? Sure I can](https://www.instagram.com/p/CK7n6Y9BKYh/) | [Diamond Ninja Force at 89:07](https://archive.org/details/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.avi?t=5347) |
