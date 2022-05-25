@@ -98,7 +98,7 @@ Contents:
 
 [[Common Sources: Diamond Ninja Force (1988)#Shuriken Death]] 1:05
 
-[All-Japan highlights feat Funk](https://youtu.be/-W6-mB_sifI) [(screenshot)](https://www.instagram.com/p/CK7oCqeB692/) 28s
+[All-Japan highlights feat Funk]  [(screenshot)](https://www.instagram.com/p/CK7oCqeB692/) 28s
 
 [Defend Yourself at 10:55](https://www.youtube.com/watch?v=k2gyZ6ZFtuM?t=655) [(screenshot)](https://www.instagram.com/p/CK7oKcQh4qq/) 42s
 
