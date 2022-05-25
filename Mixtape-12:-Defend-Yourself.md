@@ -14,7 +14,7 @@ Contents:
 
 [[Common Sources: National#Hallelujah]] 30s
 
-[KPLC NBC 7 signoff at +4:26](https://youtu.be/UFrPUjgagEs?t=266) / [vangelis - spiral](https://youtu.be/I-0Z5D7eRh8) "watts oral" [(screenshot)](https://www.instagram.com/p/CK7Twh_B3vH/)  53s
+[KPLC NBC 7 signoff at +4:26] / [vangelis - spiral](https://youtu.be/I-0Z5D7eRh8) "watts oral" [(screenshot)](https://www.instagram.com/p/CK7Twh_B3vH/)  53s
 
 [[Mixtape 11: I'm a Winner#Harry LOOK]] thru HI FI VIDEO, 6:00
 
@@ -48,7 +48,7 @@ Contents:
 
 [[Vortex#OH]] (full commercial) 14s
 
-[KPLC Police ad at +0:14](https://youtu.be/UFrPUjgagEs?t=14) [(screenshots)](https://www.instagram.com/p/CK7dhwVB6pi/) 30s
+[KPLC Police ad at +0:14] [(screenshots)](https://www.instagram.com/p/CK7dhwVB6pi/) 30s
 
 [[Vortex#Squib Letterman]] 58s
 
