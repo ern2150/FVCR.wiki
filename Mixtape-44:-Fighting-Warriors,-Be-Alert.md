@@ -21,7 +21,7 @@ Sesame Street Goons | [Skinny Tiger, Fatty Dragon at 10:59](https://youtu.be/-MZ
 Cupid or Killer | Evil Cat at ?? 
 |  | [[Vortex#MY HERT]]
 |  | [[Vortex#Samwon]] 
-Angry Title | [Angry Ranger Credits](https://ok.ru/video/1768313653895)
+Angry Title | [Angry Ranger Credits] 
 |  | [[Vortex#Always Good]] 
 Broad Strokes | [Three Swordsmen Credits](https://youtu.be/mD-CT7He_90)
 Great Balls o Fire | [Saga of the Phoenix opening](https://www.youtube.com/watch?v=nDPOYV-wSII) | squee
