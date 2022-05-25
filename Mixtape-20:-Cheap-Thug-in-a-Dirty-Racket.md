@@ -43,7 +43,7 @@ Contents
 
 [[Common Sources: Haunted House Elf (1990)#credits]] 1:35
 
-[Iron Angels 3 at 27:45](https://youtu.be/vR1xZXVSWR0?t=1665) "kniiiives" 2:28
+[Iron Angels 3 at 27:45](https://archive.org/details/iron-angels-1989?t=1665) "kniiiives" 2:28
 
 [Zhan Shen at 43:26](https://youtu.be/-6JYU8KDPCo?t=2606) feat. insulting giant aliens 3:20
 
@@ -65,7 +65,7 @@ Contents
 
 [Cobra Thunderbolt at 80:20](https://youtu.be/Oc5ipVlJrfk?t=4820) "select ten volunteers... it's Michael Jam" 2:40
 
-[Iron Angels 3 at 77:59](https://youtu.be/vR1xZXVSWR0?t=4679) feat. TWO flying men 2:34
+[Iron Angels 3 at 77:59](https://archive.org/details/iron-angels-1989?t=4679) feat. TWO flying men 2:34
 
 [[Common Sources: Venom Rangers (1984)#Credits]] (continues way past credits into episode) 6:18 (<3)
 
