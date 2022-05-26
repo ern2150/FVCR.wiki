@@ -93,7 +93,7 @@ Contents:
 
 [Ricky](https://www.instagram.com/p/CL7VoZ6hqdH/?igshid=1ln7f5a0uw72h) in [60 Minutes: The Gaman](https://www.youtube.com/watch?v=CXetSUG3KfI) 2:26
 
-[Monkey](https://www.instagram.com/p/CL7V4nQBTki/?igshid=lyu7r5k1lylv) in [Walkman ad](https://youtu.be/VX9chxWn6cU) 11s
+[Monkey](https://www.instagram.com/p/CL7V4nQBTki/?igshid=lyu7r5k1lylv) in [Walkman ad](https://archive.org/details/CM_Sony_Walkman_1988) 11s
 
 [[Vortex#OH]] 2s
 
