@@ -116,7 +116,7 @@ Fatal Glory at ? [(screenshots)](https://www.instagram.com/p/CZuCLD-L1Hu/) 2:00
 
 [[Common Sources: Wolfen Ninja (1982)#Wolf Trigger Lair]] 3:28
 
-[Stone Cold VHS at 61:02](https://youtu.be/Qnkun6347ps?t=3662) "I'M BALD, JACKASS" 1:00
+[Stone Cold VHS at 61:02](https://archive.org/details/wwf-cause-stone-cold-said-so?t=3662) "I'M BALD, JACKASS" 1:00 
 
 [[Common Sources: Fatal Command (1986)#Beach Battle]] 1:30
 
