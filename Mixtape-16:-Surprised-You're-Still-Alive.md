@@ -102,7 +102,7 @@ Contents:
 
 [Smile eye drops ad] (follows from previous) 14s
 
-[Suntory Gin Fizz ad] (follows) / [Kuh Ledesma - One Day Soon](https://www.youtube.com/watch?v=rE6z7gwiBhk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=87) 15s
+[Suntory Gin Fizz ad] (follows) / [Kuh Ledesma - One Day Soon] 15s
 
 [Feminine hygiene ad] (follows) 15s
 
