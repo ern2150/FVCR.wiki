@@ -31,4 +31,4 @@ aka "The Ninja Empire"
 #### Ninja Knight Thunder Fox 01:24:17
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|  | [Ninja Knight Thunder Fox at 1:24:17](https://ia601004.us.archive.org/3/items/godfreyhoninjacollectionpart5/Ninja%20Knight%20-%20Thunder%20Fox%20DVD-Rip%20English%20by%20OnkelMP.mp4?start=5057)
+|  | [Ninja Knight Thunder Fox at 1:24:17](https://archive.org/download/godfreyhoninjacollectionpart5/Ninja%20Knight%20-%20Thunder%20Fox%20DVD-Rip%20English%20by%20OnkelMP.mp4?start=5057)
