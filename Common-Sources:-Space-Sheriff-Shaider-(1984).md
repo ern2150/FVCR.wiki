@@ -44,31 +44,31 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Space Sheriff Shaider Ep 2 00:01:20
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Space Sheriff Shaider Ep 2 at 1:20](https://ia904502.us.archive.org/27/items/mf-uchuu-keiji-shaider-blu-ray-27/%5BMF%5D%20Uchuu%20Keiji%20Shaider%20Blu-ray%2002.mp4?start=80) | | 
+|  | [Space Sheriff Shaider Ep 2 at 1:20](https://archive.org/download/mf-uchuu-keiji-shaider-blu-ray-27/%5BMF%5D%20Uchuu%20Keiji%20Shaider%20Blu-ray%2002.mp4?start=80) | | 
 
 ### Moon dance
 #### Space Sheriff Shaider Ep 2 00:06:43
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Space Sheriff Shaider Ep 2 at 6:43](https://ia904502.us.archive.org/27/items/mf-uchuu-keiji-shaider-blu-ray-27/%5BMF%5D%20Uchuu%20Keiji%20Shaider%20Blu-ray%2002.mp4?start=403) | | 
+|  | [Space Sheriff Shaider Ep 2 at 6:43](https://archive.org/download/mf-uchuu-keiji-shaider-blu-ray-27/%5BMF%5D%20Uchuu%20Keiji%20Shaider%20Blu-ray%2002.mp4?start=403) | | 
 
 ### DOOT
 #### Space Sheriff Shaider Ep 2 00:14:15
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Space Sheriff Shaider Ep 2 at 14:15](https://ia904502.us.archive.org/27/items/mf-uchuu-keiji-shaider-blu-ray-27/%5BMF%5D%20Uchuu%20Keiji%20Shaider%20Blu-ray%2002.mp4?start=855) | | 
+|  | [Space Sheriff Shaider Ep 2 at 14:15](https://archive.org/download/mf-uchuu-keiji-shaider-blu-ray-27/%5BMF%5D%20Uchuu%20Keiji%20Shaider%20Blu-ray%2002.mp4?start=855) | | 
 
 ### Vavilos
 #### Space Sheriff Shaider Ep 2 00:21:20
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Space Sheriff Shaider Ep 2 at 21:20](https://ia904502.us.archive.org/27/items/mf-uchuu-keiji-shaider-blu-ray-27/%5BMF%5D%20Uchuu%20Keiji%20Shaider%20Blu-ray%2002.mp4?start=1280) | [Vavilos Theme](https://www.youtube.com/watch?v=Jhx7Dvi44co) | 
+|  | [Space Sheriff Shaider Ep 2 at 21:20](https://archive.org/download/mf-uchuu-keiji-shaider-blu-ray-27/%5BMF%5D%20Uchuu%20Keiji%20Shaider%20Blu-ray%2002.mp4?start=1280) | [Vavilos Theme](https://www.youtube.com/watch?v=Jhx7Dvi44co) | 
 
 ### Yoko
 #### Space Sheriff Shaider Ep 5 00:08:04
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Space Sheriff Shaider Ep 5 at 8:04](https://ia802308.us.archive.org/15/items/uchuu-keiji-shaider-collection-02/%5BMf%5D%20Uchuu%20Keiji%20Shaider%20Blu-Ray%2005.mp4?start=484) | | 
+|  | [Space Sheriff Shaider Ep 5 at 8:04](https://archive.org/download/uchuu-keiji-shaider-collection-02/%5BMf%5D%20Uchuu%20Keiji%20Shaider%20Blu-Ray%2005.mp4?start=484) | | 
 
 ### Where's the Data
 #### Space Sheriff Shaider Ep 7 00:15:33
