@@ -117,7 +117,7 @@ Contents*
 
 [[Common Sources: Bionic Ninja (1985)#Swooshes]] 31s
 
-?Blue Gordon de-shirts and swooshes? 1:04
+[[Common Sources: Ninja the Protector (1986)#Dark Gordon]] 1:04
 
 [[Common Sources: Orochi (1994)#Vortex Chikara]] 20s
 
