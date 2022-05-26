@@ -115,7 +115,7 @@ Contents*
 
 [JOEX-TV 19800729 at +2:54](https://archive.org/details/jpcm35_1980?start=174) Energy Drink arm-wrestling 14s
 
-Bionic Ninja at ? (jogging, sword swooshing) 31s
+[[Common Sources: Bionic Ninja (1985)#Swooshes]] 31s
 
 ?Blue Gordon de-shirts and swooshes? 1:04
 
