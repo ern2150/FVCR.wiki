@@ -164,7 +164,7 @@ exploding Rubik's cube | [Viz Video logo](https://youtu.be/fNfwaga0vWw)
 #### Hollywood Electric Video Logo 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Hollywood Electric](https://www.instagram.com/p/CKcc0owhJvn/?igshid=1i6wvtwzposkd) | [Hollywood Electric Video Logo](https://www.youtube.com/watch?v=uRLWJlf9mh8), [alternate source in Empire of the Spiritual Ninja VHS rip](https://ia801006.us.archive.org/30/items/godfreyhoninjacollectionpart4/Empire.Of.The.Spiritual.Ninja.1987.NL-VHSRiP.XviD.szd.mp4) | ? | high pitched buzzy skips tips style music, hat tip to redcomet |
+| [Hollywood Electric](https://www.instagram.com/p/CKcc0owhJvn/?igshid=1i6wvtwzposkd) | [Hollywood Electric Video Logo](https://www.youtube.com/watch?v=uRLWJlf9mh8), [alternate source in Empire of the Spiritual Ninja VHS rip](https://archive.org/download/godfreyhoninjacollectionpart4/Empire.Of.The.Spiritual.Ninja.1987.NL-VHSRiP.XviD.szd.mp4) | ? | high pitched buzzy skips tips style music, hat tip to redcomet |
 
 ### 5th Channel
 #### 5th Channel Video Logo 00:00:00
@@ -421,7 +421,7 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 #### Science Show 22 00:00:44
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [doot doot 22 bamboo](https://www.instagram.com/p/CKKqJMGhVfc), [bamboo report continues briefly](https://www.instagram.com/p/CNLNbsHhpAF/) | [Science Show ep 22 at 0:44](https://ia802903.us.archive.org/12/items/ScienceShow22/ScienceShow22.ogv) | ? | we sourced the bamboo! |
+| [doot doot 22 bamboo](https://www.instagram.com/p/CKKqJMGhVfc), [bamboo report continues briefly](https://www.instagram.com/p/CNLNbsHhpAF/) | [Science Show ep 22 at 0:44](https://archive.org/download/ScienceShow22/ScienceShow22.ogv) | ? | we sourced the bamboo! |
 
 ### INDY 500
 ### THE DREAM
