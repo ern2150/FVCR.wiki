@@ -143,7 +143,7 @@ Beach Couple splash and workout [(screenshots)](https://www.instagram.com/p/CPML
 
 [[Vortex#PROJECTOR]] 17s
 
-[Manhattan Chase (2000) at 1:23:09](https://youtu.be/Jy55DUsXGEQ?t=4989) 1:57
+[Manhattan Chase (2000) at 1:23:09](https://youtu.be/g5qKH5o_6XE?t=4989) 1:57
 
 [[Common Sources: Hawkeye (1988)#Dirty Money]] ~1:30
 
