@@ -122,7 +122,7 @@ End Slate for FNN [screenshot](https://www.instagram.com/p/CYcDneTJ07J/) 4s
 
 [[Common Sources: Ninja Squad (1986)#Yellow vs hotdog]] 1:15
 
-[Moonwalker for Sega Japan ad](https://www.youtube.com/watch?v=gMSuTX5JWbI) 15s
+[Moonwalker for Sega Japan ad](https://archive.org/details/twitter-1087874150541144064) 15s
 
 [Sorcerian ""](https://www.youtube.com/watch?v=VMwEjEHDbLA) 15s 
 
