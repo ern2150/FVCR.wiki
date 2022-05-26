@@ -56,7 +56,7 @@ Contents
 
 [[Common Sources: Ninja Strike Force (1988)#Balloons for Mickey]] 2:10
 
-[Top Mission (1987) aka Fire Mission credits](https://youtu.be/2xacHh7r4og) screenshots: [T](https://www.instagram.com/p/CKfcKUyhM3N/?igshid=yg72l0cix6r2) [O](https://www.instagram.com/p/CKfcTRUhQNs/?igshid=cwxlja1vil1c) [P Mission](https://www.instagram.com/p/CKfc1-0BJ4Y/?igshid=1izqfc4fmsg0d) This movie is called by... 1:46
+[Top Mission (1987) aka Fire Mission credits](https://archive.org/details/godfreyhoninjacollectionpart3/Top+Mission+DVD-Rip+Eng%2BGer+released+by+OnkelMP.avi) screenshots: [T](https://www.instagram.com/p/CKfcKUyhM3N/?igshid=yg72l0cix6r2) [O](https://www.instagram.com/p/CKfcTRUhQNs/?igshid=cwxlja1vil1c) [P Mission](https://www.instagram.com/p/CKfc1-0BJ4Y/?igshid=1izqfc4fmsg0d) This movie is called by... 1:46
 
 [[Common Sources: Thunder of Gigantic Serpent (1988)#Finish him off]] ...this other movie! 55s
 
@@ -72,7 +72,7 @@ Contents
 
 (skips backward to 23:54) screenshots: [Yellow tracksuit vs Red Ninjas](https://www.instagram.com/p/CKkGSW5Bf4T/?igshid=1wii3spoxpa88) 2:32
 
-[Top Mission at 34:25](https://youtu.be/2xacHh7r4og?t=2065) screenshots: [Alphonse and partner in the grasslands](https://www.instagram.com/p/CKkGo1SB-jK/?igshid=1t88opne2lqw7) 30s
+[Top Mission at 34:25](https://archive.org/details/godfreyhoninjacollectionpart3/Top+Mission+DVD-Rip+Eng%2BGer+released+by+OnkelMP.avi?t=2065) screenshots: [Alphonse and partner in the grasslands](https://www.instagram.com/p/CKkGo1SB-jK/?igshid=1t88opne2lqw7) 30s
 
 [[Vortex#PROJECTOR]] 15s
 
