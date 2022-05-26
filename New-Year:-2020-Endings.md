@@ -85,7 +85,7 @@ Contents*
 
 [[Common Sources: Matching Escort (1982)#Is there no end of it]] 1:09
 
-[(Comet) Butterfly and Sword at 1:13:18](https://youtu.be/ASUSvujxB44?t=4398) 2:17
+[(Comet) Butterfly and Sword at 1:13:18](https://archive.org/details/butterfly-sword?t=4398) 2:17
 
 [[Common Sources: Rivals of the Dragon (1980)#Golf Rifles]] 1:45
 
@@ -105,7 +105,7 @@ Contents*
 
 [[Common Sources: Voltes V (1977)#Rage]] 2:31
 
-[Heroic Trio 1993 at 1:17:23](https://youtu.be/Fk2Rie0qwYc?t=4643) 4:03
+[Heroic Trio 1993 at 1:17:23](https://archive.org/details/the-heroic-trio-1992?t=4643) 4:03
 
 [[Common Sources: Official Exterminator - Kill for Love (1988)#Mark v Mike]] 1:48
 
