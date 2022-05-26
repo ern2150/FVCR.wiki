@@ -10,13 +10,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Changeman Ep 1 00:01:58
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Changeman Ep 1 at 1:58](https://ia803108.us.archive.org/21/items/01KamenRiderStronger27/02%20-%20Changeman%2001.mp4?start=118) | | 
+|  | [Changeman Ep 1 at 1:58](https://archive.org/download/01KamenRiderStronger27/02%20-%20Changeman%2001.mp4?start=118) | | 
 
 ### Egg
 #### Changeman Ep 1 00:06:24
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Changeman Ep 1 at 6:24](https://ia903108.us.archive.org/21/items/01KamenRiderStronger27/02%20-%20Changeman%2001.mp4?start=384)
+|  | [Changeman Ep 1 at 6:24](https://archive.org/download/01KamenRiderStronger27/02%20-%20Changeman%2001.mp4?start=384)
 
 ### Low Poly
 ### Pickara
@@ -29,7 +29,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Changeman Ep 5 00:12:00
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[low-poly bazooka'd](https://www.instagram.com/p/CNLYGbxh5q4/), [slashed](https://www.instagram.com/p/CNLYXD7BIVJ/) | [Changeman ep 5 at 12:00](https://ia903108.us.archive.org/28/items/01KamenRiderStronger31/02%20-%20Changeman%2005.mp4?start=720) | 
+[low-poly bazooka'd](https://www.instagram.com/p/CNLYGbxh5q4/), [slashed](https://www.instagram.com/p/CNLYXD7BIVJ/) | [Changeman ep 5 at 12:00](https://archive.org/download/01KamenRiderStronger31/02%20-%20Changeman%2005.mp4?start=720) | 
 
 
 ### Closing
