@@ -127,7 +127,7 @@ Contents*
 
 [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 32s
 
-?Spider-Christ? 1:00
+[[Common Sources: Spiderman (1978)#Christ]] 1:00
 
 [[Common Sources: Voltes V (1977)#Training Montage]] 1:50
 
