@@ -30,11 +30,11 @@ Stormy Skies | [Saga of the Phoenix at 3:56](https://youtu.be/4hRwsXXaeQE?t=236)
 Super Class | [Super Class Production logo](https://www.youtube.com/watch?v=FPFLLOZZg1I)
 Beam me up | [Saga of the Phoenix at 7:36](https://youtu.be/4hRwsXXaeQEt=456)
 |  | [[Common Sources: Golden Harvest#Vortex Big G]]
-Big Fan | [China Dragon 1995 at 14:06](https://youtu.be/kKJqxaj3NAs?t=846) | | [中國龍](http://hkmdb.org/db/movies/view.mhtml?id=7969&display_set=eng)
+Big Fan | [China Dragon 1995 at 14:06] | | [中國龍](http://hkmdb.org/db/movies/view.mhtml?id=7969&display_set=eng)
 |  | [[Vortex#Olympic]]
 Painful Disco | [Angry Ranger ~10:15](https://ok.ru/video/1768313653895)
 |  | [[Vortex#Goodtimes]] |
-Palatial Pipe | [China Dragon 1995 at 27:56](https://youtu.be/kKJqxaj3NAs?t=1676)
+Palatial Pipe | [China Dragon 1995 at 27:56] 
 |  | [[Common Sources: Ocean Shores#Vortex GONG SHIN]]
 |  | [[Common Sources: Heavenly Legend (1999)#Headscratcher]]
 |  | [[Vortex#Seaside]]
@@ -55,7 +55,7 @@ look back on this movie you didn't watch | [The Contract at 94:10](https://www.d
 |  | [[Vortex#EMOTION]]
 |  | [[Vortex#Viz]]
 split this sword into titles | [Three Swordsmen 83:58](https://www.dailymotion.com/video/x586hyw?t=5038)
-I'll just hide in this haunted museum | [Unforgettable Fantasy at 43:34](https://youtu.be/aJBX77-CKBA?t=2614)
+I'll just hide in this haunted museum | [Unforgettable Fantasy at 43:34](https://youtu.be/fE5tPPgjdEw?t=2614)
 |  | [[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]]   
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]]
 |  | [[Vortex#HONG KONG]] |
