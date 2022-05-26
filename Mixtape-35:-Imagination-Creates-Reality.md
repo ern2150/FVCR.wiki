@@ -120,7 +120,7 @@ Art-Wise ep 7 at 2:29 [(screenshots)](https://www.instagram.com/p/CMw4DfOhqeh/) 
 
 [[Common Sources: Orochi (1994)#Vortex Chikara]] 20s
 
-[Devo Corporate Anthem](https://youtu.be/k1OLla3_hnM) [(o7)](https://www.instagram.com/p/CMxiOODB_wE/) 54s
+[Devo Corporate Anthem](https://youtu.be/kf4eu5y0418) [(o7)](https://www.instagram.com/p/CMxiOODB_wE/) 54s
 
 [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
 
