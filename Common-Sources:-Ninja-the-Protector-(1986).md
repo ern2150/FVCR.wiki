@@ -55,6 +55,13 @@
 |-------------|--------------|--------------|-------|
 [Cuffed Fancy Dress "Ninja"](https://www.instagram.com/p/CL7bjFgBALE/?igshid=s8i08aqtmacy) | [Ninja The Protector at 46:59](https://youtu.be/EEhsUOTodYg?t=2819) | | "only a ninja can defeat another ninja, see?" "have you heard that line before somewhere?"
 
+### Dark Gordon
+### Shirtless
+#### Ninja the Protector 01:09:07
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Ninja The Protector at 69:07](https://youtu.be/EEhsUOTodYg?t=4147)
+
 ### Dining Room Fight
 #### Ninja the Protector 01:15:57
 | Screenshots | Video Source | Music Source | Notes |
