@@ -26,4 +26,4 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Voltes V Ep 2 00:19:33
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Voltes V Ep 2 at 19:33](https://ia803106.us.archive.org/24/items/ChdenjiMachineVoltesVEpisode01InvasionFromOuterSpace06041977_201808/Chōdenji%20Machine%20Voltes%20V%20-%20Episode%2002%20-%20The%20Fate%20of%20Planet%20Earth%20%2806-11-1977%29.mp4?start=1170)
+|  | [Voltes V Ep 2 at 19:33](https://archive.org/download/ChdenjiMachineVoltesVEpisode01InvasionFromOuterSpace06041977_201808/Ch%C5%8Ddenji%20Machine%20Voltes%20V%20-%20Episode%2002%20-%20The%20Fate%20of%20Planet%20Earth%20%2806-11-1977%29.mp4?start=1170)
