@@ -36,7 +36,7 @@ Contents:
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 00:00:19
 
-Yi-yi-yi-ye-ye (Renown Hanuman ad) [JOKR-TV 19860104 at 8:27](https://ia902809.us.archive.org/3/items/JPCM_45_1986/JPCM_45_1986.mp4?start=507) 00:00:52
+Yi-yi-yi-ye-ye (Renown Hanuman ad) [JOKR-TV 19860104 at 8:27](https://archive.org/download/JPCM_45_1986/JPCM_45_1986.mp4?start=507) 00:00:52
 
 [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Hanuman Theme]] 00:00:28
 
