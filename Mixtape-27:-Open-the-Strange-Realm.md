@@ -84,7 +84,7 @@ Contents*
 
 [[Common Sources: Space Sheriff Shaider (1984)#DOOT]] 41s DOOT continues (+2:50)
 
-[American Commando 4 - Dressed to Fire at 1:21:13](https://youtu.be/QcvSROB-7YE?t=4873) 3:31 (+skips this)
+[American Commando 4 - Dressed to Fire at 1:21:13](https://archive.org/download/godfreyhoninjacollectionpart8/Dressed%20To%20Fire.mp4?t=4873) 3:31 (+skips this)
 
 [Animal and Hawk blue/red mat, red ref at 4:02?](https://youtu.be/rp4Bri7uH80?t=1922) (Iron Man) 44s (+skips this)
 
