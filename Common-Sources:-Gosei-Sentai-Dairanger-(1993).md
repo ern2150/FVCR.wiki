@@ -8,4 +8,4 @@ Screenshot | Video Source | Music Source(s) | Notes
 ### Dairanger ep 29 00:01:40
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|-
-|  | [Dairanger ep 29 at 1:40](https://ia902905.us.archive.org/12/items/supersentaijw17/Gosei%20Sentai%20Dairanger%2029.ia.mp4?start=100)
+|  | [Dairanger ep 29 at 1:40](https://archive.org/download/supersentaijw17/Gosei%20Sentai%20Dairanger%2029.ia.mp4?start=100)
