@@ -35,7 +35,7 @@ NV-880HD demo [screenshots](https://www.instagram.com/p/CKKbkeih4A-) 17s
 
 Technics CDer demo "Popular songs" [screenshots](https://www.instagram.com/p/CKKbry4BpZD) 50s
 
-[Jamie Thomas - Welcome to Hell at +1:53](https://youtu.be/-hycfRCWr14?t=688) / [Iron Maiden - Hallowed Be Thy Name](https://youtu.be/J51LPlP-s9o) 2:56
+[Jamie Thomas - Welcome to Hell at +1:53](https://youtu.be/-hycfRCWr14?t=688) / [Iron Maiden - Hallowed Be Thy Name]  2:56
 
 [Wink - Where Were You Last Night (music video)](https://www.youtube.com/watch?v=GsqM0jyMUxE&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=35) 3:53
 
