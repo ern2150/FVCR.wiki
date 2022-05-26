@@ -151,7 +151,7 @@ Contents:
 
 [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 22s
 
-[Yeoh Ribbons](https://www.instagram.com/p/CL7dGITBaZY/?igshid=1qohkb1r7wjc2) in [(Comet) Butterfly and Sword at 1:13:18](https://youtu.be/ASUSvujxB44?t=4398) 2:45
+[Yeoh Ribbons](https://www.instagram.com/p/CL7dGITBaZY/?igshid=1qohkb1r7wjc2) in [(Comet) Butterfly and Sword at 1:13:18](https://archive.org/details/butterfly-sword?t=4398) 2:45
 
 [[Vortex#BERL]] 46s
 
