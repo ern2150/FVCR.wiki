@@ -1,3 +1,9 @@
+### Christ
+#### Spiderman Ep 21 00:01:31
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+ | [Supaidaman Ep 21 at 01:31](https://archive.org/download/supaidaman-hd-collection-07/%5BBernSubs%5D%20Toei%20Spiderman%20Ep21v2.ia.mp4?start=91)
+
 ### Creek Copter
 #### Spiderman Ep 21 00:13:12
 Screenshot | Video Source | Music Source(s) | Notes
