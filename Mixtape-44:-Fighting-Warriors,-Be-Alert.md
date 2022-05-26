@@ -16,7 +16,7 @@ Screenshots | Video Source | Music Source | Notes
 |  | [[Common Sources: Madballs#Vortex Lawn Ornaments]]
 |  | [[Vortex#Original]] 
 |  | [[Common Sources: MegaKidsTV#Vortex VIDEWO]]
-Sesame Street Goons | [Skinny Tiger, Fatty Dragon at 10:59](https://youtu.be/-MZPUTyqJ-Y?t=659)
+Sesame Street Goons | [Skinny Tiger, Fatty Dragon at 10:59](https://youtu.be/88OhiGpyBks?t=659)
 |  | [[Vortex#Zodiac]] 
 Cupid or Killer | Evil Cat at ?? 
 |  | [[Vortex#MY HERT]]
@@ -45,7 +45,7 @@ Green swirly becomes Sand Sinkhole | [Saga of the Phoenix at 26:19](https://yout
 |  | [[Vortex#atlas]]
 Follow Genie into Hell, freeze over | [Saga of the Phoenix at 28:04](https://youtu.be/nDPOYV-wSII?t=1684)
 |  | [[Vortex#Bhanu]]
-Sammo Freeze | [Skinny Tiger Fatty Dragon at 99:13](https://youtu.be/-MZPUTyqJ-Y?t=5953)
+Sammo Freeze | [Skinny Tiger Fatty Dragon at 99:13](https://youtu.be/88OhiGpyBks?t=5953)
 Thaw Genie with Hert | [Saga of the Phoenix at 39:38](https://youtu.be/nDPOYV-wSII?t=2378)
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
 and I'll form the ... head | [Saga of the Phoenix at 79:44](https://youtu.be/nDPOYV-wSII?t=4784) | | sub-TITLE DROP
