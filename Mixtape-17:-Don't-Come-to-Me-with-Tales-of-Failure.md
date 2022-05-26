@@ -53,7 +53,7 @@ Contents
 
 [[Vortex#OH]] 2s
 
-[Yokai Monsters Spook Warfare at 68:15](https://youtu.be/c50unnENBoo?t=4095) [(screenshots)](https://www.instagram.com/p/CKzBKxzBQTC/) 4:44
+[Yokai Monsters Spook Warfare at 68:15](https://archive.org/details/YokaiMonstersSpookWarfare?t=4095) [(screenshots)](https://www.instagram.com/p/CKzBKxzBQTC/) 4:44
 
 [[Common Sources: Toshiba#Speed Control]] 36s
 
@@ -75,7 +75,7 @@ TARGA Truevision Demonstration [ProPaint and ProPaint Accessories screenshots](h
 
 [[Vortex#Slo-mo growl]] feat. Road Warriors 26s
 
-[Devil Masami vs Chigusa Nagayo April 2, 1993 at 2:40](https://youtu.be/z9CcuKAhyRg?t=160) [Fishnets vs Mario unitard screenshots](https://www.instagram.com/p/CKzDj8QhRPa/) lots of edits, cumulatively 3:50
+[Devil Masami vs Chigusa Nagayo April 2, 1993 at 2:40] [Fishnets vs Mario unitard screenshots](https://www.instagram.com/p/CKzDj8QhRPa/) lots of edits, cumulatively 3:50
 
 [[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#Pipes]] 3:28
 
