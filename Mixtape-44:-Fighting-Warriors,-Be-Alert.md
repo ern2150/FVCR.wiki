@@ -21,7 +21,7 @@ Sesame Street Goons | [Skinny Tiger, Fatty Dragon at 10:59](https://youtu.be/88O
 Cupid or Killer | Evil Cat at ?? 
 |  | [[Vortex#MY HERT]]
 |  | [[Vortex#Samwon]] 
-Angry Title | [Angry Ranger Credits] 
+Angry Title | [Angry Ranger Credits](https://archive.org/details/angry-ranger-1991-johnny-wang-lung-wei) 
 |  | [[Vortex#Always Good]] 
 Broad Strokes | [Three Swordsmen Credits](https://www.dailymotion.com/video/x586hyv) | squee
 Great Balls o Fire | [Saga of the Phoenix opening](https://www.youtube.com/watch?v=4hRwsXXaeQE) 
@@ -32,7 +32,7 @@ Beam me up | [Saga of the Phoenix at 7:36](https://youtu.be/4hRwsXXaeQEt=456)
 |  | [[Common Sources: Golden Harvest#Vortex Big G]]
 Big Fan | [China Dragon 1995 at 14:06] | | [中國龍](http://hkmdb.org/db/movies/view.mhtml?id=7969&display_set=eng)
 |  | [[Vortex#Olympic]]
-Painful Disco | [Angry Ranger ~10:15](https://ok.ru/video/1768313653895)
+Painful Disco | [Angry Ranger ~10:15](https://archive.org/details/angry-ranger-1991-johnny-wang-lung-wei)
 |  | [[Vortex#Goodtimes]] |
 Palatial Pipe | [China Dragon 1995 at 27:56] 
 |  | [[Common Sources: Ocean Shores#Vortex GONG SHIN]]
