@@ -20,7 +20,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Crocodile Fury 01:11:11
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[Croc Wrasslin](https://www.instagram.com/p/CL0VLGUhVXk/?igshid=1u44t7w8i1vwq) | [Crocodile Fury at 71:11](https://youtu.be/z8U2VB5sX_U?t=4271)
+[Croc Wrasslin](https://www.instagram.com/p/CL0VLGUhVXk/) | [Crocodile Fury at 71:11](https://youtu.be/z8U2VB5sX_U?t=4271)
 
 ### Beaded Curtain
 #### Crocodile Fury 01:22:38
