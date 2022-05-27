@@ -20,4 +20,4 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Golden Ninja Invasion 01:26:03
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[Not, a Ninja](https://www.instagram.com/p/CLHjMGIhU_E/?igshid=x7khsv9kzi2b) [like Blu Stu](https://www.instagram.com/p/CLFsI64hHuZ/?igshid=vvaphq675f1m) | [Golden Ninja Invasion at 86:03](https://youtu.be/_GAJsMQ1U1U?t=5163) | [Charles Bernstein - No Escape (Nightmare on Elm Street)] | [Golden Ninja Invasion Mixtape Title Drop at 89:43](https://youtu.be/_GAJsMQ1U1U?t=5383)
+[Not, a Ninja](https://www.instagram.com/p/CLHjMGIhU_E/) [like Blu Stu](https://www.instagram.com/p/CLFsI64hHuZ/) | [Golden Ninja Invasion at 86:03](https://youtu.be/_GAJsMQ1U1U?t=5163) | [Charles Bernstein - No Escape (Nightmare on Elm Street)] | [Golden Ninja Invasion Mixtape Title Drop at 89:43](https://youtu.be/_GAJsMQ1U1U?t=5383)
