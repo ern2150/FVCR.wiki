@@ -56,27 +56,27 @@ Contents
 
 [[Common Sources: Ninja Strike Force (1988)#Balloons for Mickey]] 2:10
 
-[Top Mission (1987) aka Fire Mission credits](https://archive.org/details/godfreyhoninjacollectionpart3/Top+Mission+DVD-Rip+Eng%2BGer+released+by+OnkelMP.avi) screenshots: [T](https://www.instagram.com/p/CKfcKUyhM3N/?igshid=yg72l0cix6r2) [O](https://www.instagram.com/p/CKfcTRUhQNs/?igshid=cwxlja1vil1c) [P Mission](https://www.instagram.com/p/CKfc1-0BJ4Y/?igshid=1izqfc4fmsg0d) This movie is called by... 1:46
+[Top Mission (1987) aka Fire Mission credits](https://archive.org/details/godfreyhoninjacollectionpart3/Top+Mission+DVD-Rip+Eng%2BGer+released+by+OnkelMP.avi) screenshots: [T](https://www.instagram.com/p/CKfcKUyhM3N/) [O](https://www.instagram.com/p/CKfcTRUhQNs/) [P Mission](https://www.instagram.com/p/CKfc1-0BJ4Y/) This movie is called by... 1:46
 
 [[Common Sources: Thunder of Gigantic Serpent (1988)#Finish him off]] ...this other movie! 55s
 
 [[Common Sources: Ninja Knight Thunder Fox (1990)#Forget about Luck]] TITLE DROP 1:03
 
-[Thunder Kids Golden Adventure at 25:11](https://youtu.be/Z4xIVGsImNw?t=1511) / [Yellow Magic Orchestra - La femme Chinoise](https://www.youtube.com/watch?v=dKW6eqlPcBY&list=PLJtR8g5T43rswvQtnj7YwHNckhZT8oMXc&index=364) screenshots: [Delicious](https://www.instagram.com/p/CKfegpZBnli/?igshid=1cvuz7s4ehmmg) [Buns](https://www.instagram.com/p/CKfeoclB_0i/?igshid=1fnnnda2vba2g) 1:30
+[Thunder Kids Golden Adventure at 25:11](https://youtu.be/Z4xIVGsImNw?t=1511) / [Yellow Magic Orchestra - La femme Chinoise](https://www.youtube.com/watch?v=dKW6eqlPcBY&list=PLJtR8g5T43rswvQtnj7YwHNckhZT8oMXc&index=364) screenshots: [Delicious](https://www.instagram.com/p/CKfegpZBnli/) [Buns](https://www.instagram.com/p/CKfeoclB_0i/) 1:30
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 35s
 
 [[Common Sources: Ninja Strike Force (1988)#Credits]] (continues through the sword of catastrophe) 3:20
 
-[Thunder Kids 3: Hunt for the Devil Boxer at 69:44](https://youtu.be/dfN7ABB16zY?t=4184) screenshots: [Canadian Gi](https://www.instagram.com/p/CKkFyb2hLHn/?igshid=1qbt6jpyswgj7) vs [Pink Ninja](https://www.instagram.com/p/CKkF8-vhW-6/?igshid=15wbvlgxa2yj) 3:00
+[Thunder Kids 3: Hunt for the Devil Boxer at 69:44](https://youtu.be/dfN7ABB16zY?t=4184) screenshots: [Canadian Gi](https://www.instagram.com/p/CKkFyb2hLHn/) vs [Pink Ninja](https://www.instagram.com/p/CKkF8-vhW-6/) 3:00
 
-(skips backward to 23:54) screenshots: [Yellow tracksuit vs Red Ninjas](https://www.instagram.com/p/CKkGSW5Bf4T/?igshid=1wii3spoxpa88) 2:32
+(skips backward to 23:54) screenshots: [Yellow tracksuit vs Red Ninjas](https://www.instagram.com/p/CKkGSW5Bf4T/) 2:32
 
-[Top Mission at 34:25](https://archive.org/details/godfreyhoninjacollectionpart3/Top+Mission+DVD-Rip+Eng%2BGer+released+by+OnkelMP.avi?t=2065) screenshots: [Alphonse and partner in the grasslands](https://www.instagram.com/p/CKkGo1SB-jK/?igshid=1t88opne2lqw7) 30s
+[Top Mission at 34:25](https://archive.org/details/godfreyhoninjacollectionpart3/Top+Mission+DVD-Rip+Eng%2BGer+released+by+OnkelMP.avi?t=2065) screenshots: [Alphonse and partner in the grasslands](https://www.instagram.com/p/CKkGo1SB-jK/) 30s
 
 [[Vortex#PROJECTOR]] 15s
 
-[Thunder Kids Golden Adventure at 2:28](https://youtu.be/Z4xIVGsImNw?t=148) screenshots: [Not Catman Grandpa](https://www.instagram.com/p/CKkHgwTBhCK/?igshid=10l2wtrvwh3f7) and [Grandson fend off Ninja](https://www.instagram.com/p/CKkHsRMhLh_/?igshid=1462z724o2obt) 3:40
+[Thunder Kids Golden Adventure at 2:28](https://youtu.be/Z4xIVGsImNw?t=148) screenshots: [Not Catman Grandpa](https://www.instagram.com/p/CKkHgwTBhCK/) and [Grandson fend off Ninja](https://www.instagram.com/p/CKkHsRMhLh_/) 3:40
 
 [[Common Sources: Thunder of Gigantic Serpent (1988)#Mosler vs small crowd]] 1:15
 
@@ -86,9 +86,9 @@ Contents
 
 [[Vortex#INDY 500]] 30s
 
-[Thunder Kids 3 at 1:12:49](https://youtu.be/dfN7ABB16zY?t=4369) screenshots: [Hert plate Satanist vs Canadian Gi](https://www.instagram.com/p/CKkJTHKhqni/?igshid=i2zodzs6915v) 2:30
+[Thunder Kids 3 at 1:12:49](https://youtu.be/dfN7ABB16zY?t=4369) screenshots: [Hert plate Satanist vs Canadian Gi](https://www.instagram.com/p/CKkJTHKhqni/) 2:30
 
-[Thunder Kids Golden Adventure at 20:24](https://youtu.be/Z4xIVGsImNw?t=1224) screenshots: [Bun Bois Beat Butt (but flee females)](https://www.instagram.com/p/CKkJ9AKhRbv/?igshid=kmah3bmf9tgk) 1:53
+[Thunder Kids Golden Adventure at 20:24](https://youtu.be/Z4xIVGsImNw?t=1224) screenshots: [Bun Bois Beat Butt (but flee females)](https://www.instagram.com/p/CKkJ9AKhRbv/) 1:53
 
 [[Vortex#OH]] 2s
 
