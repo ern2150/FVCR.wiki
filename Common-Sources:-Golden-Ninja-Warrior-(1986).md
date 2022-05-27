@@ -20,7 +20,7 @@ Nerd [storms gate](https://www.instagram.com/p/CMOprAaBy6S/), [kicks butt](https
 #### Golden Ninja Warrior 01:11:23
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[Lady forces nerd into sideways splits](https://www.instagram.com/p/CLFsCKShhmN/?igshid=1fztki22dv4sp) | [Golden Ninja Warrior at 71:23](https://archive.org/details/godfreyhoninjacollectionpart4/Golden.Ninja.Warrior.1986.DVDRIP.XViD%5Bdrguildo%5D-CG.avi?start=4283) |  
+[Lady forces nerd into sideways splits](https://www.instagram.com/p/CLFsCKShhmN/) | [Golden Ninja Warrior at 71:23](https://archive.org/details/godfreyhoninjacollectionpart4/Golden.Ninja.Warrior.1986.DVDRIP.XViD%5Bdrguildo%5D-CG.avi?start=4283) |  
 
 ### No-good shitheads
 #### Golden Ninja Warrior 01:12:55
