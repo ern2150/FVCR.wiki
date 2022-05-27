@@ -27,7 +27,7 @@ Contents
 
 [[Common Sources: American Force 4 - Soldier Terminators (1988)#Stanners]] 2:11 
 
-[JOTX-TV 198808xx at 10:54](https://archive.org/details/JPCM_51_1988?start=652) Wine, 7-Eleven, Nissin Ramen, Kokuyo, One Shot ([screenshots](https://www.instagram.com/p/CL0PboeBjbn/?igshid=9hu9hmhibo0b)) 1:22
+[JOTX-TV 198808xx at 10:54](https://archive.org/details/JPCM_51_1988?start=652) Wine, 7-Eleven, Nissin Ramen, Kokuyo, One Shot ([screenshots](https://www.instagram.com/p/CL0PboeBjbn/)) 1:22
 
 [[Common Sources: American Commando 2 - Hunting Express (1988)#Overlook Ambush]] 1:22
 
@@ -39,9 +39,9 @@ Contents
 
 [[Common Sources: American Force 4 - Soldier Terminators (1988)#This Guys Got a Seiko]] 2:43
 
-Mystery Mountain Credits ([screenshots](https://www.instagram.com/p/CL0RbrRhXvo/?igshid=es07ittlgdw1) of credits from Fuji TV 19820509 movie "The Proud Ones", then advertising "Sun Rises Again" on 19820623?) 23s 
+Mystery Mountain Credits ([screenshots](https://www.instagram.com/p/CL0RbrRhXvo/) of credits from Fuji TV 19820509 movie "The Proud Ones", then advertising "Sun Rises Again" on 19820623?) 23s 
  
-[JOTX-TV 198807xx at 15:18](https://archive.org/details/JPCM_52_1988?start=918) Beer suds, Sapporo, Amex  ([screenshots](https://www.instagram.com/p/CL0RtOphRaV/?igshid=2pkg11v5cgbo)) 3:10
+[JOTX-TV 198807xx at 15:18](https://archive.org/details/JPCM_52_1988?start=918) Beer suds, Sapporo, Amex  ([screenshots](https://www.instagram.com/p/CL0RtOphRaV/)) 3:10
 
 [[Common Sources: Born a Ninja (1988)#Playground]] 4:39
 
