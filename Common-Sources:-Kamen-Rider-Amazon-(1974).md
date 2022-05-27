@@ -8,7 +8,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Kamen Rider Amazon Ep 1 00:23:31
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[Kamen Amazon End Credits](https://www.instagram.com/p/CL7IpTFht6P/?igshid=ebg15xujf3qd) | [Kamen Amazon End Credits](https://youtu.be/lUIq-FIQ0oA?t=1411) | [Kamen Rider Amazon Theme](https://youtu.be/wYHDAf6xidA) 
+[Kamen Amazon End Credits](https://www.instagram.com/p/CL7IpTFht6P/) | [Kamen Amazon End Credits](https://youtu.be/lUIq-FIQ0oA?t=1411) | [Kamen Rider Amazon Theme](https://youtu.be/wYHDAf6xidA) 
 
 ### Diving Beetle
 ### Cute Clone
