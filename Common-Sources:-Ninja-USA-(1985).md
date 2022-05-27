@@ -11,7 +11,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Ninja USA 00:02:50
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[Exploding boats](https://www.instagram.com/p/CLFrfrUBBNU/?igshid=1ejmhsr1q165a) | [Ninja USA at 2:50](https://youtu.be/sbsIuwWd0O8?t=170) 
+[Exploding boats](https://www.instagram.com/p/CLFrfrUBBNU/) | [Ninja USA at 2:50](https://youtu.be/sbsIuwWd0O8?t=170) 
 
 ### Mustache Meeting
 #### Ninja USA 00:16:23
@@ -24,7 +24,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Ninja USA 00:44:55
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[Playing heroes, my wife](https://www.instagram.com/p/CLFrztwhWG8/?igshid=1784x51q26bnt) | [Ninja USA at 44:55](https://youtu.be/sbsIuwWd0O8?t=2695) | 
+[Playing heroes, my wife](https://www.instagram.com/p/CLFrztwhWG8/) | [Ninja USA at 44:55](https://youtu.be/sbsIuwWd0O8?t=2695) | 
 
 
 ### Dark walk
@@ -35,7 +35,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Ninja USA 00:46:35
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[Dark to garage axe biker](https://www.instagram.com/p/CLFr7FChxqx/?igshid=v2qs6vo2ipyi) | [Ninja USA at 46:35](https://youtu.be/sbsIuwWd0O8?t=2795) |  
+[Dark to garage axe biker](https://www.instagram.com/p/CLFr7FChxqx/) | [Ninja USA at 46:35](https://youtu.be/sbsIuwWd0O8?t=2795) |  
 
 ### Gym Rats
 #### Ninja USA 00:55:50
