@@ -4,7 +4,7 @@ aka Ninja il padrino
 #### Ninja Operation 3 - Licensed to Terminate 00:00:25
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[Ninja Master Burt Reynolds](https://www.instagram.com/p/CLHjS0Rh-yA/?igshid=8nlutjclhdtm) | [Ninja Operation 3: Licensed to Terminate at 0:25](https://archive.org/details/godfreyhoninjacollectionpart7/Ninja+Operation+3+Licensed+to+Terminate+(1986).mp4?t=23) | [Dead Can Dance - The Fatal Impact]
+[Ninja Master Burt Reynolds](https://www.instagram.com/p/CLHjS0Rh-yA/ | [Ninja Operation 3: Licensed to Terminate at 0:25](https://archive.org/details/godfreyhoninjacollectionpart7/Ninja+Operation+3+Licensed+to+Terminate+(1986).mp4?t=23) | [Dead Can Dance - The Fatal Impact]
 
 
 ### Engineer Death
@@ -12,7 +12,7 @@ aka Ninja il padrino
 #### Ninja Operation 3 - Licensed to Terminate 00:19:34
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[Innocent Engineer](https://www.instagram.com/p/CLHiPTqh97L/?igshid=mho38harqunu) | [Ninja Operation 3: Licensed to Terminate at 19:34](https://archive.org/details/godfreyhoninjacollectionpart7/Ninja+Operation+3+Licensed+to+Terminate+(1986).mp4?t=1174) | [Clan of Xymox - Michelle song]  | [Clan of Xymox - Michelle music video](https://www.youtube.com/watch?v=HFD42b7gdcg&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=269)
+[Innocent Engineer](https://www.instagram.com/p/CLHiPTqh97L/) | [Ninja Operation 3: Licensed to Terminate at 19:34](https://archive.org/details/godfreyhoninjacollectionpart7/Ninja+Operation+3+Licensed+to+Terminate+(1986).mp4?t=1174) | [Clan of Xymox - Michelle song]  | [Clan of Xymox - Michelle music video](https://www.youtube.com/watch?v=HFD42b7gdcg&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=269)
 
 ### Gordon chases Red Ninja
 ### Ear to the ground
@@ -40,5 +40,5 @@ believe me | [Ninja Operation 3: Licensed to Terminate at 46:30](https://archive
 #### Ninja Operation 3 - Licensed to Terminate 01:27:20
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[Death Challenge Devil Rock](https://www.instagram.com/p/CLFsRt_BmCn/?igshid=z9qyrhr3qkns) | [Ninja Operation 3: Licensed to Terminate at 87:20](https://archive.org/details/godfreyhoninjacollectionpart7/Ninja+Operation+3+Licensed+to+Terminate+(1986).mp4?t=5240) | [Dead Can Dance - Threshold]
+[Death Challenge Devil Rock](https://www.instagram.com/p/CLFsRt_BmCn/) | [Ninja Operation 3: Licensed to Terminate at 87:20](https://archive.org/details/godfreyhoninjacollectionpart7/Ninja+Operation+3+Licensed+to+Terminate+(1986).mp4?t=5240) | [Dead Can Dance - Threshold]
 
