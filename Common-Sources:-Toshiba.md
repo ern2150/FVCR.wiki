@@ -10,7 +10,7 @@ Toshiba Betamax Demonstration featuring Stewardess Mary Roberts
 ### Betamax Demonstration 00:02:54
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Mary Roberts](https://www.instagram.com/p/CKcZsJ4Bbec/?igshid=1a8o6hebrko1n) | [Toshiba Betamax Demonstration at ~2:54](https://youtu.be/cNdRhz2eNjs?t=174) | [Pierre Porte - Lazy Game](https://www.youtube.com/watch?v=dxtrwvAYkpY&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=6) | Mary's correspondence - have her programs been properly recorded? |
+| [Mary Roberts](https://www.instagram.com/p/CKcZsJ4Bbec/) | [Toshiba Betamax Demonstration at ~2:54](https://youtu.be/cNdRhz2eNjs?t=174) | [Pierre Porte - Lazy Game](https://www.youtube.com/watch?v=dxtrwvAYkpY&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=6) | Mary's correspondence - have her programs been properly recorded? |
 
 ### VVVVVVV
 ### Betamax Demonstration 00:03:55
