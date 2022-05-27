@@ -20,7 +20,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Ninja Commandments 00:45:47
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [10 YEARS LATER, STEVE](https://www.instagram.com/p/CKfZ2--hl9B/?igshid=asubmfkt6tvk) | [Ninja Commandments at 45:47](https://archive.org/details/NinjaCommandments?t=2747) | [Tangerine Dream - Diamond Diary at ~8:45](https://youtu.be/FqEujUKoi9Q?t=525)
+| [10 YEARS LATER, STEVE](https://www.instagram.com/p/CKfZ2--hl9B/) | [Ninja Commandments at 45:47](https://archive.org/details/NinjaCommandments?t=2747) | [Tangerine Dream - Diamond Diary at ~8:45](https://youtu.be/FqEujUKoi9Q?t=525)
 
 ### Gordon v Hotdog
 #### Ninja Commandments 01:23:52
