@@ -33,13 +33,13 @@ Contents:
 
 [[Common Sources: Kamen Rider Amazon (1974)#Closer]] 48s
 
-[Time Gauntlet](https://www.instagram.com/p/CL7I0ZXhu1t/?igshid=1n8rkl0j043kb) in [TimeRangers Episode 2 after opening credits](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) 19s
+[Time Gauntlet](https://www.instagram.com/p/CL7I0ZXhu1t/) in [TimeRangers Episode 2 after opening credits](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) 19s
 
 [[Vortex#ARPA]] 20s
 
 [[Common Sources: Voltes V (1977)#Opening]] 1:20
 
-[Cops Kill Time](https://www.instagram.com/p/CL7JZHwB2UJ/?igshid=14x0zk2o5tbh6) in [Timeranger episode 2 at ?](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) 33s
+[Cops Kill Time](https://www.instagram.com/p/CL7JZHwB2UJ/) in [Timeranger episode 2 at ?](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) 33s
 
 [[Common Sources: Golden Harvest#Vortex Big G]] 25s
 
@@ -53,7 +53,7 @@ Contents:
 
 [[Common Sources: Ninja Warriors from Beyond (1987)#Cemetery]] 3:52
 
-[Shadow Car Assassin](https://www.instagram.com/p/CL7K9laBVtY/?igshid=18i6unkrt3m9b) in ?? 44s
+[Shadow Car Assassin](https://www.instagram.com/p/CL7K9laBVtY/) in ?? 44s
 
 [[Vortex#MY HERT]] 1:23
 
@@ -75,7 +75,7 @@ Contents:
 
 [[Vortex#Chaiyo]] 24s
 
-[Title Drop](https://www.instagram.com/p/CL7Usi6h3i8/?igshid=16tq3wokofan0) in [Timeranger ep 2 at ?](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) 48s
+[Title Drop](https://www.instagram.com/p/CL7Usi6h3i8/) in [Timeranger ep 2 at ?](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) 48s
 
 [[Vortex#atlas]] 18s
 
@@ -91,19 +91,19 @@ Contents:
 
 [[Vortex#TWE]] 4s
 
-[Ricky](https://www.instagram.com/p/CL7VoZ6hqdH/?igshid=1ln7f5a0uw72h) in [60 Minutes: The Gaman](https://www.youtube.com/watch?v=CXetSUG3KfI) 2:26
+[Ricky](https://www.instagram.com/p/CL7VoZ6hqdH/) in [60 Minutes: The Gaman](https://www.youtube.com/watch?v=CXetSUG3KfI) 2:26
 
-[Monkey](https://www.instagram.com/p/CL7V4nQBTki/?igshid=lyu7r5k1lylv) in [Walkman ad](https://archive.org/details/CM_Sony_Walkman_1988) 11s
+[Monkey](https://www.instagram.com/p/CL7V4nQBTki/) in [Walkman ad](https://archive.org/details/CM_Sony_Walkman_1988) 11s
 
 [[Vortex#OH]] 2s
 
-[Toyota and Tomoyo](https://www.instagram.com/p/CL7V95NBKAo/?igshid=o3g9nl6p24dt) in [JOTX Commercial block at 5:45](https://archive.org/details/JPCM_52_1988?start=345) / [Tomoyo Harada](https://youtu.be/fvD5yRWau14) 14s
+[Toyota and Tomoyo](https://www.instagram.com/p/CL7V95NBKAo/) in [JOTX Commercial block at 5:45](https://archive.org/details/JPCM_52_1988?start=345) / [Tomoyo Harada](https://youtu.be/fvD5yRWau14) 14s
 
-[Satellite Dish](https://www.instagram.com/p/CL7WE_tBKY7/?igshid=1uc63mwhjvpok) in [JOTX Commercial block at 15:07](https://archive.org/details/JPCM_51_1988?start=907) 30s
+[Satellite Dish](https://www.instagram.com/p/CL7WE_tBKY7/) in [JOTX Commercial block at 15:07](https://archive.org/details/JPCM_51_1988?start=907) 30s
 
-[Slate](https://www.instagram.com/p/CL7WOApBZsR/?igshid=4adyhqe16uzf) (continues from same source) 5s
+[Slate](https://www.instagram.com/p/CL7WOApBZsR/) (continues from same source) 5s
 
-[Cruise](https://www.instagram.com/p/CL7WV8lh6wK/?igshid=vt87w0vojatu) (continues from same source) 53s
+[Cruise](https://www.instagram.com/p/CL7WV8lh6wK/) (continues from same source) 53s
 
 [[Vortex#Seaside]] 1:18
 
@@ -119,7 +119,7 @@ Contents:
 
 [[Vortex#EMOTION]] 20s
 
-[Providus](https://www.instagram.com/p/CL7Yao8hkGx/?igshid=1a5v1kr9ad738) in [TimeRangers Episode 2 at ?](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) 1:35
+[Providus](https://www.instagram.com/p/CL7Yao8hkGx/) in [TimeRangers Episode 2 at ?](https://shoutfactorytv.com/super-sentai-timeranger/mirai-sentai-timeranger-s1-e2-case-file-2-the-unseen-future/5bf30e68af590913af000fe0) 1:35
 
 [[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]] 38s
 
@@ -151,7 +151,7 @@ Contents:
 
 [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 22s
 
-[Yeoh Ribbons](https://www.instagram.com/p/CL7dGITBaZY/?igshid=1qohkb1r7wjc2) in [(Comet) Butterfly and Sword at 1:13:18](https://archive.org/details/butterfly-sword?t=4398) 2:45
+[Yeoh Ribbons](https://www.instagram.com/p/CL7dGITBaZY/) in [(Comet) Butterfly and Sword at 1:13:18](https://archive.org/details/butterfly-sword?t=4398) 2:45
 
 [[Vortex#BERL]] 46s
 
