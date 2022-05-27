@@ -38,13 +38,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Thunder of Gigantic Serpent 00:33:15
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [Finish him off](https://www.instagram.com/p/CKfdURmB3Kd/?igshid=n80zwiikhzh8) | [Thunder of Gigantic Serpent at 33:15](https://youtu.be/_gjI5SkNOB4?t=2035) | [Chris and Cosey - Heartbeat](https://www.youtube.com/watch?v=FdwJH6iKezw&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=56) |
+| [Finish him off](https://www.instagram.com/p/CKfdURmB3Kd/) | [Thunder of Gigantic Serpent at 33:15](https://youtu.be/_gjI5SkNOB4?t=2035) | [Chris and Cosey - Heartbeat](https://www.youtube.com/watch?v=FdwJH6iKezw&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=56) |
 
 ### Mosler vs small crowd
 #### Thunder of Gigantic Serpent 00:49:47
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [Mosler vs small crowd](https://www.instagram.com/p/CKkIPs4BoWD/?igshid=1b6uqiwjie9yu) | [Thunder of Gigantic Serpent at 49:47](https://youtu.be/_gjI5SkNOB4?t=2987) |
+| [Mosler vs small crowd](https://www.instagram.com/p/CKkIPs4BoWD/) | [Thunder of Gigantic Serpent at 49:47](https://youtu.be/_gjI5SkNOB4?t=2987) |
 
 
 ### Mosler vs bridge
