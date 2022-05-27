@@ -8,7 +8,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Jerry Harris Retro Music Videos 00:05:41
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/?igshid=7e8g0qxpeuor) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | ""
+| [EMERGENCY](https://www.instagram.com/p/CKfe83kh1Dr/) | [Jerry Harris - Bachelor Life at +1:01](https://www.youtube.com/watch?t=341&v=to0rEIsKsaY) | ""
 
 
 ### Show You How I Care
