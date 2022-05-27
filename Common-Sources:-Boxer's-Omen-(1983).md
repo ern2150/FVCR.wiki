@@ -14,4 +14,4 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Boxer’s Omen 00:36:27
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|-
- [Helluva tattoo parlor](https://www.instagram.com/p/CMdAWadBOoo/?igshid=5tgbd4mew8q3) | [Boxer’s Omen at 36:27](https://youtu.be/RN7jG4zSRac?t=2186) 
+ [Helluva tattoo parlor](https://www.instagram.com/p/CMdAWadBOoo/) | [Boxer’s Omen at 36:27](https://youtu.be/RN7jG4zSRac?t=2186) 
