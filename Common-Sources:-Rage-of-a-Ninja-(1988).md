@@ -11,7 +11,7 @@ mike demands handbook | [Rage of a Ninja at 0:29](https://youtu.be/kP2RhC5SHeA?t
 #### Rage of a Ninja 01:23:55
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [Bottom Gap (Mike Abbott) storms the gate](https://www.instagram.com/p/CKkRjI9hrpp/?igshid=4xt32o28cur7) | [Rage of a Ninja at 83:55](https://archive.org/download/godfreyhoninjacollectionpart6/rage%20of%20the%20ninja.mp4?start=5035) (alternate source to youtubes that keep going down) |
+| [Bottom Gap (Mike Abbott) storms the gate](https://www.instagram.com/p/CKkRjI9hrpp/) | [Rage of a Ninja at 83:55](https://archive.org/download/godfreyhoninjacollectionpart6/rage%20of%20the%20ninja.mp4?start=5035) (alternate source to youtubes that keep going down) |
 
 ### Yellow v Purple
 ### Balls
