@@ -29,4 +29,4 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Kamen Rider Black Ep 39 00:07:07
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[Golgom plot](https://www.instagram.com/p/CL7U1uEhdpg/?igshid=kkkiexdsxwd) | [Kamen Rider Black ep 39 at 7:07](https://archive.org/details/699FPJPSIVW6PFIIQUUAD?start=427) 
+[Golgom plot](https://www.instagram.com/p/CL7U1uEhdpg/) | [Kamen Rider Black ep 39 at 7:07](https://archive.org/details/699FPJPSIVW6PFIIQUUAD?start=427) 
