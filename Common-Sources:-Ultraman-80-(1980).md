@@ -50,7 +50,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Ultraman 80 Ep 45 00:00:40
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [Ultra-Mad at Baltan](https://www.instagram.com/p/CL7SSRNhEcx/?igshid=f9o60g4ofq7h) | [Ultraman 80 Ep 45 at 0:40](https://youtu.be/m2Tbbpnd08s?t=40) 
+| [Ultra-Mad at Baltan](https://www.instagram.com/p/CL7SSRNhEcx/) | [Ultraman 80 Ep 45 at 0:40](https://youtu.be/m2Tbbpnd08s?t=40) 
 
 ### Evil Aliens After Herts
 #### Ultraman 80 Ep 45 00:22:39
