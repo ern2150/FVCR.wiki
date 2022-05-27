@@ -4,13 +4,13 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 #### Original Video Logo 00:00:07
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Original](https://www.instagram.com/p/CKcadHmh51-/?igshid=1mflwrolapnmu) |[Original video logo at 00:07](https://youtu.be/Y4f0n_kZar4?t=7) | [Space - Just Blue](https://www.youtube.com/watch?v=kLbU6sEm9iE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=68) |  
+| [Original](https://www.instagram.com/p/CKcadHmh51-/) |[Original video logo at 00:07](https://youtu.be/Y4f0n_kZar4?t=7) | [Space - Just Blue](https://www.youtube.com/watch?v=kLbU6sEm9iE&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=68) |  
 
 ### Zodiac
 #### Zodiac Video Logo 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [ZODIAC](https://www.instagram.com/p/CKca-ZDhEL7/?igshid=1gfzbk6bx2xuz) | [Zodiac video logo](https://www.youtube.com/watch?v=e4OHtojItEA) | [War of the Worlds Musical - Eve of the War]  | ME TO NOMO | 
+| [ZODIAC](https://www.instagram.com/p/CKca-ZDhEL7/) | [Zodiac video logo](https://www.youtube.com/watch?v=e4OHtojItEA) | [War of the Worlds Musical - Eve of the War]  | ME TO NOMO | 
 
 ### AT LAST
 #### Sony Beta Hi-Fi Demonstration 00:01:58
@@ -33,19 +33,19 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 #### Samwon Video Logo 00:00:52
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Purple Q?6? (Samwon)](https://www.instagram.com/p/CKcbR9Vhh9E/?igshid=12mjhwpbo9h9n) | [Samwon video logo](https://youtu.be/nXDboCSSQes?t=52) [Alternate source](https://youtu.be/ZEsdSAv8Eb0?t=1537) | [Franck Pourcel - Amor Amor](https://youtu.be/pyRT127sAP8) | hat tip to redcomet for finding the song | 
+| [Purple Q?6? (Samwon)](https://www.instagram.com/p/CKcbR9Vhh9E/) | [Samwon video logo](https://youtu.be/nXDboCSSQes?t=52) [Alternate source](https://youtu.be/ZEsdSAv8Eb0?t=1537) | [Franck Pourcel - Amor Amor](https://youtu.be/pyRT127sAP8) | hat tip to redcomet for finding the song | 
 
 ### ARPA
 #### ARPA Video Logo 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [PRESENTEERT](https://www.instagram.com/p/CKcbYxfhfNz/?igshid=apz90e198emj) | [ARPA video logo](https://youtu.be/o4bV5mC1QTU) | [Network Music Ensemble - Determination](https://www.youtube.com/watch?v=OfBR2Z3cggk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=5) |
+| [PRESENTEERT](https://www.instagram.com/p/CKcbYxfhfNz/) | [ARPA video logo](https://youtu.be/o4bV5mC1QTU) | [Network Music Ensemble - Determination](https://www.youtube.com/watch?v=OfBR2Z3cggk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=5) |
 
 ### Media Asia
 #### Media Asia Video Logo 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Media Asia](https://www.instagram.com/p/CLWvDGkBFRB/?igshid=szpecng1k8c5) | [Media Asia Group video logo](https://www.youtube.com/watch?v=sabX0pzjyaM) | 
+| [Media Asia](https://www.instagram.com/p/CLWvDGkBFRB/) | [Media Asia Group video logo](https://www.youtube.com/watch?v=sabX0pzjyaM) | 
 
 ### TIGA
 #### TIGA Video Logo 00:00:00
@@ -57,19 +57,19 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 #### AIP Video Logo 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [AIP](https://www.instagram.com/p/CLWv5nshKFA/?igshid=1jswly61wmbyk) | [AIP video logo](https://youtu.be/Zk8yfcVoVGI) |
+| [AIP](https://www.instagram.com/p/CLWv5nshKFA/) | [AIP video logo](https://youtu.be/Zk8yfcVoVGI) |
 
 ### Bhanu
 ### Bhanu Art Creations 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Bhanu](https://www.instagram.com/p/CKcboPMBK_p/?igshid=1zlz5018opdn) | [Bhanu Art Creations video logo](https://youtu.be/MWB2s8nqkDs) |
+| [Bhanu](https://www.instagram.com/p/CKcboPMBK_p/) | [Bhanu Art Creations video logo](https://youtu.be/MWB2s8nqkDs) |
 
 ### Astral
 ### Astral Video Logo 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Astral ad](https://www.instagram.com/p/CMNdgiPB8u0/?igshid=23m35pvtx3nd) | [Astral Video Logo](https://www.youtube.com/watch?v=o-Rix9qK2Qs) | 
+| [Astral ad](https://www.instagram.com/p/CMNdgiPB8u0/) | [Astral Video Logo](https://www.youtube.com/watch?v=o-Rix9qK2Qs) | 
 
 ### Always Good
 ### Always Good Video Logo 00:00:00
@@ -88,19 +88,19 @@ exploding Rubik's cube | [Viz Video logo](https://youtu.be/fNfwaga0vWw)
 ### Visao Video Logo 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[VISAO Check](https://www.instagram.com/p/CMNb8NTBm9e/?igshid=14sj20lw3daw2) | [VISÃO VIDEO apresenta](https://youtu.be/we3K4KtmQzw) | 
+[VISAO Check](https://www.instagram.com/p/CMNb8NTBm9e/) | [VISÃO VIDEO apresenta](https://youtu.be/we3K4KtmQzw) | 
 
 ### DOMO
 ### Domo Video Logo 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[Domo allegro](https://www.instagram.com/p/CMNfSkzhT3-/?igshid=v4c6xqr0lq6x) | [DOMOVIDEO warning and logo](https://youtu.be/xexqAX2ZSEc) | [Isao Tomita - Allegro Marcato](https://youtu.be/ahpVVwF9QC8?t=15), [Isao Tomita - Close Encounters at 0:45](https://youtu.be/JMhnLWthfDY?t=45) |
+[Domo allegro](https://www.instagram.com/p/CMNfSkzhT3-/) | [DOMOVIDEO warning and logo](https://youtu.be/xexqAX2ZSEc) | [Isao Tomita - Allegro Marcato](https://youtu.be/ahpVVwF9QC8?t=15), [Isao Tomita - Close Encounters at 0:45](https://youtu.be/JMhnLWthfDY?t=45) |
 
 ### Goodtimes
 #### Goodtimes Video Logo History 00:01:17
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [GOODTIMES](https://www.instagram.com/p/CLWwHyvBf3U/?igshid=17rs7bno549wa) | [Goodtimes video logo at 77s](https://youtu.be/PKZ7N3xJbvE?t=77) |
+| [GOODTIMES](https://www.instagram.com/p/CLWwHyvBf3U/) | [Goodtimes video logo at 77s](https://youtu.be/PKZ7N3xJbvE?t=77) |
 
 ### Noel
 ### Ask Big Brother
@@ -113,25 +113,25 @@ exploding Rubik's cube | [Viz Video logo](https://youtu.be/fNfwaga0vWw)
 #### Olympic Video Logo 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Olympic](https://www.instagram.com/p/CKcb1XuBu6m/?igshid=3ihwo31tkxe6) | [Olympic video logo](https://youtu.be/fKASB65a1As) | [Jean-Michel Jarre - Orient Express](https://www.youtube.com/watch?v=urwcXKY91y0&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=61) |
+| [Olympic](https://www.instagram.com/p/CKcb1XuBu6m/) | [Olympic video logo](https://youtu.be/fKASB65a1As) | [Jean-Michel Jarre - Orient Express](https://www.youtube.com/watch?v=urwcXKY91y0&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=61) |
 
 ### IFD
 #### IFD Films and Arts Logo 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [George Joseph Lai Lucas](https://www.instagram.com/p/CKccNEAhrmS/?igshid=1sosetkr7eaxv) | [IFD Films and Arts logo](https://youtu.be/XZJ7GwmVTfk) | | [Star Wars song?](https://github.com/ern2150/FVCR/issues/6#issuecomment-758762250) |
+| [George Joseph Lai Lucas](https://www.instagram.com/p/CKccNEAhrmS/) | [IFD Films and Arts logo](https://youtu.be/XZJ7GwmVTfk) | | [Star Wars song?](https://github.com/ern2150/FVCR/issues/6#issuecomment-758762250) |
 
 ### JM Chair
 #### Golden Harvest / Johnny Mak Video Logo 00:00:19
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [JM Chair](https://www.instagram.com/p/CKccU6bhk5n/?igshid=e366z5odmkqt) | [Johnny Mak video logo](https://youtu.be/2-zVMuj9yRU?t=19) |
+| [JM Chair](https://www.instagram.com/p/CKccU6bhk5n/) | [Johnny Mak video logo](https://youtu.be/2-zVMuj9yRU?t=19) |
 
 ### Chaiyo
 #### Chaiyo Video Logo 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [LSD Thai](https://www.instagram.com/p/CKccdwqhtsa/?igshid=1pfrqrnpga15m) | [Chaiyo video logo](https://www.youtube.com/watch?v=YSEqk5rEVkY) | | TaTe |
+| [LSD Thai](https://www.instagram.com/p/CKccdwqhtsa/) | [Chaiyo video logo](https://www.youtube.com/watch?v=YSEqk5rEVkY) | | TaTe |
 
 ### ART-WISE
 
@@ -151,32 +151,32 @@ exploding Rubik's cube | [Viz Video logo](https://youtu.be/fNfwaga0vWw)
 #### FVCR Sampler 00:00:10
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [JACK](https://www.instagram.com/p/CL6u-JKhTtm/?igshid=mhha9nhz7l4g) [READY](https://www.instagram.com/p/CL6wVkrhJ81/?igshid=1742hz0d9lmsm) | [FVCR Sampler at 10s](https://youtu.be/E7R11S-LjlM?t=1) | | Art-wise ep 7 
+| [JACK](https://www.instagram.com/p/CL6u-JKhTtm/) [READY](https://www.instagram.com/p/CL6wVkrhJ81/) | [FVCR Sampler at 10s](https://youtu.be/E7R11S-LjlM?t=1) | | Art-wise ep 7 
 
 
 ### Atlas
 #### Atlas Video Logo 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Atlas](https://www.instagram.com/p/CKccp84Bq6B/?igshid=1sxzd5ns4zivr) | [atlas video logo](https://youtu.be/XXBxgg9C0AA) | [Space...Face?](https://youtu.be/S_btO0kAs8I?t=98) | Dr. Who Howlaround |
+| [Atlas](https://www.instagram.com/p/CKccp84Bq6B/) | [atlas video logo](https://youtu.be/XXBxgg9C0AA) | [Space...Face?](https://youtu.be/S_btO0kAs8I?t=98) | Dr. Who Howlaround |
 
 ### Hollywood Electric
 #### Hollywood Electric Video Logo 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Hollywood Electric](https://www.instagram.com/p/CKcc0owhJvn/?igshid=1i6wvtwzposkd) | [Hollywood Electric Video Logo](https://www.youtube.com/watch?v=uRLWJlf9mh8), [alternate source in Empire of the Spiritual Ninja VHS rip](https://archive.org/download/godfreyhoninjacollectionpart4/Empire.Of.The.Spiritual.Ninja.1987.NL-VHSRiP.XviD.szd.mp4) | ? | high pitched buzzy skips tips style music, hat tip to redcomet |
+| [Hollywood Electric](https://www.instagram.com/p/CKcc0owhJvn/) | [Hollywood Electric Video Logo](https://www.youtube.com/watch?v=uRLWJlf9mh8), [alternate source in Empire of the Spiritual Ninja VHS rip](https://archive.org/download/godfreyhoninjacollectionpart4/Empire.Of.The.Spiritual.Ninja.1987.NL-VHSRiP.XviD.szd.mp4) | ? | high pitched buzzy skips tips style music, hat tip to redcomet |
 
 ### 5th Channel
 #### 5th Channel Video Logo 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [5th Channel](https://www.instagram.com/p/CKeFlu6hO6j/?igshid=yxl7dgcqmg8) | [arcade attack](https://www.youtube.com/watch?v=5cWbG4ovfzw) | ? | high pitched rapid overlapping bleeps |
+| [5th Channel](https://www.instagram.com/p/CKeFlu6hO6j/) | [arcade attack](https://www.youtube.com/watch?v=5cWbG4ovfzw) | ? | high pitched rapid overlapping bleeps |
 
 ### Embassy
 #### Embassy Video Logo 00:00:11
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Embassy](https://www.instagram.com/p/CKccvaGh8Iv/?igshid=1pjs2fwqiad) | [Embassy Home Entertainment video logo](https://youtu.be/1nAd07HFPbo?t=11) |
+| [Embassy](https://www.instagram.com/p/CKccvaGh8Iv/) | [Embassy Home Entertainment video logo](https://youtu.be/1nAd07HFPbo?t=11) |
 
 ### GRANDO FAIR
 #### JONH January 1985 Commercials 00:03:32
@@ -194,7 +194,7 @@ Grando Fair | [JONH January 1985 Commercials ~3:32](https://archive.org/details/
 #### Shochiku CBS Fox Logo 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [SCF](https://www.instagram.com/p/CLWwM-Hh8fj/?igshid=1rh8qhhyecrgr) | [Shochiku CBS Fox video logo](https://youtu.be/jvhAUcVUNpg) |
+| [SCF](https://www.instagram.com/p/CLWwM-Hh8fj/) | [Shochiku CBS Fox video logo](https://youtu.be/jvhAUcVUNpg) |
 
 ### KSS
 #### Kiseki Films Logo 00:00:00
@@ -212,25 +212,25 @@ Grando Fair | [JONH January 1985 Commercials ~3:32](https://archive.org/details/
 #### Caution Video Logo 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Owwoooooo](https://www.instagram.com/p/CKcc67BBx6U/?igshid=dh8nx2kbi2i9) | [Caution video logo](https://www.youtube.com/watch?v=5jIHPATiziY) |
+| [Owwoooooo](https://www.instagram.com/p/CKcc67BBx6U/) | [Caution video logo](https://www.youtube.com/watch?v=5jIHPATiziY) |
 
 ### A B Collection
 #### A B Collection Copyright and Video Logo 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [A B Collection](https://www.instagram.com/p/CKcdKjkBjQ9/?igshid=lu3zaobhz3hb) | [A B Collection copyright and video logo](https://youtu.be/TVZ3yECTwT0) | [Buckaroo Banzai end titles](https://www.youtube.com/watch?v=8MqJ3iGBdOo&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=10) |
+| [A B Collection](https://www.instagram.com/p/CKcdKjkBjQ9/) | [A B Collection copyright and video logo](https://youtu.be/TVZ3yECTwT0) | [Buckaroo Banzai end titles](https://www.youtube.com/watch?v=8MqJ3iGBdOo&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=10) |
 
 ### TWE
 #### TransWorldEntertainment Video Logo 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [TWE](https://www.instagram.com/p/CKcdQgrBN3B/?igshid=1dphrpkusk240) | [TransWorldEntertainment video logo](https://youtu.be/v2VXgdAvVi4) |
+| [TWE](https://www.instagram.com/p/CKcdQgrBN3B/) | [TransWorldEntertainment video logo](https://youtu.be/v2VXgdAvVi4) |
 
 ### EMOTION
 #### Emotion Video Logo 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [EMOTION](https://www.instagram.com/p/CKcdWdXBL97/?igshid=6z6ev9pm0byo) | [Emotion video logo](https://www.youtube.com/watch?v=CqasQ2W-0Iw) |
+| [EMOTION](https://www.instagram.com/p/CKcdWdXBL97/) | [Emotion video logo](https://www.youtube.com/watch?v=CqasQ2W-0Iw) |
 
 ### Philips
 
@@ -270,7 +270,7 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 #### JOAX-TV Sign-off 00:09:16
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Hanabi](https://www.instagram.com/p/CL0TS-7BMf2/?igshid=1elmik25k7c59) | [JOAX-TV sign-off at 9:16](https://archive.org/details/JOAX-TV_SignOff_1982?start=556) | (see below) | (leads into Seaside)
+| [Hanabi](https://www.instagram.com/p/CL0TS-7BMf2/) | [JOAX-TV sign-off at 9:16](https://archive.org/details/JOAX-TV_SignOff_1982?start=556) | (see below) | (leads into Seaside)
 
 ### Seaside
 #### JOAX-TV Sign-off 00:10:10
@@ -295,7 +295,7 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 #### Young Song Festival 1977-05-05 +00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Boomerang](https://www.instagram.com/p/CLxZYG3hvEb/?igshid=7h7cg698hcu3) | [Hideki Saijo performance of Boomerang Street on Young Song Festival](https://www.youtube.com/watch?v=msrPlXqLJUM) 
+| [Boomerang](https://www.instagram.com/p/CLxZYG3hvEb/) | [Hideki Saijo performance of Boomerang Street on Young Song Festival](https://www.youtube.com/watch?v=msrPlXqLJUM) 
 
 ### Satan
 
@@ -398,7 +398,7 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 #### JOAX-TV 1982-08-08 +00:00:05
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [CHAMP](https://www.instagram.com/p/CLW92a6hdDZ/?igshid=m9jxjs0vuj80) | [JOAX-TV commercial block](https://archive.org/details/JPCM_43_1982?start=5) |
+| [CHAMP](https://www.instagram.com/p/CLW92a6hdDZ/) | [JOAX-TV commercial block](https://archive.org/details/JPCM_43_1982?start=5) |
 
 ### SAIGODA
 ### Dr. Owl
