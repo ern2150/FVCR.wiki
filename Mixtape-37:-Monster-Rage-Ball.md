@@ -183,7 +183,7 @@ Contents*
 
 ?NNN 82? 34s
 
-?Supaidaman Backs Away Slowly? 1:37
+[[Common Sources: Spiderman (1978)#Wall Crawler]] 1:37
 
 [[Common Sources: Scorpion Thunderbolt (1988)#Discharge]] 1:26
 
