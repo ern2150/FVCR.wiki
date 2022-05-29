@@ -18,3 +18,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ninja Warriors (1985) at 57:08](https://youtu.be/Sr4QHGPQ178?t=3428) | | includes Sword through head bit, just starts later than above ref
+
+### Frisbee
+#### Ninja Warriors 01:25:09
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja Warriors (1985) at 85:09](https://youtu.be/Sr4QHGPQ178?t=5109) 
