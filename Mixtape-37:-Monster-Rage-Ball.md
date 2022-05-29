@@ -139,11 +139,11 @@ Contents*
 
 [[Vortex#OH]] 2s
 
-?Ninja Thunderbolt beach slip and splash? 40s
+[[Common Sources: Scorpion Thunderbolt (1988)#Slip n Splash]] 40s
 
 ?Emergency Alert Interrupts? 2s
 
-?slip n splash continues? 10s
+[slip n splash continues from previous source] 10s
 
 [[Vortex#MY HERT]] 46s
 
