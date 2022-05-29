@@ -1,3 +1,9 @@
+### Slip n Splash
+#### Scorpion Thunderbolt 00:27:19
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Scorpion Thunderbolt at 27:19](https://archive.org/download/godfreyhoninjacollectionpart3/Scorpion%20Thunderbolt%20DVD-Rip%20English%20ripped%20by%20OnkelMP.mp4?start=1639) 
+
 ### Discharge
 #### Scorpion Thunderbolt 00:34:32
 Screenshot | Video Source | Music Source(s) | Notes
