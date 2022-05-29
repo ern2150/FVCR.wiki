@@ -159,7 +159,7 @@ Contents*
 
 [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI-TORQUE]] 5s
 
-?Mike red headband camo greek subs on black background? 26s
+[Hitman the Cobra at 67:26](https://youtu.be/SNvkO6LKJT4?t=4046) 26s
 
 ?Blue Jean Boy? 50s
 
