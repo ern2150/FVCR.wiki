@@ -177,7 +177,7 @@ Contents*
 
 ?Monkey Magic Season Preview? 3:40
 
-?Kirby Purple Tint Invention of Guns? 2:23
+[[Common Sources: Ninja of the Magnificence (1988)#Time has come Ross]] 2:23
 
 [[Vortex#CHAMP]] 15s
 
