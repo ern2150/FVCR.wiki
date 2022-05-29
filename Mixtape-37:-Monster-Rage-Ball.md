@@ -151,7 +151,7 @@ Contents*
 
 [[Common Sources: Ultraman 80 (1980)#Evil Aliens After Herts]] 17s
 
-?Ron Marchini vs Hair? 1:54
+[[Common Sources: Ninja Warriors (1985)#Frisbee]] 1:54
 
 [[Vortex#Seaside]] 1:00 (starts early)
 
@@ -185,7 +185,7 @@ Contents*
 
 ?Supaidaman Credits? 1:37
 
-Hunting Express Discharge Couple at ? 1:26
+[[Common Sources: Scorpion Thunderbolt (1988)#Discharge]] 1:26
 
 [[Common Sources: Ultraman 80 (1980)#Plane String]] 4:08 (includes Ball Monster)
 
