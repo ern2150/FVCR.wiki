@@ -163,7 +163,7 @@ Contents*
 
 ?Blue Jean Boy? 50s
 
-?Why Ross? 1:00
+[[Common Sources: Ninja of the Magnificence (1988)#Why Ross]] 1:00
 
 ?Aspirin Logo CM? 3s
 
@@ -183,7 +183,7 @@ Contents*
 
 ?NNN 82? 34s
 
-?Supaidaman Credits? 1:37
+?Supaidaman Backs Away Slowly? 1:37
 
 [[Common Sources: Scorpion Thunderbolt (1988)#Discharge]] 1:26
 
