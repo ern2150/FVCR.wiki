@@ -147,7 +147,7 @@ Contents*
 
 [[Vortex#MY HERT]] 46s
 
-We're Going to Eat You at end? 43s
+[We're Going to Eat You at 1:29:15](https://youtu.be/8_EzwKm_A90?t=5355) 43s
 
 [[Common Sources: Ultraman 80 (1980)#Evil Aliens After Herts]] 17s
 
