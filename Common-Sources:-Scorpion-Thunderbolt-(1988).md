@@ -1,3 +1,8 @@
+### Discharge
+#### Scorpion Thunderbolt 00:34:32
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Scorpion Thunderbolt at 34:32](https://archive.org/download/godfreyhoninjacollectionpart3/Scorpion%20Thunderbolt%20DVD-Rip%20English%20ripped%20by%20OnkelMP.mp4?start=2072) 
 
 ### Towel interrogation
 #### Scorpion Thunderbolt 00:46:06
