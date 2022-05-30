@@ -10,6 +10,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [INTERRUPTING CROC](https://www.instagram.com/p/CL0XyljBGap/) | [Crocodile Fury at 6:53](https://youtu.be/z8U2VB5sX_U?t=413)
 
+### Sacrifice your human life
+#### Crocodile Fury 00:11:56
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Crocodile Fury at 11:56](https://youtu.be/z8U2VB5sX_U?t=716)
+
 ### Part the red sea
 #### Crocodile Fury 01:07:12
 Screenshot | Video Source | Music Source(s) | Notes
