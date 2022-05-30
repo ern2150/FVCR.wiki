@@ -175,7 +175,7 @@ Contents*
 
 [[Vortex#OH]] 2s
 
-?Monkey Magic Season Preview? 3:40
+[Monkey Magic](https://youtu.be/iiqkwPJTJko) 3:40
 
 [[Common Sources: Ninja of the Magnificence (1988)#Time has come Ross]] 2:23
 
