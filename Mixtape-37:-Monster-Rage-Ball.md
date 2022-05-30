@@ -165,7 +165,7 @@ Contents*
 
 [[Common Sources: Ninja of the Magnificence (1988)#Why Ross]] 1:00
 
-?Aspirin Logo CM? 3s
+[JOEX-TV 19800729 at +1:28](https://archive.org/details/jpcm35_1980?start=88)3s
 
 [[Common Sources: Crocodile Fury (1988)#Sacrifice your human life]] 1:34
 
