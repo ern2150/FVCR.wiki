@@ -141,7 +141,7 @@ Contents*
 
 [[Common Sources: Scorpion Thunderbolt (1988)#Slip n Splash]] 40s
 
-?Emergency Alert Interrupts? 2s
+[Emergency Alert Please Stand By](https://youtu.be/-pY-pK0Uyac) 2s
 
 [slip n splash continues from previous source] 10s
 
