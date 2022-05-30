@@ -155,7 +155,7 @@ Contents*
 
 [[Vortex#Seaside]] 1:00 (starts early)
 
-?Tiger jogging and ring training? 1:10
+[Tigamask jogging](https://youtu.be/21Kjw7d8rUA?t=52) 1:10
 
 [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#HI-TORQUE]] 5s
 
