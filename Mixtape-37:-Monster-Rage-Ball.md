@@ -161,7 +161,7 @@ Contents*
 
 [Hitman the Cobra at 67:26](https://youtu.be/SNvkO6LKJT4?t=4046) 26s
 
-?Blue Jean Boy? 50s
+[Eri Morishita - Blue Jean Boy](https://www.youtube.com/watch?v=h6OWt9_hjU0&t=118s) 50s
 
 [[Common Sources: Ninja of the Magnificence (1988)#Why Ross]] 1:00
 
