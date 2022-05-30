@@ -181,7 +181,7 @@ Contents*
 
 [[Vortex#CHAMP]] 15s
 
-?NNN 82? 34s
+[JOAX-TV 19820808 at 1:05](https://archive.org/details/JPCM_43_1982?start=65) slate, NNN '82 34s
 
 [[Common Sources: Spiderman (1978)#Wall Crawler]] 1:37
 
