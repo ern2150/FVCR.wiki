@@ -167,7 +167,7 @@ Contents*
 
 ?Aspirin Logo CM? 3s
 
-?Croc Fury apologize to Maria for not giving up mortality? 1:34
+[[Common Sources: Crocodile Fury (1988)#Sacrifice your human life]] 1:34
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 32s
 
