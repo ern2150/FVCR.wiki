@@ -11,3 +11,4 @@ date | version | duration
 20200607 | New | ?
 20200609 | Repeat | ?
 20200705 | Repeat | 62
+20200813 | Repeat | "
