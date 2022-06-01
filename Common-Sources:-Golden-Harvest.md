@@ -4,5 +4,5 @@ Golden Harvest Video Logos
 #### Logo History 00:02:23
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [GOLDEN HARVEST](https://www.instagram.com/p/CKcbfpOBvoG/) | [Golden Harvest video logo](https://youtu.be/wyakyru_haY?t=143) | Joseph Koo - Golden Harvest | Artist: [Joseph Koo](https://en.wikipedia.org/wiki/Joseph_Koo) |
+| [GOLDEN HARVEST](https://www.instagram.com/p/CKcbfpOBvoG/) | [Golden Harvest video logo](https://youtu.be/jkxCbcwBldw) | Joseph Koo - Golden Harvest | Artist: [Joseph Koo](https://en.wikipedia.org/wiki/Joseph_Koo) |
 
