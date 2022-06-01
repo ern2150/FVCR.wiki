@@ -34,7 +34,7 @@ Contents*
 
 [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Warp]] 17s
 
-[Challenge of the Lady Ninja at 4:03](https://youtu.be/-xuRjvuwZ6c?t=243) 2:37
+[Challenge of the Lady Ninja at 4:03](https://archive.org/details/challenge_lady_ninja_1983_english_vhsrip?t=243) 2:37
 
 [[Vortex#OH]] 2s
 
@@ -68,7 +68,7 @@ sunset credits and spooky skeletons from [Loyal Hero opening credits](https://ww
 
 [[Common Sources: Shadow Killer (1986)#Combustion]] 1:15
 
-[Challenge of the Lady Ninja at 1:13:42](https://youtu.be/-xuRjvuwZ6c?t=4422) 3:42
+[Challenge of the Lady Ninja at 1:13:42](https://archive.org/details/challenge_lady_ninja_1983_english_vhsrip?t=4422) 3:42
 
 [[Common Sources: Majestic Thunderbolt (1984)#skull and crossbones]] 3:20 +update edits out 20 plus seconds of exploding chickens
 
