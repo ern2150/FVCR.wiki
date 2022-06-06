@@ -33,15 +33,22 @@ Contents
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 11s
 
+[JOKR-TV 198704xx at 12:35](https://archive.org/details/jpcm36_April1987?start=755) TheTVjp (ザテレビジョン) promo for [School Drama starring Etsuko Shihomi](https://www.fami-geki.com/detail/index.php?fami_id=00585) 16s
+
+[[Vortex#Zodiac]] 49s
+
+[continues from previous source] 15s 
+
+[[Vortex#Samwon]] 24s
+
+[skips ahead to 14:06] 31s
+
+[[Vortex#ARPA]] 19s
+
+[[Vortex#Media Asia]] 19s
+
 descr | x
 -|-
-[tv guide jp?] 00:16
-[ZODIAC] 00:49
-[fight drama jp?] 00:15
-[SAMWON] 00:24
-[congress jp?] 00:31
-[ARPA] 00:19
-[MEDIA ASIA] 00:19
 [wres jp?] 00:48
 [TOEI] 00:14
 [BIG G] 00:18
