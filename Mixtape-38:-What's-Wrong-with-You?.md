@@ -21,14 +21,20 @@ date | version | duration
 Contents
 --------
 
+[[Vortex#Colorbars]], [[Vortex#Countdown]], [[Vortex#Jack Ready]] 29s
+
+[[Common Sources: Toshiba#Vortex Mary]] 1:01
+
+[[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 22s
+
+[[Common Sources: Madballs#Vortex Lawn Ornaments]] 36s
+
+[[Vortex#Original]] 25s
+
+[[Common Sources: MegaKidsTV#Vortex VIDEWO]] 11s
+
 descr | x
 -|-
-[JACK READY] 00:29
-[MARY] 01:01
-[FORBIDDEN] 00:22
-[LAWN ORNAMENTS] 00:36
-[ORIGINAL] 00:25
-[VIDEWO] 00:11
 [tv guide jp?] 00:16
 [ZODIAC] 00:49
 [fight drama jp?] 00:15
