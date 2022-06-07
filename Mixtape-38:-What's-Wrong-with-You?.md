@@ -57,16 +57,24 @@ unknown glass coffin wrestling?? [screenshots](https://www.instagram.com/p/CegS5
 
 [[Vortex#Olympic]] 10s
 
+[Equals against Devils at 19:07](https://youtu.be/e2521MMxgmo?t=1147) (right dub is probably Ocean Shores' "Desperate Prodigal?" even though the music is the same)
+
+[[Common Sources: Ocean Shores#Vortex Gong Shin]] 4s
+
+[[Common Sources: Ocean Shores#Vortex Ocean Wave]] 32s
+
+[[Vortex#IFD]] 19s
+
+[[Vortex#JM Chair]] 21s
+
+[[Vortex#Chaiyo]] 31s
+
+unknown barbed wire ladder wrestling?? [screenshots](https://www.instagram.com/p/CegS5RqOdnt/) (just the last few) 41s
+
+[[Vortex#atlas]] 17s
+
 descr | x
 -|-
-[cut off arm?] 01:02
-[GONG SHIN] 00:04
-[OCEAN WAVE] 00:32
-[IFD] 00:19
-[JM CHAIR] 00:21
-[CHAIYO] 00:31
-[wres chair jp?] 00:41
-[ATLAS] 00:17
 [future cops sleds] 02:48
 [FUN] 00:17
 [GOODTIMES] 00:13
