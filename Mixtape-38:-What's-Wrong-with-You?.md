@@ -47,13 +47,18 @@ Contents
 
 [[Vortex#Media Asia]] 19s
 
+unknown wrestling promo/summary?? [screenshots](https://www.instagram.com/p/CegS5RqOdnt/) 48s
+
+[[Common Sources: Doberman Cop (1977)#Vortex Toei]] 14s
+
+[[Common Sources: Golden Harvest#Vortex Big G]] 17s
+
+[[Vortex#Bhanu]] 19s
+
+[[Vortex#Olympic]] 10s
+
 descr | x
 -|-
-[wres jp?] 00:48
-[TOEI] 00:14
-[BIG G] 00:18
-[BHANU] 00:18
-[OLYMPIC] 00:11
 [cut off arm?] 01:02
 [GONG SHIN] 00:04
 [OCEAN WAVE] 00:32
