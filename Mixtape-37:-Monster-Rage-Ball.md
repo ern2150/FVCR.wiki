@@ -61,7 +61,7 @@ Contents*
 
 [[Common Sources: Ocean Shores#Vortex Gong Shin]] 4s
 
-[Equals against Devils at 16:54](https://youtu.be/e2521MMxgmo?t=1014) (wrong dub, mixtape has "He's a total bastard, he'll do anything to win") 1:56
+[Equals against Devils at 16:54](https://youtu.be/e2521MMxgmo?t=1014) (wrong dub, right dub is probably Ocean Shores' "Desperate Prodigal", mixtape has "He's a total bastard, he'll do anything to win") 1:56
 
 [[Common Sources: Ocean Shores#Vortex Ocean Wave]] 31s
 
