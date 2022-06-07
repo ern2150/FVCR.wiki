@@ -47,7 +47,7 @@ Contents
 
 [[Vortex#Media Asia]] 19s
 
-unknown wrestling promo/summary?? [screenshots](https://www.instagram.com/p/CegS5RqOdnt/) 48s
+unknown glass coffin wrestling?? [screenshots](https://www.instagram.com/p/CegS5RqOdnt/) (just the first few) 48s
 
 [[Common Sources: Doberman Cop (1977)#Vortex Toei]] 14s
 
