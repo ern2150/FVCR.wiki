@@ -73,32 +73,56 @@ unknown barbed wire ladder wrestling?? [screenshots](https://www.instagram.com/p
 
 [[Vortex#atlas]] 17s
 
+[Future Cops (1993) at 2:42](https://youtu.be/gJF76IqE3ec?t=162) 2:48
+
+[[Vortex#FUN]] 17s
+
+[[Vortex#Goodtimes]] 13s
+
+[[Vortex#SCF]] 18s
+
+[[Vortex#Caution]] 11s
+
+[[Vortex#A B Collection]] 45s
+
+[[Vortex#TWE]] 10s
+
+[[Vortex#EMOTION]] 19s
+
+[[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]] 42s
+
+[[Vortex#2YL8RHK]] 3s
+
+[[Vortex#HONG KONG]] 7s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]] 1:03
+
+[Scooterz: Basics and Beyond at 4:02](https://youtu.be/Y0OOgPPZOAs?t=242) 2:47 featuring [The Impossibles - Hey You Kids](https://youtu.be/Wfhg0BHQJZM)
+
+[[Common Sources: Asimov Robots#Vortex Man in a robot suit]] 1s
+
+[Amazon Women on the Moon at 3:26](https://archive.org/details/Amazon.Women.on.the.moon.Vz?start=206) 1:09
+
+[[Common Sources: National#Vortex THEN]] 9s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex Let's find out]] 26s
+
+[[Common Sources: National#Vortex EZ Movie]] 30s
+
+[[Common Sources: National#Vortex National Grid]] 5s
+
+[[Common Sources: Marshall Sylver#Vortex Scam Lord]] 13s
+
+[[Common Sources: Orochi (1994)#Vortex Chikara]] 20s
+
+[[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 47s
+
+[[Vortex#10 YEARS LATER]] 4s
+
+[[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 33s
+
 descr | x
 -|-
-[future cops sleds] 02:48
-[FUN] 00:17
-[GOODTIMES] 00:13
-[SCF] 00:18
-[CAUTION] 00:11
-[ABCOLLECTION] 00:45
-[TWE] 00:10
-[EMOTION] 00:19
-[YE-] 00:42
-[2 YEARS LATER HONG KONG] 00:03
-[HONG KONG] 00:07
-[LOOK] 01:03
-[hey you kids] 02:47
-[MAN IN A ROBOT SUIT] 00:01
-[arsenio v tv] 01:09
-[THEN] 00:09
-[LETS FIND OUT] 00:26
-[EZ MOVIE] 00:30
-[NATIONAL GRID] 00:05
-[SCAM LORD] 00:13
-[CHIKARA] 00:20
-[ANTHEM] 00:47
-[10 YEARS LATER] 00:04
-[STEVE] 00:33
 [target palms?] 00:45
 [HI-TOUCH] 00:15
 [stahp in firebird crash?] 01:55
