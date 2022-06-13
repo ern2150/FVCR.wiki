@@ -121,9 +121,10 @@ unknown WAR? barbed wire ladder wrestling?? [screenshots](https://www.instagram.
 
 [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 33s
 
+[Hard Justice at 16:09](https://archive.org/download/godfreyhoninjacollectionpart9/Hard.Justice.VHSRiP.XViD-PnX.CG.mp4?t=969) 45s [original scene in ล่าข้ามโลก](https://youtu.be/5WoowR3j2N8?t=270)
+
 descr | x
 -|-
-[target palms?] 00:45
 [HI-TOUCH] 00:15
 [stap in firebird/camaro crash?] 01:55
 [EMERGENCY*] 00:18
