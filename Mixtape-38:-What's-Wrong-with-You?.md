@@ -121,16 +121,22 @@ unknown WAR? barbed wire ladder wrestling?? [screenshots](https://www.instagram.
 
 [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 33s
 
-[Hard Justice at 16:09](https://archive.org/download/godfreyhoninjacollectionpart9/Hard.Justice.VHSRiP.XViD-PnX.CG.mp4?t=969) 45s [original scene in ล่าข้ามโลก](https://youtu.be/5WoowR3j2N8?t=270)
+[Hard Justice at 16:09](https://archive.org/download/godfreyhoninjacollectionpart9/Hard.Justice.VHSRiP.XViD-PnX.CG.mp4?t=969) 45s [original scene in ล่าข้ามโลก](https://youtu.be/5WoowR3j2N8?t=270) (Sniping and mercedes)
+
+[HI-TOUCH oil ad](https://archive.org/details/1980_CM_6_1987_1_11_80s_Japanese_commercials_Part_6_TBS_11_1_87?start=60) 15s
+
+[Hard Justice at 53:34](https://archive.org/download/godfreyhoninjacollectionpart9/Hard.Justice.VHSRiP.XViD-PnX.CG.mp4?t=3214) 1:55 "Stap in"
+
+[[Common Sources: Jerry Harris#Vortex EMERGENCY]] 18s
+
+[continues from previous source] 58s "verroer je niet"
+
+[[Common Sources: Jerry Harris#Vortex EMERGENCY]] 22s
+
+[Amazon Women on the Moon at 3:07](https://archive.org/details/Amazon.Women.on.the.moon.Vz?start=187) 20s
 
 descr | x
 -|-
-[HI-TOUCH] 00:15
-[stap in firebird/camaro crash?] 01:55
-[EMERGENCY*] 00:18
-[verroer je niet?] 00:58
-[when the phone rings emergency] 00:22
-[arsenio phone] 00:20
 [we just got a call duck rock] 02:44
 [tv science report nec?] 00:57
 [road warriors from space] 04:06
