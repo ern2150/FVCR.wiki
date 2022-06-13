@@ -26,7 +26,7 @@ Contents
 
 [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
 
-[Hard Justice at 45:31](https://archive.org/download/godfreyhoninjacollectionpart9/Hard.Justice.VHSRiP.XViD-PnX.CG.mp4?t=2731) [(screenshots)](https://www.instagram.com/p/CNK07PhhpbZ/) (white dutch subtitles at bottom) 1:39
+[Hard Justice at 45:31](https://archive.org/download/godfreyhoninjacollectionpart9/Hard.Justice.VHSRiP.XViD-PnX.CG.mp4?t=2731) [(screenshots)](https://www.instagram.com/p/CNK07PhhpbZ/) (white dutch subtitles at bottom) 1:39 [imdb](https://www.imdb.com/title/tt2581558/) [thaiworldview mentions ล่าข้ามโลก](https://www.thaiworldview.com/tv/thaihk3.htm)
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 11s
 
