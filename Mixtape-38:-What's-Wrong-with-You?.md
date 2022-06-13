@@ -69,7 +69,7 @@ unknown glass coffin wrestling?? [screenshots](https://www.instagram.com/p/CegS5
 
 [[Vortex#Chaiyo]] 31s
 
-unknown barbed wire ladder wrestling?? [screenshots](https://www.instagram.com/p/CegS5RqOdnt/) (just the last few) 41s
+unknown WAR? barbed wire ladder wrestling?? [screenshots](https://www.instagram.com/p/CegS5RqOdnt/) (just the last few) 41s
 
 [[Vortex#atlas]] 17s
 
