@@ -125,7 +125,7 @@ descr | x
 -|-
 [target palms?] 00:45
 [HI-TOUCH] 00:15
-[stahp in firebird crash?] 01:55
+[stap in firebird/camaro crash?] 01:55
 [EMERGENCY*] 00:18
 [verroer je niet?] 00:58
 [when the phone rings emergency] 00:22
