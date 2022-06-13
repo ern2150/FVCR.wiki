@@ -135,9 +135,10 @@ unknown WAR? barbed wire ladder wrestling?? [screenshots](https://www.instagram.
 
 [Amazon Women on the Moon at 3:07](https://archive.org/details/Amazon.Women.on.the.moon.Vz?start=187) 20s
 
+[Malcolm Mclaren - Buffalo Gals](https://youtu.be/Y3cvCbYVOdg) 2:44 "we just gotta call"
+
 descr | x
 -|-
-[we just got a call duck rock] 02:44
 [tv science report nec?] 00:57
 [road warriors from space] 04:06
 [plaid shirt v sadistic sorapong?] 03:17
