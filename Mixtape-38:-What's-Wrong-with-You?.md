@@ -141,12 +141,16 @@ unknown WAR? barbed wire ladder wrestling?? [screenshots](https://www.instagram.
 
 [[Vortex#Road Warriors from Outer Space]] 4:06
 
+[[Common Sources: Ninja Demon's Massacre (1988)#Whistler]] 3:17
+
+[[Vortex#CHAMP]] 29s
+
+[[Common Sources: Crocodile Fury (1988)#Get the hell outta here]] 2:43
+
+[[Vortex#SEASIDE]] 1:02
+
 descr | x
 -|-
-[plaid shirt v sadistic sorapong?] 03:17
-[CHAMP] 00:29
-[we gotta get outta here croc fury] 02:43
-[SEASIDE*] 01:02
 [rainbow title drop song] 02:26
 [gordon v plumber] 01:38
 [OH*] 00:03
