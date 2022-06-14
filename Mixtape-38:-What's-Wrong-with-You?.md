@@ -155,11 +155,14 @@ unknown WAR? barbed wire ladder wrestling?? [screenshots](https://www.instagram.
 
 [[Vortex#OH]] 3s
 
+[[Common Sources: Ninja of the Magnificence (1988)#Full quiver]] 2:01
+
+[[Common Sources: Crocodile Fury (1988)#Interrupting Croc]] 5s
+
+[Devo - The Day My Baby Gave Me a Surprise](https://youtu.be/VN32kQUHBK0) 2:37
+
 descr | x
 -|-
-[purple smoke magnificence] 02:01
-[INTERRUPTING CROC] 00:05
-[baby gave me a surprise] 02:37
 [scamlord2] 00:44
 [ninja snake charmer] 05:56
 [magnificence ambush] 00:09
