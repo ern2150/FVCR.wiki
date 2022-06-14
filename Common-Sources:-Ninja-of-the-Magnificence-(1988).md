@@ -11,6 +11,13 @@
 |-------------|--------------|--------------|-------|
 |  | [Ninja of the Magnificence Credits](https://archive.org/details/ninja.-of.-the.-magnificence.-vhs-rip.-xvid?start=27) |  | "Why, Ross?"
 
+### Full quiver
+### accuracy
+#### Ninja of the Magnificence 01:00:52
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Ninja of the Magnificence at 1:00:52](https://archive.org/details/ninja.-of.-the.-magnificence.-vhs-rip.-xvid?start=3652)
+
 ### Tarkov v White Ninja
 #### Ninja of the Magnificence 01:03:07
 | Screenshots | Video Source | Music Source | Notes |
