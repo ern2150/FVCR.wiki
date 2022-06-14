@@ -137,10 +137,12 @@ unknown WAR? barbed wire ladder wrestling?? [screenshots](https://www.instagram.
 
 [Malcolm Mclaren - Buffalo Gals](https://youtu.be/Y3cvCbYVOdg) 2:44 "we just gotta call"
 
+[JOKR-TV 198704?? at +5:15](https://archive.org/details/jpcm36_April1987?start=315) TV Science Report NEC 57s
+
+[[Vortex#Road Warriors from Outer Space]] 4:06
+
 descr | x
 -|-
-[tv science report nec?] 00:57
-[road warriors from space] 04:06
 [plaid shirt v sadistic sorapong?] 03:17
 [CHAMP] 00:29
 [we gotta get outta here croc fury] 02:43
