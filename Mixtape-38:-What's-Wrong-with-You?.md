@@ -163,9 +163,9 @@ unknown WAR? barbed wire ladder wrestling?? [screenshots](https://www.instagram.
 
 [[Common Sources: Marshall Sylver#Live Forever]] 44s
 
-descr | x
--|-
-[ninja snake charmer] 05:56
-[magnificence ambush] 00:09
-[BERL*] 00:46
+[[Common Sources: Ninja Warriors from Beyond (1987)#Snake charmer]] 5:56
+
+[[Common Sources: Ninja of the Magnificence (1988)#Tarkov v White Ninja]] 9s
+
+[[Vortex#BERL]] 46s
 
