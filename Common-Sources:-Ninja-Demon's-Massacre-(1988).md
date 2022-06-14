@@ -1,3 +1,8 @@
+### Whistler
+#### Ninja Demon's Massacre 00:26:02
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Ninja Demon's Massacre at 26:02](https://youtu.be/BsXrzeYJlic?t=1562) | voice by Stuart Smith | they love when he's cruel
 
 ### I like to listen
 ### to the
