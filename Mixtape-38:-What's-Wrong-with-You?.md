@@ -149,12 +149,14 @@ unknown WAR? barbed wire ladder wrestling?? [screenshots](https://www.instagram.
 
 [[Vortex#SEASIDE]] 1:02
 
-[Rainbow - What's Wrong with Bungle? at 4:32](https://youtu.be/WuCfn7aPGcc?t=272) 2:26
+[Rainbow - What's Wrong with Bungle? at 4:32](https://youtu.be/WuCfn7aPGcc?t=272) 2:26 TITLE DROP
+
+[[Common Sources: Scorpion Thunderbolt (1988)#Plumber]] 1:38
+
+[[Vortex#OH]] 3s
 
 descr | x
 -|-
-[gordon v plumber] 01:38
-[OH*] 00:03
 [purple smoke magnificence] 02:01
 [INTERRUPTING CROC] 00:05
 [baby gave me a surprise] 02:37
