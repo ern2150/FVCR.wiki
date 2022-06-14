@@ -58,6 +58,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |[Meaningful Zooms](https://www.instagram.com/p/CL6zBgJBpTo/) | [Ninja Warriors from Beyond at 78:03](https://youtu.be/teJ48iWUO48?t=4683)
 
+### Snake Charmer
+#### Ninja Warriors from Beyond 01:20:35
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Ninja Warriors from Beyond at 1:20:35](https://youtu.be/teJ48iWUO48?t=4835)
+
 Subtitles
 ---------
 Yellow, Dutch, bottom, centered (sometimes looks like left-justified).
