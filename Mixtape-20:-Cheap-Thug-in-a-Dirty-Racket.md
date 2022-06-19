@@ -37,7 +37,7 @@ Contents
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 35s
 
-[The Golden Triangle (1975) at 49:37] SHAZBOT TITLE DROP 4:00
+[The Golden Triangle (1975) at 49:37] SHAZBOT TITLE DROP 4:00 German: https://youtu.be/K2yAVxy2nx8?t=2823
 
 [[Vortex#OH]] 2s
 
