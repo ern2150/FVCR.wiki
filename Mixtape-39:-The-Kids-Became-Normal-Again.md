@@ -22,3 +22,16 @@ date | version | duration
 
 Contents
 --------
+[[Vortex#Colorbars]], [[Vortex#Countdown]], [[Vortex#Jack Ready]] 29s
+
+[[Common Sources: Toshiba#Vortex Mary]] 1:01
+
+[[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 22s
+
+[[Common Sources: Madballs#Vortex Lawn Ornaments]] 36s
+
+[[Vortex#Original]] 25s
+
+clip | dur
+-----|----
+
