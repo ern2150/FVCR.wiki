@@ -98,7 +98,7 @@ Contents
 
 [[Vortex#MY HERT]] 45s
 
-Fatal Glory at ? [(screenshots)](https://www.instagram.com/p/CZuCLD-L1Hu/) 2:00
+[[Common Sources: Fatal Glory (1988)#Bag battle]] 2:00
 
 [[Common Sources: Ninja Operation 3 - Licensed to Terminate (1987)#Ear to the ground]] 50s
 
