@@ -110,20 +110,32 @@ box factory white fight?? [screenshots](https://www.instagram.com/p/CfHatiMuDf1/
 
 [[Vortex#TWE]] 10s
 
+[[Common Sources: Space Sheriff Shaider (1984)#The Kids Became Normal Again]] 1:49 TITLE DROP
+
+[[Vortex#EMOTION]] 19s
+
+[[Common Sources: Golden Queen's Commando (1984)#contests]] 2:27
+
+[[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]] 42s
+
+[[Vortex#2YL8RHK]] 3s
+
+[[Vortex#HONG KONG]] 7s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]] 1:03
+
+[[Common Sources: National#Vortex THEN]] 9s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex Let's find out]] 26s
+
+[[Common Sources: National#Vortex EZ Movie]] 30s
+
+[[Common Sources: National#Vortex National Grid]] 5s
+
+[[Common Sources: Marshall Sylver#Vortex Scam Lord]] 13s
+
 clip | dur
 -----|----
-shaider TITLE DROP | 0:01:49
-EMOTION | 0:00:19
-gqc contests | 0:02:27
-YE- | 0:00:41
-2YRL8RHK | 0:00:03
-HONG KONG | 0:00:07
-LOOK | 0:01:04
-THEN | 0:00:10
-LETS FIND OUT | 0:00:25
-EZ MOVIE | 0:00:29
-NATIONAL GRID | 0:00:06
-SCAMLORD | 0:00:13
 orochi spaceship | 0:04:07
 CHIKARA | 0:01:47
 ANTHEM | 0:00:48
