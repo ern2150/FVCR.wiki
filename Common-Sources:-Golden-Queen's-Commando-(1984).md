@@ -12,6 +12,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Golden Queen's Commando at 44:29](https://youtu.be/JMQxaN2ZMHA?t=2669)
 
+### Contests
+#### Golden Queen's Commando 00:49:01
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Golden Queen's Commando at 49:01](https://youtu.be/JMQxaN2ZMHA?t=2941)
+
 ### Parting shots
 #### Golden Queen's Commando 01:12:13
 Screenshot | Video Source | Music Source(s) | Notes
