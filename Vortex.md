@@ -365,6 +365,17 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 |-------------|--------------|--------------|-------|
 | | [AJPW Debut](https://www.youtube.com/watch?v=2ColtUjp2nQ)
 
+### Spike lightning
+#### AJPW Road Warriors Special 00:00:00 
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [(sc](https://www.instagram.com/p/CK7pnMfBzof/)[reen](https://www.instagram.com/p/CK7p4GbBBRq/)[shots)](https://www.instagram.com/p/CK7qYzeB56O/) | [All-Japan Road Warriors Special 1986](https://www.youtube.com/watch?v=7QxSZSc0OuI) 
+
+### HEY JAPAN
+#### AJPW Road Warriors Special 00:00:00 
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [All-Japan Road Warriors Special 1986 at 4:00](https://youtu.be/7QxSZSc0OuI?t=240)
 
 ### Savini
 ### Letterman
