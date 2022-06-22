@@ -112,7 +112,7 @@ Contents:
 
 [[Common Sources: Diamond Ninja Force (1988)#GARPHONE]] 5s
 
-[All-Japan Road Warriors Special 1986](https://www.youtube.com/watch?v=7QxSZSc0OuI) [(sc](https://www.instagram.com/p/CK7pnMfBzof/)[reen](https://www.instagram.com/p/CK7p4GbBBRq/)[shots)](https://www.instagram.com/p/CK7qYzeB56O/) 10:14 (!)
+[[Vortex#Spike Lightning]] 10:14 (Road Warriors Special!)
 
 [S.TAC PIN PON](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=973) 2s
 
