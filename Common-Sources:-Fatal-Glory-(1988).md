@@ -1,9 +1,16 @@
+aka "Warriors of America 2"
+
 ### Fuck you brian
-#### Instant Rage 00:07:12
+#### Fatal Glory 00:07:12
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [(screenshots)](https://www.instagram.com/p/CNK8wplhRnB/) | [Fatal Glory at 7:12](https://youtu.be/a8rC9JFmBBg?t=432) | | feat. Jonathan Isgar "Fuck you, Brian" 
 
+### Scramble in Quarry
+#### Fatal Glory 01:18:25
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [(screenshots)](https://www.instagram.com/p/CNK-mQshI7X/) | [Fatal Glory at 1:18:25](https://youtu.be/a8rC9JFmBBg?t=4705) | | feat. Wayne Archer as Malcolm? 
 
 Notes
 -----
