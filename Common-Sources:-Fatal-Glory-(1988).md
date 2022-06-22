@@ -12,7 +12,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [screenshots of being mis-led by seller](https://www.instagram.com/p/CNLXiG4BkDG/), [missle-d by buyer](https://www.instagram.com/p/CNLXzCUh6HE/) | [Fatal Glory at 9:43](https://youtu.be/a8rC9JFmBBg?t=583)
 
-### Briefcase battle
+### Bag battle
 #### Fatal Glory 00:39:12
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
