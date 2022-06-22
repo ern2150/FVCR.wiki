@@ -144,9 +144,8 @@ box factory white fight?? [screenshots](https://www.instagram.com/p/CfHatiMuDf1/
 
 [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 33s
 
-clip | dur
------|----
-gqc end | 0:03:27
-BERL | 0:00:46
+[[Common Sources: Golden Queen's Commando (1984)#Beach flips]]
+
+[[Vortex#BERL]] 46s
 
 
