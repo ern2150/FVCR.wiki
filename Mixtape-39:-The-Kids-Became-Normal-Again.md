@@ -134,13 +134,18 @@ box factory white fight?? [screenshots](https://www.instagram.com/p/CfHatiMuDf1/
 
 [[Common Sources: Marshall Sylver#Vortex Scam Lord]] 13s
 
+[[Common Sources: Orochi (1994)#Spaceship]] 4:07
+
+[[Common Sources: Orochi (1994)#Vortex Chikara]] 20s
+
+[[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 47s
+
+[[Vortex#10 YEARS LATER]] 4s
+
+[[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 33s
+
 clip | dur
 -----|----
-orochi spaceship | 0:04:07
-CHIKARA | 0:01:47
-ANTHEM | 0:00:48
-TEN YEARS LATER | 0:00:03
-STEVE | 0:00:33
 gqc end | 0:03:27
 BERL | 0:00:46
 
