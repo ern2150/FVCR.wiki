@@ -6,12 +6,23 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Ninja Condors at +0:09](https://youtu.be/nt9W-ZDiAw0?t=9)
 
+### Shipyard fight
+#### Ninja Condors 00:46:43
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|-
+| | [Ninja Condors at +46:43](https://youtu.be/nt9W-ZDiAw0?t=2803)
+
+### Sunset rocks
+#### Ninja Condors 00:49:03
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|-
+| | [Ninja Condors at +49:03](https://youtu.be/nt9W-ZDiAw0?t=2943)
+
 ### Cheers
 #### Ninja Condors 00:24:23
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|-
 | | [Ninja Condors at +24:23](https://youtu.be/nt9W-ZDiAw0?t=1623)
-
 
 ### Carousel
 #### Ninja Condors 01:10:12
