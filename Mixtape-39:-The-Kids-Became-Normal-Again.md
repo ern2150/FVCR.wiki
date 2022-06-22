@@ -96,7 +96,7 @@ box factory white fight?? [screenshots](https://www.instagram.com/p/CfHatiMuDf1/
 
 [[Vortex#FUN]] 17s
 
-[[Common Sources: American Commando 2 Hunting Express (1988)#Pure]] 2:02
+[[Common Sources: American Commando 2 - Hunting Express (1988)#Pure]] 2:02
 
 [[Vortex#Goodtimes]] 13s
 
