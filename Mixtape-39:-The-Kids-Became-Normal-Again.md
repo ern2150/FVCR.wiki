@@ -50,15 +50,22 @@ box factory white fight?? [screenshots](https://www.instagram.com/p/CfHatiMuDf1/
 
 [[Vortex#ARPA]] 20s
 
+[[Common Sources: Ninja Powerforce (1988)#Credits]] 37s
+
+[[Common Sources: Golden Harvest#Vortex Big G]] 28s
+
+[Dirty Heroes at 1:18:27](https://youtu.be/4YEPgd5BX-s?t=4707) 1:50 "Don't you know that I love you, and always will do?"
+
+[[Vortex#Bhanu]] 18s
+
+[Golden Fists of a Duo titles] 2:00
+
+[[Vortex#CHAMP]] 28s
+
+[[Vortex#HEY JAPAN]] 5s
+
 clip | dur
 -----|----
-ninja pwrfrke titles | 0:00:37
-BIG G | 0:00:28
-very red fight, very silly man?? | 0:01:50
-BHANU | 0:00:18
-golden fists of a dud title | 0:02:00
-CHAMP | 0:00:28
-HEY JAPAN | 0:00:05
 keep on winning baki? | 0:01:22
 OLYMPIC | 0:00:10
 nightclub ZOO?? | 0:01:09
