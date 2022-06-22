@@ -6,6 +6,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [(screenshots)](https://www.instagram.com/p/CNK8wplhRnB/) | [Fatal Glory at 7:12](https://youtu.be/a8rC9JFmBBg?t=432) | | feat. Jonathan Isgar "Fuck you, Brian" 
 
+### Mis led
+#### Fatal Glory 00:09:43
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [screenshots of being mis-led by seller](https://www.instagram.com/p/CNLXiG4BkDG/), [missle-d by buyer](https://www.instagram.com/p/CNLXzCUh6HE/) | [Fatal Glory at 9:43](https://youtu.be/a8rC9JFmBBg?t=583)
+
+
 ### Malcolm shoot him
 #### Fatal Glory 01:17:00
 Screenshot | Video Source | Music Source(s) | Notes
