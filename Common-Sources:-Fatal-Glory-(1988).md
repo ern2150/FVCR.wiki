@@ -18,6 +18,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [(screenshots)](https://www.instagram.com/p/CZuCLD-L1Hu/) | [Fatal Glory at 39:12](https://youtu.be/a8rC9JFmBBg?t=2352)
 
+### Nightclub ZOO
+#### Fatal Glory 00:47:36
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Fatal Glory at 47:36](https://youtu.be/a8rC9JFmBBg?t=2856) | Public Passion - Flash in the Night
+
 ### Malcolm shoot him
 #### Fatal Glory 01:17:00
 Screenshot | Video Source | Music Source(s) | Notes
