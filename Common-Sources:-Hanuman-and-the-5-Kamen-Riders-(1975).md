@@ -34,6 +34,7 @@
 |-------------|--------------|--------------|-------|
 hanu-men assemble for hanu-hugs | [Hanuman and the 5 Kamen Riders at 73:04](https://youtu.be/yOSSptr3MZo?t=4384) | | Hanuman revives the Kamen Riders
 
+### Vortex Hanuman Theme
 ### Hanuman Theme
 ### Warp
 #### Hanuman and the 5 Kamen Riders 01:15:32
