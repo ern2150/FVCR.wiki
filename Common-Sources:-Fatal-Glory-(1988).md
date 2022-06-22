@@ -12,6 +12,11 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [screenshots of being mis-led by seller](https://www.instagram.com/p/CNLXiG4BkDG/), [missle-d by buyer](https://www.instagram.com/p/CNLXzCUh6HE/) | [Fatal Glory at 9:43](https://youtu.be/a8rC9JFmBBg?t=583)
 
+### Briefcase battle
+#### Fatal Glory 00:39:12
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [(screenshots)](https://www.instagram.com/p/CZuCLD-L1Hu/) | [Fatal Glory at 39:12](https://youtu.be/a8rC9JFmBBg?t=2352)
 
 ### Malcolm shoot him
 #### Fatal Glory 01:17:00
@@ -24,6 +29,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [screenshots of Quarry Spin-Sit Kill](https://www.instagram.com/p/CNLLSDohN_K/) | [Fatal Glory at 1:18:25](https://youtu.be/a8rC9JFmBBg?t=4705) 
+
 
 Notes
 -----
