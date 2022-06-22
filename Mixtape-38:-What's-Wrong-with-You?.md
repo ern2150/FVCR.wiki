@@ -121,11 +121,11 @@ unknown WAR? barbed wire ladder wrestling?? [screenshots](https://www.instagram.
 
 [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 33s
 
-[Hard Justice at 16:09](https://archive.org/download/godfreyhoninjacollectionpart9/Hard.Justice.VHSRiP.XViD-PnX.CG.mp4?t=969) 45s [original scene in ล่าข้ามโลก](https://youtu.be/5WoowR3j2N8?t=270) (Sniping and mercedes)
+[[Common Sources: Hard Justice (1988)#Sniping and Mercedes]] 45s
 
 [HI-TOUCH oil ad](https://archive.org/details/1980_CM_6_1987_1_11_80s_Japanese_commercials_Part_6_TBS_11_1_87?start=60) 15s
 
-[Hard Justice at 53:34](https://archive.org/download/godfreyhoninjacollectionpart9/Hard.Justice.VHSRiP.XViD-PnX.CG.mp4?t=3214) 1:55 "Stap in"
+[[Common Sources: Hard Justice (1988)#Stap in]] 1:55 
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 18s
 
