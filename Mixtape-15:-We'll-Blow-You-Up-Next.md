@@ -26,7 +26,7 @@ Contents
 
 [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
 
-[Hard Justice at 45:31](https://archive.org/download/godfreyhoninjacollectionpart9/Hard.Justice.VHSRiP.XViD-PnX.CG.mp4?t=2731) [(screenshots)](https://www.instagram.com/p/CNK07PhhpbZ/) (white dutch subtitles at bottom) 1:39 [imdb](https://www.imdb.com/title/tt2581558/) [thaiworldview mentions ล่าข้ามโลก](https://www.thaiworldview.com/tv/thaihk3.htm)
+[[Common Sources: Hard Justice (1988)#armed gardener]] 1:39
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 11s
 
@@ -106,7 +106,7 @@ Fatal Glory at ? [screenshots of being mis-led by seller](https://www.instagram.
 
 [[Vortex#PROJECTOR]] 16s
 
-[Hard Justice at 8:57](https://archive.org/download/godfreyhoninjacollectionpart9/Hard.Justice.VHSRiP.XViD-PnX.CG.mp4?t=537) [screenshots of bikes v barrel](https://www.instagram.com/p/CNLZfXshdW6/), [bikes v snorkel](https://www.instagram.com/p/CNLZtDrhQLC/) 2:32
+[[Common Sources: Hard Justice (1988)#bikes v barrel]]  2:32
 
 [JOKR-TV 19870404 at 15:52](https://archive.org/details/jpcm37_87?start=952) [screenshot of umbrella of regret](https://www.instagram.com/p/CNLZ7JAhjUh/) / [Momoko Kikuchi - Idol wo Sagase](https://open.spotify.com/track/0RgMGkuNLDYb9YdL9o50T6?si=1dd343d077bc4a63&nd=1) 14s
 
