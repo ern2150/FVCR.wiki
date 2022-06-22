@@ -4,6 +4,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [screenshots of bikes v barrel](https://www.instagram.com/p/CNLZfXshdW6/), [bikes v snorkel](https://www.instagram.com/p/CNLZtDrhQLC/) | [Hard Justice at 8:57](https://archive.org/download/godfreyhoninjacollectionpart9/Hard.Justice.VHSRiP.XViD-PnX.CG.mp4?t=537) 
 
+### Sniping and Mercedes
+#### Hard Justice 00:16:09
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Hard Justice at 16:09](https://archive.org/download/godfreyhoninjacollectionpart9/Hard.Justice.VHSRiP.XViD-PnX.CG.mp4?t=969) | | [original scene in ล่าข้ามโลก](https://youtu.be/5WoowR3j2N8?t=270)
+
 ### Armed Gardener
 #### Hard Justice 00:45:31
 Screenshot | Video Source | Music Source(s) | Notes
