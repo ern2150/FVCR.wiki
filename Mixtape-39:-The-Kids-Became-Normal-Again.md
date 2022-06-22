@@ -64,17 +64,26 @@ box factory white fight?? [screenshots](https://www.instagram.com/p/CfHatiMuDf1/
 
 [[Vortex#HEY JAPAN]] 5s
 
+[Grappler Baki at 43:58](https://youtu.be/_ywRqd_ImwI?t=2638) 1:22
+
+[[Vortex#Olympic]] 10s
+
+[[Common Sources: Fatal Glory (1988)#Nightclub ZOO]] 1:09
+
+[Golden Fists of a Duo tic tac toe fight] 1:20 "Don't force me!" "Lemme go!"
+
+[[Common Sources: Ocean Shores#Vortex Ocean Wave]] 31s
+
+[Golden Fists of a Duo continues] 1:29 (punches bridge, gets emotional)
+ 
+[[Vortex#IFD]] 19s
+
+[Joe Scruggs - Refrigerator Pictures preview at 00:25](https://youtu.be/8KsroAWjxWY?t=25) 1:19
+
+[[Vortex#Chaiyo]] 32s
+
 clip | dur
 -----|----
-keep on winning baki? | 0:01:22
-OLYMPIC | 0:00:10
-nightclub ZOO?? | 0:01:09
-tic tac toe fight?? | 0:01:20
-OCEAN WAVE | 0:00:31
-tic tac toe guy emotional?? | 0:01:29
-IFD | 0:00:19
-scruggs promo? | 0:01:19
-CHAIYO | 0:00:32
 macross: remember love mall | 0:01:11
 MY HERT | 0:01:26
 [macross cont'd] | 0:00:09
