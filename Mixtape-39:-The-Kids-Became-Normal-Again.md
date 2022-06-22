@@ -1,6 +1,6 @@
 Title: The Kids Became Normal Again
 
-Summary: Shiggy
+Summary: Golden Sources, yeesh
 
 End of Service: Superseded by MM13 "Keep on Winning".
 
