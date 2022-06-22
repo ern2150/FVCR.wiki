@@ -50,7 +50,7 @@ Contents
 
 [[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#Op]] 39s
 
-Fatal Glory at ? feat. Jonathan Isgar "Fuck you, Brian" [(screenshots)](https://www.instagram.com/p/CNK8wplhRnB/) [(research)](https://github.com/ern2150/FVCR/issues/16#issuecomment-1017697057) 25s
+[[Common Sources: Fatal Glory (1988)#Fuck you Brian]] 25s
 
 [[Common Sources: MegaKidsTV#Dating Style]] (follows from prior MegaKidsTV source) 4:00
 
@@ -60,11 +60,11 @@ Fatal Glory at ? feat. Jonathan Isgar "Fuck you, Brian" [(screenshots)](https://
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 47s
 
-Fatal Glory at ? feat. Wayne Archer as Malcolm? [(screenshots)](https://www.instagram.com/p/CNK-mQshI7X/) 24s
+[[Common Sources: Fatal Glory (1988)#Malcolm shoot him]] 24s
 
 [[Common Sources: MegaKidsTV#Roof sprites]] (follows from prior MegaKidsTV source) 1:49
 
-Fatal Glory at ? [screenshots of Quarry Spin-Sit Kill](https://www.instagram.com/p/CNLLSDohN_K/) 1:30
+[[Common Sources: Fatal Glory (1988)#Spin-sit kill]] 1:30
 
 [Malcolm v Brian](https://www.instagram.com/p/CNLLiSZBWxy/) (follows from previous source) 27s
 
@@ -98,7 +98,7 @@ Fatal Glory at ? [screenshots of Quarry Spin-Sit Kill](https://www.instagram.com
 
 [[Vortex#INDY 500]] 33s
 
-Fatal Glory at ? [screenshots of being mis-led by seller](https://www.instagram.com/p/CNLXiG4BkDG/), [missle-d by buyer](https://www.instagram.com/p/CNLXzCUh6HE/) 6:14 
+[[Common Sources: Fatal Glory (1988)#Mis led]] 6:14 
 
 [[Common Sources: Dengeki Sentai Changeman (1985)#Low Poly Bazookad]] 5:40
 
