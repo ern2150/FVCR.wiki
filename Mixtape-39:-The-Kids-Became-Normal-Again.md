@@ -90,19 +90,28 @@ box factory white fight?? [screenshots](https://www.instagram.com/p/CfHatiMuDf1/
 
 [[Vortex#atlas]] 18s
 
+[[Common Sources: Ninja Condors (1987)#Shipyard fight]] 2:00
+
+[[Vortex#SEASIDE]] 1:02
+
+[[Vortex#FUN]] 17s
+
+[[Common Sources: American Commando 2 Hunting Express (1988)#Pure]] 2:02
+
+[[Vortex#Goodtimes]] 13s
+
+[[Common Sources: Instant Rage (1989)#Control yourself]] 1:51
+
+[[Vortex#Caution]] 11s
+
+[Golden Fists of a Duo universal soldier] 1:53
+
+[[Vortex#A B Collection]] 45s
+
+[[Vortex#TWE]] 10s
+
 clip | dur
 -----|----
-alex lo shipyard fight? | 0:01:46
-sunset beach?? | 0:00:14
-SEASIDE | 0:01:02
-FUN | 0:00:17
-hunting express snow calm...then NOT | 0:02:02
-GOODTIMES | 0:00:13
-instant rage women fight over sorapong | 0:01:51
-CAUTION | 0:00:11
-golden fists of a dud universal soldier | 0:01:53
-ABCOLLECTION | 0:00:45
-TWE | 0:00:10
 shaider TITLE DROP | 0:01:49
 EMOTION | 0:00:19
 gqc contests | 0:02:27
