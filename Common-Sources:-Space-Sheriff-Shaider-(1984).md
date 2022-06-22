@@ -40,6 +40,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Space Sheriff Shaider Ep 1 at 19:20](https://archive.org/details/mf-uchuu-keiji-shaider-blu-ray-27/%5BMF%5D+Uchuu+Keiji+Shaider+Blu-ray+01.mkv?start=1160) | | 
 
+### The Kids Became Normal Again
+#### Space Sheriff Shaider Ep 1 00:22:32
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Space Sheriff Shaider Ep 1 at 22:32](https://archive.org/details/mf-uchuu-keiji-shaider-blu-ray-27/%5BMF%5D+Uchuu+Keiji+Shaider+Blu-ray+01.mkv?start=1352) | | 
+
 ### Peto Peto
 #### Space Sheriff Shaider Ep 2 00:01:20
 Screenshot | Video Source | Music Source(s) | Notes
