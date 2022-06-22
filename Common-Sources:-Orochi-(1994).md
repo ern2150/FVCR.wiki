@@ -12,6 +12,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Orochi the Eight Headed Dragon at 59:27](https://archive.org/details/orochitheeightheadeddragon1994japaneseversion?start=3567) |
 
+### Spaceship
+#### Orochi, the Eight-headed Dragon 01:01:17
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Orochi the Eight Headed Dragon at 1:01:17](https://archive.org/details/orochitheeightheadeddragon1994japaneseversion?start=4037) |
+
 ### Vortex Chikara
 #### Orochi, the Eight-headed Dragon 01:11:55
 Screenshot | Video Source | Music Source(s) | Notes
