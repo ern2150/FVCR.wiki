@@ -32,17 +32,26 @@ Contents
 
 [[Vortex#Original]] 25s
 
+box factory white fight?? [screenshots](https://www.instagram.com/p/CfHatiMuDf1/) 1:39
+
+[[Common Sources: MegaKidsTV#Vortex VIDEWO]] 11s
+
+[[Common Sources: Golden Queen's Commando (1984)#forest horses]] 2:48
+
+[[Vortex#Zodiac]] 49s
+
+[[Common Sources: Hard Justice (1988)#nightclub fight]] 38s
+
+[[Vortex#Samwon]] 24s
+
+[[Common Sources: Instant Rage (1989)#Hanuman ruins]] 2:12
+
+[[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Vortex Hanuman Theme]] 32s
+
+[[Vortex#ARPA]] 20s
+
 clip | dur
 -----|----
-box factory white fight?? | 0:01:39
-VIDEWO | 0:00:11
-gqc beach? | 0:02:48
-ZODIAC | 0:00:49
-fatal command nightclub? | 0:00:38
-SAMWON | 0:00:25
-instant rage hanuman ruins? | 0:02:12
-HANUMAN THEME | 0:00:32
-ARPA | 0:00:20
 ninja pwrfrke titles | 0:00:37
 BIG G | 0:00:28
 very red fight, very silly man?? | 0:01:50
