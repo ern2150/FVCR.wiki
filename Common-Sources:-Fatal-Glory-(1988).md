@@ -1,0 +1,29 @@
+### Fuck you brian
+#### Instant Rage 00:07:12
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [(screenshots)](https://www.instagram.com/p/CNK8wplhRnB/) | [Fatal Glory at 7:12](https://youtu.be/a8rC9JFmBBg?t=432) | | feat. Jonathan Isgar "Fuck you, Brian" 
+
+
+Notes
+-----
+Fatal Glory (1988) aka "Warriors of America 2: Fatal Glory" aka "Guerreiros da América 2" aka 野戰英豪
+
+https://hkmdb.com/db/movies/view.mhtml?id=15898&display_set=eng
+
+https://www.imdb.com/title/tt7545706/releaseinfo
+
+http://ifdfilms.com/warriors-of-america-fatal-glory/
+
+##### Clips of English version
+https://www.youtube.com/watch?v=WtswuH7Q4AA
+
+https://www.youtube.com/watch?v=a8rC9JFmBBg (no audio)
+
+##### Clips of Guerreiros
+https://www.youtube.com/watch?v=VYGC-5cG6cI
+
+https://www.youtube.com/watch?v=lmWwHZj1NKc
+
+https://www.youtube.com/watch?v=455evgls5XU
+
