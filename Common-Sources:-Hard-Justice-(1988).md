@@ -23,6 +23,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [(screenshots)](https://www.instagram.com/p/CNK07PhhpbZ/) | [Hard Justice at 45:31](https://archive.org/download/godfreyhoninjacollectionpart9/Hard.Justice.VHSRiP.XViD-PnX.CG.mp4?t=2731)
 
+
+### Nightclub fight
+#### Hard Justice 00:52:53
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Hard Justice at 52:53](https://archive.org/download/godfreyhoninjacollectionpart9/Hard.Justice.VHSRiP.XViD-PnX.CG.mp4?t=3214)
+
 ### Stap in
 #### Hard Justice 00:53:34
 Screenshot | Video Source | Music Source(s) | Notes
