@@ -82,12 +82,16 @@ box factory white fight?? [screenshots](https://www.instagram.com/p/CfHatiMuDf1/
 
 [[Vortex#Chaiyo]] 32s
 
+[Macross: Do You Remember Love at 31:32](https://archive.org/details/MacrossDoYouRememberLoveEnglishDub?start=1892) 1:11
+
+[[Vortex#MY HERT]] 1:26
+
+[macross continues] 9s
+
+[[Vortex#atlas]] 18s
+
 clip | dur
 -----|----
-macross: remember love mall | 0:01:11
-MY HERT | 0:01:26
-[macross cont'd] | 0:00:09
-ATLAS | 0:00:18
 alex lo shipyard fight? | 0:01:46
 sunset beach?? | 0:00:14
 SEASIDE | 0:01:02
