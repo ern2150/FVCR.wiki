@@ -52,4 +52,4 @@ Disclaimer: OFFENSIVE TO SOME VIEWERS 10s [screenshot](https://www.instagram.com
 
 [Bone, Thugs, and Harmony Could Teach World](https://www.dailymotion.com/video/x79p7) 5:18 (omitted from repeat)
 
-Grayskull and Tornado Juice vs Kendo Big Japan Wrestling / [Iron Maiden - The Trooper](https://youtu.be/5TY-eWyvFIM) 3:13 [screenshots](https://www.instagram.com/p/CTzhkw0Lm4_/)
+Grayskull and Tornado Juice vs Kendo Big Japan Wrestling / [Iron Maiden - The Trooper] 3:13 [screenshots](https://www.instagram.com/p/CTzhkw0Lm4_/)
