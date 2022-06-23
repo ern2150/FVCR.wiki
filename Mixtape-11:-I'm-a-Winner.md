@@ -76,7 +76,7 @@ Contents:
 
 [[Common Sources: Ninja Operation - Knight and Warrior (1987)#ridin dirty]] 1:26
 
-[Sony superBeta demo at 0:25](https://youtu.be/M-YHVk7FWFE?t=25) / [library piano music](https://youtu.be/2uRD9FRdVQ8) [(screenshots)](https://www.instagram.com/p/CK2M-CJh3Lc/) 15s
+[Sony superBeta demo at 0:25](https://youtu.be/M-YHVk7FWFE?t=25) / [library piano music]  [(screenshots)](https://www.instagram.com/p/CK2M-CJh3Lc/) 15s
 
 [[Common Sources: Ninja Operation - Knight and Warrior (1987)#jun ko]] 1:18
 
