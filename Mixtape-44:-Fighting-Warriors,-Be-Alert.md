@@ -24,11 +24,11 @@ Cupid or Killer | Evil Cat at ??
 Angry Title | [Angry Ranger Credits](https://archive.org/details/angry-ranger-1991-johnny-wang-lung-wei) 
 |  | [[Vortex#Always Good]] 
 Broad Strokes | [Three Swordsmen Credits](https://www.dailymotion.com/video/x586hyv) | squee
-Great Balls o Fire | [Saga of the Phoenix opening](https://www.youtube.com/watch?v=4hRwsXXaeQE) 
+Great Balls o Fire | [Saga of the Phoenix opening](https://archive.org/details/saga.of.the.-phoenix.-1990.-chinese.-720p.-blu-ray.-h-264.-aac-vxt) 
 |  | [[Vortex#ARPA]] 
-Stormy Skies | [Saga of the Phoenix at 3:56](https://youtu.be/4hRwsXXaeQE?t=236)
+Stormy Skies | [Saga of the Phoenix at 3:56](https://archive.org/details/saga.of.the.-phoenix.-1990.-chinese.-720p.-blu-ray.-h-264.-aac-vxt?t=236)
 Super Class | [Super Class Production logo](https://www.youtube.com/watch?v=FPFLLOZZg1I)
-Beam me up | [Saga of the Phoenix at 7:36](https://youtu.be/4hRwsXXaeQEt=456)
+Beam me up | [Saga of the Phoenix at 7:36](https://archive.org/details/saga.of.the.-phoenix.-1990.-chinese.-720p.-blu-ray.-h-264.-aac-vxt?t=456)
 |  | [[Common Sources: Golden Harvest#Vortex Big G]]
 Big Fan | [China Dragon 1995 at 14:06] | | [中國龍](http://hkmdb.org/db/movies/view.mhtml?id=7969&display_set=eng)
 |  | [[Vortex#Olympic]]
@@ -41,14 +41,14 @@ Palatial Pipe | [China Dragon 1995 at 27:56]
 |  | [[Vortex#GRANDO FAIR]]
 |  | [[Common Sources: Heavenly Legend (1999)#Come fly with me]]
 |  | [[Common Sources: Ocean Shores#Vortex Ocean Wave]]
-Green swirly becomes Sand Sinkhole | [Saga of the Phoenix at 26:19](https://youtu.be/4hRwsXXaeQE?t=1579)
+Green swirly becomes Sand Sinkhole | [Saga of the Phoenix at 26:19](https://archive.org/details/saga.of.the.-phoenix.-1990.-chinese.-720p.-blu-ray.-h-264.-aac-vxt?t=1579)
 |  | [[Vortex#atlas]]
-Follow Genie into Hell, freeze over | [Saga of the Phoenix at 28:04](https://youtu.be/4hRwsXXaeQE?t=1684)
+Follow Genie into Hell, freeze over | [Saga of the Phoenix at 28:04](https://archive.org/details/saga.of.the.-phoenix.-1990.-chinese.-720p.-blu-ray.-h-264.-aac-vxt?t=1684)
 |  | [[Vortex#Bhanu]]
 Sammo Freeze | [Skinny Tiger Fatty Dragon at 99:13](https://youtu.be/88OhiGpyBks?t=5953)
-Thaw Genie with Hert | [Saga of the Phoenix at 39:38](https://youtu.be/4hRwsXXaeQE?t=2378)
+Thaw Genie with Hert | [Saga of the Phoenix at 39:38](https://archive.org/details/saga.of.the.-phoenix.-1990.-chinese.-720p.-blu-ray.-h-264.-aac-vxt?t=2378)
 | [OH lady brief](https://www.instagram.com/p/CKKp8eVhIAY) | [Billiards Commercial at 0:06](https://youtu.be/0wuMrjnLMdE?t=6) | [Piero Umiliani - To-day's Sound](https://www.youtube.com/watch?v=m9YYdsqspK0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=163) |
-and I'll form the ... head | [Saga of the Phoenix at 79:44](https://youtu.be/4hRwsXXaeQE?t=4784) | | sub-TITLE DROP
+and I'll form the ... head | [Saga of the Phoenix at 79:44](https://archive.org/details/saga.of.the.-phoenix.-1990.-chinese.-720p.-blu-ray.-h-264.-aac-vxt?t=4784) | | sub-TITLE DROP
 look back on this movie you didn't watch | [The Contract at 94:10](https://www.dailymotion.com/video/x3ar4dl?start=5650) | [End theme to The Contract](https://www.youtube.com/watch?v=hx2DFce8orA) | "See you again soon"
 |  | [[Vortex#A B Collection]]
 |  | [[Vortex#TWE]]
