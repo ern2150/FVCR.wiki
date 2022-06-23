@@ -78,7 +78,7 @@ Contents:
 
 [[Vortex#FUN]] 00:00:19
 
-[Blue Jean Monster 1991 at 9:29](https://youtu.be/CSr1tXAAd2s?t=569) 00:04:13
+[Blue Jean Monster 1991 at 9:29](https://archive.org/details/blue-jean-monster-1991-dvd-rip-x-264-dk?t=569) 00:04:13
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 00:00:21
 
@@ -100,7 +100,7 @@ Contents:
 
 [[Common Sources: Golden Harvest#Vortex Big G]] 00:00:23
 
-[Blue Jean Monster 1991 at 1:27:35](https://youtu.be/CSr1tXAAd2s?t=5255) 00:00:29
+[Blue Jean Monster 1991 at 1:27:35](https://archive.org/details/blue-jean-monster-1991-dvd-rip-x-264-dk?t=5255) 00:00:29
 
 [[Vortex#Champ]] 00:00:31
 
@@ -130,7 +130,7 @@ Contents:
 
 [[Common Sources: National#Vortex THEN]] 00:00:10
 
-[Blue Jean Monster 1991 at 1:17:07](https://youtu.be/CSr1tXAAd2s?t=4627) 00:00:12
+[Blue Jean Monster 1991 at 1:17:07](https://archive.org/details/blue-jean-monster-1991-dvd-rip-x-264-dk?t=4627) 00:00:12 "Hurry Up"
 
 [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 00:00:26
 
