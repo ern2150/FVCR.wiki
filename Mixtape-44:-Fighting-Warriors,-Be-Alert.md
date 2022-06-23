@@ -55,7 +55,7 @@ look back on this movie you didn't watch | [The Contract at 94:10](https://www.d
 |  | [[Vortex#EMOTION]]
 |  | [[Vortex#Viz]]
 split this sword into titles | [Three Swordsmen 83:58](https://www.dailymotion.com/video/x586hyw?t=5038)
-I'll just hide in this haunted museum | [Unforgettable Fantasy at 43:34](https://youtu.be/fE5tPPgjdEw?t=2614)
+I'll just hide in this haunted museum | [Unforgettable Fantasy at 43:34] | | this movie is near-impossible to keep stable
 |  | [[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]]   
 |  | [[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]]
 |  | [[Vortex#HONG KONG]] |
