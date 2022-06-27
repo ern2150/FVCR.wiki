@@ -32,7 +32,7 @@ Contents:
 
 [HI-TOUCH oil ad](https://archive.org/details/1980_CM_6_1987_1_11_80s_Japanese_commercials_Part_6_TBS_11_1_87?start=60) 15s
 
-[YOBODASHI ad](https://archive.org/details/YodobashiCamera85) 18s
+[YOBODASHI ad](https://archive.org/details/YodobashiCamera85) 29s
 
 [VIDEO RELEASING ORGANIZATION warning](https://www.youtube.com/watch?v=T3ZjmEyV5b0&feature=youtu.be) 38s
 
