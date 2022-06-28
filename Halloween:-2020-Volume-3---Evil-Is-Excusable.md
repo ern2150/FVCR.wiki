@@ -36,7 +36,7 @@ Disclaimer: OFFENSIVE TO SOME VIEWERS 10s [screenshot](https://www.instagram.com
 
 [W*ING Jason v Freddy at 4:11](https://youtu.be/V2Eogr0CdKY?t=251) 1:18
 
-[To Hell with the Devil at 5:21](https://www.dailymotion.com/video/x759sjc#5:21) 1:57
+[To Hell with the Devil at 5:21] 1:57 (movie is a pain in the butt to keep stable)
 
 [[Common Sources: Devil's Sword (1984)#No boat here though]] 3:32
 
