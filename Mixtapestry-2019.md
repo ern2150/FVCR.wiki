@@ -1,3 +1,5 @@
+![altogether](https://github.com/ern2150/FVCR/raw/example-stats/images/2019-flag-cuts-1100x.png)
+
 ###### every 30 sec
 
 . | . | . | . | . | . | . | . | . | . | . | x
