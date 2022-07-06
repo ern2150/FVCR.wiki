@@ -12,6 +12,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [screenshots of being mis-led by seller](https://www.instagram.com/p/CNLXiG4BkDG/), [missle-d by buyer](https://www.instagram.com/p/CNLXzCUh6HE/) | [Fatal Glory at 9:43](https://youtu.be/a8rC9JFmBBg?t=583)
 
+### Betrayal by buyer
+#### Fatal Glory 00:35:55
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Fatal Glory at 35:55](https://youtu.be/a8rC9JFmBBg?t=2155)
+
 ### Bag battle
 #### Fatal Glory 00:39:12
 Screenshot | Video Source | Music Source(s) | Notes
@@ -23,6 +29,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Fatal Glory at 47:36](https://youtu.be/a8rC9JFmBBg?t=2856) | Public Passion - Flash in the Night
+
+### Motorbike escape
+#### Fatal Glory 01:07:37
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Fatal Glory at 1:07:37](https://youtu.be/a8rC9JFmBBg?t=4057)
 
 ### Malcolm shoot him
 #### Fatal Glory 01:17:00
