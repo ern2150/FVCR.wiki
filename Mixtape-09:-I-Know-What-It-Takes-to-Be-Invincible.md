@@ -81,7 +81,7 @@ Contents:
 
 [For Your Eyes Only (Karaoke Hell)](https://www.youtube.com/watch?v=qHkSsYtw5CQ) 46s
 
-[Hitman the Cobra at 83:44](https://youtu.be/SNvkO6LKJT4?t=5024) 30s
+[[Common Sources: Hitman the Cobra (1987)#Mike eyes]] 30s
 
 [The Best of Photoshop at 78:51](https://archive.org/details/TheBestOfPhotoshop4.0?start=4731) 26s
 
