@@ -10,6 +10,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Golden Ninja Invasion (1987) at 3:48](https://youtu.be/_GAJsMQ1U1U?t=228) | | 
 
+### Blonde Stu at Ruts
+#### Golden Ninja Invasion 00:24:18
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Golden Ninja Invasion (1987) at 24:18](https://youtu.be/_GAJsMQ1U1U?t=1458) | | 
+
 ### Face Crush
 #### Golden Ninja Invasion 00:35:23
 Screenshot | Video Source | Music Source(s) | Notes
