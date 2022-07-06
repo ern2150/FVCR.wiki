@@ -1,3 +1,9 @@
+### Phillip I'll make you suffer
+### Go there both
+#### Hitman the Cobra 01:07:26
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Hitman the Cobra at 67:26](https://youtu.be/SNvkO6LKJT4?t=4046)
 
 ### Jukebox
 #### Hitman the Cobra 01:08:33
