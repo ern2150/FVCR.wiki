@@ -1,0 +1,12 @@
+
+
+### Jukebox
+#### Hitman the Cobra 01:08:33
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Hitman the Cobra at 1:008:33](https://youtu.be/SNvkO6LKJT4?t=4113) | Dixieland version of Never Stop, Changeman | Greek subs in black box
+
+
+Notes
+-----
+Source with Greek subtitles in white on black transparent box has different timing than others
