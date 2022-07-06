@@ -1,5 +1,11 @@
 AKA the prequel? to Born a Ninja
 
+### Tanaka
+#### American Commando Ninja 00:06:34
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [American Commando Ninja at 6:34](https://youtu.be/tDwH3EAQN9s?t=394)
+
 ### Rope
 #### American Commando Ninja 00:01:15
 Screenshot | Video Source | Music Source(s) | Notes
