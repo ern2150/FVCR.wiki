@@ -1,3 +1,9 @@
+### ...bodies
+#### Hitman the Cobra 01:01:44
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Hitman the Cobra at 1:01:44](https://youtu.be/SNvkO6LKJT4?t=3704) 
+
 ### Phillip I'll make you suffer
 ### Go there both
 #### Hitman the Cobra 01:07:26
