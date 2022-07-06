@@ -15,3 +15,10 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|-
  [Helluva tattoo parlor](https://www.instagram.com/p/CMdAWadBOoo/) | [Boxer’s Omen at 36:27](https://youtu.be/RN7jG4zSRac?t=2186) 
+
+### Purple pupae
+#### Boxer’s Omen 01:38:20
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Boxer’s Omen at 1:38:20](https://youtu.be/RN7jG4zSRac?t=5900)
+
