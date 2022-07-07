@@ -17,6 +17,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ninja Warriors (1985) at 35:16](https://youtu.be/Sr4QHGPQ178?t=2116)
 
+### Stevefinity
+#### Ninja Warriors 00:35:57
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja Warriors (1985) at 35:57](https://youtu.be/Sr4QHGPQ178?t=2157)
+
 ### Sword Swallowing Backwards
 ### Ninja Roadblock
 #### Ninja Warriors 00:56:27
