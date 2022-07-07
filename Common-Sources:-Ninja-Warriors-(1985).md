@@ -4,6 +4,11 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ninja Warriors (1985) at 12:27](https://youtu.be/Sr4QHGPQ178?t=747) | | 
 
+### Sunrise
+#### Ninja Warriors 00:19:44
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja Warriors (1985) at 19:44](https://youtu.be/Sr4QHGPQ178?t=1184)
 
 ### Sword Swallowing Backwards
 ### Ninja Roadblock
