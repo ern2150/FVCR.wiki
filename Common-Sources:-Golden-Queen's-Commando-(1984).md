@@ -29,3 +29,11 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Golden Queen's Commando at 1:12:13](https://youtu.be/JMQxaN2ZMHA?t=4333)
+
+### Valley of death
+### kitty
+### shut the gates
+#### Golden Queen's Commando 01:15:37
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Golden Queen's Commando at 1:15:37](https://youtu.be/JMQxaN2ZMHA?t=4537)
