@@ -29,7 +29,7 @@ Contents*
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 11s
 
-[Ninja Fist of Fire opening](https://www.youtube.com/watch?v=5lrHshv-HJ0) [(screenshots)](https://www.instagram.com/p/CPA6cactNl6/)   / [Yang Xiao Ping - Lovely Today](https://www.youtube.com/watch?v=5009v5FnriQ) 2:08
+[[Common Sources: Ninja Fist of Fire (1972)#Titles]] 2:08
 
 [[Vortex#Zodiac]] 49s
 
