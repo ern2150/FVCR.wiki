@@ -10,6 +10,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ninja Warriors (1985) at 19:44](https://youtu.be/Sr4QHGPQ178?t=1184)
 
+
+### The way of the ninja
+#### Ninja Warriors 00:35:16
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja Warriors (1985) at 35:16](https://youtu.be/Sr4QHGPQ178?t=2116)
+
 ### Sword Swallowing Backwards
 ### Ninja Roadblock
 #### Ninja Warriors 00:56:27
