@@ -14,6 +14,11 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Kickboxer from Hell (1990) at 42:11](https://youtu.be/YGEA7NSCij0?t=2531)
 
+### YOU STILL LOST
+#### Kickboxer from Hell 01:27:25
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Kickboxer from Hell (1990) at 1:27:25](https://youtu.be/YGEA7NSCij0?t=5245)
 
 Notes
 -----
