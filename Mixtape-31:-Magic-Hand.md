@@ -107,7 +107,7 @@ Profiles in Interpol [(screenshots)](https://www.instagram.com/p/CPB7tY_NHPN/) f
 
 [[Common Sources: Space Sheriff Shaider (1984)#Vavilos]] / [Vavilos Theme](https://www.youtube.com/watch?v=Jhx7Dvi44co) 1:23
 
-[Ultracop 2000 (1992) at 10:40](https://youtu.be/k7x4-5Lgxvs?t=640) (wrong dub wrong sub) 1:23
+[Ultracop 2000 (1992) at 2:18](https://youtu.be/2Wb4BxKgpSg?t=138) (wrong sub) 1:23
 
 [[Common Sources: Kill Squad (1982)#Titles]] 1:32
 
