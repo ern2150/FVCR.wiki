@@ -45,7 +45,7 @@ Contents
 
 [[Common-Sources:-Ninja-Warriors-(1985)#sunrise]] 02:01
 
-[[Common-Sources:-Golden-Ninja-Invasion-(1987)#volvo-chase]] 02:50
+[[Common-Sources:-Golden-Ninja-Invasion-(1987)#volvo-chase]] (starts with Filmark logo, then skips to chase) 02:50
 
 [[Common Sources: Golden Harvest#Vortex Big G]] 18s
 
@@ -99,7 +99,7 @@ Hawkeye (continues from previous source) 1:01
 
 [Xenon Entertainment Group logo](https://youtu.be/SoVmtJh85DM) 00:12
 
-[Arena video logo (beginning of Wu Tang Iron Man)](https://youtu.be/QJsqtWtikNI?t=13) 00:10
+[Arena video logo (beginning of Wu Tang Iron Man)](https://youtu.be/QJsqtWtikNI?t=13) (Xenon logo also included in this source) 00:10
 
 [Broken Blade 0:07:10](https://youtu.be/QphDCvTN0h8?t=430) 02:19
 
