@@ -1,4 +1,4 @@
-Original Title: Better Get Smart (from subtitles of Broken/Lyrical Blade)
+Original Title: Better Get Smart (from subtitles of Broken/Lyrical Blade), renamed immediately after first airing.
 
 Summary: 
 
@@ -8,6 +8,14 @@ Broadcasts
 ----------
 date | version | duration
 -- | -- | --
+20200723 | New
+20200726 | Repeat
+20200811 | "
+20200917 |
+20201119 |
+20210114 |
+20210314 |
+
 
 Contents
 --------
