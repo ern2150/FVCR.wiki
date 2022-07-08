@@ -10,6 +10,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Golden Ninja Invasion (1987) at 3:48](https://youtu.be/_GAJsMQ1U1U?t=228) | | 
 
+### Volvo chase
+#### Golden Ninja Invasion 00:19:25
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Golden Ninja Invasion (1987) at 19:25](https://youtu.be/_GAJsMQ1U1U?t=1165)
+
 ### Blonde Stu at Ruts
 #### Golden Ninja Invasion 00:24:18
 Screenshot | Video Source | Music Source(s) | Notes
