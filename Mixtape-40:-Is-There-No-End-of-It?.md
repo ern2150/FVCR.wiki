@@ -1,6 +1,6 @@
 Title: Is There No End of It?
 
-Summary: 
+Summary: Everyone meets their ends.
 
 End of Service: Superseded by MM13 "Keep on Winning".
 
