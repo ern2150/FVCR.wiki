@@ -46,3 +46,5 @@ https://archive.org/download/godfreyhoninjacollectionpart8/Cobra%20vs.%20Ninja%2
 https://tubitv.com/movies/610946/cobra-against-ninja 1:26:27 ("a JOSEPH LAI film & production" at 12 seconds, "RICHARD HARRISON STUART SMITH in" at 17 seconds, "THE END" at 1:26:25, internal 1:26:08)
 
 https://youtu.be/KwJkzmO29XI 1:26:57 ("RICHARD HARRISON STUART SMITH in" at 23 seconds, "THE END" at 1:26:24, internal 1:26:01)
+
+tubi spanish ("a JOSEPH LAI film & production" at 17 seconds, "RICHARD HARRISON STUART SMITH in" at 22 seconds, "THE END" at 1:30:10, internal 1:29:48)
