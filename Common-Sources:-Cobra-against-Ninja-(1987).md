@@ -39,10 +39,10 @@ Screenshot | Video Source | Music Source(s) | Notes
 
 Sources
 -----
-https://youtu.be/WWh5JBYnav4 1:24:14 ("a JOSEPH LAI film & production" at 16 seconds, "RICHARD HARRISON STUART SMITH in" at 21 seconds, "THE END" at 1:24:11)
+https://youtu.be/WWh5JBYnav4 1:24:14 ("a JOSEPH LAI film & production" at 16 seconds, "RICHARD HARRISON STUART SMITH in" at 21 seconds, "THE END" at 1:24:11, internal 1:23:50)
 
-https://archive.org/download/godfreyhoninjacollectionpart8/Cobra%20vs.%20Ninja%20%281987%29%20-%20An%20experience%2C%20not%20a%20film.ogv 1:26:08 ("RICHARD HARRISON STUART SMITH in" at 0 seconds, "THE END" at 1:26:00)
+https://archive.org/download/godfreyhoninjacollectionpart8/Cobra%20vs.%20Ninja%20%281987%29%20-%20An%20experience%2C%20not%20a%20film.ogv 1:26:08 ("RICHARD HARRISON STUART SMITH in" at 0 seconds, "THE END" at 1:26:00, internal 1:26:00)
 
-https://tubitv.com/movies/610946/cobra-against-ninja 1:26:27 ("a JOSEPH LAI film & production" at 12 seconds, "RICHARD HARRISON STUART SMITH in" at 17 seconds, "THE END" at 1:26:25)
+https://tubitv.com/movies/610946/cobra-against-ninja 1:26:27 ("a JOSEPH LAI film & production" at 12 seconds, "RICHARD HARRISON STUART SMITH in" at 17 seconds, "THE END" at 1:26:25, internal 1:26:08)
 
-https://youtu.be/KwJkzmO29XI 1:26:57 ("RICHARD HARRISON STUART SMITH in" at 23 seconds, "THE END" at 1:26:24)
+https://youtu.be/KwJkzmO29XI 1:26:57 ("RICHARD HARRISON STUART SMITH in" at 23 seconds, "THE END" at 1:26:24, internal 1:26:01)
