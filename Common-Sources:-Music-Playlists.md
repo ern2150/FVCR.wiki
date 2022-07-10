@@ -1,6 +1,4 @@
 Playlists:
-- [Artoo Side A (Apple Music)](https://music.apple.com/us/playlist/forgotten-vcr-ez-music-side-a/pl.u-X5K0s2rKMb)
-- [Artoo Side B (Apple Music)](https://music.apple.com/us/playlist/forgotten-vcr-ez-music-side-b/pl.u-yNzlsdlrLA)
 - [Avi EZ (YouTube)](https://www.youtube.com/playlist?list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W)
 - [Avi Songbook (Spotify)](https://open.spotify.com/playlist/7FlxIy5uqLXJSBmcUWOLXt)
 - [Forgotten VCR themes (YouTube)](https://www.youtube.com/playlist?list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS)
