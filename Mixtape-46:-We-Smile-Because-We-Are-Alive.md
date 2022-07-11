@@ -82,7 +82,7 @@ Contents:
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 00:00:21
 
-[Wounded Telephone Answerer from ??](https://www.instagram.com/p/CW6YrMKv6pq/) 00:00:12
+Wounded Telephone Answerer from ?? [(screenshots)](https://www.instagram.com/p/CW6YrMKv6pq/) 00:00:12
 
 [[Common Sources: Ninja Dragon (1985)#Tocha Telephone]] 00:00:12
 
