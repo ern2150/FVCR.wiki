@@ -6,6 +6,8 @@ Other Broadcasts: 20200910, 20201110, 20210105, 20210228
 
 Summary: Unstable sources
 
+End of Service: Superseded by MM9 "Hit Me Like You Mean It".
+
 Version 20210316 (Archive) Length: 01:01:56
 
 Contents:
