@@ -42,11 +42,11 @@ Contents:
 
 [American Express ad] (follows) [(screenshots)](https://www.instagram.com/p/CKzqRvdhRoU/) 29s
 
-[Child of Peach at 77:50](https://youtu.be/bXdgyfugzUs?t=4670) [(screenshots)](https://www.instagram.com/p/CKzqXnQBCpH/) 1:19
+[Child of Peach at 77:50](https://archive.org/details/child-of-peach-1987-full-movie-one-of-the-greatest-fantasy-cult-films-ever-insane-taiwanese-fun?start=4670) [(screenshots)](https://www.instagram.com/p/CKzqXnQBCpH/) 1:19
 
 [[Vortex#Seaside]] 22s
 
-[Child of Peach at 80:11](https://youtu.be/bXdgyfugzUs?t=4811) [(screenshots)](https://www.instagram.com/p/CKzq17UBdXB/) 56s
+[Child of Peach at 80:11](https://archive.org/details/child-of-peach-1987-full-movie-one-of-the-greatest-fantasy-cult-films-ever-insane-taiwanese-fun?start=4811) [(screenshots)](https://www.instagram.com/p/CKzq17UBdXB/) 56s
 
 [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#Special Thanks]] 19s
 
@@ -110,6 +110,6 @@ Contents:
 
 [The Flirts - Danger](https://www.youtube.com/watch?v=Dy42uoMsiaA&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=149) 2:29
 
-[Child of Peach at 90:56](https://youtu.be/bXdgyfugzUs?t=5456) / [Jean-Michel Jarre - Fourth Rendez-vous](https://www.youtube.com/watch?v=vCLEZM_N0K8&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=293) [(screenshots)](https://www.instagram.com/p/CK2PSrmBuQe/) 4:02
+[Child of Peach at 90:56](https://archive.org/details/child-of-peach-1987-full-movie-one-of-the-greatest-fantasy-cult-films-ever-insane-taiwanese-fun?start=5456) / [Jean-Michel Jarre - Fourth Rendez-vous](https://www.youtube.com/watch?v=vCLEZM_N0K8&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=293) [(screenshots)](https://www.instagram.com/p/CK2PSrmBuQe/) 4:02
 
 [[Vortex#BERL]] 48s
