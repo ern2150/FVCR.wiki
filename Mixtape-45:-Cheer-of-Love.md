@@ -1,6 +1,6 @@
 Title: Cheer of Love
 
-Summary: 
+Summary: Cops! Guns!
 
 End of Service: Superseded by MM9 "Hit Me Like You Mean It".
 
