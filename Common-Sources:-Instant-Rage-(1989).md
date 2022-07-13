@@ -1,5 +1,4 @@
-For some reason "Thunder Score" is listed as an alternate title for this movie, but [they are _not_ the same](https://github.com/ern2150/FVCR/issues/16#issuecomment-1000461089).
-Both movies have scenes cut and pasted from different Thai movies starring Sorapong Chatree.
+For some reason "Thunder Score" is listed as an alternate title for this movie, but they are _not_ the same (see below).
 
 ### Hanuman ruins
 #### Instant Rage 00:30:47
@@ -27,3 +26,30 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Instant Rage at 1:18:11](https://archive.org/download/godfreyhoninjacollectionpart2/instant%20rage%20.mp4?start=4691)
+
+Notes
+-----
+Both movies (this and "Thunder Score") have scenes cut and pasted from different Thai movies starring Sorapong Chatree.
+IMDb: https://www.imdb.com/title/tt0187992/ (1989)
+HKMDb: https://hkmdb.com/db/movies/view.mhtml?id=15974&display_set=eng (1983)
+
+Cut and paste from:
+thaiworldview: https://www.thaiworldview.com/tv/thaihk3.htm (1983)
+Thai title: พญายมพนมรุ้ง 
+source: https://www.youtube.com/watch?v=VKGBsyxSVOs
+```
+Scenes:
+Black denim ninja drinks alot talks about Master Mister Roberts, selects ninja number three
+White ninja and Black ninja fight and flip around trees, black ninja injured and escapes, White Ninja Wilbur uses a cordless phone to report highway murder from other movie
+Blue jacketed Brian has ninja powers, can lift a car and flip far, fights on top of truck and driver notices but doesn't stop, "Gordon voice" tells him to "Take the Fight to the Enemy"
+Wilbur talks to the Captain (Sorapong) about Roberts and black junior ninja Steve
+Steve talks to Mister George who sends bad news from boss Mister Roberts
+Brian takes Carol to the Hanuman ruins but Captain cockblock shows up
+Brian turns out to be evil and kidnaps some secretary
+Captain (Sorapong) rescues the secretary who then fights over him with another woman while another cop watches
+Bulldozer kills some guy
+Brian is stripped and thrown into pit of snakes, but "Gordon voice" sets him free
+White ninja Wilbur wears referee-ish shirt for street clothes, forms Arthur fist when confronting black ninja later in pine forest, then uses hay attack and sparkle shuriken to destroy him
+Guys dressed in black are pursued by Jeep police
+Lady surprised to be shot while trying to shoot Carol
+```
