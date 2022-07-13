@@ -1,4 +1,4 @@
-aka "The Ninja Empire"
+aka "The Ninja Empire"...
 
 ### Ninja Empire Credits
 #### Ninja Empire 00:00:00
@@ -32,3 +32,27 @@ aka "The Ninja Empire"
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 |  | [Ninja Knight Thunder Fox at 1:24:17](https://archive.org/download/godfreyhoninjacollectionpart5/Ninja%20Knight%20-%20Thunder%20Fox%20DVD-Rip%20English%20by%20OnkelMP.mp4?start=5057)
+
+Sources/Titles
+--------------
+Ninja Knight Thunder Fox aka Ninja Empire title parade:
+
+```
+ NINJA KNIGHT 
+_THUNDER FOX_
+```
+https://tubitv.com/movies/592885/ninja-knight-thunder-fox
+
+```
+Ninja 
+Knight_Thunder Fox
+```
+https://youtu.be/BC2Rrvu36Lo?t=35
+
+```
+THE
+NINJA
+EMPIRE
+```
+https://youtu.be/hxHaStLBLAk?t=20
+
