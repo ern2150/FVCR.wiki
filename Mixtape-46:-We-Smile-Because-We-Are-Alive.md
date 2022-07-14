@@ -78,7 +78,7 @@ Contents:
 
 [[Vortex#FUN]] 00:00:19
 
-[Blue Jean Monster 1991 at 9:29](https://archive.org/details/blue-jean-monster-1991-dvd-rip-x-264-dk?t=569) 00:04:13
+[[Common Sources: Blue Jean Monster (1991)#Bank Heist]] 00:04:13
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 00:00:21
 
