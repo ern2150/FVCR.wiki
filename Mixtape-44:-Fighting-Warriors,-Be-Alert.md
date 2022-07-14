@@ -52,7 +52,7 @@ Contents:
 
 [[Common Sources: Golden Harvest#Vortex Big G]] 00:18
 
-[China Dragon 1995 at 14:11](https://youtu.be/P_QFNE5OZaY?t=851) 01:41
+[China Dragon 1995 at 14:11] (unstable source) 01:41
 
 [[Vortex#Olympic]] 00:10
 
@@ -60,7 +60,7 @@ Contents:
 
 [[Vortex#Goodtimes]] 00:12
 
-[China Dragon 1995 at 28:06](https://youtu.be/P_QFNE5OZaY?t=1686) 00:47
+[China Dragon 1995 at 28:06] (unstable source) 00:47
 
 [[Common Sources: Ocean Shores#Vortex GONG SHIN]] 00:05
 
@@ -137,3 +137,11 @@ Contents:
 [[Common Sources: Heavenly Legend (1999)#Deflated]] 02:48
 
 [[Vortex#BERL]] 00:46
+
+Notes
+-----
+Many of these movies are well-known enough by content id bots that they get taken down from free platforms regularly.
+
+Unforgettable Fantasy (1985) [HKMDb](https://hkmdb.com/db/movies/view.mhtml?id=6717&display_set=eng)
+
+China Dragon (1995) [HKMDb](https://hkmdb.com/db/movies/view.mhtml?id=7969&display_set=eng)
