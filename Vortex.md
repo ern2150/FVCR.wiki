@@ -266,6 +266,12 @@ See [[Common Sources: Cobra against Ninja (1987)#Alfred Pears]]
 #### TEN YEARS LATER
 See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 
+### BLUE BATHROOM
+#### Ninja Thunderbolt 01:23:56
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+|  | [Ninja Thunderbolt at 1:23:56](https://archive.org/details/godfreyhoninjacollectionpart6/Ninja+Thunderbolt.avi?start=5036) 
+
 ### Hanabi
 #### JOAX-TV Sign-off 00:09:16
 | Screenshots | Video Source | Music Source | Notes |
