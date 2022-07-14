@@ -70,7 +70,7 @@ Contents:
 
 [[Common Sources: Ocean Shores#Vortex Ocean Wave]] 00:00:25
 
-[Heroic Fight 1986 at 4:56] 00:02:28
+[Heroic Fight 1986 at 4:56](https://archive.org/details/heroic.-fight.-1989.dvdrip?start=296) 00:02:28
 
 [[Vortex#atlas]] 00:00:18
 
