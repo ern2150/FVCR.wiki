@@ -74,11 +74,11 @@ Contents
 
 [Hangman 2 Opening and Ending at 0:03:00](https://youtu.be/pyJcTarnS8Q?t=180) 01:37
 
-[Heroic Fight at 20:30](https://archive.org/details/heroic.-fight.-1989.dvdrip?start=1230) 02:29
+[[Common Sources: A Heroic Fight (1986)#He wet em]] 02:29
 
 [[Vortex#Always Good]] 00:19
 
-[Heroic Fight at 23:01](https://archive.org/details/heroic.-fight.-1989.dvdrip?start=1381) 01:57
+[[Common Sources: A Heroic Fight (1986)#Cheer of Love]] TITLE DROP 01:57
 
 [[Common-Sources:-BMX-Plus---Freestyle's-Raddest-Tricks-(1985)#vortex-hi-torque]] 00:19
 
@@ -96,7 +96,7 @@ Telephone freakout ??[screenshots](https://www.instagram.com/p/Cf7V5QVvcSj/) 01:
 
 [Hangman 4 Opening](https://www.youtube.com/watch?v=N6qCtTYMsZQ) 00:45
 
-[Heroic Fight at 29:06](https://archive.org/details/heroic.-fight.-1989.dvdrip?start=1746) 02:13
+[[Common Sources: A Heroic Fight (1986)#Party firearms]] 02:13
 
 [[Vortex#A B Collection]] 00:43
 
