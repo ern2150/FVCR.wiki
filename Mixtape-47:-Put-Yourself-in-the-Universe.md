@@ -9,13 +9,14 @@ Broadcasts
 date | version | duration
 -- | -- | --
 20200913 | New 
-20200915 | Repeat
-20201006 | "
+20200915 | Repeat | 56
+20201006 | " | "
 20201129 |
 20210121 | 
 20210318 |
 20210513 | 
-20210725 | 
+20210613 | Archive | "
+20210725 | Repeat
 
 
 Contents
