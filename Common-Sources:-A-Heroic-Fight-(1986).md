@@ -22,3 +22,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Heroic Fight at 29:06](https://archive.org/details/heroic.-fight.-1989.dvdrip?start=1746)
+
+### Cheese Grater
+#### Heroic Fight 01:10:54
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Heroic Fight at 01:10:54](https://archive.org/details/heroic.-fight.-1989.dvdrip?start=4254)
