@@ -1,3 +1,8 @@
+### Butt flag
+#### Heroic Fight 00:04:56
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Heroic Fight 1986 at 4:56](https://archive.org/details/heroic.-fight.-1989.dvdrip?start=296)
 
 ### He wet em
 #### Heroic Fight 00:20:30
