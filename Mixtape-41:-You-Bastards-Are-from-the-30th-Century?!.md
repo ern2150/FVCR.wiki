@@ -91,7 +91,7 @@ Contents:
 
 [[Vortex#TWE]] 4s
 
-[Ricky](https://www.instagram.com/p/CL7VoZ6hqdH/) in [60 Minutes: The Gaman]  2:26
+[Ricky](https://www.instagram.com/p/CL7VoZ6hqdH/) in [60 Minutes: The Gaman](https://youtu.be/CXetSUG3KfI)  2:26
 
 [Monkey](https://www.instagram.com/p/CL7V4nQBTki/) in [Walkman ad](https://archive.org/details/CM_Sony_Walkman_1988) 11s
 
