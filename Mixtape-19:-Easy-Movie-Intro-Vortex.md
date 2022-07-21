@@ -31,7 +31,7 @@ Contents*
 
 [[Common Sources: Ninja Squad (1986)#Vortex 10 YEARS LATER]] 4s (follows on from previous clip's source)
 
-[Gunbuster Ep 2 Prologue and Opener](https://www.youtube.com/watch?v=Pa48ul8Zd9o) 3:01
+[Gunbuster Ep 2 Prologue and Opener][https://archive.org/download/gunbuster-collection/Gunbuster%20ep2%20%281988%29%20%5BENG%20SUB%5D.mp4] 3:01
 
 [[Vortex#HI FI VIDEO]] 1:08 
 
