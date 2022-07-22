@@ -52,7 +52,7 @@ Contents
 
 [[Common Sources: Ocean Shores#Vortex GONG SHIN]] 00:04
 
-[Fatal Fury continues]() 00:20
+[Fatal Fury continues] 00:20
 
 [Fatal Fury at 0:00:27](https://youtu.be/cyGJ5_janc0?t=27) 00:15
 
@@ -68,7 +68,7 @@ Contents
 
 [Humanoid Monster BEM Opening](https://youtu.be/ovvoyiStXks) 00:54
 
-[To Hell with the Devil at 34:23]() 01:25
+[To Hell with the Devil at 34:23] 01:25
 
 [[Vortex#atlas]] 00:18
 
@@ -128,7 +128,7 @@ Telephone freakout ??[screenshots](https://www.instagram.com/p/Cf7V5QVvcSj/) 01:
 
 [[Common-Sources:-Marshall-Sylver#vortex-scam-lord]] 00:12
 
-[To Hell with the Devil at 1:21:52]() 05:02
+[To Hell with the Devil at 1:21:52] 05:02
 
 [[Common-Sources:-Orochi-(1994)#vortex-chikara]] 00:34
 
