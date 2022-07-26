@@ -18,6 +18,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Majestic Thunderbolt at +22:29](https://archive.org/details/godfreyhoninjacollectionpart2/Majestic+Thunderbolt.1985.Richard.Harisson+%5BJP+VHS+Rip+UNCUT.avi?start=1349)
 
+### When the phone rings
+#### Majestic Thunderbolt 1:17:33
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Majestic Thunderbolt at +1:17:33](https://archive.org/details/godfreyhoninjacollectionpart2/Majestic+Thunderbolt.1985.Richard.Harisson+%5BJP+VHS+Rip+UNCUT.avi?start=4653)
+
 ### skull and crossbones
 #### Majestic Thunderbolt 1:26:40
 Screenshot | Video Source | Music Source(s) | Notes
