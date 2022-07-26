@@ -45,6 +45,15 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ninja Warriors (1985) at 1:13:46](https://youtu.be/Sr4QHGPQ178?t=4426)
 
+
+### Sneak king
+### My formula
+### Nooo
+#### Ninja Warriors 01:16:15
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja Warriors (1985) at 1:16:15](https://youtu.be/Sr4QHGPQ178?t=4575) 
+
 ### Frisbee
 #### Ninja Warriors 01:25:09
 Screenshot | Video Source | Music Source(s) | Notes
