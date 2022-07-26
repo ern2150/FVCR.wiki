@@ -61,6 +61,13 @@
 |-------------|--------------|--------------|-------|
 [Cuffed Fancy Dress "Ninja"](https://www.instagram.com/p/CL7bjFgBALE/) | [Ninja The Protector at 46:59](https://youtu.be/EEhsUOTodYg?t=2819) | | "only a ninja can defeat another ninja, see?" "have you heard that line before somewhere?"
 
+### Fashion Show
+### Godfrey cameo
+#### Ninja the Protector 00:49:28
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Ninja The Protector at 49:28](https://youtu.be/EEhsUOTodYg?t=2968) | Dandy Cologne / "I like the men more than the clothes" "you silly"
+
 ### Dark Gordon
 ### Shirtless
 #### Ninja the Protector 01:09:07
