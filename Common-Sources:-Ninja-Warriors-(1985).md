@@ -40,7 +40,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 
 ### Shift change
 ### spit caltrops
-#### Ninja Warriors 00:57:08
+#### Ninja Warriors 01:13:46
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ninja Warriors (1985) at 1:13:46](https://youtu.be/Sr4QHGPQ178?t=4426)
