@@ -53,7 +53,7 @@ Contents:
 
 [[Common Sources: Ninja Commandments (1987)#Sex before marriage]] 1:25
 
-[Wide Show 11pm Time Gang 19820706 at +14:34](https://archive.org/details/wideshow11pm_JOAX-TV_7-6-82?start=874) Megaforce "ooo-dah" ad 14s
+[[Vortex#MEGAFORCE]] 14s
 
 [Time Gang nukes] (skips ahead to 34:19) 59s
 
