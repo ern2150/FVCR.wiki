@@ -86,6 +86,12 @@
 |-------------|--------------|--------------|-------|
 | | [Ninja The Protector at 49:28](https://youtu.be/EEhsUOTodYg?t=2968) | Dandy Cologne / "I like the men more than the clothes" "you silly"
 
+### Ladalski approaches
+#### Ninja the Protector 00:55:46
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Ninja The Protector at 55:46](https://youtu.be/EEhsUOTodYg?t=3346)
+
 ### Dark Gordon
 ### Shirtless
 #### Ninja the Protector 01:09:07
