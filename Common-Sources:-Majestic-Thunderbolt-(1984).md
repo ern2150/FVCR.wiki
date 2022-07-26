@@ -24,6 +24,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Majestic Thunderbolt at +1:15:53](https://archive.org/details/godfreyhoninjacollectionpart2/Majestic+Thunderbolt.1985.Richard.Harisson+%5BJP+VHS+Rip+UNCUT.avi?start=4553)
 
+### Disguise reveal
+#### Majestic Thunderbolt 1:07:08
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Majestic Thunderbolt at +1:07:08](https://archive.org/details/godfreyhoninjacollectionpart2/Majestic+Thunderbolt.1985.Richard.Harisson+%5BJP+VHS+Rip+UNCUT.avi?start=4028)
+
 ### When the phone rings
 #### Majestic Thunderbolt 1:17:33
 Screenshot | Video Source | Music Source(s) | Notes
