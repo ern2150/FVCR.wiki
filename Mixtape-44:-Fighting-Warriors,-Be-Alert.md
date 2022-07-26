@@ -28,7 +28,7 @@ Contents:
 
 [[Vortex#Zodiac]] 00:50
 
-[Evil Cat at 1:04:53](https://archive.org/details/xiong.-mao.-aka.-evil.-cat.-1987.?start=3893) 00:57
+[[Common Sources: Evil Cat (1987)#Arrow through the hert]] 00:57
 
 [[Vortex#MY HERT]] 01:28
 
