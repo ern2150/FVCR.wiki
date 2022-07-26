@@ -9,3 +9,10 @@
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 | | [Evil Cat at 1:04:53](https://archive.org/details/xiong.-mao.-aka.-evil.-cat.-1987.?start=3893)
+
+
+### Hug fight
+#### Evil Cat 01:16:26
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Evil Cat at 1:16:26](https://archive.org/details/xiong.-mao.-aka.-evil.-cat.-1987.?start=4586) 
