@@ -44,7 +44,7 @@ Contents
 
 [[Vortex#ARPA]] 00:20
 
-[Evil Cat at 54:00](https://archive.org/details/xiong.-mao.-aka.-evil.-cat.-1987.?start=3240) 00:33
+[[Common Sources: Evil Cat (1987)#My girl wants to]] 00:33
 
 [[Vortex#OLYMPIC]] 00:11
 
@@ -108,7 +108,7 @@ Telephone freakout ??[screenshots](https://www.instagram.com/p/Cf7V5QVvcSj/) 01:
 
 [Dawn Detectives 2 ending](https://www.dailymotion.com/video/x4bme98) 01:01
 
-[Evil Cat at 1:16:26](https://archive.org/details/xiong.-mao.-aka.-evil.-cat.-1987.?start=4586) 01:30
+[[Common Sources: Evil Cat (1987)#Hug fight]] 01:30
 
 [[Common-Sources:-Ninja-Kids-and-the-Samurai-Sword-(1986)#vortex-ye-]] 00:42
 
