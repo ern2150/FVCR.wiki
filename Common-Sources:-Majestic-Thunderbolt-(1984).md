@@ -12,6 +12,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Majestic Thunderbolt at +6:49](https://archive.org/details/godfreyhoninjacollectionpart2/Majestic+Thunderbolt.1985.Richard.Harisson+%5BJP+VHS+Rip+UNCUT.avi?start=409) |  | axes out
 
+### Fencing
+#### Majestic Thunderbolt 00:22:29
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Majestic Thunderbolt at +22:29](https://archive.org/details/godfreyhoninjacollectionpart2/Majestic+Thunderbolt.1985.Richard.Harisson+%5BJP+VHS+Rip+UNCUT.avi?start=1349)
+
 ### skull and crossbones
 #### Majestic Thunderbolt 1:26:40
 Screenshot | Video Source | Music Source(s) | Notes
