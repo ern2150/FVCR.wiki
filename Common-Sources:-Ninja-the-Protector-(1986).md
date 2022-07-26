@@ -31,6 +31,12 @@
 |-------------|--------------|--------------|-------|
 [What's a Ninja?](https://www.instagram.com/p/CMSYlZTBNTG/) | [Ninja the Protector at 14:06](https://youtu.be/EEhsUOTodYg?t=846) | | I'll tell ya later
 
+### Fairy Tale
+#### Ninja the Protector 00:14:33
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+|  | [Ninja the Protector at 14:33](https://youtu.be/EEhsUOTodYg?t=873)
+
 ### Phone Pleasantries
 ### Gordon Shorts
 ### Ninja the Perpetrator
