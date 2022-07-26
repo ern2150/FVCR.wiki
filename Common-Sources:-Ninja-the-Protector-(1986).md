@@ -37,6 +37,12 @@
 |-------------|--------------|--------------|-------|
 |  | [Ninja the Protector at 14:33](https://youtu.be/EEhsUOTodYg?t=873)
 
+### Sandy Cheeks
+#### Ninja the Protector 00:15:49
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+|  | [Ninja the Protector at 15:49](https://youtu.be/EEhsUOTodYg?t=949)
+
 ### Phone Pleasantries
 ### Gordon Shorts
 ### Ninja the Perpetrator
