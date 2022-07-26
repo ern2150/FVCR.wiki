@@ -469,6 +469,16 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 |-------------|--------------|--------------|-------|
 |  | [Malcom McLaren - Duck Rock](https://youtu.be/0k1HCsQW028?t=120) 
 
+### WIDE SHOW 11PM
+[explanation](https://ja-m-wikipedia-org.translate.goog/wiki/11PM?_x_tr_sl=ja&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=sc)
+
+### MEGAFORCE
+### ooo-dah 
+#### JOAX-TV 1982-07-06 00:14:34
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+|  | [Wide Show 11pm Time Gang 19820706 at +14:34](https://archive.org/details/wideshow11pm_JOAX-TV_7-6-82?start=874) 
+
 ### BERL
 #### GREATEST SPORTS LEGENDS
 | Screenshots | Video Source | Music Source | Notes |
