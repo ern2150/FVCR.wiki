@@ -12,6 +12,12 @@
 |-------------|--------------|--------------|-------|
 | | [Ninja the Protector at 1:55](https://youtu.be/EEhsUOTodYg?t=115) |
 
+### Same Deal Next Time
+#### Ninja the Protector 00:08:19
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Ninja the Protector at 8:19](https://youtu.be/EEhsUOTodYg?t=499)
+
 ### Money Changer
 #### Ninja the Protector 00:10:31
 | Screenshots | Video Source | Music Source | Notes |
