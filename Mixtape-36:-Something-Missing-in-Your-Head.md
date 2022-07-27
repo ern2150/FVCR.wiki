@@ -63,9 +63,9 @@ Contents*
 
 [[Vortex#Olympic]] 10s
 
-[Ninja the Violent Sorcerer at 6:38](https://archive.org/download/godfreyhoninjacollectionpart6/ninja%20violent%20sorceror.mp4?start=398) 1:47
+[Ninja the Violent Sorcerer at 6:38](https://archive.org/download/godfreyhoninjacollectionpart6/ninja%20violent%20sorceror.mp4?start=398) Disarming tricks 1:47
 
-[[Common Sources: Ocean Shores#Vortex Gong Shin]] 4s
+[[Common Sources: Ocean Shores#Vortex Gong Shin]] + Update is missing this 4s
 
 [[Common Sources: Ocean Shores#Vortex Ocean Wave]] 31s
 
@@ -83,7 +83,7 @@ Contents*
 
 [[Vortex#Rapi]] 9s
 
-[Ninja the Violent Sorcerer at 8:36](https://archive.org/download/godfreyhoninjacollectionpart6/ninja%20violent%20sorceror.mp4?start=516) 30s
+[Ninja the Violent Sorcerer at 8:36](https://archive.org/download/godfreyhoninjacollectionpart6/ninja%20violent%20sorceror.mp4?start=516) "Blind fool" 30s
 
 [[Vortex#FUN]] 17s
 
@@ -105,7 +105,7 @@ Contents*
 
 [[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]] 40s
 
-[[Common Sources: Ninja Demon's Massacre (1988)#The Gift]] 48s (does this second appearance in a row make it a Vortex clip?)
+[[Common Sources: Ninja Demon's Massacre (1988)#The Gift]] (used in another mixtape too) 48s
 
 [[Vortex#2YL8RHK]] 3s
 
@@ -113,7 +113,7 @@ Contents*
 
 [[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]] 1:05
 
-[[Common Sources: Asimov Robots#Vortex Man in a robot suit]] 2s (may need a new anchor for this short version)
+[[Common Sources: Asimov Robots#Vortex Man in a robot suit]] 2s (robot hand inserts tape)
 
 [[Common Sources: National#Vortex THEN]] 9s
 
@@ -139,7 +139,7 @@ Contents*
 
 [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 32s
 
-[[Common Sources: Thunder Kids 2 - Wonderful Mission (1990)#Something Missing in Your Head]] 2:48 TITLE DROP
+[[Common Sources: Thunder Kids 2 - Wonderful Mission (1990)#Something Missing in Your Head]] TITLE DROP 2:48 
 
 [[Vortex#Seaside]] 1:00
 
@@ -149,15 +149,15 @@ Contents*
 
 [[Common Sources: Thundering Ninja (1986)#Stu Tree Henshin]] 38s
 
-[Korean Dragon Ball at 34:21](https://youtu.be/BTZ1DPoK_OI?t=2061) 3:13
+[Korean Dragon Ball at 34:21](https://youtu.be/BTZ1DPoK_OI?t=2061) + Update edits out the first sequence 3:13
 
 [[Vortex#OH]] 2s
 
 [[Common Sources: Ninja Warriors from Beyond (1987)#D-fence]] 2:56
 
-[19820808 JOAX-TV at 2:50](https://archive.org/download/JPCM_43_1982/JPCM_43_1982.mp4?start=170) 8s
+[19820808 JOAX-TV at 2:50](https://archive.org/download/JPCM_43_1982/JPCM_43_1982.mp4?start=170) Electro weather chicken 8s
 
-[Ninja the Violent Sorcerer at 10:35](https://archive.org/download/godfreyhoninjacollectionpart6/ninja%20violent%20sorceror.mp4?start=635) 2:56
+[Ninja the Violent Sorcerer at 10:35](https://archive.org/download/godfreyhoninjacollectionpart6/ninja%20violent%20sorceror.mp4?start=635) "Barker take it hot" 2:56
 
 [[Vortex#CHAMP]] 15s
 
@@ -165,20 +165,20 @@ Contents*
 
 Nigel Mansell racing ad (can't find complete source?) [(screenshots)](https://www.instagram.com/p/CMxn0HjB_5M/) 14s
 
-[19820808 JOAX-TV at 4:40](https://archive.org/download/JPCM_43_1982/JPCM_43_1982.mp4?start=320) (JAX, globe dancer, robo chicken news)
+[19820808 JOAX-TV at 4:40](https://archive.org/download/JPCM_43_1982/JPCM_43_1982.mp4?start=320) (JAX, globe dancer, robo chicken news) + Update eliminates globe dancer 1:09
 
-(Food) Quiz Chikyu Marukajiri ep ?? at ? (nice lamp, fades into couple hugging on a bench) 
+(Food) Quiz Chikyu Marukajiri ep ?? at ? (nice lamp, fades into couple hugging on a bench) 56s
 
-[[Vortex#MY HERT]] 46s
+[[Vortex#MY HERT]] (starts right before MY HERT) 46s
 
-[Ninja the Violent Sorcerer at 27:34](https://archive.org/download/godfreyhoninjacollectionpart6/ninja%20violent%20sorceror.mp4?start=1654) 3:19
+[Ninja the Violent Sorcerer at 27:34](https://archive.org/download/godfreyhoninjacollectionpart6/ninja%20violent%20sorceror.mp4?start=1654) Ninja hitches a ride under VW bus + Update moves this til right before BERL 3:19
 
-[[Common Sources: Jerry Harris#Vortex EMERGENCY]] 32s
+[[Common Sources: Jerry Harris#Vortex EMERGENCY]] + Update is missing this 32s
 
-[Challenge the Ninja at 19:39](https://archive.org/download/godfreyhoninjacollectionpart6/Godfrey%20Ho%20-%20Ninja%20Ultimate%20Challenge%20-%20%28FadeDVDRip%29%201986.mp4?start=1199) 36s
+[Challenge the Ninja at 19:39](https://archive.org/download/godfreyhoninjacollectionpart6/Godfrey%20Ho%20-%20Ninja%20Ultimate%20Challenge%20-%20%28FadeDVDRip%29%201986.mp4?start=1199) "Billy, take it easy" 36s
 
 (?All Japan Women's match with Announcers and Recap and samba music?) 1:26
 
-[[Common Sources: Crocodile Fury (1988)#Beaded Curtain]] 3:55
+[[Common Sources: Crocodile Fury (1988)#Beaded Curtain]] + Update is missing this 3:55
 
 [[Vortex#BERL]] 47s
