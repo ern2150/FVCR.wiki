@@ -102,7 +102,7 @@ Contents
 
 [[Common Sources: Ninja the Protector (1986)#David]] 03:33
 
-[To Hell with the Devil at 39:19] 00:29
+[To Hell with the Devil at 39:19] (guy kisses palm tree instead of girl) 00:29
 
 [[Vortex#MY HERT]] 01:26
 
