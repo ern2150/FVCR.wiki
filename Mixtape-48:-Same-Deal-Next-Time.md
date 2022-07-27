@@ -64,13 +64,13 @@ Contents
 
 [[Common Sources: Ninja the Protector (1986)#Same Deal Next Time]] TITLE DROP 00:28
 
-[Wide Show 11pm JOAX-TV 1986-07-06 at +13:49](https://archive.org/details/wideshow11pm_JOAX-TV_7-6-82?start=829) 00:16
+[Wide Show 11pm JOAX-TV 1986-07-06 at +13:49](https://archive.org/details/wideshow11pm_JOAX-TV_7-6-82?start=829) Headwrap ad 00:16
 
-[continues from previous source] 00:14
+[continues from previous source] Asahi Live Beer 00:14
 
-[continues from previous source] 00:15
+[continues from previous source] Subaru 00:15
 
-[[Vortex#MEGAFORCE]] 00:14
+[[Vortex#MEGAFORCE]] (continues from previous source) 00:14
 
 [[Common Sources: Ocean Shores#Vortex Ocean Wave]] 00:31
 
