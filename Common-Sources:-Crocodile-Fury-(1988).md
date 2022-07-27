@@ -45,3 +45,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 witch death | [Crocodile Fury at 1:25:33](https://youtu.be/z8U2VB5sX_U?t=5133)
+
+Notes
+-----
+Some sources have white greek hardsubs
