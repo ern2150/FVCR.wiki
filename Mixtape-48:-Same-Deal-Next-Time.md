@@ -62,7 +62,7 @@ Contents
 
 [Kingergarten Ninja (1994) at 51:55](https://youtu.be/IcFcg0wGXOE?t=3115) 02:14
 
-[[Common Sources: Ninja the Protector (1986)#Same Deal Next Time]] 00:28
+[[Common Sources: Ninja the Protector (1986)#Same Deal Next Time]] TITLE DROP 00:28
 
 [Wide Show 11pm JOAX-TV 1986-07-06 at +13:49](https://archive.org/details/wideshow11pm_JOAX-TV_7-6-82?start=829) 00:16
 
