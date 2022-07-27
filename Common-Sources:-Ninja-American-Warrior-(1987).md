@@ -46,8 +46,18 @@ White Ninja Black Boots defeats human and ninja guards | [Ninja American Warrior
 |-------------|--------------|--------------|-------|
 | [not-Catman and cronies aren't dummy proof](https://www.instagram.com/p/CKKxFj7BdBu) | [Ninja American Warrior at 80:45](https://youtu.be/qJw7meWUEDU?t=4845) | ? | |
 
+### Warehouse fight
+#### Ninja American Warrior 01:16:25
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+|  | [Ninja American Warrior at 1:16:25](https://youtu.be/qJw7meWUEDU?t=4585)
+
 ### Dummy Death
 #### Ninja American Warrior 01:22:15
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 (dummy grenade beanbag) | [Ninja American Warrior at 1:22:15](https://youtu.be/qJw7meWUEDU?t=4935)
+
+Notes
+-----
+Re-uses footage from [Queen Bee's Revenge](https://youtu.be/3cc4ZKdcNUg) [IMDb](https://www.imdb.com/title/tt1110269/movieconnections/?ref_=tt_trv_cnn) [HKMDb](https://hkmdb.com/db/movies/view.mhtml?id=10464&display_set=eng)
