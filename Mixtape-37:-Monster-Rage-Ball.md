@@ -10,13 +10,14 @@ date | version | duration
 -- | -- | --
 20200531 | New | ? 
 20200604 | Repeat | ?
-20200625 | Update* | 59:03
+20200625 | Update* | 59
 20200809 | " | "
-20200913 | " | "
-20201011 | " | "
-20201201 | " | "
-20210128 | " | "
-20210608 | " | "
+20200913 |  | 
+20201011 |  | 
+20201201 |  | 
+20210128 |  | 
+20210608 |  | 
+20210613 | Archive | 
 
 Contents*
 ---------
@@ -101,7 +102,7 @@ Contents*
 
 [[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]] 1:05
 
-[[Common Sources: Asimov Robots#Vortex Man in a robot suit]] 2s (may need a new anchor for this short version)
+[[Common Sources: Asimov Robots#Vortex Man in a robot suit]] 2s (starts later, robot hand puts tape in)
 
 [[Common Sources: National#Vortex THEN]] 9s
 
@@ -133,7 +134,7 @@ Contents*
 
 [JOCH-TV 19850105 at +16:35](https://archive.org/details/JPCM16?start=995) Ham robot 15s
 
-?cowboy hamburger steaky gyutiful? 29s
+?cowboy hamburger steaky gyutiful?? 29s
 
 [[Common Sources: Ultraman 80 (1980)#Car acting strangely]] 1:51
 
@@ -165,7 +166,7 @@ Contents*
 
 [[Common Sources: Ninja of the Magnificence (1988)#Why Ross]] 1:00
 
-[JOEX-TV 19800729 at +1:28](https://archive.org/details/jpcm35_1980?start=88)3s
+[JOEX-TV 19800729 at +1:28](https://archive.org/details/jpcm35_1980?start=88) Green background white logo fork and knife 3s
 
 [[Common Sources: Crocodile Fury (1988)#Sacrifice your human life]] 1:34
 
