@@ -17,7 +17,7 @@ Contents*:
 
 [[Vortex#Pagan Invasion 1]]  0:02:58
 
-[Geraldo Special: Devil Worship Exposing Satan's Underground](https://youtu.be/rKT4O0KCN1c)  0:00:55
+[Geraldo Special: Devil Worship Exposing Satan's Underground](https://youtu.be/0mytkRybjNI?t=7)  0:00:55
 
 [King Diamond interview at +0:00:27](https://youtu.be/QN-INCz83Wg?t=27)  0:00:34
 
