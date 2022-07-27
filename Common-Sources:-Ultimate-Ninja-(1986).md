@@ -12,6 +12,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [The Ultimate Ninja at 11:10](https://youtu.be/B3QnctevLPk?t=670)
 
+
+### Shit
+#### Ultimate Ninja 00:13:08
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [The Ultimate Ninja at 13:08](https://youtu.be/B3QnctevLPk?t=788)
+
 ### Bad Luck
 ### Mirror destruction
 #### Ultimate Ninja 00:16:44
