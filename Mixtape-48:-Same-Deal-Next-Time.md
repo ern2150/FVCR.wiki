@@ -176,7 +176,7 @@ Items marked above with a carat (^) are mostly missing from the updated version.
 CHAMP was moved from its position to just before Majestic Thunderbolt fencing.
 
 Some replacement sources were added to this version as well:
-* After SAMWON, instead of ads there's a Bruce Baron segent 1:05
+* After SAMWON, instead of ads there's [[Common Sources: Ultimate Ninja (1986)#shit]] 1:05
 * During Evil Cat's catacombs scene, this version cuts to the couple from a kickboxing movie (who, in another scene, talk about a woman marrying a whole country or something) 2:00
 * After the ANTHEM vortex, the final clip before BERL is of a warehouse fight instead of the spy reveal 1:06
 
