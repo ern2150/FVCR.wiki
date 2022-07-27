@@ -1,6 +1,6 @@
 Title: Put Yourself in the Universe
 
-Summary: 
+Summary: Fake Char!  Doggonnit!  More Vortex!
 
 End of Service: Superseded by MM14 "Fights the Evils with Great Power".
 
