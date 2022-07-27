@@ -46,6 +46,12 @@ MegaKidsTV 8:30 | [MegaKidsTV episode 19900715 at 0:50](https://youtu.be/W9V36X-
 |-------------|--------------|--------------|-------|
 | [VIDEWO](https://www.instagram.com/p/CKcat7dhMaT/) | [MegaKidsTV episode 19900805 at 4:13](https://youtu.be/1sySLj8MTg8?t=253) | [LINDBERG - Rush Life](https://open.spotify.com/track/2Dn1N4ZXHjrH5mVOS5EHCS?si=LfiNkhuuR7W3g4ndA6Lx5A) | 
 
+### Killer impressions
+### 19900805 8:47 00:17:41
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+|  | [MegaKidsTV episode 19900805 at 17:41](https://youtu.be/1sySLj8MTg8?t=1061)
+
 ### SEGA DARWIN
 ### After Burner
 ### Psyoblade
