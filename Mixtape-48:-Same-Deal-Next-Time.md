@@ -178,6 +178,6 @@ CHAMP was moved from its position to just before Majestic Thunderbolt fencing.
 Some replacement sources were added to this version as well:
 * After SAMWON, instead of ads there's [[Common Sources: Ultimate Ninja (1986)#shit]] 1:05
 * During Evil Cat's catacombs scene, this version cuts to [Rage of Wind at 22:39](https://youtu.be/ck1aL-wenQ4?t=1359) which stars Chan Sing, Irene Ryder, and Kurata Yasuaki (who are also in other films together) 2:00
-* After the ANTHEM vortex, the final clip before BERL is of [Queen Bee's Revenge at 1:23:33](https://youtu.be/3cc4ZKdcNUg?t=5013) instead of the spy reveal 1:06
+* After the ANTHEM vortex, the final clip before BERL is of [[Common Sources: Ninja American Warrior (1987)#Warehouse fight]] instead of the spy reveal 1:06
 
 
