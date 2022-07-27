@@ -44,7 +44,7 @@ Contents
 
 [[Vortex#FUN]] 00:17
 
-[(continues from Ninjas vs Bruce Lee)]() 01:42
+[(continues from Ninjas vs Bruce Lee)] 01:42
 
 [[Vortex#SAMWON]] 00:26
 
@@ -66,9 +66,9 @@ Contents
 
 [Wide Show 11pm JOAX-TV 1986-07-06 at +13:49](https://archive.org/details/wideshow11pm_JOAX-TV_7-6-82?start=829) 00:16
 
-[continues from previous source]() 00:14
+[continues from previous source] 00:14
 
-[continues from previous source]() 00:15
+[continues from previous source] 00:15
 
 [[Vortex#MEGAFORCE]] 00:14
 
@@ -92,17 +92,17 @@ Contents
 
 [JOCX-TV 1989-01-13 Movie end slate](https://archive.org/details/1980_CM_5_1989_1_13_80s_Japanese_commercials_Part_5_Fuji_TV_January_1989?start=707) 00:32
 
-[(continues) Julieto Game promo]() 00:12
+[(continues) Julieto Game promo] 00:12
 
-[(continues) Kuriko Funny hour]() 00:28
+[(continues) Kuriko Funny hour] 00:28
 
 [L.A. Crackdown (1988) at 1:20:05](https://archive.org/details/la.-crackdown.-1988.dvdrip?start=4805) 01:44
 
-[(continues from JOCX) Sculpture park]() 00:45
+[(continues from JOCX) Sculpture park] 00:45
 
 [[Common Sources: Ninja the Protector (1986)#David]] 03:33
 
-[To Hell with the Devil at 39:19]() 00:29
+[To Hell with the Devil at 39:19] 00:29
 
 [[Vortex#MY HERT]] 01:26
 
