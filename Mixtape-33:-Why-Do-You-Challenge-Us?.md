@@ -1,6 +1,6 @@
 Title (as of 20210214): Why Do You Challenge Us?  
 Versions: 20200503 (New), 20200505 (Repeat)[adds 9 minutes], 20200531 (Archive)  
-Other Broadcasts: 20200526, 20200630, 20200816, 20201220 (weirdly more like the "New" length here)
+Other Broadcasts: 20200526, 20200630, 20200816, 20201220 (^weirdly more like the "New" length here)
 
 Summary: Fakeout city
 
@@ -66,7 +66,7 @@ Contents:
 
 [[Vortex#AIP]] 9s
 
-[Black Flag - TV Party](https://youtu.be/a6otjCKg594?t=15) 3:30
+[Black Flag - TV Party](https://youtu.be/a6otjCKg594?t=15) ^ omits this 3:30
 
 [[Vortex#Goodtimes]] 13s
 
@@ -84,7 +84,7 @@ Contents:
 
 [[Common Sources: Thundering Ninja (1986)#Stu Jogs]] 30s
 
-[Tigamask Ring Training](https://youtu.be/21Kjw7d8rUA) 48s
+[Tigamask Ring Training](https://youtu.be/21Kjw7d8rUA) ^ omits this (also appears in other mixtapes) 48s
 
 [[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]] 40s
 
@@ -110,13 +110,17 @@ Contents:
 
 [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
 
+[[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]] 3s
+
+[[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 21s
+
 [[Common Sources: Hanuman vs 7 Ultramen (1974)#Hanuman stomps criminals]] 1:16
 
-[Masked Rider Shin at 00:30:27](https://youtu.be/uL2XWMFUFvg?t=1827) 57s
+[Masked Rider Shin at 00:30:27](https://youtu.be/uL2XWMFUFvg?t=1827) Sniper 57s
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 17s
 
-[Minutemen - King of the Hill at 00:00:25](https://youtu.be/D2BtgmawhCw?t=25) 2:34
+[Minutemen - King of the Hill at 00:00:25](https://youtu.be/D2BtgmawhCw?t=25) ^ omits this 2:34
 
 [[Common Sources: Hanuman vs 7 Ultramen (1974)#Hanuman pinball]] 2:55
 
@@ -126,39 +130,39 @@ Contents:
 
 [[Common Sources: National#Yay motorcycles]] 30s
 
-[Kamen Rider J at 00:44:41](https://youtu.be/Z2c_lSPSlPk?t=2681) 2:13
+[Kamen Rider J at 00:44:41](https://youtu.be/Z2c_lSPSlPk?t=2681) End Theme 2:13
 
-[Tentacle Face Cartoon intro](https://youtu.be/_gvhj2pJamg) 27s [music](https://youtu.be/XUzj6JQjK-8)
+[Tentacle Face Cartoon intro](https://youtu.be/_gvhj2pJamg) / [music](https://youtu.be/XUzj6JQjK-8) 27s 
 
-[Julio Iglesias concert 19850903 commercials at 00:00:48](https://archive.org/details/TBSJulioIglesiasConcertJP?start=48) (TBS write-in), [00:02:09](https://archive.org/details/TBSJulioIglesiasConcertJP?start=129) (eye polish), [00:02:39](https://archive.org/details/TBSJulioIglesiasConcertJP?start=159) (Turbo), [00:08:57](https://archive.org/details/TBSJulioIglesiasConcertJP?start=537) (Technics slate), [00:48:31](https://archive.org/details/TBSJulioIglesiasConcertJP?start=2911) (Technics Sunset), [00:54:13](https://archive.org/details/TBSJulioIglesiasConcertJP?start=3253) (sponsors) 3:08 (cumulative)
+[Julio Iglesias concert 19850903 commercials at 00:00:48](https://archive.org/details/TBSJulioIglesiasConcertJP?start=48) (TBS write-in), [00:02:09](https://archive.org/details/TBSJulioIglesiasConcertJP?start=129) (eye polish), [00:02:39](https://archive.org/details/TBSJulioIglesiasConcertJP?start=159) (Turbo), [00:08:57](https://archive.org/details/TBSJulioIglesiasConcertJP?start=537) (Technics slate), [00:48:31](https://archive.org/details/TBSJulioIglesiasConcertJP?start=2911) (Technics Sunset), [00:54:13](https://archive.org/details/TBSJulioIglesiasConcertJP?start=3253) (sponsors). cumulative: 3:08 
 
 [[Common Sources: Hanuman vs 7 Ultramen (1974)#Restore buddha statue]] 25s
 
-[[Vortex#Seaside]] (a second early) 1:05
+[[Vortex#Seaside]] (a second early) ^ skips half a beat 1:05
 
 [[Common Sources: Ninja Masters of Death (1985)#Yellow v Purple]] 2:00
 
 [[Vortex#Indy 500]] 32s
 
-[Kamen Rider ZO at 00:08:24](https://youtu.be/upcblw15yqc?t=504) 2:20
+[Kamen Rider ZO at 00:08:24](https://youtu.be/upcblw15yqc?t=504) Kidnapped 2:20
 
-[Wombat Promo](https://archive.org/details/Wombat_Promo_BTQ-7_January_1985_3) 23s
+[Wombat Promo](https://archive.org/details/Wombat_Promo_BTQ-7_January_1985_3) "Harry Bungler puts a spanner in the works at the macaroni factory" 23s
 
-Vader vs Inoki? 44s [screen](https://www.instagram.com/p/CLW9c12hrBY/) [shots](https://www.instagram.com/p/CLW9hjIhYCU/), unsure what date [this aired](http://murasakilg.blog64.fc2.com/blog-entry-1129.html)
+Vader vs Inoki? [screen](https://www.instagram.com/p/CLW9c12hrBY/) [shots](https://www.instagram.com/p/CLW9hjIhYCU/), unsure what date [this aired](http://murasakilg.blog64.fc2.com/blog-entry-1129.html) 44s 
 
 [Shougeki Gouraigan ep 7 at 00:03:27](https://www.dailymotion.com/video/x17gs9x?start=207) "Elegance" 1:25
 
-[Kamen Rider ZO at 00:11:04](https://youtu.be/upcblw15yqc?t=664) 1:29
+[Kamen Rider ZO at 00:11:04](https://youtu.be/upcblw15yqc?t=664) Parking lot battle 1:29
 
 [[Vortex#CHAMP]] 38s
 
-[Masked Rider Shin at 01:09:06](https://youtu.be/uL2XWMFUFvg?t=4146) 22s
+[Masked Rider Shin at 01:09:06](https://youtu.be/uL2XWMFUFvg?t=4146) Traffic hopper 22s
 
-[[Common Sources: Jerry Harris#Vortex EMERGENCY]] 56s
+[[Common Sources: Jerry Harris#Vortex EMERGENCY]] "Gonna see my lady..." 56s
 
 [Emergency Alert](https://youtu.be/-pY-pK0Uyac) 5s
 
-[Minutemen - This Ain't No Picnic](https://youtu.be/UDr25zjd4yM) 1:51
+[Minutemen - This Ain't No Picnic](https://youtu.be/UDr25zjd4yM) ^ omits this 1:51
 
 [[Common Sources: American Force 4 - Soldier Terminators (1988)#Sneak Up]] 3:34
 
@@ -170,6 +174,10 @@ Vader vs Inoki? 44s [screen](https://www.instagram.com/p/CLW9c12hrBY/) [shots](h
 
 [[Vortex#BERL]] INTERRUPTED 13s
 
-TITLE DROP [[Common Sources: Ninja Kill (1987)#Gordon v Stuart]] 2:05
+[[Common Sources: Ninja Kill (1987)#Gordon v Stuart]] TITLE DROP 2:05
 
 [[Vortex#BERL]] RESTARTS 32s
+
+Versions
+--------
+^The 20201220 airing of this mixtape omits the music videos (including the Tigamask ring training), and has the same length (1:00:44) as when the mixtape was New, so it might be an accidental re-airing of that version.
