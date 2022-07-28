@@ -1,5 +1,5 @@
 Title (as of 20210328): We'll Blow You Up Next  
-Versions: 20191215 (New), 20191217 (Archive), 20201122 (Update)  
+Versions: 20191215 (New), 20191217 (Archive), 20201122 (Update+)  
 Other Broadcasts: 20191217, 20200225, 20200412, 20200607
 
 Summary: CATMAN (and first? appearance of Ninja Anthem)
@@ -117,3 +117,7 @@ Contents
 [[Common Sources: Instant Rage (1989)#Ref Ninja]] 3:47
 
 [[Vortex#BERL]] 45s
+
+Versions+
+---------
+The 20201122 Update version, Length 1:10:30, has enough differences to warrant its own contents list.
