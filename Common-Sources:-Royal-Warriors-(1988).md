@@ -14,6 +14,7 @@ aka Ninja Operation 7 aka Hands of Death
 [purples plan map](https://www.instagram.com/p/CNLN9JbhEUu/) | [Royal Warriors at 24:17](https://youtu.be/QJAoIskM0RY?t=1457) |  
 
 ### Gordon v purple
+### Inchworm
 #### Royal Warriors 00:53:45
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
