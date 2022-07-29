@@ -1,6 +1,6 @@
 aka "Warriors of America 2"
 
-### Fuck you brian
+### Fuck you Brian
 #### Fatal Glory 00:07:12
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
@@ -48,6 +48,11 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [screenshots of Quarry Spin-Sit Kill](https://www.instagram.com/p/CNLLSDohN_K/) | [Fatal Glory at 1:18:25](https://youtu.be/a8rC9JFmBBg?t=4705) 
 
+### Malcolm v Brian
+#### Fatal Glory 01:20:00
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [Malcolm v Brian](https://www.instagram.com/p/CNLLiSZBWxy/) | [Fatal Glory at 1:20:00](https://youtu.be/a8rC9JFmBBg?t=4800)
 
 Notes
 -----
