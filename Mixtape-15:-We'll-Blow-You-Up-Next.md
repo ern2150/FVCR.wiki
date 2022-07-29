@@ -10,6 +10,7 @@ Version 20191217 (Archive) Length: 01:29:25.
 
 Contents
 --------
+
 [[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 22s
 
 [[Vortex#Original]] 25s
@@ -122,87 +123,87 @@ Versions+
 ---------
 The 20201122 Update version, Length 1:10:30, has enough differences to warrant its own contents list.
 
-[[Vortex#Colorbars]] 00:28
+[[Vortex#Colorbars]], [[Vortex#Countdown]], [[Vortex#Jack Ready]] 00:28
 
 [[Common Sources: Toshiba#Vortex Mary]] 01:01
 
-[[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 00:23
+[[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]]* 00:23
 
 [[Common Sources: Madballs#Vortex Lawn Ornaments]] 00:36
 
-[[Vortex#Original]] 00:25
+[[Vortex#Original]]* 00:25
 
-[[Common Sources: Hard Justice (1988)#armed gardener]] 01:39
+[[Common Sources: Hard Justice (1988)#armed gardener]]* 01:39
 
-[[Common Sources: MegaKidsTV#Vortex VIDEWO]] 00:12
+[[Common Sources: MegaKidsTV#Vortex VIDEWO]]* 00:12
 
-[(continues, videwo store)]() 00:52
+(continues, videwo store)* 00:52
 
 [Double Blast at 1:22:55](https://youtu.be/InfB40ae4RY?t=4975) 00:22
 
 [[Vortex#ZODIAC]] 00:51
 
-[[Common Sources: MegaKidsTV#Karaoke]] 01:04
+[[Common Sources: MegaKidsTV#Karaoke]]* 01:04
 
 [[Vortex#SAMWON]] 00:26
 
 [FMW Super Extreme War "ZEN" at 11:58](https://youtu.be/9KFR_cvGzWk?t=718) 00:27
 
-[[Vortex#356]] feat. Road Warriors 01:13
+[[Vortex#356]]* feat. Road Warriors 01:13
 
-[[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#Freestyle]] 04:02
+[[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#Freestyle]]* 04:02
 
-[[Vortex#Seaside]] 01:02
+[[Vortex#Seaside]]* 01:02
 
-[[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#Splash]] 00:14
+[[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#Splash]]* 00:14
 
-[[Common Sources: Crocodile Fury (1988)#Interrupting Croc]] 00:10
+[[Common Sources: Crocodile Fury (1988)#Interrupting Croc]]* 00:10
 
-[[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#Op]] 00:40
+[[Common Sources: BMX Freestyle - Hot, Rad, and Trick (1986)#Op]]* 00:40
 
-[[Common Sources: Fatal Glory (1988)#Fuck you Brian]] 00:26
+[[Common Sources: Fatal Glory (1988)#Fuck you Brian]]* 00:26
 
-[[Common Sources: MegaKidsTV#Phantasy Star III]] 00:39
+[[Common Sources: MegaKidsTV#Phantasy Star III]]* 00:39
 
-[[Common Sources: Bionic Ninja (1985)#Everyone starts fighting]] 03:32
+[[Common Sources: Bionic Ninja (1985)#Everyone starts fighting]]* 03:32
 
 [[Common-Sources:-Jerry-Harris#vortex-emergency]] 00:22
 
-[[Common Sources: Fatal Glory (1988)#Malcolm shoot him]] 00:26
+[[Common Sources: Fatal Glory (1988)#Malcolm shoot him]]* 00:26
 
 [[Common Sources: MegaKidsTV#Roof sprites]] 01:49
 
-[[Common Sources: Fatal Glory (1988)#Malcolm v Brian]] 02:26
+[[Common Sources: Fatal Glory (1988)#Malcolm v Brian]]* 02:26
 
-[[Vortex#MY HERT]] 00:47
+[[Vortex#MY HERT]]* 00:47
 
-[[Vortex#22]] 00:13
+[[Vortex#22]]* 00:13
 
-[[Common Sources: Royal Warriors (1988)#Gordon v purple]] 01:44
+[[Common Sources: Royal Warriors (1988)#Gordon v purple]]* 01:44
 
 [[Vortex#CHAMP]] 00:29
 
-[[Common Sources: Royal Warriors (1988)#Map]] 00:48
+[[Common Sources: Royal Warriors (1988)#Map]]* 00:48
 
 [[Vortex#ATLAS]] 00:19
 
-[[Common Sources: Royal Warriors (1988)#Camo Gordon meets Abbott]] 01:01
+[[Common Sources: Royal Warriors (1988)#Camo Gordon meets Abbott]]* 01:01
 
-[Pure Rock ep ? at 4:12](https://youtu.be/o77irg095bA?t=252) 04:22
+[Pure Rock ep ? at 4:12](https://youtu.be/o77irg095bA?t=252)* 04:22
 
-[[Common Sources: Royal Warriors (1988)#Gordon v Abbott]] 03:30
+[[Common Sources: Royal Warriors (1988)#Gordon v Abbott]]* 03:30
 
-[[Vortex#INDY 500]] 00:34
+[[Vortex#INDY 500]]* 00:34
 
-[[Common Sources: Fatal Glory (1988)#Mis led]] 06:13
+[[Common Sources: Fatal Glory (1988)#Mis led]]* 06:13
 
-[[Common Sources: Dengeki Sentai Changeman (1985)#Low Poly Bazookad]] 05:42
+[[Common Sources: Dengeki Sentai Changeman (1985)#Low Poly Bazookad]]* 05:42
 
-[[Common Sources: Catman in Boxer's Blow (1993)#OK Pussycat]] 05:11
+[[Common Sources: Catman in Boxer's Blow (1993)#OK Pussycat]]* 05:11
 
-[[Vortex#PROJECTOR]] 00:18
+[[Vortex#PROJECTOR]]* 00:18
 
-[[Common Sources: Hard Justice (1988)#bikes v barrel]] 02:31
+[[Common Sources: Hard Justice (1988)#bikes v barrel]]* 02:31
 
 [[Common-Sources:-Ninja-Kids-and-the-Samurai-Sword-(1986)#vortex-ye-]] 00:43
 
@@ -210,15 +211,15 @@ The 20201122 Update version, Length 1:10:30, has enough differences to warrant i
 
 [[Vortex#HONG KONG]] 00:07
 
-[[Common-Sources:-Ninja-Terminator-(1985)#vortex-harry-look]] 01:04
+[[Common-Sources:-Ninja-Terminator-(1985)#vortex-harry-look]]* 01:04
 
-[[Common-Sources:-National#vortex-then]] 00:09
+[[Common-Sources:-National#vortex-then]]* 00:09
 
 [[Common Sources: Blue Jean Monster (1991)#Vortex HURRY OPEN]] 00:06
 
-[[Common-Sources:-Ninja-Terminator-(1985)#vortex-lets-find-out]] 00:26
+[[Common-Sources:-Ninja-Terminator-(1985)#vortex-lets-find-out]]* 00:26
 
-[[Common-Sources:-National#vortex-ez-movie]] 00:29
+[[Common-Sources:-National#vortex-ez-movie]]* 00:29
 
 [[Common-Sources:-National#vortex-national-grid]] 00:06
 
@@ -226,7 +227,7 @@ The 20201122 Update version, Length 1:10:30, has enough differences to warrant i
 
 [[Common-Sources:-Orochi-(1994)#vortex-chikara]] 00:34
 
-[[Common-Sources:-Ninja-Kill-(1987)#vortex-ninja-anthem]] 00:48
+[[Common-Sources:-Ninja-Kill-(1987)#vortex-ninja-anthem]]* 00:48
 
 [[Common-Sources:-Ninja-Showdown-(1986)#vortex-ptsd]] 00:31
 
@@ -240,6 +241,6 @@ The 20201122 Update version, Length 1:10:30, has enough differences to warrant i
 
 [Wake Up to Kill 3 at 1:23:09](https://youtu.be/4WgPtO7eUjY?t=4989) 02:01
 
-[[Vortex#BERL]] 00:47
+[[Vortex#BERL]]* 00:47
 
 
