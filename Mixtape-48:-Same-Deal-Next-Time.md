@@ -1,6 +1,6 @@
 Title: Same Deal Next Time
 
-Summary: 
+Summary: Protect ya neck
 
 End of Service: Superseded by MM14 "Fights the Evils with Great Power".
 
