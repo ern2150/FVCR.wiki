@@ -129,7 +129,7 @@ Contents
 
 [Kobe Fair promo 1982?](https://youtu.be/osMq_nLYumo?t=25) [(Kobe Tilt)](https://www.instagram.com/p/CMdA15UB1sJ/)  (missing from "New") 14s
 
-[Pokka commercial] [(Pokka Mr Coffee mini scooter)](https://www.instagram.com/p/CMdA7LXhNH9/) / [Saburo Tokito 時任三郎 - BAY SIDE STREET](https://youtu.be/NuMqzrLck1w) 13s (missing from "New")
+[Pokka commercial](https://www.youtube.com/watch?v=XYf_rX2_2Po&t=179s) [(Pokka Mr Coffee mini scooter)](https://www.instagram.com/p/CMdA7LXhNH9/) / [Saburo Tokito 時任三郎 - BAY SIDE STREET](https://youtu.be/NuMqzrLck1w) 13s (missing from "New")
 
 [Job related commercials at +11:44](https://m.youtube.com/watch?v=BmFGHkUbQIM&t=704s) [(Green pages flying off the shelves)](https://www.instagram.com/p/CMdBBachuMx/) 14s (missing from "New")
 
