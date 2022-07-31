@@ -45,13 +45,13 @@ Contents
 
 [[Vortex#ARPA]] 00:20
 
-[Toshiba Sugar CD / Minako Honda - Cancel](https://youtu.be/iOVdt1qr3Bk) 00:15
+[Toshiba Sugar CD / Minako Honda - Cancel](https://youtu.be/-5ZUoQ2XyGg) 00:15
 
 [Pioneer Private CD with Akina Nakamori](https://youtu.be/Jdp0MqqxYp0) 00:15
 
 Newspaper employment ad?? [(screenshots)](https://www.instagram.com/p/CgKXEoTOXfm/) 00:14
 
-[Fujicolor Blimp / Omega Tribe - Super Chance](https://youtu.be/izS2yBq2Uzs) 00:16
+[Fujicolor Blimp / Omega Tribe - Super Chance](https://youtu.be/BtFEZllIwvY) 00:16
 
 [Miraculous Flower at 1:02:49](https://youtu.be/f6ERBgzjxxU?t=3769) 01:40
 
