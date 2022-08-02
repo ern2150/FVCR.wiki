@@ -14,6 +14,14 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Kickboxer from Hell (1990) at 42:11](https://youtu.be/YGEA7NSCij0?t=2531)
 
+
+### May the power of Lucifer fill your mind and body
+#### Kickboxer from Hell 00:47:38
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Kickboxer from Hell (1990) at 47:38](https://youtu.be/YGEA7NSCij0?t=2858)
+
+
 ### YOU STILL LOST
 #### Kickboxer from Hell 01:27:25
 Screenshot | Video Source | Music Source(s) | Notes
