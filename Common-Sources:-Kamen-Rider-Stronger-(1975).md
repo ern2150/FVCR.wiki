@@ -21,3 +21,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Kamen Rider Stronger Ep 31 at 7:50](https://archive.org/details/01KamenRiderStronger31/01+-+Kamen+Rider+Stronger+31.mp4?start=470) | | 
+
+### Gloves off
+#### Kamen Rider Stronger Ep 31 00:19:40
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Kamen Rider Stronger Ep 31 at 19:40](https://archive.org/details/01KamenRiderStronger31/01+-+Kamen+Rider+Stronger+31.mp4?start=1180)
