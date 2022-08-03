@@ -1,5 +1,5 @@
 Title (as of 20210221): ...and I'll Revenge Their Deaths  
-Versions: 20191208 (New), 20191210 (Archive), 20200324 (Repeat), 20200915 (^Update)  
+Versions: 20191208 (New), 20191210 (Archive), 20200324 (Repeat), 20200915 (^Update length 1:09:51)
 Other Broadcasts: 2020428, 20200707
 
 Summary: it means omerta, it means rewengae
@@ -10,7 +10,7 @@ Version 20191210 (Archive) Length: 01:24:35.
 
 Contents
 --------
-[[Mixtape 10: Everything at Once (End of 2019)#Opening]] thru IFD, (^Update has Jack Ready, Mary before this, Lawn Ornaments before Original) 2:00
+[[Mixtape 10: Everything at Once (End of 2019)#Opening]] thru IFD, (^Update has Jack Ready and Mary before this, Lawn Ornaments before Original) 2:00
 
 [Video International logo](https://youtu.be/ZK_KPKHtbXg)  ([screenshot](https://www.instagram.com/p/CLxWdaZBTw_/)) 20s
 
@@ -31,7 +31,7 @@ Contents
 
 [[Common Sources: American Commando 2 - Hunting Express (1988)#Overlook Ambush]] 1:22
 
-[Adelic Penguins](https://www.youtube.com/watch?v=BGvU5lv_VF0) ([screenshot](https://www.instagram.com/p/CL0Qcxkhicv/)) 6:00 (!) 
+[Adelic Penguins](https://www.youtube.com/watch?v=BGvU5lv_VF0) ([screenshot](https://www.instagram.com/p/CL0Qcxkhicv/)) (^Update omits this) 6:00
 
 [[Common Sources: American Force 4 - Soldier Terminators (1988)#No Vacation]], [[Common Sources: American Force 4 - Soldier Terminators (1988)#Warble]] 1:42
 
@@ -47,7 +47,7 @@ Mystery Mountain Credits ([screenshots](https://www.instagram.com/p/CL0RbrRhXvo/
 
 [[Vortex#Hanabi]] (Pre-aside in the twilight) 1:04 
 
-[[Common Sources: American Force 2 - Untouchable Glory (1988)#Boat party]] 6:00 (!)
+[[Common Sources: American Force 2 - Untouchable Glory (1988)#Boat party]] 6:00
 
 [[Common Sources: Crocodile Fury (1988)#Croc Wrasslin]] 1:33
 
