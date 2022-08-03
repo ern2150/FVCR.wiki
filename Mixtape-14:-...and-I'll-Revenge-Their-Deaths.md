@@ -65,7 +65,7 @@ Mystery Mountain Credits ([screenshots](https://www.instagram.com/p/CL0RbrRhXvo/
 
 [[Vortex#Bamboo]] 13s
 
-[[Common Sources: Born a Ninja (1988)#Boing]] 10:40 (!!)
+[[Common Sources: Born a Ninja (1988)#Boing]] (^has a weird sub-second blip of this before skipping it entirely) 10:40
 
 [JOCX-TV 198303xx at 0:34](https://archive.org/details/1980_CM_2_80s_Japanese_Commercials_part_2_Fuji_TV_March_1983?start=34) Mazda, Harmagedon, Full House [(screen](https://www.instagram.com/p/CL0ZmC3h_he/)[shots)](https://www.instagram.com/p/CL0Z1fthPwK/) 2:59
 
