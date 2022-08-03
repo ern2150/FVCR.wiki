@@ -1,5 +1,5 @@
 Title (as of 20210221): ...and I'll Revenge Their Deaths  
-Versions: 20191208 (New), 20191210 (Archive), 20200324 (Repeat), 20200915 (Update)  
+Versions: 20191208 (New), 20191210 (Archive), 20200324 (Repeat), 20200915 (^Update)  
 Other Broadcasts: 2020428, 20200707
 
 Summary: it means omerta, it means rewengae
@@ -10,7 +10,7 @@ Version 20191210 (Archive) Length: 01:24:35.
 
 Contents
 --------
-[[Mixtape 10: Everything at Once (End of 2019)#Opening]] thru IFD, 2:00
+[[Mixtape 10: Everything at Once (End of 2019)#Opening]] thru IFD, (^Update has Jack Ready, Mary before this, Lawn Ornaments before Original) 2:00
 
 [Video International logo](https://youtu.be/ZK_KPKHtbXg)  ([screenshot](https://www.instagram.com/p/CLxWdaZBTw_/)) 20s
 
