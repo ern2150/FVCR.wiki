@@ -1,6 +1,6 @@
 Title: Despise the Dark (Halloween 2020 Volume 2)
 
-Summary: 
+Summary: I must have ... a successor!
 
 End of Service: Superseded by 74 "Reached the End of Your Earthly Time (Halloween 2021 Volume 2)".
 
