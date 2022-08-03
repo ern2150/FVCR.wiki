@@ -67,7 +67,7 @@ Mystery Mountain Credits ([screenshots](https://www.instagram.com/p/CL0RbrRhXvo/
 
 [[Common Sources: Born a Ninja (1988)#Boing]] (^has a weird sub-second blip of this before skipping it entirely) 10:40
 
-[JOCX-TV 198303xx at 0:34](https://archive.org/details/1980_CM_2_80s_Japanese_Commercials_part_2_Fuji_TV_March_1983?start=34) Mazda, Harmagedon, Full House [(screen](https://www.instagram.com/p/CL0ZmC3h_he/)[shots)](https://www.instagram.com/p/CL0Z1fthPwK/) 2:59
+[JOCX-TV 198303xx at 0:34](https://archive.org/details/1980_CM_2_80s_Japanese_Commercials_part_2_Fuji_TV_March_1983?start=34) including Mazda, Harmagedon, Boot Head Canon, Full House [(screen](https://www.instagram.com/p/CL0ZmC3h_he/)[shots)](https://www.instagram.com/p/CL0Z1fthPwK/) (^starts a second in) 2:59
 
 [[Common Sources: Cobra against Ninja (1987)#Alfred Pears]] 2:30 
 
