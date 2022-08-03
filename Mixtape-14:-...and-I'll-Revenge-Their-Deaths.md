@@ -69,7 +69,7 @@ Mystery Mountain Credits ([screenshots](https://www.instagram.com/p/CL0RbrRhXvo/
 
 [JOCX-TV 198303xx at 0:34](https://archive.org/details/1980_CM_2_80s_Japanese_Commercials_part_2_Fuji_TV_March_1983?start=34) including Mazda, Harmagedon, Boot Head Canon, Full House [(screen](https://www.instagram.com/p/CL0ZmC3h_he/)[shots)](https://www.instagram.com/p/CL0Z1fthPwK/) (^starts a second in) 2:59
 
-[[Common Sources: Cobra against Ninja (1987)#Alfred Pears]] 2:30 
+[[Common Sources: Cobra against Ninja (1987)#Alfred Pears]] (continues longer than usual through titles) 2:30 
 
 [[Vortex#CHAMP]] 27s
 
@@ -77,7 +77,7 @@ Mystery Mountain Credits ([screenshots](https://www.instagram.com/p/CL0RbrRhXvo/
 
 [[Vortex#INDY 500]] 34s
 
-[[Common Sources: Cobra against Ninja (1987)#and Ill Revenge Their Deaths]] 3:58 (TITLE DROP)
+[[Common Sources: Cobra against Ninja (1987)#and Ill Revenge Their Deaths]] (TITLE DROP) 3:58 
 
 [[Common Sources: American Force 4 - Soldier Terminators (1988)#MORE WARBLE]] 26s
 
