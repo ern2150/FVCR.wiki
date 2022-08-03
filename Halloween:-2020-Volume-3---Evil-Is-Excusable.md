@@ -1,4 +1,8 @@
-Summary: 
+Title: Halloween 2020 Volume 3: Evil Is Excusable
+
+Summary: WARNING
+
+End of Service: Superseded by "Halloween 2021 Volume 3: Devil Mountain".
 
 Broadcasts:   
 
