@@ -51,7 +51,7 @@ Mystery Mountain Credits ([screenshots](https://www.instagram.com/p/CL0RbrRhXvo/
 
 [[Common Sources: Crocodile Fury (1988)#Croc Wrasslin]] 1:33
 
-[[Common Sources: Dr. Slump Arale-Chan (1981)#Miki House Slate]], [[Common Sources: Dr. Slump Arale-Chan (1981)#Smoke Break]], [[Common Sources: Dr. Slump Arale-Chan (1981)#Milo]], [[Common Sources: Dr. Slump Arale-Chan (1981)#Wrestler Attacks Slump]], [[Common Sources: Dr. Slump Arale-Chan (1981)#Ra men]], [[Common Sources: Dr. Slump Arale-Chan (1981)#Crack the World]] 6:35 (cumulative)
+[[Common Sources: Dr. Slump Arale-Chan (1981)#Miki House Slate]] (including ramen ad), [[Common Sources: Dr. Slump Arale-Chan (1981)#Smoke Break]], [[Common Sources: Dr. Slump Arale-Chan (1981)#Milo]], [[Common Sources: Dr. Slump Arale-Chan (1981)#Wrestler Attacks Slump]], [[Common Sources: Dr. Slump Arale-Chan (1981)#Ra men]] (including Hello Miki House and canned juice), [[Common Sources: Dr. Slump Arale-Chan (1981)#Crack the World]] cumulatively 6:35 
 
 [[Common Sources: American Force 4 - Soldier Terminators (1988)#Foolish Mistake]] 5:52
 
