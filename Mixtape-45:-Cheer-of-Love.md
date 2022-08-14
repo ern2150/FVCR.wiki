@@ -62,7 +62,7 @@ Contents
 
 [[Common Sources: Ocean Shores#Vortex Ocean Wave]] 00:31
 
-[Gorilla 8 Opening](https://www.youtube.com/watch?v=lt4nypJ7WYg) 01:43
+[Gorilla 8 Opening](https://youtu.be/umctWSKaL_s) 01:43
 
 [[Vortex#BHANU]] 00:18
 
