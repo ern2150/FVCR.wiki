@@ -36,7 +36,7 @@ Contents*
 
 [Shorinji Kempo / Killing Machine at 5:57](https://www.dailymotion.com/video/x2110my?start=357) 01:01
 
-[7 Lucky Ninja Kids credits](https://youtu.be/MYXNpYexk1A) 00:09
+[7 Lucky Ninja Kids credits](https://youtu.be/MYXNpYexk1A) (* is shorter than +) 02:34
  
 [[Vortex#ZODIAC]] 00:51
 
@@ -64,7 +64,7 @@ Contents*
 
 [[Common-Sources:-Jerry-Harris#vortex-emergency]] 00:22
 
-[[Common Sources: Ninja Warriors (1985)#Doctor Andrew speaking]] 00:13
+[[Common Sources: Ninja Warriors (1985)#Doctor Andrew speaking]] 02:29
  
 [[Vortex#OLYMPIC]] 00:11
 
@@ -126,7 +126,7 @@ Contents*
 
 [[Common-Sources:-National#vortex-then]] 00:09
 
-[[Common Sources: Blue Jean Monster (1991)#Vortex HURRY OPEN]] 00:06
+[[Common Sources: Blue Jean Monster (1991)#Vortex HURRY OPEN]] 00:08
 
 [[Common-Sources:-Ninja-Terminator-(1985)#vortex-lets-find-out]] 00:26
 
