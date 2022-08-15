@@ -36,8 +36,8 @@ Contents*
 
 [Shorinji Kempo / Killing Machine at 5:57](https://www.dailymotion.com/video/x2110my?start=357) 01:01
 
-[7 Lucky Ninja Kids credits](https://youtu.be/MYXNpYexk1A) (* is shorter than +) 02:34
- 
+[7 Lucky Ninja Kids credits](https://youtu.be/MYXNpYexk1A) (+ is a few seconds longer) 02:34
+
 [[Vortex#ZODIAC]] 00:51
 
 [Kung Fu Means Fists… at 11s](https://youtu.be/tHj9MqVqTac?t=11) 01:33
