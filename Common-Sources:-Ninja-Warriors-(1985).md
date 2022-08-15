@@ -11,6 +11,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ninja Warriors (1985) at 12:27](https://youtu.be/Sr4QHGPQ178?t=747) | | 
 
+### Doctor Andrew speaking
+#### Ninja Warriors 00:17:10
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja Warriors (1985) at 17:10](https://youtu.be/Sr4QHGPQ178?t=1030) | | 
+
 ### Sunrise
 #### Ninja Warriors 00:19:44
 Screenshot | Video Source | Music Source(s) | Notes
