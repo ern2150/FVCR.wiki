@@ -36,6 +36,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ninja Warriors (1985) at 35:57](https://youtu.be/Sr4QHGPQ178?t=2157)
 
+### Bridge
+### Disappearing woman
+#### Ninja Warriors 00:42:33
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja Warriors (1985) at 42:33](https://youtu.be/Sr4QHGPQ178?t=2553)
+
 ### Sword Swallowing Backwards
 ### Ninja Roadblock
 #### Ninja Warriors 00:56:27
