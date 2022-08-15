@@ -7,6 +7,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Ninja Knight Brothers of Blood 1988 credits](https://archive.org/details/godfreyhoninjacollectionpart7/Official+Exterminator+Kill+for+Love.mp4) | Dandy Cologne!
 
+### Fence Mourning
+#### Brothers of Blood 00:10:01
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Ninja Knight Brothers of Blood 1988 at 10:01](https://archive.org/details/godfreyhoninjacollectionpart7/Official+Exterminator+Kill+for+Love.mp4?start=601)
+
 ### Bullets for Blake
 #### Brothers of Blood 01:19:37
 Screenshot | Video Source | Music Source(s) | Notes
