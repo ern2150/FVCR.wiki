@@ -22,7 +22,7 @@ date | version | duration
 Contents*
 --------
 
-[[Vortex#Colorbars]] 00:28
+[[Vortex#Colorbars]], [[Vortex#Countdown]], [[Vortex#Jack Ready]] 00:28
 
 [[Common Sources: Toshiba#Vortex Mary]] 01:01
 
