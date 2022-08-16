@@ -1,8 +1,8 @@
 Title: The Awesome Power(s) of Destruction You Possess
 
-Summary: 
+Summary: Dragons and Bikers and Chiba oh my!
 
-End of Service: 
+End of Service: Not officially absorbed by a megamix, last seen in late 2021.
 
 Broadcasts
 ----------
