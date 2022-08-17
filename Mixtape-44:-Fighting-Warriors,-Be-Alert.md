@@ -46,7 +46,7 @@ Contents:
 
 [Saga of the Phoenix at 3:56](https://archive.org/details/saga.of.the.-phoenix.-1990.-chinese.-720p.-blu-ray.-h-264.-aac-vxt?t=236) 03:34
 
-[Super Class Production logo](https://www.youtube.com/watch?v=FPFLLOZZg1I) 00:09
+[Super Class Production logo](https://www.youtube.com/watch?v=wjVKHJmjb_U&t=442s) 00:09
 
 [Saga of the Phoenix at 7:36](https://archive.org/details/saga.of.the.-phoenix.-1990.-chinese.-720p.-blu-ray.-h-264.-aac-vxt?t=456) 01:01
 
