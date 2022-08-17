@@ -43,7 +43,7 @@ Contents*
 
 [[Common Sources: Kickboxer from Hell (1990)#May the power of Lucifer]] 00:29
 
-[Night Warriors: Darkstalkers' Revenge ep 3 0:24:35](https://youtu.be/POPBU2Lhqqc?t=1475) 00:22
+[Night Warriors: Darkstalkers' Revenge ep 3 0:24:35](https://youtu.be/ySqwJT2Fv4Y?t=1475) 00:22
 
 [[Common Sources: Kamen Rider Stronger (1975)#Optimist]] 00:11
 
