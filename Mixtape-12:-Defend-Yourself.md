@@ -120,7 +120,7 @@ Contents:
  
 [[Vortex#PROJECTOR]] 16s
 
-[Ninja Checkmate opener](https://youtu.be/JA4DIgY3pFg) [(screenshots)](https://www.instagram.com/p/CK7rumBBOdt/) 30s
+[Ninja Checkmate opener](https://youtu.be/qUxBLG2CTJI) [(screenshots)](https://www.instagram.com/p/CK7rumBBOdt/) 30s
 
 [[Common Sources: Silver Dragon Ninja (1986)#THIS IS ONLY A PHYSICAL DEATH]] 4:33
 
