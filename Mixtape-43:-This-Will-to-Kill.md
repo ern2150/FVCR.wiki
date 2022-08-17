@@ -50,7 +50,7 @@ Contents
 
 [[Vortex#ARPA]] 20s
 
-[Night Warriors: Darkstalkers' Revenge ep 3 0:01:48](https://youtu.be/POPBU2Lhqqc?t=108) 00:38
+[Night Warriors: Darkstalkers' Revenge ep 3 0:01:48](https://youtu.be/ySqwJT2Fv4Y?t=108) TITLE DROP 00:38
 
 [[Common-Sources:-Ninja-Warriors-(1985)#sunrise]] 02:01
 
