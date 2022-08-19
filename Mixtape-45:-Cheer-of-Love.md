@@ -40,7 +40,7 @@ Contents
 
 [[Vortex#Samwon]] 00:25
 
-[Angry Ranger at 53:11](https://archive.org/details/angry-ranger-1991-johnny-wang-lung-wei?start=3191) 01:10
+[[Common Sources: Angry Ranger (1991)#Moto Makeout]] 01:10
 
 [[Vortex#ARPA]] 00:20
 
@@ -88,7 +88,7 @@ Contents
 
 [Hangman 2 Opening](https://youtu.be/pyJcTarnS8Q) 00:30
 
-[Angry Ranger at 28:22](https://archive.org/details/angry-ranger-1991-johnny-wang-lung-wei?start=1702) 01:01
+[[Common Sources: Angry Ranger (1991)#OH MY CAR]] 01:01
 
 [[Common-Sources:-Jerry-Harris#vortex-emergency]] 00:21
 
