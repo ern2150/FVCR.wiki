@@ -26,3 +26,11 @@
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 | | [Angry Ranger at 53:11](https://archive.org/details/angry-ranger-1991-johnny-wang-lung-wei?start=3191)
+
+### Fight in Apartment
+### with many combatants
+### glass blinds
+#### Angry Ranger 01:02:53
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Angry Ranger at 1:02:53](https://archive.org/details/angry-ranger-1991-johnny-wang-lung-wei?start=3773)
