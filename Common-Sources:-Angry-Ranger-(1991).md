@@ -4,3 +4,11 @@
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 | | [Angry Ranger credits](https://archive.org/details/angry-ranger-1991-johnny-wang-lung-wei) 
+
+
+### Party
+### Flashlight visor
+#### Angry Ranger 00:10:11
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Angry Ranger at 10:11](https://archive.org/details/angry-ranger-1991-johnny-wang-lung-wei?start=611)
