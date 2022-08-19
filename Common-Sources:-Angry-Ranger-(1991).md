@@ -12,3 +12,9 @@
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 | | [Angry Ranger at 10:11](https://archive.org/details/angry-ranger-1991-johnny-wang-lung-wei?start=611)
+
+### Moto Makeout
+#### Angry Ranger 00:53:11
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Angry Ranger at 53:11](https://archive.org/details/angry-ranger-1991-johnny-wang-lung-wei?start=3191)
