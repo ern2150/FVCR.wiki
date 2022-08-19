@@ -34,7 +34,7 @@ Contents:
 
 [[Vortex#Samwon]] 00:24
 
-[Angry Ranger Credits](https://archive.org/details/angry-ranger-1991-johnny-wang-lung-wei) 01:24
+[[Common Sources: Angry Ranger (1991)#Titles]] 01:24
 
 [[Vortex#Always Good]] 00:18
 
@@ -56,7 +56,7 @@ Contents:
 
 [[Vortex#Olympic]] 00:10
 
-[Angry Ranger at 10:11](https://archive.org/details/angry-ranger-1991-johnny-wang-lung-wei?start=611) 03:59
+[[Common Sources: Angry Ranger (1991)#Party]] 03:59
 
 [[Vortex#Goodtimes]] 00:12
 
