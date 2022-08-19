@@ -32,11 +32,11 @@ Contents
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 00:11
 
-[Rumor Detectives 1 Opening](https://www.youtube.com/watch?v=pucl5J7uHm8) 00:55
+[Rumored Detectives Tommy and Matsu 1 Opening](https://www.dailymotion.com/video/x5jeilr) 噂の刑事トミーとマツ 00:55
 
 [[Vortex#Zodiac]] 00:48
 
-[Rumor Detectives 1 Ending](https://youtu.be/pucl5J7uHm8?t=54) 01:45
+[Rumored Detectives Tommy and Matsu 1 Ending](https://www.dailymotion.com/video/x5jeilr?t=54) 01:45
 
 [[Vortex#Samwon]] 00:25
 
@@ -92,7 +92,7 @@ Contents
 
 [[Common-Sources:-Jerry-Harris#vortex-emergency]] 00:21
 
-Telephone freakout ??[screenshots](https://www.instagram.com/p/Cf7V5QVvcSj/) 01:10
+[Telephone freakout](https://www.instagram.com/p/Cf7V5QVvcSj/) from [Rumored Detectives Tommy and Matsu](https://twitter.com/tHgInDiMdNuOr/status/1207271602036985856) 01:10
 
 [Hangman 4 Opening](https://www.youtube.com/watch?v=N6qCtTYMsZQ) 00:45
 
