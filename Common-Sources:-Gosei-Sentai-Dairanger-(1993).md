@@ -9,3 +9,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|-
 |  | [Dairanger ep 29 at 1:40](https://archive.org/download/supersentaijw17/Gosei%20Sentai%20Dairanger%2029.ia.mp4?start=100)
+
+### Mother calls Kou
+### Dairanger ep 29 00:06:31
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|-
+|  | [Dairanger ep 29 at 6:31](https://archive.org/download/supersentaijw17/Gosei%20Sentai%20Dairanger%2029.ia.mp4?start=391)
