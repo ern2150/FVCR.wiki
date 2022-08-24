@@ -35,3 +35,9 @@
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 |  | [Hanuman and the 7 Ultra-Brothers at 01:27:12](https://youtu.be/ujP7DICUu20?t=5232)
+
+### Hugs with Ultramen
+#### Hanuman vs 7 Ultramen 01:36:18
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+|  | [Hanuman and the 7 Ultra-Brothers at 01:36:18](https://youtu.be/ujP7DICUu20?t=5778)
