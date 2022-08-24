@@ -81,7 +81,7 @@ Contents*
 
 [[Common Sources: Gosei Sentai Dairanger (1993)#Mother calls Kou]] 00:42
 
-Spence and Brenda discuss love and sandcastles?? [(screenshots)](https://www.instagram.com/p/ChpsoM0Om1V/) 03:04
+Spence and Brenda discuss love and sandcastles?? [(screenshots)](https://www.instagram.com/p/ChpsoM0Om1V/) TITLE DROP 03:04
 
 [[Vortex#Seaside]] 01:02
 
