@@ -119,7 +119,7 @@ Contents*
 
 [[Common Sources: Marshall Sylver#Live Forever]] 17s
 
-[Invincible Space Streaker 1977 at 1:04:15](https://youtu.be/WkRNfQ0sje4?t=3855) 29s Polar? Bear goes boom
+[[Common Sources: Invincible Space Streaker (1977)#Polar bear goes boom]] 29s 
 
 [[Vortex#BERL]] 46s
 
