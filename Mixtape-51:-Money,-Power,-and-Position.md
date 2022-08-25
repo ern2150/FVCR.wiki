@@ -57,7 +57,7 @@ Contents*
 
 [[Common Sources: Ocean Shores#Vortex Ocean Wave]] 00:31
 
-[Invincible Space Streaker 1:03:58](https://youtu.be/WkRNfQ0sje4?t=3838) 01:35
+[[Common Sources: Invincible Space Streaker (1977)#Suddenly ninjas]] 01:35
 
 [[Vortex#ARPA]] 00:20
 
