@@ -65,7 +65,7 @@ Contents*
 
 [[Common Sources: Golden Harvest#Small G Harvest]] 00:26
 
-[Monkey War at 1:30:44](https://youtu.be/W-aB2lrq76c?t=5444) 02:38
+[Monkey Wars at 1:30:44](https://youtu.be/W-aB2lrq76c?t=5444) 02:38
 
 [Chang Hong film and video at 25s](https://youtu.be/aSR8E1GyCRg?t=25) 00:15
 
@@ -127,7 +127,7 @@ Spence and Brenda discuss love and sandcastles?? [(screenshots)](https://www.ins
 
 [[Common-Sources:-Ninja-Kids-and-the-Samurai-Sword-(1986)#vortex-ye-]] 00:43
 
-[Monkey War at 17:00](https://youtu.be/W-aB2lrq76c?t=1020) 01:39
+[Monkey Wars at 17:00](https://youtu.be/W-aB2lrq76c?t=1020) 01:39
 
 [[Common-Sources:-Ninja-Terminator-(1985)#vortex-2yl8rhk]] 00:02
 
