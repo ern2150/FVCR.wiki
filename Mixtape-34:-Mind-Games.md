@@ -127,7 +127,7 @@ Contents
 
 [[Vortex#OH]] 2s
 
-[Kobe Fair promo 1982?](https://youtu.be/osMq_nLYumo?t=25) [(Kobe Tilt)](https://www.instagram.com/p/CMdA15UB1sJ/)  (missing from "New") 14s
+[AJPW 19850323 incl Kobe Fair promo at 2:04](https://youtu.be/zpCeLX3dkRs?t=124) [(Kobe Tilt)](https://www.instagram.com/p/CMdA15UB1sJ/)  (missing from "New") 14s
 
 [Pokka commercial](https://www.youtube.com/watch?v=XYf_rX2_2Po&t=179s) [(Pokka Mr Coffee mini scooter)](https://www.instagram.com/p/CMdA7LXhNH9/) / [Saburo Tokito 時任三郎 - BAY SIDE STREET](https://youtu.be/NuMqzrLck1w) 13s (missing from "New")
 
