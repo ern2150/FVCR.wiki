@@ -133,7 +133,7 @@ Contents
 
 [Job related commercials at +11:44](https://m.youtube.com/watch?v=BmFGHkUbQIM&t=704s) [(Green pages flying off the shelves)](https://www.instagram.com/p/CMdBBachuMx/) 14s (missing from "New")
 
-Glamorous Street Water [(screenshots)](https://www.instagram.com/p/CMdBG7uBmWi/) 13s (missing from "New")
+[AJPW 19850406 incl Glamorous Street Water](https://youtu.be/qdew83iVTwY?t=1139) [(screenshots)](https://www.instagram.com/p/CMdBG7uBmWi/) 13s (missing from "New")
 
 (Job related commercials skips back to 7:00) [(QJIN Rentals)](https://www.instagram.com/p/CMdBLjchTpE/) 14s (missing from "New")
 
