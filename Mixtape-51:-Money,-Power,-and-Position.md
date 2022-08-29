@@ -69,7 +69,7 @@ Contents*
 
 [Chang Hong film and video at 25s](https://youtu.be/aSR8E1GyCRg?t=25) 00:15
 
-[Survival of a Dragon at 6:52](https://youtu.be/oYHryZObkbk?t=412) 03:16
+[[Common Sources: Survival of a Dragon (1978)#Lady falls into vortex]] 03:16
 
 [[Vortex#ATLAS]] 00:19
 
