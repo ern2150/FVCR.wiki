@@ -20,4 +20,8 @@ Screenshot | Video Source | Music Source(s) | Notes
 
 Notes
 -----
-* "That girl is dancing inside!" That Girl is "Wang Mengli" / 王孟麗, and she's (dancing and) singing ["Yellow Rose" / 黃色的玫瑰](https://youtu.be/byEeab_zDfU).  Here's a performance where the same lyrics that are on-screen in the movie appear: https://youtu.be/4dO6msJd1Us .  Still searching for the exact video source of the clip on the tv...
+* "That girl is dancing inside!"* 
+  - The music being dubbed on top is different than the original, but the video for it kinda matches what's on-screen: https://www.youtube.com/watch?v=dczuCPfMoYE
+  - That Girl is "Wang Mengli" / 王孟麗, and she's (dancing and) singing ["Yellow Rose" / 黃色的玫瑰](https://youtu.be/byEeab_zDfU).  
+  - Here's a performance where the same lyrics that are on-screen in the movie appear: https://youtu.be/4dO6msJd1Us . 
+  - Still searching for the exact video source of the clip on the tv (with pillars)...
