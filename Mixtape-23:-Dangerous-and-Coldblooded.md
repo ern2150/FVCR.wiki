@@ -94,7 +94,7 @@ Contents*
 
 [[Common Sources: American Commando 2 - Hunting Express (1988)#Deer park]] 1:05
 
-[Survival of a Dragon at 1:21:13](https://youtu.be/oYHryZObkbk?t=4873) ("Smeerlap" subtitles, Master Cheng and Robert Pau) [(screenshots)](https://www.instagram.com/p/CaHv4xiLyp2/) 5:30
+[Survival of a Dragon at 1:21:13](https://youtu.be/oYHryZObkbk?t=4873) ("Smeerlap" subtitles on original VHS) [(screenshots)](https://www.instagram.com/p/CaHv4xiLyp2/) 5:30
 
 [[Common Sources: Thundering Ninja (1986)#Bees Knees]] 2:02
 
