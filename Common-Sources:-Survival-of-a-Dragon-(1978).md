@@ -1,3 +1,9 @@
+### Lady falls into vortex
+#### Survival of a Dragon 00:06:52
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Survival of a Dragon at 6:52](https://youtu.be/oYHryZObkbk?t=412)
+
 ### VORTEX Dancing Inside
 #### Survival of a Dragon 00:43:24
 Screenshot | Video Source | Music Source(s) | Notes
