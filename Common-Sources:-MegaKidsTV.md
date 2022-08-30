@@ -62,3 +62,8 @@ MegaKidsTV 8:30 | [MegaKidsTV episode 19900715 at 0:50](https://youtu.be/W9V36X-
 |-------------|--------------|--------------|-------|
 MegaKidsTV 8:50 | [MegaKidsTV episode 19900805 at 20:34](https://youtu.be/1sySLj8MTg8?t=1234)
 
+### Champ of Colvmns
+### 19900909 8:53 00:21:35
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+SEGA SST | [MegaKidsTV episode 19900909 at 21:35](https://youtu.be/unwYAJ3kEok?t=1295)
