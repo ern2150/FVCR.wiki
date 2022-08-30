@@ -4,6 +4,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Survival of a Dragon at 6:52](https://youtu.be/oYHryZObkbk?t=412)
 
+### LARP Lurk
+#### Survival of a Dragon 00:14:44
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Survival of a Dragon at 14:44](https://youtu.be/oYHryZObkbk?t=884) | "Wow, you guys act really well"
+
 ### VORTEX Dancing Inside
 #### Survival of a Dragon 00:43:24
 Screenshot | Video Source | Music Source(s) | Notes
