@@ -1,3 +1,9 @@
+### Grenade self-own
+#### Invincible Space Streaker 00:27:57
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Invincible Space Streaker 27:57](https://youtu.be/WkRNfQ0sje4?t=1677)
+
 ### Cycle chase
 #### Invincible Space Streaker 00:35:51
 Screenshot | Video Source | Music Source(s) | Notes
