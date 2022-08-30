@@ -22,3 +22,8 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Nature Full](https://www.instagram.com/p/CL7KLRCBeRw/) | [Super Power at 44:14](https://youtu.be/zxqrSmkKkUk?t=2654) | [Ten Commandments Theme](https://youtu.be/1lPCFW-LNMQ) 
 
+### Bush kick
+#### Super Power 01:23:12
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Super Power at 1:23:12](https://youtu.be/zxqrSmkKkUk?t=4992)
