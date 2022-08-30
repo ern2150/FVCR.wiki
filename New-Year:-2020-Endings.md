@@ -1,14 +1,18 @@
-End of 2020
+Title: End of 2020 VHS Mixtape
+
+Summary: Compilation of many of the mixtape endings throughout 2020.  Begins with the Anthem, but this time from the beginning of its movie "Ninja Kill" (instead of the countdown), ends with BERL, doesn't have a Title Drop moment.
+
+End of Service: Not formally absorbed by a Megamix, but surprisingly repeated several times before quietly retiring.
 
 Broadcasts
 ----------
 
 Date | Version | Length (min)
 --|--|--
-12/31/2020 | New* | 76
-1/3/2021 | Repeat | 78
-1/16/2021 | Archive | 76
-5/2/2021 | Repeat | 77
+12/31/2020 | New* | 77
+1/3/2021 | Repeat | "
+1/16/2021 | Archive 
+5/2/2021 | Repeat 
 
 Contents*
 --------
