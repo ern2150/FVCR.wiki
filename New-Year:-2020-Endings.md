@@ -27,7 +27,7 @@ Contents*
 
 [[Vortex#IFD]] 10s
 
-[Pink Force Commando at 45:54](https://youtu.be/YqJs9yAlVxk?t=2752) 8s (BANG)
+[Pink Force Commando at 45:54](https://youtu.be/YqJs9yAlVxk?t=2752) (BANG) 8s 
 
 [[Common Sources: Power of Ninjitsu (1988)#Mustard vs Oreo]] 43s
 
@@ -35,7 +35,7 @@ Contents*
  
 [[Common Sources: Majestic Thunderbolt (1984)#Skull and crossbones]] 3:25
 
-[Fatal Fury at 0:00:27](https://youtu.be/cyGJ5_janc0?t=27) 55s "WOW"
+[Fatal Fury at 0:00:27](https://youtu.be/cyGJ5_janc0?t=27) "WOW" 55s 
 
 [[Vortex#SEASIDE]] 29s
 
@@ -71,13 +71,13 @@ Contents*
 
 [[Common Sources: Crocodile Fury (1988)#Witch death]] 1:18
 
-[[Common Sources: Ultraman 80 (1980)#Ball monster]] 29s Ball Drop
+[[Common Sources: Ultraman 80 (1980)#Ball monster]] Ball Drop 29s 
 
-[[Vortex#BERL]] 12s Interrupted once
+[[Vortex#BERL]] Interrupted once 12s 
 
 [[Common Sources: Ultraman 80 (1980)#Lone ball]] 7s
 
-[[Vortex#BERL]] 9s Interrupted twice
+[[Vortex#BERL]] Interrupted twice 9s 
 
 [[Common Sources: Ultraman 80 (1980)#Space ball]] 23s
 
@@ -99,7 +99,7 @@ Contents*
 
 [[Vortex#GRANDO FAIR]] 18s
 
-[Tower of Death 1980 at 92:38](https://www.dailymotion.com/video/x7mrfkl?start=2420) 50s (source is part 2 of 2 so timing is approximate)
+[Tower of Death 1980 at 92:38](https://www.dailymotion.com/video/x7mrfkl?start=2420) (source is part 2 of 2 so timing is approximate) 50s 
 
 [Hangman end credits (all eps)](https://www.youtube.com/watch?v=wAG3nZ-C-lQ) 1:38
 
@@ -115,7 +115,7 @@ Contents*
 
 [[Common Sources: Hanuman vs 7 Ultramen (1974)#Kids spot Hanuman]] 1:24
 
-[Challenge 1991 at 1:17:20](https://youtu.be/2JJVUJXEldg?t=4640) 2:56 [Thai movie](https://www.thaiworldview.com/tv/movie.php?choix=Action&page=4&nb1=3&nb2=11)
+[Challenge 1991 at 1:17:20](https://youtu.be/2JJVUJXEldg?t=4640) [Thai movie](https://www.thaiworldview.com/tv/movie.php?choix=Action&page=4&nb1=3&nb2=11) 2:56 
 
 [Blood on the Sun 1972 at 57:21](https://youtu.be/KrEDqDiyZ6A?t=3441) 1:07
 
