@@ -32,6 +32,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 Pool Humans | [Ninja in the Killing Fields at 50:46](https://archive.org/details/godfreyhoninjacollectionpart5/Ninja.in.the.Killing.Field.1984.HongKong.DvDRip.XViD.xDagger-CG.avi?t=3046) | [Human League - Human (instrumental?)](https://www.youtube.com/watch?v=s1ysoohV_zA&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=301)
 
+
+### Telescope
+#### Ninja in the Killing Field 01:23:33
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Ninja in the Killing Fields at 1:23:33](https://archive.org/download/godfreyhoninjacollectionpart5/Ninja.in.the.Killing.Field.1984.HongKong.DvDRip.XViD.xDagger-CG.mp4?t=5013)
+
 ### Car stuck in sand
 #### Ninja in the Killing Field 01:24:05
 Screenshot | Video Source | Music Source(s) | Notes
