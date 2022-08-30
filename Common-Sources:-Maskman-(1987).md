@@ -44,6 +44,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Maskman ep 41 at 4:30](https://youtu.be/RPLfUXND0QA?t=270)
 
+### Bridge cycle car chase
+#### Maskman Ep 41 00:06:05
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Maskman ep 41 at 6:05](https://youtu.be/RPLfUXND0QA?t=365)
+
 ### Fake Jewels
 #### Maskman Ep 41 00:10:47
 Screenshot | Video Source | Music Source(s) | Notes
