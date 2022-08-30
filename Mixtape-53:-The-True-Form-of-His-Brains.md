@@ -1,6 +1,6 @@
 Title: The True Form of His Brains
 
-Summary: 
+Summary: Debut of "that girl is dancing inside"!
 
 End of Service: 
 
@@ -66,7 +66,7 @@ Contents*
 
 [[Common Sources: Ocean Shores#Vortex GONG SHIN]] 00:04
 
-[[Common Sources: Kamen Rider (1971)#The True Form of His Brains]] 01:48
+[[Common Sources: Kamen Rider (1971)#The True Form of His Brains]] TITLE DROP 01:48
 
 [[Vortex#Seaside]] 01:02
 
