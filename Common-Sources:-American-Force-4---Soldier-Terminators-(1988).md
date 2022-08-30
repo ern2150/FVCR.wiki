@@ -24,7 +24,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Soldier Terminators 00:24:06
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[Warble Beach](https://www.instagram.com/p/CL0dAWuBPo2) | [Soldier Terminators at 24:06](https://archive.org/details/godfreyhoninjacollectionpart7/American+Force+4+Soldier+Terminators.mp4?t=1446) 
+[Warble Beach](https://www.instagram.com/p/CL0dAWuBPo2) | [Soldier Terminators at 24:06](https://archive.org/download/godfreyhoninjacollectionpart7/American+Force+4+Soldier+Terminators.mp4?t=1446) 
 
 ### Hut Blows Up
 ### This Guy's Got a Seiko
