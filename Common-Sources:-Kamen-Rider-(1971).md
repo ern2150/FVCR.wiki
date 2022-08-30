@@ -33,6 +33,17 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Icing Werewolf Pottymouth](https://www.instagram.com/p/CK7mzwFh3Fa/) | [Kamen Rider ep 82 at 19:11](https://archive.org/download/01KamenRider82/01%20-%20Kamen%20Rider%2082.mp4?start=1150) |
 
+### Let's see your true identity
+#### Kamen Rider Ep 98 00:18:53
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Kamen Rider ep 98 at 18:53](https://archive.org/download/01KamenRider98/01%20-%20Kamen%20Rider%2098.mp4?start=1133)
+
+### The True Form of His Brains
+#### Kamen Rider Ep 98 00:18:55
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Kamen Rider ep 98 at 18:55](https://archive.org/download/01KamenRider98/01%20-%20Kamen%20Rider%2098.mp4?start=1135)
 
 ### Double Riders
 ### Rollercoaster
