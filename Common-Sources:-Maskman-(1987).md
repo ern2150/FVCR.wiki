@@ -37,6 +37,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Maskman ep 41 at 2:17](https://youtu.be/RPLfUXND0QA?t=137)
 
+### MoRo
+### Lick the floor clean
+#### Maskman Ep 41 00:04:30
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Maskman ep 41 at 4:30](https://youtu.be/RPLfUXND0QA?t=270)
 
 ### Fake Jewels
 #### Maskman Ep 41 00:10:47
