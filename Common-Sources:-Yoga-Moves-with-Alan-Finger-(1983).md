@@ -4,6 +4,11 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Yoga Moves with Alan Finger part 1 at 00:56](https://youtu.be/mZOJ2SMPovk?t=56) 
 
+### Feel yourself floating
+#### Yoga Moves 00:24:46
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Yoga Moves with Alan Finger part 1 at 24:46](https://youtu.be/mZOJ2SMPovk?t=1486)
 
 ### Chakra Rainbow
 #### Yoga Moves 2 00:23:23
