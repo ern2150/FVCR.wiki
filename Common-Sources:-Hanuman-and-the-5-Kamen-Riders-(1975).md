@@ -12,6 +12,13 @@
 |-------------|--------------|--------------|-------|
 [Kamen v Dog Disappear-er](https://www.instagram.com/p/CMQNh-Yhip6/) | [Hanuman and the 5 Kamen Riders at 9:34](https://youtu.be/yOSSptr3MZo?t=574) 
 
+
+### Hand-crushed dude
+#### Hanuman and the 5 Kamen Riders 00:20:09
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Hanuman and the 5 Kamen Riders at 20:09](https://youtu.be/yOSSptr3MZo?t=1209)
+
 ### Eagle
 ### Bat
 #### Hanuman and the 5 Kamen Riders 00:42:37
