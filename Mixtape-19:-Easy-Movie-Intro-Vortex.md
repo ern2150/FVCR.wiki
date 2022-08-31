@@ -29,7 +29,7 @@ Contents*
 
 [[Common Sources: Ninja Squad (1986)#Credits]] 2:14
 
-[[Common Sources: Ninja Squad (1986)#Vortex 10 YEARS LATER]] 4s (follows on from previous clip's source)
+[[Common Sources: Ninja Squad (1986)#Vortex 10 YEARS LATER]] (follows on from previous clip's source) 4s 
 
 [Gunbuster Ep 2 Prologue and Opener](https://archive.org/download/gunbuster-collection/Gunbuster%20ep2%20%281988%29%20%5BENG%20SUB%5D.mp4) 3:01
 
@@ -59,19 +59,19 @@ Contents*
 
 [[Common Sources: Kamen Rider Stronger (1975)#Credits]] 1:24 
 
-[D'Viewers Choice Corporation Video Logo](https://archive.org/details/godfreyhoninjacollectionpart4/commando+fury.avi) 11s ([more info](https://www.imdb.com/search/title/?companies=co0603133))
+[D'Viewers Choice Corporation Video Logo](https://archive.org/details/godfreyhoninjacollectionpart4/commando+fury.avi) ([more info](https://www.imdb.com/search/title/?companies=co0603133)) 11s 
 
-[Commando Fury Credits](https://archive.org/details/godfreyhoninjacollectionpart4/commando+fury.avi?start=32) 1:38 (follows on from previous clip's source, skips the IFD logo)
+[Commando Fury Credits](https://archive.org/details/godfreyhoninjacollectionpart4/commando+fury.avi?start=32) (follows on from previous clip's source, skips the IFD logo) 1:38 
 
 [[Common Sources: Ultraman 80 (1980)#Credits]] 1:23 
 
 [[Common Sources: Salamander OVA (1988)#Dragon Credits]] 2:27
 
-[All Japan Wrestling ‘89 Excite Series Promo](https://www.nicovideo.jp/watch/sm20958216) 2:27 ([screen](https://www.instagram.com/p/CR4jTDcN3lH/) [shots](https://www.instagram.com/p/CR4jd8KNmPk/))
+[All Japan Wrestling ‘89 Excite Series Promo](https://www.nicovideo.jp/watch/sm20958216) ([screen](https://www.instagram.com/p/CR4jTDcN3lH/) [shots](https://www.instagram.com/p/CR4jd8KNmPk/)) 2:27 
 
 [[Common Sources: Ninja of the Magnificence (1988)#Vortex INTERPOL WARNING]] 7s
 
-[[Vortex#IFD]] 20s (also follows on from previous clip's source)
+[[Vortex#IFD]] (also follows on from previous clip's source) 20s 
 
 [[Common Sources: Ninja of the Magnificence (1988)#Why Ross]] 2:51 
 
@@ -85,19 +85,19 @@ Contents*
 
 [[Common Sources: Rock's Winning Workout Without Weights (1990)#Credits]] 1:33
 
-[[Common Sources: Mission Thunderbolt (1983)#Crown Entertainment Corp]] 7s (other video sources for Mission Thunderbolt lack this logo)
+[[Common Sources: Mission Thunderbolt (1983)#Crown Entertainment Corp]] (other video sources for Mission Thunderbolt lack this logo) 7s 
 
-[[Common Sources: Mission Thunderbolt (1983)#Roller Murder]], [[Common Sources: Mission Thunderbolt (1983)#Credits]] 2:42 (follows on from previous clip's source, edit from London to Hong Kong)
+[[Common Sources: Mission Thunderbolt (1983)#Roller Murder]], [[Common Sources: Mission Thunderbolt (1983)#Credits]] (follows on from previous clip's source, edit from London to Hong Kong) 2:42 
 
 [[Vortex#Zodiac]] 50s
 
 [Rainbow Force Credits at +0:01:00](https://archive.org/details/rainbow-force-1982-gunbayvhsrip-cg?start=60) ([screenshots](https://www.instagram.com/p/CR8-qJILEIm/)) (Zodiac, the previous clip, is also available at the beginning of this source) 1:30 
 
-[[Common Sources: Ocean Shores#Gong Shin]] 4s (also present in below video source for Lethal Panther)
+[[Common Sources: Ocean Shores#Gong Shin]] (also present in below video source for Lethal Panther) 4s 
 
 [[Common Sources: Lethal Panther (1991)#Offense]] 10s
 
-[[Common Sources: Lethal Panther (1991)#Credits]] 51s (follows on from previous clip's source)
+[[Common Sources: Lethal Panther (1991)#Credits]] (follows on from previous clip's source) 51s 
 
 [[Common Sources: Full Metal Ninja (1989)#Credits]] 2:43
 
@@ -109,9 +109,9 @@ Contents*
 
 [[Common Sources: Thundering Ninja (1986)#Credits]] 4:18
 
-[[Common Sources: Ninja Terminator (1985)#Credits]], [[Common Sources: Ninja Terminator (1985)#Raid]] 4:08 (edits out a scene with lanterns)
+[[Common Sources: Ninja Terminator (1985)#Credits]], [[Common Sources: Ninja Terminator (1985)#Raid]] (edits out a scene with lanterns) 4:08 
 
-[[Common Sources: Ninja Terminator (1985)#Vortex 2YL8RHK]] 3s (also present immediately following previous clip in Ninja Terminator source)
+[[Common Sources: Ninja Terminator (1985)#Vortex 2YL8RHK]] (also present immediately following previous clip in Ninja Terminator source) 3s 
 
 [[Mixtape 14: ...and I'll Revenge Their Deaths#Harry LOOK]] thru Let's Find Out, 1:40
 
