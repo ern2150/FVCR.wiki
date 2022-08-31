@@ -37,7 +37,7 @@ Contents
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 35s
 
-[The Golden Triangle (1975) at 49:37] SHAZBOT TITLE DROP 4:00 German: https://youtu.be/K2yAVxy2nx8?t=2823
+[The Golden Triangle (1975) at 49:37](https://youtu.be/K2yAVxy2nx8?t=2823) TITLE DROP (wrong dub) 4:00  
 
 [[Vortex#OH]] 2s
 
@@ -67,7 +67,7 @@ Contents
 
 [Iron Angels 3 at 77:59](https://archive.org/details/iron-angels-1989?t=4679) feat. TWO flying men 2:34
 
-[[Common Sources: Venom Rangers (1984)#Credits]] (continues way past credits into episode) 6:18 (<3)
+[[Common Sources: Venom Rangers (1984)#Credits]] (continues way past credits into episode) (<3) 6:18 
 
 [[Common Sources: Hanuman and the 5 Kamen Riders (1975)#Resurrection]] 3:00
 
