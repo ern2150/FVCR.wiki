@@ -53,7 +53,7 @@ Contents:
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 21s
 
-[[Common Sources: Vampire Raiders vs. Ninja Queen (1988)#Conspiracy]] 1:18 TITLE DROP
+[[Common Sources: Vampire Raiders vs. Ninja Queen (1988)#Conspiracy]] TITLE DROP 1:18 
 
 [[Common Sources: Tiger Fighting (1977)#TOO SMALL]] 4:12
 
@@ -71,7 +71,7 @@ Contents:
 
 [[Common Sources: Zombie vs. Ninja (1989)#Kirby ambushed]] 1:02
 
-[[Common Sources: Thunder of Gigantic Serpent (1988)#Kirby Nightclub]] 1:38  Kirby skidood from the other movie!
+[[Common Sources: Thunder of Gigantic Serpent (1988)#Kirby Nightclub]] Kirby skidood from the other movie! 1:38  
 
 [[Common Sources: Haunted House Elf (1990)#Cows are dull to music]] 2:16
 
@@ -87,7 +87,7 @@ Contents:
 
 Killer threads [Swordsman II at 88:53](https://youtu.be/WY4TdLc6vas?t=5333) 6:55
 
-[[Vortex#BERL]] 14s INTERRUPTED
+[[Vortex#BERL]] INTERRUPTED 14s 
 
 [[Common Sources: Diamond Ninja Force (1988)#GARPHONE]], [[Common Sources: Diamond Ninja Force (1988)#Bye-Bye Daddy]] 1:47 (cumulative)
 
