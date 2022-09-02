@@ -2,7 +2,7 @@ Title: The True Form of His Brains
 
 Summary: Debut of "that girl is dancing inside"!
 
-End of Service: 
+End of Service: Retired at the end of 2021. While not absorbed by a formal Megamix, parts live on in Mixtape 79.
 
 Broadcasts
 ----------
