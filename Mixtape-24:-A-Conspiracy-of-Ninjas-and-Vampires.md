@@ -81,7 +81,7 @@ Contents:
 
 [[Common Sources: Venom Rangers (1984)#Smallest Human Pyramid]] 3:01
 
-[[Common Sources: Three Headed Monster (1988)#Monster v Ginseng]] 4:34
+[[Common Sources: Three Headed Monster (1988)#Monster v Ginseng]] 7:34
 
 [[Common Sources: Zombie vs. Ninja (1989)#Stay in frame]] 2:02
 
