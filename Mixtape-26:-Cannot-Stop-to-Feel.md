@@ -111,7 +111,7 @@ Contents*
 
 [[Common Sources: Ninja Powerforce (1988)#Jimmy bridge]] 30s
 
-[[Vortex#MY HERT]] 1:24s
+[[Vortex#MY HERT]] 1:24
 
 [[Common Sources: Ninja Powerforce (1988)#Bridge emotion]] 2:00
 
