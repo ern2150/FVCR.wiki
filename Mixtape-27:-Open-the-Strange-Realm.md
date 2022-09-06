@@ -36,7 +36,7 @@ Contents*
 
 [[Common Sources: National#Stonks]] 55s 
 
-[[Common Sources: Space Sheriff Shaider (1984)#Open the Strange Realm]] 21s TITLE DROP
+[[Common Sources: Space Sheriff Shaider (1984)#Open the Strange Realm]] TITLE DROP 21s 
 
 [[Mixtape 26: Cannot Stop to Feel#TWO YEARS LATER]] thru Scam Lord, 7 segments, 2:34
 
@@ -44,11 +44,11 @@ Contents*
 
 [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
 
-[[Common Sources: Space Sheriff Shaider (1984)#Video Beam gun]] 2:12 (continues beyond normal Video Beam cutoff)
+[[Common Sources: Space Sheriff Shaider (1984)#Video Beam gun]] (continues beyond normal Video Beam cutoff) 2:12 
 
 [[Common Sources: Orochi (1994)#Lower the Gate]] 4:21
 
-[[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]] 1:01 (continues beyond normal cutoff)
+[[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]] (continues beyond normal cutoff) 1:01 
 
 [Slim Suit](https://www.youtube.com/watch?v=Pij33oHFyT0) 1:21
 
@@ -60,15 +60,15 @@ Contents*
 
 [[Vortex#Seaside]] 1:10
 
-[[Common Sources: Orochi (1994)#Hot tub]] 22s? (+2:32)
+[[Common Sources: Orochi (1994)#Hot tub]] (+2:32) 22s 
 
-[superBeta at 25s](https://youtu.be/M-YHVk7FWFE?t=25) 41s (+10s)
+[superBeta at 25s](https://youtu.be/M-YHVk7FWFE?t=25) (+10s) 41s 
 
 [[Common Sources: The Last Dinosaur (1977)#Gun is jammed]] 4:11 
 
-[[Common Sources: Space Sheriff Shaider (1984)#Stop Stoning Dog]] 13s (+40s)
+[[Common Sources: Space Sheriff Shaider (1984)#Stop Stoning Dog]] (+40s) 13s 
 
-[War of the Robots at 11:29](https://youtu.be/CSYJlSVFIxI?t=689) 45s (+50s)
+[War of the Robots at 11:29](https://youtu.be/CSYJlSVFIxI?t=689) (+50s) 45s 
 
 [[Common Sources: Space Sheriff Shaider (1984)#Peto Peto]] 2:04 
 
@@ -76,19 +76,19 @@ Contents*
 
 [[Common Sources: Ninja in the Dragon's Den (1982)#Water Wheel]] 3:58  
 
-[[Common Sources: Space Sheriff Shaider (1984)#Moon dance]] 41s DOOT begins
+[[Common Sources: Space Sheriff Shaider (1984)#Moon dance]] DOOT begins 41s 
 
-[[Common Sources: Orochi (1994)#Castle collapse]] 4:39 (+skips this)
+[[Common Sources: Orochi (1994)#Castle collapse]] (+skips this) 4:39 
 
-[War of the Robots at 1:38:00](https://youtu.be/CSYJlSVFIxI?t=5880) 2:06 "When I think of all that's happened..." (+39s)
+[War of the Robots at 1:38:00](https://youtu.be/CSYJlSVFIxI?t=5880) "When I think of all that's happened..." (+39s) 2:06 
 
-[[Common Sources: Space Sheriff Shaider (1984)#DOOT]] 41s DOOT continues (+2:50)
+[[Common Sources: Space Sheriff Shaider (1984)#DOOT]] DOOT continues (+2:50) 41s 
 
-[American Commando 4 - Dressed to Fire at 1:21:13](https://archive.org/download/godfreyhoninjacollectionpart8/Dressed%20To%20Fire.mp4?t=4873) 3:31 (+skips this)
+[American Commando 4 - Dressed to Fire at 1:21:13](https://archive.org/download/godfreyhoninjacollectionpart8/Dressed%20To%20Fire.mp4?t=4873) (+skips this) 3:31 
 
-[Animal and Hawk blue/red mat, red ref at 4:02?](https://youtu.be/rp4Bri7uH80?t=1922) (Iron Man) 44s (+skips this)
+[Animal and Hawk blue/red mat, red ref at 4:02?](https://youtu.be/rp4Bri7uH80?t=1922) (Iron Man) (+skips this) 44s 
 
-[[Common Sources: Orochi (1994)#Out of this world]] 7:26 (!) (+starts later, cuts off earlier, 5:43)
+[[Common Sources: Orochi (1994)#Out of this world]] (+starts later, cuts off earlier, 5:43) 7:26
 
 [[Vortex#MY HERT]] 1:26
 
