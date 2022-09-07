@@ -1,3 +1,5 @@
+Mixtapes 6-12,14-17
+--------------------
 ![altogether](https://github.com/ern2150/FVCR/raw/example-stats/images/2019-flag-cuts-1100x.png)
 
 ###### every 30 sec
