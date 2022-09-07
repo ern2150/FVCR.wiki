@@ -115,7 +115,7 @@ Profiles in Interpol [(screenshots)](https://www.instagram.com/p/CPB7tY_NHPN/) f
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 20s
 
-[Ultracop 2000 (1992) at 43:16](https://youtu.be/k7x4-5Lgxvs?t=2596) ~1:15
+[Ultracop 2000 (1992) at 43:16](https://youtu.be/k7x4-5Lgxvs?t=2596) 1:15
 
 [Honor and Glory (1993) at 26:15](https://youtu.be/i5pPFD12Iks?t=1545) 1:21
 
