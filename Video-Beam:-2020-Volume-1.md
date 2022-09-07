@@ -58,7 +58,7 @@ Contents*
 
 [[Vortex#atlas]] 18s
 
-[[Vortex#Rapi]] 9s (also present in some sources for next segment)
+[[Vortex#Rapi]] (also present in some sources for next segment) 9s 
 
 [[Common Sources: Devil's Sword (1984)#Opening]] 56s
 
