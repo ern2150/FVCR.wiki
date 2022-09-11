@@ -72,7 +72,8 @@ Contents
 
 [[Vortex#AIP]] 9s
 
-[AJPW 19850314 at +11:34](https://youtu.be/oElBDZ0jjQ0?t=694) [(Damn you Blue Animask)](https://www.instagram.com/p/CMc4VkEhIMa/) / [Black Sabbath - Iron Man](https://youtu.be/5s7_WbiR79E) 23s (missing from "New")
+[AJPW 19850314 at +11:34](https://youtu.be/oElBDZ0jjQ0?t=694) [(Damn you Blue Animask)](https://www.instagram.com/p/CMc4VkEhIMa/) / [Black Sabbath - Iron Man](https://youtu.be/5s7_WbiR79E) (missing from "New") 23s 
+
 [[Vortex#Goodtimes]] 13s
 
 [[Vortex#SCF]] 17s
@@ -129,13 +130,13 @@ Contents
 
 [AJPW 19850323 incl Kobe Fair promo at 2:04](https://youtu.be/zpCeLX3dkRs?t=124) [(Kobe Tilt)](https://www.instagram.com/p/CMdA15UB1sJ/)  (missing from "New") 14s
 
-[Pokka commercial](https://www.youtube.com/watch?v=XYf_rX2_2Po&t=179s) [(Pokka Mr Coffee mini scooter)](https://www.instagram.com/p/CMdA7LXhNH9/) / [Saburo Tokito 時任三郎 - BAY SIDE STREET](https://youtu.be/NuMqzrLck1w) 13s (missing from "New")
+[Pokka commercial](https://www.youtube.com/watch?v=XYf_rX2_2Po&t=179s) [(Pokka Mr Coffee mini scooter)](https://www.instagram.com/p/CMdA7LXhNH9/) / [Saburo Tokito 時任三郎 - BAY SIDE STREET](https://youtu.be/NuMqzrLck1w) (missing from "New") 13s 
 
-[Job related commercials at +11:44](https://m.youtube.com/watch?v=BmFGHkUbQIM&t=704s) [(Green pages flying off the shelves)](https://www.instagram.com/p/CMdBBachuMx/) 14s (missing from "New")
+[Job related commercials at +11:44](https://m.youtube.com/watch?v=BmFGHkUbQIM&t=704s) [(Green pages flying off the shelves)](https://www.instagram.com/p/CMdBBachuMx/) (missing from "New") 14s 
 
-[AJPW 19850406 incl Glamorous Street Water](https://youtu.be/qdew83iVTwY?t=1139) [(screenshots)](https://www.instagram.com/p/CMdBG7uBmWi/) 13s (missing from "New")
+[AJPW 19850406 incl Glamorous Street Water](https://youtu.be/qdew83iVTwY?t=1139) [(screenshots)](https://www.instagram.com/p/CMdBG7uBmWi/) (missing from "New") 13s 
 
-(Job related commercials skips back to 7:00) [(QJIN Rentals)](https://www.instagram.com/p/CMdBLjchTpE/) 14s (missing from "New")
+(Job related commercials skips back to 7:00) [(QJIN Rentals)](https://www.instagram.com/p/CMdBLjchTpE/) (missing from "New") 14s 
 
 [ECWeezer](https://youtu.be/7Worj_jgjDA) [(screenshots)](https://www.instagram.com/p/CMdBR7fB8WG/) / [Weezer - Say It Ain't So](https://www.youtube.com/watch?v=ENXvZ9YRjbo) 4:32
 
@@ -147,7 +148,7 @@ Contents
 
 [[Common Sources: Ninja Force of Assassins (1988)#Credits]] "I can stand the pain" "I like honest guys" 2:19
 
-[1985 Super Power Wars promo](https://youtu.be/-HHR5e1s9_o) [(big wrestlers in Japan)](https://www.instagram.com/p/CMdMdd1Bjcx/) / [Meco - Star Wars Disco](https://www.youtube.com/watch?v=a3w6j-jOOXU&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=56) 1:45 (missing from "New")
+[1985 Super Power Wars promo](https://youtu.be/-HHR5e1s9_o) [(big wrestlers in Japan)](https://www.instagram.com/p/CMdMdd1Bjcx/) / [Meco - Star Wars Disco](https://www.youtube.com/watch?v=a3w6j-jOOXU&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=56) (missing from "New") 1:45 
 
 Japan Good Trip ep ? [(mama cats and milking challenge)](https://www.instagram.com/p/CMdMklchziL/) 1:02 
 
