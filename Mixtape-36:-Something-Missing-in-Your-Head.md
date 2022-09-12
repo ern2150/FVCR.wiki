@@ -113,7 +113,7 @@ Contents*
 
 [[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]] 1:05
 
-[[Common Sources: Asimov Robots#Vortex Man in a robot suit]] 2s (robot hand inserts tape)
+[[Common Sources: Asimov Robots#Vortex Man in a robot suit]] (robot hand inserts tape) 2s 
 
 [[Common Sources: National#Vortex THEN]] 9s
 
