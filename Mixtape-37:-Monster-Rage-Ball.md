@@ -102,7 +102,7 @@ Contents*
 
 [[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]] 1:05
 
-[[Common Sources: Asimov Robots#Vortex Man in a robot suit]] 2s (starts later, robot hand puts tape in)
+[[Common Sources: Asimov Robots#Vortex Man in a robot suit]] (starts later, robot hand puts tape in) 2s
 
 [[Common Sources: National#Vortex THEN]] 9s
 
@@ -154,7 +154,7 @@ Contents*
 
 [[Common Sources: Ninja Warriors (1985)#Frisbee]] 1:54
 
-[[Vortex#Seaside]] 1:00 (starts early)
+[[Vortex#Seaside]] (starts early) 1:00
 
 [Tigamask jogging](https://youtu.be/21Kjw7d8rUA?t=52) 1:10
 
@@ -188,13 +188,13 @@ Contents*
 
 [[Common Sources: Scorpion Thunderbolt (1988)#Discharge]] 1:26
 
-[[Common Sources: Ultraman 80 (1980)#Plane String]] 4:08 (includes Ball Monster)
+[[Common Sources: Ultraman 80 (1980)#Plane String]] (includes Ball Monster) 4:08
 
-[[Vortex#BERL]] 12s Interrupted once
+[[Vortex#BERL]] Interrupted once 12s
 
 [[Common Sources: Ultraman 80 (1980)#Lone ball]] 7s
 
-[[Vortex#BERL]] 9s Interrupted twice
+[[Vortex#BERL]] Interrupted twice 9s
 
 [[Common Sources: Ultraman 80 (1980)#Space ball]] 23s
 
