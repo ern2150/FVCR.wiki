@@ -76,7 +76,7 @@ Contents:
 
 [[Vortex#OH]] 2s
 
-[Go Renjai compilation at 54:58](https://youtu.be/OKvHzkeVX4o?t=3298) 1:19
+[Go Renjai ep 9 at 11s](https://youtu.be/B5U8HFyjcLQ?t=11) 1:19
 
 [Prof. ROCKY's Toilet Training](https://archive.org/details/ProfRocky_1991)^ 1:05 
 
