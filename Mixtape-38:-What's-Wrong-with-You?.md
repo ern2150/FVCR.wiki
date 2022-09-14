@@ -57,7 +57,7 @@ unknown glass coffin wrestling?? [screenshots](https://www.instagram.com/p/CegS5
 
 [[Vortex#Olympic]] 10s
 
-[Equals against Devils at 19:07](https://youtu.be/e2521MMxgmo?t=1147) (right dub is probably Ocean Shores' "Desperate Prodigal?" even though the music is the same)
+[Equals against Devils at 19:07](https://youtu.be/e2521MMxgmo?t=1147) (right dub is probably Ocean Shores' "Desperate Prodigal?" even though the music is the same) 1:02
 
 [[Common Sources: Ocean Shores#Vortex Gong Shin]] 4s
 
@@ -97,7 +97,7 @@ unknown WAR? barbed wire ladder wrestling?? [screenshots](https://www.instagram.
 
 [[Common Sources: Ninja Terminator (1985)#Vortex Harry LOOK]] 1:03
 
-[Scooterz: Basics and Beyond at 4:02](https://youtu.be/Y0OOgPPZOAs?t=242) 2:47 featuring [The Impossibles - Hey You Kids](https://youtu.be/Wfhg0BHQJZM)
+[Scooterz: Basics and Beyond at 4:02](https://youtu.be/Y0OOgPPZOAs?t=242) featuring [The Impossibles - Hey You Kids](https://youtu.be/Wfhg0BHQJZM) 2:47
 
 [[Common Sources: Asimov Robots#Vortex Man in a robot suit]] 1s
 
@@ -129,13 +129,13 @@ unknown WAR? barbed wire ladder wrestling?? [screenshots](https://www.instagram.
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 18s
 
-[continues from previous source] 58s "verroer je niet"
+[continues from previous source] "verroer je niet" 58s 
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 22s
 
 [Amazon Women on the Moon at 3:07](https://archive.org/details/Amazon.Women.on.the.moon.Vz?start=187) 20s
 
-[Malcolm Mclaren - Buffalo Gals](https://youtu.be/Y3cvCbYVOdg) 2:44 "we just gotta call"
+[Malcolm Mclaren - Buffalo Gals](https://youtu.be/Y3cvCbYVOdg) "we just gotta call" 2:44 
 
 [JOKR-TV 198704?? at +5:15](https://archive.org/details/jpcm36_April1987?start=315) TV Science Report NEC 57s
 
@@ -149,7 +149,7 @@ unknown WAR? barbed wire ladder wrestling?? [screenshots](https://www.instagram.
 
 [[Vortex#SEASIDE]] 1:02
 
-[Rainbow - What's Wrong with Bungle? at 4:32](https://youtu.be/WuCfn7aPGcc?t=272) 2:26 TITLE DROP
+[Rainbow - What's Wrong with Bungle? at 4:32](https://youtu.be/WuCfn7aPGcc?t=272) TITLE DROP 2:26 
 
 [[Common Sources: Scorpion Thunderbolt (1988)#Plumber]] 1:38
 
