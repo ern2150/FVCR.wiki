@@ -54,7 +54,7 @@ box factory white fight?? [screenshots](https://www.instagram.com/p/CfHatiMuDf1/
 
 [[Common Sources: Golden Harvest#Vortex Big G]] 28s
 
-[Dirty Heroes at 1:18:27](https://youtu.be/4YEPgd5BX-s?t=4707) 1:50 "Don't you know that I love you, and always will do?"
+[Dirty Heroes at 1:18:27](https://youtu.be/4YEPgd5BX-s?t=4707) "Don't you know that I love you, and always will do?" 1:50 
 
 [[Vortex#Bhanu]] 18s
 
@@ -70,11 +70,11 @@ box factory white fight?? [screenshots](https://www.instagram.com/p/CfHatiMuDf1/
 
 [[Common Sources: Fatal Glory (1988)#Nightclub ZOO]] 1:09
 
-[Golden Fists of a Duo tic tac toe fight] 1:20 "Don't force me!" "Lemme go!"
+[Golden Fists of a Duo tic tac toe fight] "Don't force me!" "Lemme go!" 1:20
 
 [[Common Sources: Ocean Shores#Vortex Ocean Wave]] 31s
 
-[Golden Fists of a Duo continues] 1:29 (punches bridge, gets emotional)
+[Golden Fists of a Duo continues] (punches bridge, gets emotional) 1:29
  
 [[Vortex#IFD]] 19s
 
@@ -110,7 +110,7 @@ box factory white fight?? [screenshots](https://www.instagram.com/p/CfHatiMuDf1/
 
 [[Vortex#TWE]] 10s
 
-[[Common Sources: Space Sheriff Shaider (1984)#The Kids Became Normal Again]] 1:49 TITLE DROP
+[[Common Sources: Space Sheriff Shaider (1984)#The Kids Became Normal Again]] TITLE DROP 1:49
 
 [[Vortex#EMOTION]] 19s
 
@@ -144,7 +144,7 @@ box factory white fight?? [screenshots](https://www.instagram.com/p/CfHatiMuDf1/
 
 [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 33s
 
-[[Common Sources: Golden Queen's Commando (1984)#Beach flips]]
+[[Common Sources: Golden Queen's Commando (1984)#Beach flips]] 3:27
 
 [[Vortex#BERL]] 46s
 
