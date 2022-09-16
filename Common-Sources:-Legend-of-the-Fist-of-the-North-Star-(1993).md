@@ -1,4 +1,4 @@
-https://www.imdb.com/title/tt6998510/releaseinfo AKA "Fist of the North Star" (which is confusing because of the anime tv show of the same name and a different release year)
+see Notes below for a correction to the title and year of ... whatever this is lol
 
 ### Fly with me
 #### Legend of the Fist of the North Star 00:11:00
@@ -36,3 +36,10 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Legend of the Fist of the North Star at 74:58](https://youtu.be/Z4CcFJ40d8I?t=4498)
+
+Notes
+-----
+The clips of this movie in mixtapes have neither English dubbing nor English subtitles.  Instead, it appears the characters are speaking some form of Chinese, and there are large white Korean subtitles at the bottom of the screen.  People familiar enough with the story of Hokuto No Ken (from its manga or anime forms) recognize the main character who draws his power from the seven stars of the big dipper, as well as some of the villains and allies.
+
+The Wu-Tang Collection Youtube channel has this movie listed as simply "Fist of The North Star."
+It appears things are more complex than that: https://hokuto.fandom.com/wiki/Peitou_chih_Chuan
