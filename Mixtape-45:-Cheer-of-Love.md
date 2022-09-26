@@ -8,8 +8,8 @@ Broadcasts
 ----------
 date | version | duration
 -- | -- | --
-20200809 | New
-20200811 | Repeat
+20200809 | New | 54
+20200811 | Repeat | "
 20200901 | "
 20201029 | 
 20201215 |
