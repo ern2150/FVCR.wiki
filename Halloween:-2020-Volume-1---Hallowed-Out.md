@@ -7,8 +7,8 @@ Broadcasts:
 Date | Version | Length (min)
 --|--|--
 20201004 22:00 | New | 51
-20201007* | Archive | 51
-20201101 21:00 | Repeat | 51
+20201007* | Archive | "
+20201101 21:00 | Repeat
 
 
 Contents*:
@@ -29,7 +29,7 @@ Contents*:
 
 [1-900-909-FRED](https://youtu.be/2P175IOQEjg)  0:00:28
 
-[Aliens Japan CM](https://youtu.be/SvNiq09oqHg)  0:00:30 [screenshots](https://www.instagram.com/p/CTFEG3cLTiu/)
+[Aliens Japan CM](https://youtu.be/SvNiq09oqHg)  [screenshots](https://www.instagram.com/p/CTFEG3cLTiu/) 0:00:30 
 
 [13 Eyewitness News Halloween End Credits at +0:00:18](https://youtu.be/vR83IQSHs38?t=18)  0:00:47
 
@@ -53,7 +53,7 @@ Contents*:
 
 [Splatterhouse Turbografx-16 ad](https://youtu.be/IX_eRkjpiTc)  0:00:30
 
-[[Vortex#Satanic Calendar]]  0:06:11 (!)
+[[Vortex#Satanic Calendar]] (!) 0:06:11 
 
 [[Common Sources: Ninja Strike Force (1988)#Vortex ZOO]]  0:01:11
 
@@ -79,6 +79,6 @@ Contents*:
 
 [Jason on Arsenio at +0:00:14](https://youtu.be/09yOZsZuxMY?t=14)  0:01:32
 
-[W*ing champ forum intro at +0:00:13](https://archive.org/details/m-pro-1993-various-cards?t=13)  0:00:17 (might need to dig)
+[W*ing champ forum intro at +0:00:13](https://archive.org/details/m-pro-1993-various-cards?t=13) (might need to dig) 0:00:17 
 
-Music Video: Jason vs New Jason at IWA 1994 / [Misfits - Last Caress](https://youtu.be/F39UP1mjAnc)  0:03:51 [screenshots](https://www.instagram.com/p/CTFIyLnLeeZ/)
+Music Video: Jason vs New Jason at IWA 1994 / [Misfits - Last Caress](https://youtu.be/F39UP1mjAnc) [screenshots](https://www.instagram.com/p/CTFIyLnLeeZ/) 0:03:51 
