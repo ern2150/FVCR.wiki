@@ -10,10 +10,6 @@ Mixtapes 40-49
 --------------
 ![40-49 side-by-side](https://github.com/ern2150/FVCR/raw/example-stats/images/2020_40-49-flag-cuts-12000y.jpg)
 
-Mixtapes 50-53
---------------
-![50-53 side-by-side](https://github.com/ern2150/FVCR/raw/example-stats/images/2020_50-53-flag-cuts-10950y.jpg)
-
-Misc Mixtapes
--------------
-![misc](https://github.com/ern2150/FVCR/raw/example-stats/images/2020_vb1-fs1n-fsd-hw20-ny20-flag-cuts-9750y.jpg)
+Misc Mixtapes incl 50-53
+------------------------
+![and the rest side-by-side](https://github.com/ern2150/FVCR/raw/example-stats/images/2020_vb1-fs1n-fsd-hw20-50-53-ny20-flag-cuts-10950.jpg)
