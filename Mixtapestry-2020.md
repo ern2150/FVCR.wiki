@@ -8,7 +8,7 @@ Mixtapes 30-39
 
 Mixtapes 40-49
 --------------
-![40-49 side-by-side](https://github.com/ern2150/FVCR/raw/example-stats/images/2020_40-49-flag-cuts-12000y.jpg)
+![40-49 side-by-side](https://github.com/ern2150/FVCR/raw/example-stats/images/2020_40-49-flag-cuts-11250y.jpg)
 
 Misc Mixtapes incl 50-53
 ------------------------
