@@ -12,4 +12,6 @@ Mixtapes 40-49
 
 Misc Mixtapes incl 50-53
 ------------------------
+Order from left to right should be:
+Video Beam, Forced Stereo v1, Forced Stereo Deluxe, Halloween v1 and v3, Mixtapes 50-53, Socpens Sampler, New Year Endings.
 ![and the rest side-by-side](https://github.com/ern2150/FVCR/raw/example-stats/images/2020_vb1-fs1n-fsd-hw20-50-53-ny20-flag-cuts-10950.jpg)
