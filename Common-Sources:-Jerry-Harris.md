@@ -18,3 +18,5 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Jerry Pastel Pony](https://www.instagram.com/p/CK9Ke8vBrQm/) | [Jerry Harris - Show You How I Care at 14:08](https://youtu.be/to0rEIsKsaY?t=848) | | You Got You Got You Got What I Need cos I’m Your Teddy Bear |
+
+Alt source: https://youtu.be/T70_6UAbCJY?t=283
