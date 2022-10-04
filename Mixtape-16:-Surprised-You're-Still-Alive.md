@@ -110,7 +110,7 @@ Contents:
 
 [Acapulco whiskey ad] (follows) 14s
 
-[Iris eye drops ad] / [Kiyohiko Ozaki - Open Your Eyes for Me](https://youtu.be/s-fx3sGdjVk) (follows) 15s
+[Iris eye drops ad] / [Kiyohiko Ozaki - Open Your Eyes for Me] (follows) 15s
 
 [7 Eleven ad] (follows) 15s
 
