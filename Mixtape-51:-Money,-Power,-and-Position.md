@@ -97,7 +97,7 @@ Spence and Brenda discuss love and sandcastles?? [(screenshots)](https://www.ins
 
 (continues from previous source) Minolta alpha ad 00:29
 
-[City Cops at 1:15:39](https://youtu.be/Uc_vsCRdYSE?t=4539) 03:13
+[City Cops at 1:15:39](https://youtu.be/ZEBQVQpZ0OU?t=4539) 03:13
 
 [[Vortex#A B Collection]] 00:44
 
