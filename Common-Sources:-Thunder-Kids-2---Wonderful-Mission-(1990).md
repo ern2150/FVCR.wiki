@@ -10,7 +10,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Thunder Kids 2 00:41:06
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| | [Thunder Kids 2: Wonderful Mission at 41:06](https://youtu.be/Xfy-lJ-74Ws?t=2466
+| | [Thunder Kids 2: Wonderful Mission at 41:06](https://youtu.be/Xfy-lJ-74Ws?t=2466)
 
 ### Teleportation
 #### Thunder Kids 2 01:04:00
