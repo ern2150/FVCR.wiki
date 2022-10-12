@@ -16,8 +16,6 @@ Mixtapes 6-12,14-17
 
 ###### [[Mixtape 12: Defend Yourself]]
 
-###### [[Mixtape 13: A Bizarre Contest to Prove Your Courage]]
-
 ###### [[Mixtape 14: ...and I'll Revenge Their Deaths]]
 
 ###### [[Mixtape 15: We'll Blow You Up Next]]
@@ -26,9 +24,6 @@ Mixtapes 6-12,14-17
 
 ###### [[Mixtape 17: Don't Come to Me with Tales of Failure]]
 
-###### [[Mixtape 18: Sorry to Disturb Your Sunday]]
-
-###### [[Mixtape 19: Easy Movie Intro Vortex]]
 
 ##### every 30 sec
 
