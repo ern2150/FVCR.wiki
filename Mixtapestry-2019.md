@@ -10,13 +10,13 @@ Mixtapes 6-12,14-17
 
 ###### [[Mixtape 09: I Know What It Takes to Be Invincible]]
 
-###### every 30 sec
+##### every 30 sec
 
 . | . | . | . | . | . | . | . | . | . | . | x
 -|-|-|-|-|-|-|-|-|-|-|-
 ![06](https://github.com/ern2150/FVCR/raw/example-stats/images/06-vert-padmax.png) | ![07](https://github.com/ern2150/FVCR/raw/example-stats/images/07-vert-padmax.png) | ![08](https://github.com/ern2150/FVCR/raw/example-stats/images/08-vert-padmax.png) | ![09](https://github.com/ern2150/FVCR/raw/example-stats/images/09-vert-padmax.png) | ![10](https://github.com/ern2150/FVCR/raw/example-stats/images/10-vert-padmax.png) | ![11](https://github.com/ern2150/FVCR/raw/example-stats/images/11-vert-padmax.png) | ![12](https://github.com/ern2150/FVCR/raw/example-stats/images/12-vert-padmax.png) | ![14](https://github.com/ern2150/FVCR/raw/example-stats/images/14-vert-padmax.png) | ![15](https://github.com/ern2150/FVCR/raw/example-stats/images/15-vert-padmax.png) | ![16](https://github.com/ern2150/FVCR/raw/example-stats/images/16-vert-padmax.png) | ![17](https://github.com/ern2150/FVCR/raw/example-stats/images/17-vert-padmax.png) | x
 
-###### cuts
+##### cuts
 
 . | . | . | . | . | . | . | . | . | . | . | x
 -|-|-|-|-|-|-|-|-|-|-|-
