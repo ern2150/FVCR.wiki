@@ -10,6 +10,26 @@ Mixtapes 6-12,14-17
 
 ###### [[Mixtape 09: I Know What It Takes to Be Invincible]]
 
+###### [[Mixtape 10: Everything at Once (End of 2019)]]
+
+###### [[Mixtape 11: I'm a Winner]]
+
+###### [[Mixtape 12: Defend Yourself]]
+
+###### [[Mixtape 13: A Bizarre Contest to Prove Your Courage]]
+
+###### [[Mixtape 14: ...and I'll Revenge Their Deaths]]
+
+###### [[Mixtape 15: We'll Blow You Up Next]]
+
+###### [[Mixtape 16: Surprised You're Still Alive]]
+
+###### [[Mixtape 17: Don't Come to Me with Tales of Failure]]
+
+###### [[Mixtape 18: Sorry to Disturb Your Sunday]]
+
+###### [[Mixtape 19: Easy Movie Intro Vortex]]
+
 ##### every 30 sec
 
 . | . | . | . | . | . | . | . | . | . | . | x
