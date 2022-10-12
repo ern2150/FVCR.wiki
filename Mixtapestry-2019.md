@@ -2,6 +2,14 @@ Mixtapes 6-12,14-17
 --------------------
 ![altogether](https://github.com/ern2150/FVCR/raw/example-stats/images/2019-flag-cuts-1100x.png)
 
+###### [[Mixtape 06: I Don't Like Love, 'cause I Love You]]
+
+###### [[Mixtape 07: Damn you, Blue Mask]]
+
+###### [[Mixtape 08: You're Not a Ninja, You Can't Use the Beans]]
+
+###### [[Mixtape 09: I Know What It Takes to Be Invincible]]
+
 ###### every 30 sec
 
 . | . | . | . | . | . | . | . | . | . | . | x
