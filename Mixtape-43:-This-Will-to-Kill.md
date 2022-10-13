@@ -76,7 +76,7 @@ Hawkeye (continues from previous source) 1:01
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 21s
 
-[Honor and Glory 0:48:17](https://youtu.be/i5pPFD12Iks?t=2897) 00:20
+[Honor and Glory 0:48:17](https://tubitv.com/movies/571717/honor-and-glory?t=2897) 00:20
 
 [[Common Sources: Ocean Shores#Vortex Ocean Wave]] 31s
 
