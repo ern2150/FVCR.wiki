@@ -67,3 +67,18 @@ Video Beam, Forced Stereo v1, Forced Stereo Deluxe, Halloween v1 and v3, Mixtape
 . | . | . | . | . | . | . | . | . | . | x
 -|-|-|-|-|-|-|-|-|-|-
 [![40](https://github.com/ern2150/FVCR/raw/example-stats/images/40-vert-30.png)][40] | [![41](https://github.com/ern2150/FVCR/raw/example-stats/images/41-vert-30.png)][41] | [![42](https://github.com/ern2150/FVCR/raw/example-stats/images/42-vert-30.png)][42] | [![43](https://github.com/ern2150/FVCR/raw/example-stats/images/43-vert-30.png)][43] | [![44](https://github.com/ern2150/FVCR/raw/example-stats/images/44-vert-30.png)][44] | [![45](https://github.com/ern2150/FVCR/raw/example-stats/images/45-vert-30.png)][45] | [![46](https://github.com/ern2150/FVCR/raw/example-stats/images/46-vert-30.png)][46] | [![47](https://github.com/ern2150/FVCR/raw/example-stats/images/47-vert-30.png)][47] | [![48](https://github.com/ern2150/FVCR/raw/example-stats/images/48-vert-30.png)][48] | [![49](https://github.com/ern2150/FVCR/raw/example-stats/images/49-vert-30.png)][49] | x
+
+###### 50-53 and more
+[VB]: https://github.com/ern2150/FVCR/wiki/Video-Beam:-2020-Volume-1
+[50]: https://github.com/ern2150/FVCR/wiki/Mixtape-50:-The-Awesome-Powers-of-Destruction-You-Possess
+[51]: https://github.com/ern2150/FVCR/wiki/Mixtape-51:-Money,-Power,-and-Position
+[52]: https://github.com/ern2150/FVCR/wiki/Mixtape-52:-Let-You-Through-to-Hell
+[53]: https://github.com/ern2150/FVCR/wiki/Mixtape-53:-The-True-Form-of-His-Brains
+[HW20-1]: https://github.com/ern2150/FVCR/wiki/Halloween:-2020-Volume-1---Hallowed-Out
+[HW20-3]: https://github.com/ern2150/FVCR/wiki/Halloween:-2020-Volume-3---Evil-Is-Excusable
+[NY20-E]: https://github.com/ern2150/FVCR/wiki/New-Year:-2020-Endings
+[NY20-S]: https://github.com/ern2150/FVCR/wiki/New-Year:-Easy-Movie-VHS-Mixtape-Sampler
+
+. | . | . | . | . | . | . | . | . | . | . | x
+-|-|-|-|-|-|-|-|-|-|-|-
+[![VB](https://github.com/ern2150/FVCR/raw/example-stats/images/vb1-vert-30.png)][VB] | ![FS1](https://github.com/ern2150/FVCR/raw/example-stats/images/fs1n-vert-30.png) | ![FSD](https://github.com/ern2150/FVCR/raw/example-stats/images/fsd-vert-30.png) | [![HW20-1](https://github.com/ern2150/FVCR/raw/example-stats/images/hw20_1-vert-30.png)][HW20-1] | [![HW20-3](https://github.com/ern2150/FVCR/raw/example-stats/images/hw20_3-vert-30.png)][HW20-3] | [![50](https://github.com/ern2150/FVCR/raw/example-stats/images/50-vert-30.png)][50] | [![51](https://github.com/ern2150/FVCR/raw/example-stats/images/51-vert-30.png)][51] | [![52](https://github.com/ern2150/FVCR/raw/example-stats/images/52-vert-30.png)][52] | [![53](https://github.com/ern2150/FVCR/raw/example-stats/images/53-vert-30.png)][53] | [![NY20-S](https://github.com/ern2150/FVCR/raw/example-stats/images/ny20_s-vert-30.png)][NY20-S] | [![NY20-E](https://github.com/ern2150/FVCR/raw/example-stats/images/ny20_e-vert-30.png)][NY20-E] | x
