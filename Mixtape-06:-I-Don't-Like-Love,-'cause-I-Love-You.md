@@ -137,7 +137,7 @@ Contents:
 [Fist of the North Star 2 Closing](https://www.youtube.com/watch?v=QR65PunUPgI) TITLE DROP 1:36
 
 ###### Post Title Drop
-[[Common Sources: Ninja Powerforce (1988)#Gordon vs Red and Silver Ninja]] 3:35
+[[Common Sources: Ninja Powerforce (1988)#Gordon vs Silver and Red Ninja]] 3:35
 
 [[Vortex#22]] 13s
 
