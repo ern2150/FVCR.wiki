@@ -15,7 +15,7 @@ Contents:
 ---------
 [[Common Sources: National#Vortex EZ Movie]] 30s
 
-###### Ad Block 1
+##### Ad Block 1
 [Scotch EG ad](https://archive.org/details/ScotchEG_12-31-85) / [Joe Hisaishi - DA MA SHI E](https://www.youtube.com/watch?v=FW4mLHv7lI8) 15s
 
 [PC mk II ad](https://archive.org/details/PC8001mkII_1983) 30s
@@ -26,6 +26,7 @@ Contents:
 
 [hello SEIKO Grace Jones and Akira Sakata](https://archive.org/details/CM_Seiko_Hybrid_Watches_1982) 15s
 
+###### Alpha
 [Kenji "Julie" Sawada National alpha ad](https://archive.org/details/nationalalpha) RGB NEW Grids 30s
 
 [[Vortex#OH]] full 15s
