@@ -10,7 +10,6 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [The old sand trick](https://www.instagram.com/p/CLM91BYhkxZ/) | [Ninja Force of Assassins at 5:20](https://archive.org/details/NinjaForceOfAssassins?t=320)
 
-### Get rich regardless of the means
 ### Woods
 ### Cwiminal
 ### Be a new man
