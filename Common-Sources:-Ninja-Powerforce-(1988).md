@@ -32,7 +32,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ninja Powerforce at 57:27](https://youtu.be/S3_FHgiD3qs?t=3447)
 
-### Gordon vs Red and Silver Ninja
+### Gordon vs Silver and Red Ninja
 #### Ninja Powerforce 01:25:40
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
