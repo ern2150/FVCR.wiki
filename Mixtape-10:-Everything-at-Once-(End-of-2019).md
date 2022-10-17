@@ -132,6 +132,7 @@ End Slate for FNN [screenshot](https://www.instagram.com/p/CYcDneTJ07J/) 4s
 
 [Revenge of Shinobi and Super Monaco ""](https://www.youtube.com/watch?v=2kxghxCcfqo) 29s
 
+###### HATRACT
 [[Common Sources: Ninja USA (1985)#Credits]] 2:55
 
 [[Common Sources: National#National VHD Vol 1]] 2:00
