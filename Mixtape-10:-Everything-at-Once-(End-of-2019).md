@@ -55,6 +55,7 @@ End Slate for FNN [screenshot](https://www.instagram.com/p/CYcDneTJ07J/) 4s
 
 [[Mixtape 06: I Don't Like Love, 'cause I Love You#Ad-block-1]] thru Boy God (13 segments) 6:26
 
+###### Scorpion Witch Queen of the Vampires
 [[Common Sources: Scorpion Thunderbolt (1988)#Scorpion Witch Queen of the Vampires]] 2:39
 
 [[Vortex#Mexico City]] feat. Stan Hansen 2:21
