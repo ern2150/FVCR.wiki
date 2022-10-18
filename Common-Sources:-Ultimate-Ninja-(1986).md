@@ -45,6 +45,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  |  [Ultimate Ninja at 21:26](https://youtu.be/B3QnctevLPk?t=1286)
 
+
+### I want his head or yours instead
+#### Ultimate Ninja 00:44:14
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  |  [Ultimate Ninja at 44:14](https://youtu.be/B3QnctevLPk?t=2654)
+
 ### Stuart Doll
 ### Action figure
 #### Ultimate Ninja 01:18:34
