@@ -52,6 +52,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  |  [Ultimate Ninja at 44:14](https://youtu.be/B3QnctevLPk?t=2654)
 
+### Stu flips
+#### Ultimate Ninja 00:49:23
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  |  [Ultimate Ninja at 49:23](https://youtu.be/B3QnctevLPk?t=2963)
+
 ### Stuart Doll
 ### Action figure
 #### Ultimate Ninja 01:18:34
