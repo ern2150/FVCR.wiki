@@ -2,7 +2,7 @@
 #### Mission Thunderbolt 00:00:00
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Crown Entertainment Corp Presents Logo] |  | (not many sources have this logo)
+|  | [Crown Entertainment Corp Presents Logo](https://www.youtube.com/watch?v=ypoUyM00Z4o) |  | (not many sources have this logo)
 
 ### Roller Murder
 ### London Killing
