@@ -2,21 +2,21 @@
 #### Mission Thunderbolt 00:00:00
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Crown Entertainment Corp Presents Logo](https://www.youtube.com/watch?v=sUXROY85Cqw) |  | (not many sources have this logo)
+|  | [Crown Entertainment Corp Presents Logo] |  | (not many sources have this logo)
 
 ### Roller Murder
 ### London Killing
 #### Mission Thunderbolt 00:00:07
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Mission Thunderbolt at 0:07](https://www.youtube.com/watch?v=sUXROY85Cqw?t=7) | | Starring John Ladalski as the Mullet Murderer
+|  | [Mission Thunderbolt at 0:07](https://archive.org/details/godfreyhoninjacollectionpart2/Mission_Thunderbolt.VHSRip.Xvid.DJ-Poney.avi?start=7) | | Starring John Ladalski as the Mullet Murderer
 
 
 ### Credits
 #### Mission Thunderbolt 00:02:09
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [Seaside Office Park Credits Junque](https://www.instagram.com/p/CKzAhfchKGi/) | [Mission Thunderbolt Credits](https://www.youtube.com/watch?v=sUXROY85Cqw?t=129) | [Jean-Michel Jarre - Orient Express](https://www.youtube.com/watch?v=QMV2lvwPXhs&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=7) | 
+| [Seaside Office Park Credits Junque](https://www.instagram.com/p/CKzAhfchKGi/) | [Mission Thunderbolt Credits](https://archive.org/details/godfreyhoninjacollectionpart2/Mission_Thunderbolt.VHSRip.Xvid.DJ-Poney.avi?start=129) | [Jean-Michel Jarre - Orient Express](https://www.youtube.com/watch?v=QMV2lvwPXhs&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=7) | 
 
 ### Reps
 ### Steve Daw
@@ -24,31 +24,31 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Mission Thunderbolt 00:07:40
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Mission Thunderbolt at 7:40](https://youtu.be/sUXROY85Cqw?t=460) | 
+|  | [Mission Thunderbolt at 7:40](https://archive.org/details/godfreyhoninjacollectionpart2/Mission_Thunderbolt.VHSRip.Xvid.DJ-Poney.avi?start=460) | 
 
 ### Masked Maniac
 #### Mission Thunderbolt 00:21:29
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Mission Thunderbolt at 21:29](https://youtu.be/sUXROY85Cqw?t=1289)
+|  | [Mission Thunderbolt at 21:29](https://archive.org/details/godfreyhoninjacollectionpart2/Mission_Thunderbolt.VHSRip.Xvid.DJ-Poney.avi?start=1289)
 
 ### Roadside Assassin
 #### Mission Thunderbolt 00:43:16
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [roadside assassin](https://www.instagram.com/p/CMxo3nfhZUG/) | [Mission Thunderbolt at 43:16](https://youtu.be/sUXROY85Cqw?t=2595)
+| [roadside assassin](https://www.instagram.com/p/CMxo3nfhZUG/) | [Mission Thunderbolt at 43:16](https://archive.org/details/godfreyhoninjacollectionpart2/Mission_Thunderbolt.VHSRip.Xvid.DJ-Poney.avi?start=2595)
 
 ### Everyone Is a Suspect
 #### Mission Thunderbolt 00:44:59
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Mission Thunderbolt at 44:59](https://youtu.be/sUXROY85Cqw?t=2699)
+|  | [Mission Thunderbolt at 44:59](https://archive.org/details/godfreyhoninjacollectionpart2/Mission_Thunderbolt.VHSRip.Xvid.DJ-Poney.avi?start=2699)
 
 ### Start immediately
 #### Mission Thunderbolt 01:14:14
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Mission Thunderbolt at 1:14:14](https://youtu.be/sUXROY85Cqw?t=4454) | [Heldon - Stand By at 8:56](https://youtu.be/in1NaS-_Cwk?t=536)
+|  | [Mission Thunderbolt at 1:14:14](https://archive.org/details/godfreyhoninjacollectionpart2/Mission_Thunderbolt.VHSRip.Xvid.DJ-Poney.avi?start=4454) | [Heldon - Stand By at 8:56](https://youtu.be/in1NaS-_Cwk?t=536)
 
 ### Bridge
 ### Daw v Ko
@@ -56,4 +56,4 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Mission Thunderbolt 01:26:24
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Mission Thunderbolt at 1:26:24](https://youtu.be/sUXROY85Cqw?t=5184) | [Pink Floyd - Run Like Hell](https://www.youtube.com/watch?v=j2s8yGMEbSs)
+|  | [Mission Thunderbolt at 1:26:24](https://archive.org/details/godfreyhoninjacollectionpart2/Mission_Thunderbolt.VHSRip.Xvid.DJ-Poney.avi?start=5184) | [Pink Floyd - Run Like Hell](https://www.youtube.com/watch?v=j2s8yGMEbSs)
