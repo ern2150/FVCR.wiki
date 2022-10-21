@@ -65,7 +65,8 @@ There appear to be multiple edited versions of this movie.
 So not only is this a cut-and-paste using [Don't Love Any Stranger](https://hkmdb.com/db/movies/view.mhtml?id=11822&display_set=eng) as its base, but also edits to _that_ cut-and-paste version.
 
 The Longest version is 1:28:24, where the movie proper starts at 0:00:06.
-The credits begin at 0:02:08, and are interrupted by a "fax" at 0:03:35.
+"Sydney" begins at 0:01:22.
+The "Hong Kong" credits begin at 0:02:08, and are interrupted by a "fax" at 0:03:35.
 The snacking and frolicking scene ends at 0:05:29.
 The photo-debrief scene ends at 0:11:22.
 The unmasking scene ends at 0:23:03.
@@ -74,13 +75,15 @@ The roadside assassin scene ends at 0:44:45.
 (There's another edit that includes a video production logo - it's 1:28:27, but the movie starts at 0:00:08, so it evens out more or less with the Longest version.)
 
 There's a Spanish edit that's 1:27:08, where the movie starts at 0:00:17.
-The credits begin at 0:02:20, and are interrupted by a "fax" at 0:03:47.
+"Sydney" begins at 0:01:33.
+The "Hong Kong" credits begin at 0:02:20, and are interrupted by a "fax" at 0:03:47.
 The snacking and frolicking scene ends at 0:05:41.
 The photo-debrief scene ends at 0:11:34.
 The unmasking scene ends at 0:23:17.
 The roadside assassin scene ends at 0:43:33.
 
 The Shortest version is 1:24:41, where the movie starts at 0:00:05.
+"Sydney" begins at 0:01:17.
 The credits begin at 0:02:01, and are interrupted by a "fax" at 0:03:31.
 The snacking and frolicking scene ends at 0:05:13.
 The photo-debrief scene ends at 0:10:52.
