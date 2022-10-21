@@ -65,7 +65,10 @@ There appear to be multiple edited versions of this movie.
 So not only is this a cut-and-paste using [Don't Love Any Stranger](https://hkmdb.com/db/movies/view.mhtml?id=11822&display_set=eng) as its base, but also edits to _that_ cut-and-paste version.
 
 The Longest version is 1:28:24, where the movie proper starts at 0:00:06.
+The roadside assassin scene ends at 0:44:45.
 
 There's a Spanish edit that's 1:27:08, where the movie starts at 0:00:17.
+The roadside assassin scene ends at 0:43:33.
 
 The Shortest version is 1:24:41, where the movie starts at 0:00:05.
+The roadside assassin scene ends at 0:42:53.
