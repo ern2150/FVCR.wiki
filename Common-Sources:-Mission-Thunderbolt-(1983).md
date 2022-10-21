@@ -57,3 +57,15 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Mission Thunderbolt at 1:26:24](https://archive.org/details/godfreyhoninjacollectionpart2/Mission_Thunderbolt.VHSRip.Xvid.DJ-Poney.avi?start=5184) | [Pink Floyd - Run Like Hell](https://www.youtube.com/watch?v=j2s8yGMEbSs)
+
+
+Notes
+-----
+There appear to be multiple edited versions of this movie.
+So not only is this a cut-and-paste using [Don't Love Any Stranger](https://hkmdb.com/db/movies/view.mhtml?id=11822&display_set=eng) as its base, but also edits to _that_ cut-and-paste version.
+
+The Longest version is 1:28:24, where the movie proper starts at 0:00:06.
+
+There's a Spanish edit that's 1:27:08, where the movie starts at 0:00:17.
+
+The Shortest version is 1:24:41, where the movie starts at 0:00:05.
