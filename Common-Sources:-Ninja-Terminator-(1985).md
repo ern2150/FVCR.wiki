@@ -29,7 +29,7 @@
 #### Ninja Terminator 01:01:47
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [Let’s Find Out](https://www.instagram.com/p/CKcewh2hr7H/) | [Ninja Terminator at 61:47](https://youtu.be/wQW0_rBq5RQ?t=3707) | [Isiao Tomita - Round Spaceship... Emitting Signal](https://www.youtube.com/watch?v=_NPMCu_5RD4&feature=youtu.be&t=50) | 
+| [Let’s Find Out](https://www.instagram.com/p/CKcewh2hr7H/) | [Ninja Terminator at 61:47](https://youtu.be/wQW0_rBq5RQ?t=3707) | [Isiao Tomita - Round Spaceship... Emitting Signal] | 
 
 
 ### Goodbye Watermelons
