@@ -69,7 +69,7 @@ Contents:
 
 [[Common Sources: Ninja Commandments (1987)#Gordon v Hotdog]] 3:14
 
-[Sam the Olympic Eagle ep 49 end credits at 22:47](https://archive.org/download/eagle-sam-tv-series/Eagle_Sam-49-Eagle_Sam_Dies_Twice-Spring_in_Love_with_Birdieland.ia.mp4?t=1367) / [Eagles - Hashire! Goin' Boy](https://www.youtube.com/watch?v=keLJRcGilxM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=355) 1:28
+[Sam the Olympic Eagle ep 49 end credits at 22:47](https://archive.org/download/eagle-sam-tv-series/Eagle_Sam-49-Eagle_Sam_Dies_Twice-Spring_in_Love_with_Birdieland.ia.mp4?t=1367) / [Eagles - Hashire! Goin' Boy] 1:28
 
 [[Vortex#Fat Wife and Nine Kids]] (starts 38s late) feat. Stan Hansen 37s
 
@@ -135,7 +135,7 @@ Contents:
 
 [[Common Sources: Kamen Rider Black (1987)#yukos wonderland]] 32s
 
-[Ninja In Action at 81:24](https://archive.org/download/godfreyhoninjacollectionpart5/Ninja.in.Action.Xvid.VHSRip.DJ-Poney.mp4?t=4884) feat. God Ninja / ?, [Modern Rocketry - Cuba Libre](https://www.youtube.com/watch?v=LWKuhcTP-x0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=298), [Queen - Dozen Red Roses for My Darling (Don't Lose Your Head instrumental from Highlander)](https://www.youtube.com/watch?v=ZtU5Ow61dxk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=283), ? (yellow dutch subtitles at bottom of screen) 5:13
+[Ninja In Action at 81:24](https://archive.org/download/godfreyhoninjacollectionpart5/Ninja.in.Action.Xvid.VHSRip.DJ-Poney.mp4?t=4884) feat. God Ninja / ?, [Modern Rocketry - Cuba Libre](https://www.youtube.com/watch?v=LWKuhcTP-x0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=298), [Queen - Dozen Red Roses for My Darling (Don't Lose Your Head instrumental from Highlander)] , ? (yellow dutch subtitles at bottom of screen) 5:13
 
 [[Vortex#PROJECTOR]] 16s
 
