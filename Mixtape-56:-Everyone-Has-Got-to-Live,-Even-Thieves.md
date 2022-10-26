@@ -1,6 +1,6 @@
 Title: Everyone Has Got to Live, Even Thieves
 
-Summary: 
+Summary: Wuxia Wunderbar!  First appearance of BIPSON ("a TV") from Future Cops as part of the vortex!
 
 End of Service: Superseded by MM16 "Today We Shall Kill Each Other", which takes its title from a clip on this mixtape!
 
