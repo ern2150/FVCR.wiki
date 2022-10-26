@@ -51,7 +51,7 @@ Contents*
 
 [[Vortex#ARPA]] 00:20
 
-[Demon Strike continues]() 00:25
+[Demon Strike continues] 00:25
 
 [[Vortex#OLYMPIC]] 00:10
 
@@ -89,11 +89,11 @@ Contents*
 
 [[Common Sources: Ocean Shores#Vortex GONG SHIN]] 00:04
 
-[Fearless Dragons continues]() 03:42
+[Fearless Dragons continues] 03:42
 
 [[Vortex#CHAMP]] 00:29
 
-[Fearless Dragons continues]() 00:28
+[Fearless Dragons continues] 00:28
 
 [[Vortex#OH]] 00:02
 
@@ -107,7 +107,7 @@ Contents*
 
 [Kung Fu Attraction (1978) opening](https://youtu.be/aUxue0DFFCk) 00:45
 
-[continues]() 01:10
+[continues] 01:10
 
 [Strife for Mastery at 0:42:14](https://youtu.be/tb_c0iPilKg?t=2532) 01:24
 
