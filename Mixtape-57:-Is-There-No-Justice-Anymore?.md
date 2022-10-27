@@ -1,6 +1,6 @@
 Title: Is There No Justice Anymore?
 
-Summary: 
+Summary: No peace, either
 
 End of Service: Superseded by MM18 "Fought Against All Evils".
 
