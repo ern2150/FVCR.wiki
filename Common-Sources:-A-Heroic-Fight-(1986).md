@@ -17,6 +17,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Heroic Fight at 23:01](https://archive.org/details/heroic.-fight.-1989.dvdrip?start=1381)
 
+### When the phone rings
+#### Heroic Fight 00:25:59
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Heroic Fight at 25:59](https://archive.org/details/heroic.-fight.-1989.dvdrip?start=1559)
+
 ### Party firearms
 #### Heroic Fight 00:29:06
 Screenshot | Video Source | Music Source(s) | Notes
