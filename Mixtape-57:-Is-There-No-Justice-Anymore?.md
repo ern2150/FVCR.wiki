@@ -13,7 +13,7 @@ date | version | duration
 3/30/2021 | "
 5/27/2021
 8/1/2021
-10/6/2021 | Archive | "
+10/6/2021 | Archive* | "
 11/25/2021 | Repeat
 
 
