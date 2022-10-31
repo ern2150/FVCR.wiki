@@ -11,6 +11,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 |  | [Crocodile Fury at 2:22](https://youtu.be/z8U2VB5sX_U?t=142)
 
 ### Interrupting Croc
+### Vortex Interrupting Croc
 #### Crocodile Fury 00:06:53
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
