@@ -35,6 +35,14 @@ White Collar Engineer Merc'd | [Ninja Operation 3: Licensed to Terminate at 44:5
 |-------------|--------------|--------------|-------|
 believe me | [Ninja Operation 3: Licensed to Terminate at 46:30](https://archive.org/details/godfreyhoninjacollectionpart7/Ninja+Operation+3+Licensed+to+Terminate+(1986).mp4?t=2790) | "Asshole"
 
+
+### Big Favor
+### cycle circle
+#### Ninja Operation 3 - Licensed to Terminate 01:07:16
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+believe me | [Ninja Operation 3: Licensed to Terminate at 1:07:16](https://archive.org/download/godfreyhoninjacollectionpart7/Ninja%20Operation%203%20Licensed%20to%20Terminate%20%281986%29.mp4?start=4036)
+
 ### Death Challenge
 ### Devil Rock
 #### Ninja Operation 3 - Licensed to Terminate 01:27:20
