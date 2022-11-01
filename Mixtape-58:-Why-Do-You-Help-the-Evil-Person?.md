@@ -37,7 +37,7 @@ Contents*
 
 [[Vortex#ZODIAC]] 00:49
 
-[Legend of the Eight Samurai (1983) at 0:00:07](https://tubitv.com/movies/501734/legend-of-8-samurai) 01:21
+[Legend of the Eight Samurai (1983) aka Satomi hakken-den at 0:00:07](https://tubitv.com/movies/501734/legend-of-8-samurai) 01:21
 
 [[Vortex#SAMWON]] 00:25
 
@@ -45,7 +45,7 @@ Contents*
 
 [[Vortex#IFD]] 00:20
 
-[Dragon Ball: The Magic Begins (1991) at 0:02:03](https://archive.org/details/DragonBalMagicBeginsOOPEnglishDub?start=123) 02:01
+[Dragon Ball: The Magic Begins (1991) aka New Seven Dragonball at 0:02:03](https://archive.org/details/DragonBalMagicBeginsOOPEnglishDub?start=123) 02:01
 
 [Media Home Entertainment logo at 0:01:34](https://youtu.be/4-SJXxV7jvU?t=94) 00:13
 
@@ -57,7 +57,7 @@ Contents*
 
 [[Vortex#OLYMPIC]] 00:10
 
-[Secret Rivals (1976) at 1:24:41](https://tubitv.com/movies/575311/the-secret-rivals) 01:40
+[Secret Rivals (1976) aka Enter the Silver Fox at 1:24:41](https://tubitv.com/movies/575311/the-secret-rivals) 01:40
 
 [[Vortex#FUN]] 00:17
 
@@ -117,7 +117,7 @@ Contents*
 
 [[Common-Sources:-Ninja-Kids-and-the-Samurai-Sword-(1986)#vortex-ye-]] 00:42
 
-[The Super Riders (197?) French dub at 0:28:38](https://youtu.be/Bwx4HsRuMEE?t=1718) 00:50
+[The Super Riders (197?) aka Lightning Riders vs Hell Army, French dub at 0:28:38](https://youtu.be/Bwx4HsRuMEE?t=1718) 00:50
 
 [[Common-Sources:-Ninja-Terminator-(1985)#vortex-2yl8rhk]] 00:03
 
