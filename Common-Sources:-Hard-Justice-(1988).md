@@ -34,7 +34,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Hard Justice 00:53:34
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| | [Hard Justice at 53:34](https://archive.org/download/godfreyhoninjacollectionpart9/Hard.Justice.VHSRiP.XViD-PnX.CG.mp4?t=3214) 
+| | [Hard Justice at 53:34](https://archive.org/download/godfreyhoninjacollectionpart9/Hard.Justice.VHSRiP.XViD-PnX.CG.mp4?t=3214) | "Jimmy Lee... Boss Grey's gonna love you"
 
 
 Notes
