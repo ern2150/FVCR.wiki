@@ -10,6 +10,14 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Future Cops at 0:39:20](https://youtu.be/gJF76IqE3ec?t=2360)
 
+
+### Vortex BIPSON
+### A TV
+#### Future Cops 01:20:48
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Future Cops at 1:20:48](https://youtu.be/gJF76IqE3ec?t=4848) | BIPSON ("a TV")
+
 ### Let's Show Our Powerful Stance
 #### Future Cops 01:29:57
 Screenshot | Video Source | Music Source(s) | Notes
