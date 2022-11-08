@@ -6,7 +6,7 @@ Golden Harvest Video Logos
 |-------------|--------------|--------------|-------|
 | [GOLDEN HARVEST](https://www.instagram.com/p/CKcbfpOBvoG/) | [Golden Harvest video logo](https://youtu.be/jkxCbcwBldw) | Joseph Koo - Golden Harvest | Artist: [Joseph Koo](https://en.wikipedia.org/wiki/Joseph_Koo) |
 
-### Small G Harvest
+### Small G Harvest Vortex
 #### Police Story 1990 00:00:51
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
