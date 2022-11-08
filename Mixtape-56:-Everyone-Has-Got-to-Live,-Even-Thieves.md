@@ -55,7 +55,7 @@ Contents*
 
 [[Vortex#OLYMPIC]] 00:10
 
-[Future Cops at 0:39:20](https://youtu.be/gJF76IqE3ec?t=2360) 01:16
+[[Common Sources: Future Cops (1993)#Broom Song]] 01:16
 
 [[Vortex#MY HERT]] 01:27
 
@@ -135,7 +135,7 @@ Contents*
 
 [[Common Sources: Survival of a Dragon (1978)#VORTEX Dancing Inside]] 00:30
 
-[Future Cops at 1:20:48](https://youtu.be/gJF76IqE3ec?t=4848) BIPSON ("a TV") 00:07
+[[Common Sources: Future Cops (1993)#Vortex BIPSON]] 00:07
 
 [[Common-Sources:-Ninja-Terminator-(1985)#vortex-lets-find-out]] 00:26
 
