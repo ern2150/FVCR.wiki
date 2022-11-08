@@ -73,7 +73,7 @@ unknown WAR? barbed wire ladder wrestling?? [screenshots](https://www.instagram.
 
 [[Vortex#atlas]] 17s
 
-[Future Cops (1993) at 2:42](https://youtu.be/gJF76IqE3ec?t=162) 2:48
+[[Common Sources: Future Cops (1993)#Why do they go there]] 2:48
 
 [[Vortex#FUN]] 17s
 
