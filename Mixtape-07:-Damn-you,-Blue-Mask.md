@@ -31,7 +31,7 @@ Contents
 
 [Sony Trinitron ad and blooper](https://archive.org/details/Trinitron86) 30s
 
-NV-880HD demo [screenshots](https://www.instagram.com/p/CKKbkeih4A-) 17s 
+[[Common Sources: National#NV-880HD]] [screenshots](https://www.instagram.com/p/CKKbkeih4A-) 17s 
 
 Technics CDer demo "Popular songs" [screenshots](https://www.instagram.com/p/CKKbry4BpZD) 50s
 
