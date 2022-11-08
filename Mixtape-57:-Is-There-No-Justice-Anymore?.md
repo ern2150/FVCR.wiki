@@ -131,7 +131,7 @@ Contents*
 
 [[Common Sources: Survival of a Dragon (1978)#VORTEX Dancing Inside]] 00:30
 
-[Future Cops "BIPSON" at 1:20:48](https://youtu.be/gJF76IqE3ec?t=4848) 00:07
+[[Common Sources: Future Cops (1993)#Vortex BIPSON]] 00:07
 
 [[Common-Sources:-Ninja-Terminator-(1985)#vortex-lets-find-out]] 00:26
 
