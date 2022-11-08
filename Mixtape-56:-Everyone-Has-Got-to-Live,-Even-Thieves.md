@@ -99,7 +99,7 @@ Contents*
 
 [Strife for Mastery at 0:00:04](https://youtu.be/tb_c0iPilKg?t=4) 01:46
 
-[GPC Graffon logo in The Victim credits](https://youtu.be/IJABUTca-NQ) 00:16
+[[Vortex#GPC]] 00:16
 
 [Ninja Death I at 1:13:30](https://archive.org/details/NinjaDeathTrilogy/Ninja_Death_I-xvid.avi?start=4410) 02:16
 
