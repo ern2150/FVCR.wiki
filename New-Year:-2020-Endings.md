@@ -53,7 +53,7 @@ Contents*
 
 [[Common Sources: Ninja Warriors (1985)#Peel out]] 2:24
 
-[Future Cops at 1:29:57](https://youtu.be/gJF76IqE3ec?t=5397) 1:22
+[[Common Sources: Future Cops (1993)#Lets Show Our Powerful Stance]] 1:22
 
 [[Common Sources: Ninja Kill (1987)#Gordon v Stuart]] 2:06
 
