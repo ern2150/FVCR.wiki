@@ -175,6 +175,6 @@ Contents*
 
 [[Vortex#PROJECTOR]] 17s
 
-[Future Cops (1993) at 1:29:57](https://youtu.be/gJF76IqE3ec?t=5397) 1:22
+[[Common Sources: Future Cops (1993)#lets show our powerful stance]] 1:22
 
 [[Vortex#BERL]] 47s
