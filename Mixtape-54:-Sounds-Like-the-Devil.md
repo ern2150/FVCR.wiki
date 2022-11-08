@@ -67,7 +67,7 @@ Contents*
 
 [The Victim at 0:13:22](https://youtu.be/IJABUTca-NQ?t=802) 00:05
 
-[GPC Graffon logo in The Victim credits](https://youtu.be/IJABUTca-NQ) 00:16
+[[Vortex#GPC]] 00:16
 
 [Dragon Lives Again at 1:17:55](https://archive.org/details/DRAGONLIVESAGAIN?start=4675) TITLE DROP 05:05
 
