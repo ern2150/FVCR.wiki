@@ -53,7 +53,7 @@ Contents*
 
 [[Vortex#FUN]] 00:18
 
-[Bottom s3e2 at 7:29](https://archive.org/details/s-01-e-04-apocalypse/S03E02+-+Terror.mp4?start=449) 01:24
+[Bottom s3e2 at 7:29](https://www.dailymotion.com/video/x6hicxi?start=449) 01:24
 
 [[Common Sources: Space Sheriff Shaider (1984)#Stronger in the strange realm]] 02:33
 
@@ -103,7 +103,7 @@ Contents*
 
 [[Vortex#EMOTION]] 00:20
 
-[Bottom s3e2 at 5:14](https://archive.org/details/s-01-e-04-apocalypse/S03E02+-+Terror.mp4?start=314) 00:35
+[Bottom s3e2 at 5:14](https://www.dailymotion.com/video/x6hicxi?start=314) 00:35
 
 [[Common-Sources:-Ninja-Kids-and-the-Samurai-Sword-(1986)#vortex-ye-]] 00:43
 
