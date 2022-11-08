@@ -91,7 +91,7 @@ Contents*
 
 [Super Dragon's Dynamo at 1:00:24](https://youtu.be/eJu2tbG1oqk?t=3624) 01:24
 
-[GPC Graffon logo in The Victim credits](https://youtu.be/IJABUTca-NQ) 00:16
+[[Vortex#GPC]] 00:16
 
 [Ninja Hunt at 0:33:41](https://youtu.be/-eaI1z9p1vc?t=2021) 01:30
 
