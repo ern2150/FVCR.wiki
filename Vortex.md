@@ -232,6 +232,13 @@ Grando Fair | [JONH January 1985 Commercials ~3:32](https://archive.org/details/
 |-------------|--------------|--------------|-------|
 | [EMOTION](https://www.instagram.com/p/CKcdWdXBL97/) | [Emotion video logo](https://www.youtube.com/watch?v=CqasQ2W-0Iw) |
 
+
+### GPC
+#### GPC Graffon Logo 00:00:00
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [GPC Graffon logo in The Victim credits](https://youtu.be/IJABUTca-NQ)
+
 ### Philips
 
 ### VCpeRv
