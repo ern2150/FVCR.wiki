@@ -67,6 +67,7 @@ Contents
 
 [[Vortex#Seaside]] (a little early, not as early as Hanabi) 34s
 
+##### Garage Axe
 [[Common Sources: Ninja USA (1985)#Dark walk]] 6:17 (!)
 
 [[Common Sources: Kamen Rider Super 1 (1980)#Closing]] 1:00
