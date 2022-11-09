@@ -77,7 +77,7 @@ Nippon News Network Ident with unhelpfully generic subtitles ("Peace child") [sc
 
 [[Common Sources: Ninja Powerforce (1988)#Gordon vs Red Ninja]] 56s
 
-Technics Karaoke demo [screenshots](https://www.instagram.com/p/CKKofnfBTSp) 1:28
+[[Common Sources: National#Pitched Karaoke]] [screenshots](https://www.instagram.com/p/CKKofnfBTSp) 1:28
 
 [Wink - 淋しい熱帯魚](https://www.youtube.com/watch?v=qazEhYX5Qkk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=36) "Lonely Tropical Fish" 33s
 
