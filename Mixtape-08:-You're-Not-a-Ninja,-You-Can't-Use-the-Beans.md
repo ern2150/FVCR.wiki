@@ -46,6 +46,7 @@ Contents
 
 [GogoFive ad] (continues from previous source) 15s  
 
+##### Why Are You Playing Heroes
 [[Common Sources: Ninja USA (1985)#Why Are You Playing Heroes]] 1:40
 
 [[Vortex#Fat Wife and Nine Kids]] feat. Stan Hansen 1:04
