@@ -111,6 +111,7 @@ Contents:
 
 [[Common Sources: Ultraman 80 (1980)#credits]] 1:09
 
+##### Kill Them
 [[Common Sources: Royal Warriors (1988)#Kill Them]] 1:45
 
 [[Common Sources: Robowar (1988)#End Credits]] 35s
