@@ -75,6 +75,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [National VHD vol 1 at 18:31](https://youtu.be/tx7zqAb3lJ0?t=1111)
 
+### Pitched Karaoke
+#### National VHD Vol 1 00:26:06
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [National VHD vol 1 at 26:06](https://youtu.be/tx7zqAb3lJ0?t=1566)
+
 ### Yay motorcycles
 #### National VHD Vol 1 00:36:39
 Screenshot | Video Source | Music Source(s) | Notes
