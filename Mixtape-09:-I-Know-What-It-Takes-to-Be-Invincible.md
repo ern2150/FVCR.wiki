@@ -136,6 +136,7 @@ Contents:
 
 [[Common Sources: Thundering Ninja (1986)#ambush stu]] 5:20
 
+##### Idol's Poison Fangs
 [[Common Sources: Kamen Rider Black (1987)#yukos wonderland]] 32s
 
 [Ninja In Action at 81:24](https://archive.org/download/godfreyhoninjacollectionpart5/Ninja.in.Action.Xvid.VHSRip.DJ-Poney.mp4?t=4884) feat. God Ninja / ?, [Modern Rocketry - Cuba Libre](https://www.youtube.com/watch?v=LWKuhcTP-x0&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=298), [Queen - Dozen Red Roses for My Darling (Don't Lose Your Head instrumental from Highlander)] , ? (yellow dutch subtitles at bottom of screen) 5:13
