@@ -109,6 +109,7 @@ Nippon News Network Ident with unhelpfully generic subtitles ("Peace child") [sc
 
 [[Vortex#22]] 12s
 
+##### TITLE DROP
 [[Common Sources: Maskman (1987)#Damn You, Blue Mask]] TITLE DROP 2:49
 
 [Bicycle Safety Camp credits at 21:51](https://archive.org/details/Bicycle_Safety_Camp_1989_VHSRip?start=1311) feat. Boomer 27s
