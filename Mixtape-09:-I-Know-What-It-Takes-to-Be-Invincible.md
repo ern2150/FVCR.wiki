@@ -100,6 +100,7 @@ Contents:
 
 [Thunder Liger vs Gran Naniwa 30 min 95](https://www.youtube.com/watch?v=OfHyRtAwfm4) 11:54 (!)
 
+##### Playground
 [[Common Sources: Ninja Phantom Heroes (1987)#Playground]] 46s
 
 [[Common Sources: Mission Thunderbolt (1983)#credits]] 1:10
