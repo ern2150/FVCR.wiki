@@ -33,7 +33,7 @@ Contents
 
 [[Common Sources: National#NV-880HD]] [screenshots](https://www.instagram.com/p/CKKbkeih4A-) 17s 
 
-Technics CDer demo "Popular songs" [screenshots](https://www.instagram.com/p/CKKbry4BpZD) 50s
+Technics CDer demo "Popular songs" [screenshots](https://www.instagram.com/p/CKKbry4BpZD) (continues from previous source) 50s
 
 [Jamie Thomas - Welcome to Hell at +1:53](https://youtu.be/-hycfRCWr14?t=688) / [Iron Maiden - Hallowed Be Thy Name]  2:56
 
@@ -59,7 +59,7 @@ Technics CDer demo "Popular songs" [screenshots](https://www.instagram.com/p/CKK
 
 [[Common Sources: Rock's Winning Workout Without Weights (1990)#Zar Pool]] 10s
 
-Technics CDer carrying case demo [screenshots](https://www.instagram.com/p/CKKnHOohPIL) 1:57
+[[Common Sources: National#Carrying case]]  [screenshots](https://www.instagram.com/p/CKKnHOohPIL) 1:57
 
 [Carranger White Racer first appearance +05:40](https://youtu.be/NuDaMICtZG4?t=340) / [her theme](https://www.youtube.com/watch?v=lpFMGP7oO9A) bubbles match... 19s
 
