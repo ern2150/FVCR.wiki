@@ -2,7 +2,7 @@ Title: "Why Are You Playing Heroes?" comes from a clip that originally appeared 
 
 What is a Megamix?  See MM1, but basically, sequences from previous multiple mixtapes merged into one.
 
-Summary: 
+Summary: The Invincible Trilogy, together at last!
 
 Mixtapes retired: This merged Mixtape 07: Damn You, Blue Mask, Mixtape 08: You're Not a Ninja, You Can't Use the Beans, and Mixtape 09: I Know What It Takes to Be Invincible.  Throughout its versions so far it has only been edited from those source mixtapes (and assorted Vortex clips like CHAMP), even if only including individual segments (as opposed to a sequence of 3 or more segments) from each of them (noted with a + followed by source mixtape).  In some cases the segments have been edited themselves (noted with a - followed by an idea of what was edited). 
 
