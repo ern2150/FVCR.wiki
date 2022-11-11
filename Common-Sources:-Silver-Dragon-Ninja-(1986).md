@@ -21,6 +21,6 @@ Notes
 -----
 Cut and paste from a movie called ["Trap" (1982)](https://hkmdb.com/db/movies/view.mhtml?id=6362&display_set=eng), available [online with English subtitles](https://youtu.be/vuWp0aPBhPE) 90 min.
 
-Archive org has [4:3 cropped version lasting 1:25:11](https://archive.org/download/godfreyhoninjacollectionpart6/Silver.Dragon.Ninja.1986.Taiwan.DVDRip.XViD.xDagger-CG.mp4).  
+Archive org has [4:3 cropped version lasting 1:25:11](https://archive.org/download/godfreyhoninjacollectionpart6/Silver.Dragon.Ninja.1986.Taiwan.DVDRip.XViD.xDagger-CG.mp4).  This starts a few seconds into the titles.
 
-Youtube has a widescreen 16:9 version lasting 1:23:52.
+Youtube has a widescreen 16:9 version lasting 1:23:52.  There's an edit near the 46 minute mark in a hospital scene.
