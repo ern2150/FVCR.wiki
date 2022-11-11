@@ -16,3 +16,11 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Ninja Checkers](https://www.instagram.com/p/CK7rumBBOdt/)  | [Silver Dragon Ninja at 80:43](https://youtu.be/sEk_X9wotqM?t=4843) | | "THAT EXISTS EVERYWHERE" ... "AND SURVIVE"
 
+
+Notes
+-----
+Cut and paste from a movie called ["Trap" (1982)](https://hkmdb.com/db/movies/view.mhtml?id=6362&display_set=eng), available [online with English subtitles](https://youtu.be/vuWp0aPBhPE) 90 min.
+
+Archive org has [4:3 cropped version lasting 1:25:11](https://archive.org/download/godfreyhoninjacollectionpart6/Silver.Dragon.Ninja.1986.Taiwan.DVDRip.XViD.xDagger-CG.mp4).  
+
+Youtube has a widescreen 16:9 version lasting 1:23:52.
