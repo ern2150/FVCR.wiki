@@ -37,7 +37,7 @@ Contents
 
 [[Vortex#ZODIAC]] 00:51
 
-[Moon Light Cutter at 6:58](https://youtu.be/y8T8r8B-XLg?t=418) 00:41
+[Moonlight Cutter at 6:58](https://youtu.be/y8T8r8B-XLg?t=418) 00:41
 
 [[Vortex#SAMWON]] 00:26
 
