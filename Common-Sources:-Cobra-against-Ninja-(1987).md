@@ -23,6 +23,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Stu v Fro](https://www.instagram.com/p/CL0bU4ThvoR/), [Credits](https://www.instagram.com/p/CL0be-Jhhde/) | [Cobra vs Ninja at 0:55](https://youtu.be/KwJkzmO29XI?t=55)
 
+### Stu bets against Green Serpent
+#### Cobra against Ninja 00:20:04
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Cobra vs Ninja at 20:04](https://youtu.be/KwJkzmO29XI?t=1204)
+
 ### Hotdog vs Oreo
 #### Cobra against Ninja 00:45:58
 Screenshot | Video Source | Music Source(s) | Notes
