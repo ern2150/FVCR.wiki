@@ -4,6 +4,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [(screenshots)](https://www.instagram.com/p/CLPildXB1YI/) | [Ninja 8: Warriors of Fire at 45:20](https://youtu.be/-HKai6ycVHg?t=2719) 
 
+### Red Ninja
+#### Warriors of Fire 01:06:15
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Ninja 8 - Warriors of Fire at 1:06:15](https://youtu.be/-HKai6ycVHg?t=3975)
+
 ### What
 ### Incomprehensible
 ### Red Ninja
@@ -15,3 +21,5 @@ Screenshot | Video Source | Music Source(s) | Notes
 Notes
 -----
 Re-uses footage from Queen Bee [HKMDb](https://hkmdb.com/db/movies/view.mhtml?id=15920&display_set=eng) [IMDb](https://www.imdb.com/title/tt2853430/movieconnections/?ref_=tt_trv_cnn).
+
+Alt source from Wu-Tang with Sho Koshugi intro: https://youtu.be/zq59WvryOa8
