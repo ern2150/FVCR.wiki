@@ -23,6 +23,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Stu v Fro](https://www.instagram.com/p/CL0bU4ThvoR/), [Credits](https://www.instagram.com/p/CL0be-Jhhde/) | [Cobra vs Ninja at 0:55](https://youtu.be/KwJkzmO29XI?t=55)
 
+### Y'training's over
+### Ninja Challenge Card
+#### Cobra against Ninja 00:03:05
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Cobra vs Ninja at 3:05](https://youtu.be/KwJkzmO29XI?t=185)
+
 ### Stu bets against Green Serpent
 #### Cobra against Ninja 00:20:04
 Screenshot | Video Source | Music Source(s) | Notes
