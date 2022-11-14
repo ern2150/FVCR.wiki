@@ -23,3 +23,5 @@ Notes
 Re-uses footage from Queen Bee [HKMDb](https://hkmdb.com/db/movies/view.mhtml?id=15920&display_set=eng) [IMDb](https://www.imdb.com/title/tt2853430/movieconnections/?ref_=tt_trv_cnn).
 
 Alt source from Wu-Tang with Sho Koshugi intro (but for some reason... shorter than another source): https://youtu.be/zq59WvryOa8
+
+Alt source withOUT Koshugi (still shorter): https://www.youtube.com/watch?v=kGhoQHsEhxg
