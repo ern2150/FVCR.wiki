@@ -11,3 +11,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Ninja 8 - Warriors of Fire at 1:23:56](https://youtu.be/-HKai6ycVHg?t=5036) | | feat. Jon Isgar as Red Ninja
+
+Notes
+-----
+Re-uses footage from Queen Bee [HKMDb](https://hkmdb.com/db/movies/view.mhtml?id=15920&display_set=eng) [IMDb](https://www.imdb.com/title/tt2853430/movieconnections/?ref_=tt_trv_cnn).
