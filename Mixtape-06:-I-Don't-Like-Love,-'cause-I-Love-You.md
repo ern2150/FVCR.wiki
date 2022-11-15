@@ -160,3 +160,5 @@ Contents:
 Notes
 -----
 ^hat tip to AlucardRD for finding Rocky the pooping cat
+
+Alt source for GoRenger parody: https://archive.org/details/downtown-no-gottsu-ee-kanji-seikimatsu-sentai-gorangai/%5BGottsu+Ee+Kanji%5D+Seikimatsu+Sentai+Gorangai+-+09.m4v
