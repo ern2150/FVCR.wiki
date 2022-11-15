@@ -77,7 +77,7 @@ Contents:
 
 [[Vortex#OH]] 2s
 
-[Go Renjai ep 9 at 11s](https://youtu.be/B5U8HFyjcLQ?t=11) 1:19
+[Go Renjai / 5 Rangers parody comedy ep 9 at 11s](https://youtu.be/MfJ42pshflk?t=11) 1:19
 
 [Prof. ROCKY's Toilet Training](https://archive.org/details/ProfRocky_1991)^ 1:05 
 
