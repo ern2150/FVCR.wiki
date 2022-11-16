@@ -30,3 +30,10 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Mafia vs Ninja at 41:49](https://youtu.be/fhbV9hXqI-w?t=2509)
+
+### Shrubberies
+### Ground type Ninja
+#### Mafia vs Ninja 01:17:33
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Mafia vs Ninja at 1:17:33](https://youtu.be/fhbV9hXqI-w?t=4653)
