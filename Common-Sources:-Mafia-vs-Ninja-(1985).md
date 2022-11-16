@@ -13,6 +13,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Mafia vs Ninja at 29:31](https://youtu.be/fhbV9hXqI-w?t=1771)
 
+### Master in the car quick
+#### Mafia vs Ninja 00:35:44
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Mafia vs Ninja at 35:44](https://youtu.be/fhbV9hXqI-w?t=2144)
+
 ### Suspenders vs Forest Ninja
 #### Mafia vs Ninja 00:41:49
 Screenshot | Video Source | Music Source(s) | Notes
