@@ -6,7 +6,7 @@ AKA Aerolite Force 4: Soldier Terminators
 #### Soldier Terminators 00:00:20
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [Team eyepatch](https://www.instagram.com/p/CL0Ow4DBzkQ/) | [Soldier Terminators at 0:20](https://archive.org/download/godfreyhoninjacollectionpart7/American%20Force%204%20Soldier%20Terminators.mp4?start=20) | | "something bigAH"
+| [Team eyepatch](https://www.instagram.com/p/CL0Ow4DBzkQ/) | [Soldier Terminators at 0:20](https://archive.org/download/godfreyhoninjacollectionpart7/American%20Force%204%20Soldier%20Terminators.mp4?start=20) | (sounds like super mario underworld theme) | "something bigAH"
 
 ### No Vacation
 #### Soldier Terminators 00:22:29
