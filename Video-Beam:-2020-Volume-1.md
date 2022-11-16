@@ -104,7 +104,7 @@ Contents*
 
 [Ninja Heat (1972) at 2:45](https://youtu.be/38BGEvc8Nsw?t=165) / [Simon and Garfunkel - El Condor Pasa](https://www.youtube.com/watch?v=i6d3yVq1Xtw) 2:10
 
-[Mafia vs Ninja (1985) at 20:40](https://youtu.be/fhbV9hXqI-w?t=1240) Bike away! 3:02
+[[Common Sources: Mafia vs Ninja (1985)#Bike away]] 3:02
 
 [[Vortex#OH]] 2s
 
