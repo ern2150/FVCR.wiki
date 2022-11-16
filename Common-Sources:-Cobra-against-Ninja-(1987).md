@@ -36,6 +36,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Cobra vs Ninja at 20:04](https://youtu.be/KwJkzmO29XI?t=1204)
 
+### Ringo railroaded
+#### Cobra against Ninja 00:30:45
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Cobra vs Ninja at 30:45](https://youtu.be/KwJkzmO29XI?t=1845)
+
 ### How could he be a ninja
 #### Cobra against Ninja 00:36:51
 Screenshot | Video Source | Music Source(s) | Notes
