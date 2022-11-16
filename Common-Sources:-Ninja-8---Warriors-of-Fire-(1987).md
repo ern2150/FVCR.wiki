@@ -4,6 +4,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [(screenshots)](https://www.instagram.com/p/CLPildXB1YI/) | [Ninja 8: Warriors of Fire at 45:20](https://youtu.be/-HKai6ycVHg?t=2719) 
 
+### Shotgun countdown
+### 霰弹枪倒计时
+#### Queen Bee 女王蜂 00:57:50
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Queen Bee 女王蜂 at 57:50](https://youtu.be/xwLI5157QWM?t=3470)
+
 ### Car junk fight
 #### Warriors of Fire 01:06:15
 Screenshot | Video Source | Music Source(s) | Notes
