@@ -13,6 +13,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Mafia vs Ninja at 29:31](https://youtu.be/fhbV9hXqI-w?t=1771)
 
+### Chain hook vs Hedgerow Ninja
+#### Mafia vs Ninja 00:33:37
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Mafia vs Ninja at 33:37](https://youtu.be/fhbV9hXqI-w?t=2017)
+
 ### Master in the car quick
 #### Mafia vs Ninja 00:35:44
 Screenshot | Video Source | Music Source(s) | Notes
