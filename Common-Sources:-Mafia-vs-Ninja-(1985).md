@@ -12,3 +12,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Mafia vs Ninja at 29:31](https://youtu.be/fhbV9hXqI-w?t=1771)
+
+### Suspenders vs Forest Ninja
+#### Mafia vs Ninja 00:41:49
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Mafia vs Ninja at 41:49](https://youtu.be/fhbV9hXqI-w?t=2509)
