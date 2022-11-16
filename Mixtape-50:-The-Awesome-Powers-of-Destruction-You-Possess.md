@@ -88,7 +88,7 @@ Contents*
 
 [[Vortex#EMOTION]] 00:20
 
-[Mafia vs Ninja at 29:31](https://youtu.be/fhbV9hXqI-w?t=1771) 01:09
+[[Common Sources: Mafia vs Ninja (1985)#Knives vs Apples]] 01:09
 
 [[Vortex#A B Collection]] 00:44
 
