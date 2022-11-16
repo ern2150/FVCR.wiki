@@ -36,6 +36,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Cobra vs Ninja at 20:04](https://youtu.be/KwJkzmO29XI?t=1204)
 
+### How could he be a ninja
+#### Cobra against Ninja 00:36:51
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Cobra vs Ninja at 36:51](https://youtu.be/KwJkzmO29XI?t=2211)
+
 ### Hotdog vs Oreo
 #### Cobra against Ninja 00:45:58
 Screenshot | Video Source | Music Source(s) | Notes
