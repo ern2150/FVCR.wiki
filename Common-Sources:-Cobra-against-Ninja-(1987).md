@@ -60,6 +60,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Gordon Hotdog v Oreo](https://www.instagram.com/p/CL0b4Aih7Kv/) | [Cobra vs Ninja at 45:58](https://youtu.be/KwJkzmO29XI?t=2758)
 
+### I caused him to lose alot of money
+#### Cobra against Ninja 00:50:12
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Cobra vs Ninja at 50:12](https://youtu.be/KwJkzmO29XI?t=3012)
+
 ### Hotdog vs Stu
 ### and I'll Revenge Their Deaths
 #### Cobra against Ninja 01:22:30
