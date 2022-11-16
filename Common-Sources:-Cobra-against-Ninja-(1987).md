@@ -36,6 +36,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Cobra vs Ninja at 20:04](https://youtu.be/KwJkzmO29XI?t=1204)
 
+### Boomerang vs Oreo
+#### Cobra against Ninja 00:23:42
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Cobra vs Ninja at 23:42](https://youtu.be/KwJkzmO29XI?t=1422)
+
 ### Ringo railroaded
 #### Cobra against Ninja 00:30:45
 Screenshot | Video Source | Music Source(s) | Notes
