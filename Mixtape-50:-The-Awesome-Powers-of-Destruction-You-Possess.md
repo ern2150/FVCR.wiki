@@ -106,7 +106,7 @@ Contents*
 
 [[Common Sources: Ocean Shores#Vortex Ocean Wave]] 00:31
 
-[Mafia vs Ninja at 41:49](https://youtu.be/fhbV9hXqI-w?t=2509) 02:42
+[[Common Sources: Mafia vs Ninja (1985)#Suspenders vs Forest Ninja]] 02:42
 
 [[Vortex#CHAMP]] 00:29
 
