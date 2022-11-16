@@ -72,6 +72,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Cobra vs Ninja at 1:09:14](https://youtu.be/KwJkzmO29XI?t=4154)
 
+### Briefcase beach
+#### Cobra against Ninja 01:17:38
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Cobra vs Ninja at 1:17:38](https://youtu.be/KwJkzmO29XI?t=4658)
+
 ### Hotdog vs Stu
 ### and I'll Revenge Their Deaths
 #### Cobra against Ninja 01:22:30
