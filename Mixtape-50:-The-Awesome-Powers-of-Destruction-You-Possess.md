@@ -110,7 +110,7 @@ Contents*
 
 [[Vortex#CHAMP]] 00:29
 
-[Mafia vs Ninja at 35:44](https://youtu.be/fhbV9hXqI-w?t=2144) 01:24
+[[Common Sources: Mafia vs Ninja (1985)#Master in the car quick]] 01:24
 
 [[Common-Sources:-Ninja-Kids-and-the-Samurai-Sword-(1986)#vortex-ye-]] 00:43
 
