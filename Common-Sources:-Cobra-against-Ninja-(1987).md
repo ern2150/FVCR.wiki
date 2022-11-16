@@ -66,6 +66,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Cobra vs Ninja at 50:12](https://youtu.be/KwJkzmO29XI?t=3012)
 
+### Who are you to judge me
+#### Cobra against Ninja 01:09:14
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Cobra vs Ninja at 1:09:14](https://youtu.be/KwJkzmO29XI?t=4154)
+
 ### Hotdog vs Stu
 ### and I'll Revenge Their Deaths
 #### Cobra against Ninja 01:22:30
