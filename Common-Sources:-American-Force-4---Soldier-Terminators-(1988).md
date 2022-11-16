@@ -60,3 +60,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Sneak](https://www.instagram.com/p/CLW-ZbPhm4I/), [Agony](https://www.instagram.com/p/CLW-eJxBUaJ/) | [Soldier Terminators at 1:22:16](https://archive.org/download/godfreyhoninjacollectionpart7/American%20Force%204%20Soldier%20Terminators.mp4?start=4936)
+
+Notes
+-----
+Alternate source with Transcript: https://youtu.be/-yr9Wuz9al8
