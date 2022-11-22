@@ -49,7 +49,7 @@ Contents:
 
 [Toy Machine - Heavy Metal](https://youtu.be/9H-WMZitwsc?t=420) / [Jon Spencer Blues Explosion - Bellbottoms](https://www.youtube.com/watch?v=XlTqcshkmc8&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=287) 2:04
 
-[[Common Sources: Ninja Knight Thunder Fox (1990)#Ninja Empire Credits]] 1:50
+[[Common Sources: Ninja Knight Thunder Fox (1990)#Ninja Empire Credits]], [[Common Sources: Ninja Knight Thunder Fox (1990)#Sword Practice with Brad]] 1:50
 
 [[Vortex#INDY 500]] 33s
 
