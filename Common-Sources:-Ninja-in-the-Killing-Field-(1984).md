@@ -12,6 +12,14 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Suitcase bombs, flaming arrows, ninja Stu](https://www.instagram.com/p/CKzEWIRBsc8/) | [Ninja in the Killing Fields at 30:22](https://archive.org/details/godfreyhoninjacollectionpart5/Ninja.in.the.Killing.Field.1984.HongKong.DvDRip.XViD.xDagger-CG.avi?t=1822) | ?,[Stop - Wake Up](https://www.youtube.com/watch?v=QuOQkvTgX1U&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=50) |
 
+### Papers
+### Roof stab
+### Roof surf
+#### Ninja in the Killing Field 00:31:52
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Ninja in the Killing Fields at 0:31:52](https://archive.org/download/godfreyhoninjacollectionpart5/Ninja.in.the.Killing.Field.1984.HongKong.DvDRip.XViD.xDagger-CG.mp4?start=1912) | Stop - Wake Up
+
 ### Shirtless Stu
 ### YESCHIEF
 #### Ninja in the Killing Field 00:34:39
@@ -37,7 +45,7 @@ Pool Humans | [Ninja in the Killing Fields at 50:46](https://archive.org/details
 #### Ninja in the Killing Field 01:23:33
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| | [Ninja in the Killing Fields at 1:23:33](https://archive.org/download/godfreyhoninjacollectionpart5/Ninja.in.the.Killing.Field.1984.HongKong.DvDRip.XViD.xDagger-CG.mp4?t=5013)
+| | [Ninja in the Killing Fields at 1:23:33](https://archive.org/download/godfreyhoninjacollectionpart5/Ninja.in.the.Killing.Field.1984.HongKong.DvDRip.XViD.xDagger-CG.mp4?start=5013)
 
 ### Car stuck in sand
 #### Ninja in the Killing Field 01:24:05
