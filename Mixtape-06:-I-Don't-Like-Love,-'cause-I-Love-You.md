@@ -130,7 +130,7 @@ Contents:
 
 [[Vortex#OH]] 2s 
 
-[Jaka Sembung / The Warrior (Prima) at 1:13:43](https://youtu.be/87QJzPUuiB0?t=4423) 4:11
+[Jaka Sembung / The Warrior (Prima) at 1:13:43](https://youtu.be/87QJzPUuiB0?t=4423) "trulyheisthegreatestsorcerori'veeverseen" 4:11
 
 [[Vortex#PROJECTOR]] 17s
 
