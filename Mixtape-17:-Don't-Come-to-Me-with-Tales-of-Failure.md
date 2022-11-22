@@ -69,6 +69,7 @@ Contents
 
 TARGA Truevision Demonstration [ProPaint and ProPaint Accessories screenshots](https://www.instagram.com/p/CKzC151hfQ_/) [VHS library research](https://www.worldcat.org/title/targa-computer-graphic-paintbox-digitized-video-imaging/oclc/31020898) 3:28 
 
+##### Dragon Ball Korea model
 [Dragon Ball Korea at 75:24](https://youtu.be/BTZ1DPoK_OI?t=4524) [(screenshots)](https://www.instagram.com/p/CKzC-YgB-Ip/) 46s
 
 [[Vortex#OH]] 2s
