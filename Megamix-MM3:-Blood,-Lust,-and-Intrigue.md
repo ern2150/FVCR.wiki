@@ -73,6 +73,8 @@ Contents
 
 [[Mixtape-06:-I-Don't-Like-Love,-'cause-I-Love-You#FNN sponsor]] thru Golden Ninja Warrior trailer TITLE DROP, 5 segments 06:58
 
+[Secret Executioners (1982) opening](https://youtu.be/_aGy4ZAlJ6U) ^this replaces FNN sponsor slate in the update 02:04
+
 [[Vortex#CHAIYO]] 00:31
 
 [Jaka Sembung / The Warrior (Prima) at 1:13:43](https://youtu.be/87QJzPUuiB0?t=4423) +(Mixtape 06) 04:11
@@ -84,6 +86,8 @@ Contents
 [[Common Sources: Ninja in the Killing Field (1984)#Roof stab]] +(Mixtape 17, skips segments) 02:46
 
 [[Mixtape-14:-...and-I'll-Revenge-Their-Deaths#warble]] thru Mystery Mountain Credits, 4 segments 06:13
+
+[^update omits Mystery Mountain Credits]
 
 [[Vortex#A B Collection]] 00:44
 
