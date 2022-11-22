@@ -4,7 +4,13 @@ aka "The Ninja Empire"...
 #### Ninja Empire 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|  | [Ninja Empire credits](https://www.youtube.com/watch?v=hxHaStLBLAk)
+|  | [Ninja Empire credits](https://www.youtube.com/watch?v=hxHaStLBLAk) | | (This source is a highlight reel but contains the unique title card)
+
+### Sword Practice with Brad
+#### Ninja Knight Thunder Fox 00:26:34
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Ninja Knight Thunder Fox at 26:34](https://archive.org/details/godfreyhoninjacollectionpart5/Ninja+Knight+-+Thunder+Fox+DVD-Rip+English+by+OnkelMP.avi?start=1594) |
 
 ### Forget about Luck
 #### Ninja Knight Thunder Fox 00:51:20
