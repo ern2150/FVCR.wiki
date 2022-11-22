@@ -102,7 +102,8 @@ Contents:
 
 [Sinvino Java Tea ad](https://archive.org/details/JPCM90s_02_JOCX-TV_1991?start=190) 25s
 
-[war movie promo] (continues from previous source) 11s
+##### FNN sponsor
+[sponsor for FNN over weapons practice] (continues from previous source) 11s
 
 [[Common Sources: Lethal Panther (1991)#Spread Out]] 3:42
 
