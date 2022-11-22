@@ -79,6 +79,7 @@ Contents:
 
 [Go Renjai / 5 Rangers parody comedy ep 9 at 11s](https://youtu.be/MfJ42pshflk?t=11) 1:19
 
+##### Rocky
 [Prof. ROCKY's Toilet Training](https://archive.org/details/ProfRocky_1991)^ 1:05 
 
 [[Common Sources: Ninja Knight Thunder Fox (1990)#Mike v Marko]] 2:04
