@@ -5,6 +5,11 @@
 |-------------|--------------|--------------|-------|
 | [HONG KONG?](https://www.instagram.com/p/CLWxRmWhhNV/) | [The Super Ninja at 55:03](https://youtu.be/2pJteYIJi5g?t=3303) |   | 
 
+### Heisman ninja
+#### The Super Ninja 01:07:49
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+|  | [Super Ninja 1:07:49](https://youtu.be/2pJteYIJi5g?t=4069)
 
 ### Beach fight
 #### The Super Ninja 01:19:13
