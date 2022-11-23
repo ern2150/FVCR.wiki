@@ -16,3 +16,12 @@
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 |  | [Super Ninja 1:19:13](https://youtu.be/2pJteYIJi5g?t=4753)
+
+Notes
+-----
+[tubi](https://tubitv.com/movies/551190/super-ninja) 1:24:37
+
+[Youtube](https://youtu.be/2pJteYIJi5g) 1:25:06
+
+[archive dot org](https://archive.org/details/godfreyhoninjacollectionpart9/The.Super.Ninja.1984.WS.Uncut.DVDRip.x264-AC3-CG.mkv) 1:31:16
+
