@@ -19,9 +19,9 @@
 
 Notes
 -----
-[tubi](https://tubitv.com/movies/551190/super-ninja) 1:24:37
+[tubi](https://tubitv.com/movies/551190/super-ninja) "The Super Ninja" 1:24:37
 
-[Youtube](https://youtu.be/2pJteYIJi5g) 1:25:06
+[Youtube](https://youtu.be/2pJteYIJi5g) "The Ninja Squad Killers Invisible" 1:25:06
 
-[archive dot org](https://archive.org/details/godfreyhoninjacollectionpart9/The.Super.Ninja.1984.WS.Uncut.DVDRip.x264-AC3-CG.mkv) 1:31:16
+[archive dot org](https://archive.org/details/godfreyhoninjacollectionpart9/The.Super.Ninja.1984.WS.Uncut.DVDRip.x264-AC3-CG.mkv) "Ninja Force" 1:31:16
 
