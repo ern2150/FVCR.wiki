@@ -62,7 +62,7 @@ Contents
 
 [[Vortex#OLYMPIC]] 11s
 
-[Super Ninja 1:19:13](https://youtu.be/2pJteYIJi5g?t=4753) 05:28
+[[Common Sources: The Super Ninja (1984)#Beach fight]] 05:28
 
 [[Vortex#SEASIDE]] 1:02
 
@@ -118,7 +118,7 @@ Hawkeye (continues from previous source) 1:01
 
 [[Vortex#IFD]] 20s
 
-[Super Ninja 1:07:49](https://youtu.be/2pJteYIJi5g?t=4069) 01:40
+[[Common Sources: The Super Ninja (1984)#Heisman ninja]] 01:40
 
 [Screen Entertainment logo 0:00:10](https://youtu.be/8oCzM7am7rg?t=10) 00:12
 
