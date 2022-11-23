@@ -261,10 +261,7 @@ Grando Fair | [JONH January 1985 Commercials ~3:32](https://archive.org/details/
 See [[Common Sources: Ninja Terminator (1985)#Vortex 2YL8RHK]]
 
 ### HONG KONG?
-#### The Super Ninja 00:55:03
-| Screenshots | Video Source | Music Source | Notes |
-|-------------|--------------|--------------|-------|
-| [HONG KONG?](https://www.instagram.com/p/CLWxRmWhhNV/) | [The Super Ninja at 55:03](https://youtu.be/2pJteYIJi5g?t=3303) |   | 
+See [[Common Sources: The Super Ninja (1984)#Vortex Hong Kong]]
 
 ### ALFRED PEARS
 See [[Common Sources: Cobra against Ninja (1987)#Alfred Pears]]
