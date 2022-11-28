@@ -27,6 +27,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [head like Picasso](https://www.instagram.com/p/CK2MJ22B_qR/) | [American Commando Ninja at 38:57](https://www.youtube.com/watch?t=2337&v=b9_4BBa6vj4) | Multiple, includes "Tiger of the Night"? | Badly dubbed boss laughs about Mark, disco massacre |
 
+### When the phone rings
+#### American Commando Ninja 01:09:22
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [American Commando Ninja at 1:09:22](https://youtu.be/b9_4BBa6vj4?t=4162)
+
 ### Car Chase
 ### Bridge
 ### Buddha
