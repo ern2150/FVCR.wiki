@@ -91,7 +91,7 @@ Contents
 
 [[Vortex#A B Collection]] 00:44
 
-[HOSCA logo from Micro-Commando Diatron 5 opening](https://youtu.be/oYJUfjsSiBY) 00:11
+[[Vortex#HOSCA]] 00:11
 
 [[Vortex#TWE]] 00:10
 
