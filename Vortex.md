@@ -234,10 +234,16 @@ Grando Fair | [JONH January 1985 Commercials ~3:32](https://archive.org/details/
 
 
 ### GPC
-#### GPC Graffon Logo 00:00:00
+#### The Victim 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 | | [GPC Graffon logo in The Victim credits](https://youtu.be/IJABUTca-NQ)
+
+### HOSCA
+#### Micro-Commando Diatron 5 00:00:00
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [HOSCA logo from Micro-Commando Diatron 5 opening](https://youtu.be/oYJUfjsSiBY)
 
 ### Philips
 
