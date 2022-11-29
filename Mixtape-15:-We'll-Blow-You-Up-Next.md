@@ -139,7 +139,7 @@ The 20201122 Update version, Length 1:10:30, has enough differences to warrant i
 
 (continues, videwo store)* 00:52
 
-[Double Blast at 1:22:55](https://youtu.be/InfB40ae4RY?t=4975) 00:22
+[Double Blast at 1:22:55](https://youtu.be/Z5ZEWqqIGMc?t=4975) 00:22
 
 [[Vortex#ZODIAC]] 00:51
 
