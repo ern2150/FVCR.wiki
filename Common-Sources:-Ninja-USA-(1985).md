@@ -19,6 +19,14 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Undercover interrupts Mustache's meeting](https://www.instagram.com/p/CMOno-SB9IJ/) | [Ninja in the USA at 16:23](https://youtu.be/sbsIuwWd0O8?t=983) | 
 
+
+### When the phone rings
+### Jerry calling
+#### Ninja USA 00:37:06
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja USA at 37:06](https://youtu.be/sbsIuwWd0O8?t=2226)
+
 ### Why Are You Playing Heroes
 ### My wife
 #### Ninja USA 00:44:55
