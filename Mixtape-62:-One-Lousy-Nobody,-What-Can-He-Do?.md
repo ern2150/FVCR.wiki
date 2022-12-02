@@ -63,7 +63,7 @@ Contents
 
 [Xenon Entertainment Group logo](https://youtu.be/SoVmtJh85DM) 00:10
 
-[Official Exterminator 2 - Heaven's Hell at 0:03:20](https://archive.org/details/official-exterminator-2-heavens-hell-1987?start=200) 00:42
+[Official Exterminator 2 - Heaven's Hell at 0:03:20](https://archive.org/details/official-exterminator-2-heavens-hell-1987?start=200) TITLE DROP 00:42
 
 [[Vortex#Seaside]] 01:01
 
