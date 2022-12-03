@@ -1,4 +1,4 @@
-AKA Ninja Project Daredevils
+AKA Ninja Project Daredevils AKA G.I. Joey ? Woah
 
 ### Nasty Methods to Get Rich
 #### Ninja Masters of Death 00:05:15
