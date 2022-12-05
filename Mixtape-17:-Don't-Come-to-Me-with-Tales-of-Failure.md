@@ -37,6 +37,7 @@ Contents
 
 [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
 
+##### No-good shitheads
 [[Common Sources: Golden Ninja Warrior (1986)#No-good shitheads]] 1:41
 
 [[Common Sources: Mission Thunderbolt (1983)#Credits]] 1:06
