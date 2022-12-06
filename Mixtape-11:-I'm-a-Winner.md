@@ -61,6 +61,7 @@ Contents:
 
 [[Common Sources: American Commando Ninja (1988)#Haha Mark]] 2:04
 
+##### Garphone
 [[Common Sources: Diamond Ninja Force (1988)#Garphone]] 5s
 
 [Mr. Oizo - Flat Beat feat. Flat Eric](https://www.youtube.com/watch?v=qmsbP13xu6k&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=76) [(screenshot)](https://www.instagram.com/p/CK2MZa8BPNa/) 2:39
