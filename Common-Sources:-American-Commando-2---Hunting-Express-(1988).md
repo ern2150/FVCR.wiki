@@ -32,3 +32,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 Music Research
 --------------
 **This "happy synth music" (also during snowgasm) is not picked up by YouTube content ID in either the main source, or [this one](https://www.youtube.com/watch?v=WgpzhQlCEMg), or even [this one](https://www.youtube.com/watch?v=-tsFUaF5f-8) but all are keen to pick up Tangerine Dream, Dif Juz, Sky, and London Boys lol.
+
+Alt Sources
+-----------
+https://youtu.be/WgpzhQlCEMg 1:26:34
+
+https://youtu.be/ol3oRH15QW4 1:26:25
+
+https://archive.org/details/american-commando-2-hunting-express-4.3 1:29:40
+
+(Main source is 1:30:22)
