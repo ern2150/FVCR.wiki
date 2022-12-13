@@ -44,7 +44,7 @@ Contents*
 
 [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
 
-[[Common Sources: Space Sheriff Shaider (1984)#Video Beam gun]] (continues beyond normal Video Beam cutoff) 2:12 
+[[Common Sources: Space Sheriff Shaider (1984)#Vortex Video Beam]] (continues beyond normal Video Beam gun cutoff) 2:12 
 
 [[Common Sources: Orochi (1994)#Lower the Gate]] 4:21
 
