@@ -42,7 +42,7 @@ Contents
 
 [[Vortex#SAMWON]] 00:25
 
-[Midnight Warrior (1989) at 1:22:07](https://youtu.be/VvSgKPCN1Xo?t=4927) 00:58
+[[Common Sources: Midnight Warrior (1989)#It Was Business]] 00:58
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 00:21
 
