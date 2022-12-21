@@ -16,3 +16,9 @@ Red Hanuman treehugger | [Noble War at 33:18](https://youtu.be/c3FGihdx1-U?t=199
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 hanuman v sun | [Noble War at 68:00](https://youtu.be/c3FGihdx1-U?t=4080)
+
+### Sunset
+#### Noble War 01:37:27
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Noble War at 1:37:27](https://youtu.be/c3FGihdx1-U?t=5847)
