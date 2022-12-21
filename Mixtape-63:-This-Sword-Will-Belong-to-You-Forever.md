@@ -125,7 +125,7 @@ Contents
 
 [[Common Sources: Maximum Force (1992)#Vortex Bastards blew up my stuff]] 00:09
 
-[Midnight Warrior (1989) at 1:02:49](https://youtu.be/VvSgKPCN1Xo?t=3769) 00:20
+[[Common Sources: Midnight Warrior (1989)#Vortex Shit Theyre Gonna Love This]] 00:20
 
 [screenshots of mysterious viewer?](https://www.instagram.com/p/CmHsY14J0K-/) 00:07
 
