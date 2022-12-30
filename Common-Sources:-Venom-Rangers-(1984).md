@@ -13,6 +13,11 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 Amazing effects on the dusty trail | [Venom Rangers ep 3 at 33:46](https://youtu.be/2c6YzK4RP6o?t=2026) | | Loud outdoor footsteps
 
+### Very interesting
+#### Venom Rangers Ep 3 00:49:54
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| bank lurkin | [Venom Rangers ep 3 at 49:54](https://youtu.be/2c6YzK4RP6o?t=2994)
 
 ### Preview of Ep 4
 #### Venom Rangers Ep 3 01:08:05
