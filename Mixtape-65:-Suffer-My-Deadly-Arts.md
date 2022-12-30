@@ -11,7 +11,7 @@ date | version | duration
 5/9/2021 | New | 54
 5/11/2021 | Repeat | "
 7/20/2021 | "
-7/21/2021 | Archive
+7/21/2021 | Archive*
 9/26/2021 | Repeat
 11/30/2021 | "
 
@@ -120,7 +120,7 @@ Contents*
 
 [[Common Sources: Survival of a Dragon (1978)#VORTEX Dancing Inside]] 00:30
 
-[Future Cops Vortex "BIPSON" at 1:20:48](https://youtu.be/gJF76IqE3ec?t=4848) 00:07
+[[Common Sources: Future Cops (1993)#Vortex BIPSON]] 00:07
 
 [[Common Sources: Maximum Force (1992)#Vortex Bastards blew up my stuff]] 00:09
 
