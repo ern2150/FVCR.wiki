@@ -13,6 +13,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 Amazing effects on the dusty trail | [Venom Rangers ep 3 at 33:46](https://youtu.be/2c6YzK4RP6o?t=2026) | | Loud outdoor footsteps
 
+### Two swords
+### Sunset spark
+#### Venom Rangers Ep 3 00:36:17
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Venom Rangers ep 3 at 36:17](https://youtu.be/2c6YzK4RP6o?t=2177)
+
 ### Very interesting
 #### Venom Rangers Ep 3 00:49:54
 Screenshot | Video Source | Music Source(s) | Notes
