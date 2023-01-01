@@ -127,7 +127,7 @@ Contents
 
 [[Common-Sources:-Ninja-Kids-and-the-Samurai-Sword-(1986)#vortex-ye-]] 00:42
 
-[In the Line of Duty at 0:29:33](https://www.dailymotion.com/video/x764z22) 00:51
+[[Common Sources: In the Line of Duty (1986)#Memories]] 00:51
 
 [[Common-Sources:-Ninja-Terminator-(1985)#vortex-2yl8rhk]] 00:03
 
