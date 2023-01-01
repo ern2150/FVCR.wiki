@@ -71,7 +71,7 @@ Contents
 
 [[Vortex#Goodtimes]] 00:11
 
-[In the Line of Duty at 0:29:33](https://www.dailymotion.com/video/x764z22) 00:04
+[[Common Sources: In the Line of Duty (1986)#Truck chase]] 00:04
 
 [[Common Sources: Ocean Shores#Vortex GONG SHIN]] 00:04
 
