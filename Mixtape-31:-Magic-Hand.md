@@ -117,7 +117,7 @@ Profiles in Interpol [(screenshots)](https://www.instagram.com/p/CPB7tY_NHPN/) f
 
 [Ultracop 2000 (1992) at 43:16](https://youtu.be/k7x4-5Lgxvs?t=2596) 1:15
 
-[Honor and Glory (1993) at 26:15](https://tubitv.com/movies/571717/honor-and-glory?t=1545) 1:21
+[[Common Sources: Honor and Glory (1992)#Rings]] 1:21
 
 [[Common Sources: Golden Ninja Invasion (1987)#Hi Ninjas]] 1:30
 
