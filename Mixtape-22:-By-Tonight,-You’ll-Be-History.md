@@ -4,7 +4,7 @@ Other Broadcasts: 20200220, 20200517, 20200609, 20201013, 20210105
 
 Summary: The Cuts Are Coming from Inside the Film!
 
-End of Service: Superseded by MM6 "It's Your Turn to Die".
+End of Service: Originally thought to be part of MM6, but missing from that compilation.
 
 Version 20200531 (Archive) Length: 01:24:42.
 
