@@ -4,7 +4,7 @@ Other Broadcasts: 20200312, 20200430, 20200614, 20200823, 20201004, 20210107
 
 Summary: AKAs all over the place
 
-End of Service: Retired early 2021 (not explicitly absorbed by a Megamix).
+End of Service: Retired early 2021, but parts are included in MM6 "It's Your Turn to Die".
 
 Version 20200308 (Archive) Length: 01:19:27.
 
