@@ -135,7 +135,7 @@ Contents
 
 [[Common Sources: Midnight Warrior (1989)#Vortex Shit Theyre Gonna Love This]] 00:20
 
-[Honor and Glory at 0:08:32](https://tubitv.com/movies/571717/honor-and-glory?t=512) 00:33
+[[Common Sources: Honor and Glory (1992)#Vortex Slow Down]] 00:33
 
 [[Vortex#GIMME FIVE]] 00:26
 
