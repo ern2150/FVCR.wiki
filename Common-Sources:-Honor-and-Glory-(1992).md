@@ -5,3 +5,9 @@
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Honor and Glory at 0:08:32](https://tubitv.com/movies/571717/honor-and-glory?t=512)
+
+### Rings
+#### Honor and Glory 00:26:15
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Honor and Glory (1993) at 26:15](https://tubitv.com/movies/571717/honor-and-glory?t=1545) 
