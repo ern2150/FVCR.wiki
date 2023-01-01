@@ -114,7 +114,7 @@ Contents*
 
 [[Common-Sources:-National#vortex-then]] 00:09
 
-[In the Line of Duty at 1:03:30](https://www.dailymotion.com/video/x764z22?start=3810) 00:09
+[[Common Sources: In the Line of Duty (1986)#Vortex CCTV]] 00:09
 
 [[Common Sources: Blue Jean Monster (1991)#Vortex HURRY OPEN]] 00:07
 
