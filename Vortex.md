@@ -489,6 +489,14 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 |-------------|--------------|--------------|-------|
 |  | [Wide Show 11pm Time Gang 19820706 at +14:34](https://archive.org/details/wideshow11pm_JOAX-TV_7-6-82?start=874) 
 
+### GIMME FIVE
+### Harry Burton
+### The Tobacco Company
+#### Little Heroes (1999) 01:24:53
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+|  | [Little Heroes (1999) at 1:24:53](https://youtu.be/ELngyPdLKDg?t=5093)
+
 ### BERL
 #### GREATEST SPORTS LEGENDS
 | Screenshots | Video Source | Music Source | Notes |
