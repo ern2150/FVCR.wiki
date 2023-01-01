@@ -149,7 +149,7 @@ Contents
 
 [Incident at Channel Q at 0:20:26](https://archive.org/details/incident-at-channel-q?start=1226) 00:17
 
-[Honor and Glory at 0:08:32](https://tubitv.com/movies/571717/honor-and-glory?t=512) 00:33
+[[Common Sources: Honor and Glory (1992)#Vortex Slow Down]] 00:33
 
 [[Vortex#GIMME FIVE]] 00:26
 
