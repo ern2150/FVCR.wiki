@@ -65,7 +65,7 @@ Contents
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 00:21
 
-[In the Line of Duty (1986) at 1:09:08](https://www.dailymotion.com/video/x764z22?start=4148) 02:55
+[[Common Sources: In the Line of Duty (1986)#Vortex CCTV]] 02:55
 
 [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#Vortex HI-TORQUE]] 00:13
 
