@@ -14,6 +14,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [In the Line of Duty at 0:29:33](https://www.dailymotion.com/video/x764z22)
 
+
+### Vortex CCTV
+#### In the Line of Duty 01:09:08
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [In the Line of Duty (1986) at 1:09:08](https://www.dailymotion.com/video/x764z22?start=4148)
+
 ### Memories
 ### end credits
 #### In the Line of Duty 01:32:30
