@@ -43,7 +43,7 @@ Contents
 
 [[Vortex#SAMWON]] 00:25
 
-[Honor and Glory (1992) at 0:19:50](https://tubitv.com/movies/571717/honor-and-glory?t=1190) 00:36
+[[Common Sources: Honor and Glory (1992)#Winnings the Easy Part]] 00:36
 
 [[Vortex#Always Good]] 00:18
 
