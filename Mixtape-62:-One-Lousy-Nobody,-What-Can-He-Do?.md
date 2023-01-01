@@ -51,7 +51,7 @@ Contents
 
 [Omega Cop (1990) at 0:52:17](https://tubitv.com/movies/671057/omega-cop) 01:31
 
-[In the Line of Duty (1986) at 0:01:15](https://www.dailymotion.com/video/x764z22) 01:03
+[[Common Sources: In the Line of Duty (1986)#Credits]] 01:03
 
 [[Vortex#SAMWON]] 00:25
 
