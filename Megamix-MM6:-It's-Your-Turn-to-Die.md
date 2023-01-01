@@ -151,7 +151,7 @@ Contents
 
 [Honor and Glory at 0:08:32](https://tubitv.com/movies/571717/honor-and-glory?t=512) 00:33
 
-[Little Heroes (1999) at 1:24:53](https://youtu.be/ELngyPdLKDg?t=5093) 00:26
+[[Vortex#GIMME FIVE]] 00:26
 
 [Laserhawk (1997) at 0:37:12](https://youtu.be/rm0ZYHx7u14?t=2232) 00:54
 
