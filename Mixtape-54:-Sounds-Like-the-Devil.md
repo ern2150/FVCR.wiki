@@ -39,7 +39,7 @@ Contents*
 
 [The Victim at 0:00:16](https://youtu.be/IJABUTca-NQ?t=16) 00:41
 
-[Cinema City Company Limited CCC logo](https://youtu.be/oV8iPfW0a_s) 00:16
+[Cinema City Company Limited CCC logo](https://youtu.be/WiYztN6eAEM) 00:16
 
 [The Victim at 0:07:26](https://youtu.be/IJABUTca-NQ?t=446) 01:55
 
