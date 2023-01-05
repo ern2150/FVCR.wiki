@@ -77,7 +77,7 @@ Contents*
 
 [The Intruder (1986) at 0:13:27] 00:46
 
-[Cinema City Company Limited CCC logo](https://youtu.be/oV8iPfW0a_s) 00:16
+[Cinema City Company Limited CCC logo](https://youtu.be/WiYztN6eAEM) 00:16
 
 [Retrievers at 1:26:17](https://tubitv.com/movies/528871/the-retrievers?start=5177) 01:49
 
