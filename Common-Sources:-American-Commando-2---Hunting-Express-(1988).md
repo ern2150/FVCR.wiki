@@ -35,10 +35,13 @@ Music Research
 
 Alt Sources
 -----------
+https://youtu.be/ol3oRH15QW4 1:26:25, "a JOSEPH LAI production" at 0:00:23
+
 https://youtu.be/WgpzhQlCEMg 1:26:34, "a JOSEPH LAI production" at 0:00:00
 
 https://archive.org/details/american-commando-2-hunting-express-4.3 1:29:40, "a JOSEPH LAI production" at 0:00:01
 
+https://tubitv.com/tv-shows/606494/s01-e02-hunting-express 1:30:09, "a JOSEPH LAI production" at 0:00:17 
+
 Main source is 1:30:22, "a JOSEPH LAI production" at 0:00:07
 
-https://youtu.be/ol3oRH15QW4 1:26:25, "a JOSEPH LAI production" at 0:00:23
