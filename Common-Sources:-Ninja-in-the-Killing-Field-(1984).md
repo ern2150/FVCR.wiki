@@ -61,7 +61,7 @@ Camo Stu surprised by frog | [Ninja in the Killing Fields at 89:19](https://arch
 
 Sources
 -------
-main "widescreen" source ([dreamscapes88 archive](https://archive.org/details/godfreyhoninjacollectionpart5/Ninja.in.the.Killing.Field.1984.HongKong.DvDRip.XViD.xDagger-CG.avi), [anarchivism archive](https://archive.org/details/BIONICNINJA/BIONIC_NINJA3.ISO), and [Wu Tang Collection (cc)](https://youtu.be/WRSCb8tn6_c), [lans546 (cc)](https://youtu.be/893qcNVPQQk) copies) 1:30:02, Filmark International Presents by 0:00:06
+main "widescreen" source ([dreamscapes88 archive](https://archive.org/details/godfreyhoninjacollectionpart5/Ninja.in.the.Killing.Field.1984.HongKong.DvDRip.XViD.xDagger-CG.avi), [anarchivism archive](https://archive.org/details/BIONICNINJA/BIONIC_NINJA3.ISO), and [Wu Tang Collection](https://youtu.be/WRSCb8tn6_c), [lans546 (cc)](https://youtu.be/893qcNVPQQk) copies) 1:30:02, Filmark International Presents by 0:00:06
 
 gmgtv "widescreen" source ([tubi](https://tubitv.com/movies/686257/ninja-in-the-killing-fields) copy) 1:30:06, Filmark by 0:00:10 
 
