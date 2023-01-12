@@ -61,14 +61,14 @@ Camo Stu surprised by frog | [Ninja in the Killing Fields at 89:19](https://arch
 
 Sources
 -------
-main "widescreen" source ([archive 1], [2](https://archive.org/details/BIONICNINJA/BIONIC_NINJA3.ISO), and [youtube 1](https://youtu.be/WRSCb8tn6_c), [2 (cc)](https://youtu.be/893qcNVPQQk) copies) 1:30:02, Filmark International Presents by 0:00:06
+main "widescreen" source ([dreamscapes88 archive](https://archive.org/details/godfreyhoninjacollectionpart5/Ninja.in.the.Killing.Field.1984.HongKong.DvDRip.XViD.xDagger-CG.avi), [anarchivism archive](https://archive.org/details/BIONICNINJA/BIONIC_NINJA3.ISO), and [Wu Tang Collection (cc)](https://youtu.be/WRSCb8tn6_c), [lans546 (cc)](https://youtu.be/893qcNVPQQk) copies) 1:30:02, Filmark International Presents by 0:00:06
 
 gmgtv "widescreen" source ([tubi](https://tubitv.com/movies/686257/ninja-in-the-killing-fields) copy) 1:30:06, Filmark by 0:00:10 
 
-4:3 squish and NTSC speedup source ([youtube](https://youtu.be/CxQ_IGiXxBo) copy) 1:25:50, Filmark by 0:00:04
+4:3 squish and NTSC speedup source ([ProfessorCraigles](https://youtu.be/CxQ_IGiXxBo) copy) 1:25:50, Filmark by 0:00:04
 
-"Ninja Connection" 4:3 squish but not as sped up ([youtube](https://youtu.be/CU99wwLrnfM) copy) 1:23:14, Filmark by 0:00:05
+"Ninja Connection" 4:3 squish but not as sped up ([Wu Tang Collection (cc)](https://youtu.be/CU99wwLrnfM) copy) 1:23:14, Filmark by 0:00:05
 
-"Ninja Connection" 4:3 squish unsure of speedup ([youtube](https://youtu.be/LyKw4vFQjUo) copy) 1:30:01, Filmark icon by 0:00:13, TOMAS TANG by 0:00:28
+"Ninja Connection" 4:3 squish unsure of speedup ([TriCoast Worldwide](https://youtu.be/LyKw4vFQjUo) copy) 1:30:01, Filmark icon by 0:00:13, TOMAS TANG by 0:00:28
 
 nonsquish dub ([russian youtube](https://youtu.be/BSshck0kkJ0), [turkish dailymotion](https://www.dailymotion.com/video/x7ez5ew), [german youtube](https://youtu.be/_N8pM24kbk8)) (different lengths)
