@@ -41,7 +41,7 @@ Contents*
 
 [[Vortex#OLYMPIC]] 00:11
 
-[The Contract at 1:18:51](https://youtu.be/s3nRMIOmVME?t=4731) 00:19
+[The Contract at 1:18:51] 00:19
 
 [[Vortex#SAMWON]] 00:26
 
