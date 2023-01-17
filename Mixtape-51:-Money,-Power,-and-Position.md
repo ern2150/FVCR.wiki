@@ -41,7 +41,7 @@ Contents*
 
 [[Vortex#OLYMPIC]] 00:11
 
-[The Contract at 1:18:51] 00:19
+[The Contract (1978) at 1:18:51](https://www.dailymotion.com/video/x3ar4dl?start=4731) 00:19
 
 [[Vortex#SAMWON]] 00:26
 
