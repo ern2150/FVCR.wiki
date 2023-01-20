@@ -74,7 +74,7 @@ Contents
 
 [[Common Sources: Ocean Shores#Vortex GONG SHIN]] 00:04
 
-[Mission Kiss and Kill continues] 00:39
+[Mission Kiss and Kill continues] TITLE DROP 00:39
 
 [[Common Sources: Ocean Shores#Vortex Ocean Wave]] 00:31
 
