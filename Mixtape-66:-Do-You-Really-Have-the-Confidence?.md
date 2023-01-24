@@ -1,4 +1,4 @@
-Title: Do You Really Have the Confidence?.  This quote comes from the movie Proud and Confidence (or Pride and Confident if you like), in a late-breaking training sequence.
+Title: Do You Really Have the Confidence?  This quote comes from the movie Proud and Confidence (or Pride and Confident if you like), in a late-breaking training sequence.
 
 Summary: Yet another mixtape with multiple sources that aren't freely available online in any stable way, unfortunately including the Title Drop.
 
