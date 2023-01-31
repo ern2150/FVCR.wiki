@@ -88,7 +88,7 @@ Contents:
 
 [Camera shop Kishifoto ad](https://archive.org/details/JPCM_98_1988?start=425) 15s
 
-[Stan Hansen v Kenta Kobashi 19910904](https://www.youtube.com/watch?v=pq25HUA9kf4) 10:40 (!)
+[Stan Hansen v Kenta Kobashi 19910904] [highlights](https://www.youtube.com/watch?v=svBXTD0F5Dg) 10:40 
 
 [[Common Sources: Instant Rage (1989)#Surprise Shot]] 4:48
 
