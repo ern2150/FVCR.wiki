@@ -81,3 +81,15 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Ninja USA at 1:21:16](https://youtu.be/sbsIuwWd0O8?t=4876) | | (included in above sequence, just starts later)
+
+
+Versions
+--------
+[wu tang youtube](https://youtu.be/sbsIuwWd0O8) 1:25:24
+
+[death stalker jr youtube](https://youtu.be/VSVhzDWoC5o) 1:25:47 (CC)
+
+[igor mirkov youtube](https://youtu.be/WTANFCLx7f8) 1:27:30 (CC, croatian hardsubs) "NINJA USA"
+
+[michael barkholt youtube](https://youtu.be/FZOwVTlRcYA) 1:28:57 (dutch? hardsubs)
+
