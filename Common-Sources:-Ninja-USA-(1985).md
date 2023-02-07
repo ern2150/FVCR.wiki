@@ -89,6 +89,10 @@ Versions
 
 [death stalker jr youtube](https://youtu.be/VSVhzDWoC5o) 1:25:47 (CC)
 
+[anarchivism archive org](https://archive.org/details/NinjaInTheUsa1985) 1:25:47
+
+[godfrey ho ninja collection part 7](https://archive.org/details/godfreyhoninjacollectionpart7/Ninja+in+the+U.S.A.1985+aka+USA+Ninja.mp4) 1:25:47
+
 [igor mirkov youtube](https://youtu.be/WTANFCLx7f8) 1:27:30 (CC, croatian hardsubs) "NINJA USA"
 
 [michael barkholt youtube](https://youtu.be/FZOwVTlRcYA) 1:28:57 (dutch? hardsubs)
