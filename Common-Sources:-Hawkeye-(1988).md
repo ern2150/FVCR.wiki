@@ -23,3 +23,15 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Hawkeye (1988) at 1:22:54](https://youtu.be/5S0Z2SQ5BXY?t=4974) | | Chuck Jeffreys is Not Eddie Murphy 
+
+
+Versions
+--------
+[video archive youtube](https://youtu.be/5S0Z2SQ5BXY) 1:26:55
+
+[adjusted tracking youtube](https://youtu.be/gJIF2GeMacM) 1:26:55 (CC)
+
+[godfrey ho archive org](https://archive.org/details/godfreyhoninjacollectionpart7/Hawkeye+(1988).mp4) 1:27:11 
+
+[Will S youtube](https://youtu.be/a-3ZBRkPr_k) 1:27:31  "Karate Cops"
+
