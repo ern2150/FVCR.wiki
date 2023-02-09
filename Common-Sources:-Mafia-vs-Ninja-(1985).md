@@ -40,4 +40,4 @@ Screenshot | Video Source | Music Source(s) | Notes
 
 Notes
 -----
-This was originally a [tv series](https://en.wikipedia.org/wiki/Mafia_vs._Ninja)?!  There appears to be around [2 hours' worth](https://youtu.be/tyiLkGkno2I) of proof here!
+This was originally a [tv series](https://en.wikipedia.org/wiki/Mafia_vs._Ninja)?!  There appears to be around [2 hours' worth] of proof out there!
