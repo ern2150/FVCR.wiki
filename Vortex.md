@@ -251,7 +251,7 @@ Grando Fair | [JONH January 1985 Commercials ~3:32](https://archive.org/details/
 #### Philips 2000 VCR Demostration 00:00:24
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [VCpeRv](https://www.instagram.com/p/CKy_4O1BnJ2/) | [Philips 2000 VCR Demonstration at 0:00:24](https://youtu.be/ZmdffoiW-GI?t=24)
+| [VCpeRv](https://www.instagram.com/p/CKy_4O1BnJ2/) | [Philips 2000 VCR Demonstration at 0:00:24](https://youtu.be/FWiUB_a3bPI?t=24)
 
 ### oh THAT play button
 ### points
@@ -260,7 +260,7 @@ Grando Fair | [JONH January 1985 Commercials ~3:32](https://archive.org/details/
 #### Philips 2000 VCR Demostration 00:04:04
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-|  | [Philips 2000 VCR Demonstration at 0:04:04](https://youtu.be/ZmdffoiW-GI?t=244)
+|  | [Philips 2000 VCR Demonstration at 0:04:04](https://youtu.be/FWiUB_a3bPI?t=244)
 
 ### 2YL8RHK
 #### TWO YEARS LATER HONG KONG
