@@ -59,7 +59,7 @@ Newspaper employment ad?? [(screenshots)](https://www.instagram.com/p/CgKXEoTOXf
 
 [Doberman Gang at 0:00:10](https://archive.org/details/the.-doberman.-gang.-1972.-dvdrip.-subesp.-ok?start=10) 03:46
 
-[I Love Maria at 1:24:23](https://youtu.be/FQx5qUhlEAM?t=5063) 01:32
+[I Love Maria at 1:24:23] (https://youtu.be/sFfq6QLwQ4k?t=5063) 01:32
 
 [[Vortex#OLYMPIC]] 00:11
 
