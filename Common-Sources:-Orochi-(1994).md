@@ -41,3 +41,10 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Orochi the Eight Headed Dragon at 1:30:12](https://archive.org/details/orochitheeightheadeddragon1994japaneseversion?start=5412) |
+
+
+Versions
+--------
+[archive "japanese version"](https://archive.org/details/orochitheeightheadeddragon1994japaneseversion) 1:44:52 (Original language)
+
+[archive "english dub"](https://archive.org/details/orochitheeightheadeddragon1994englishdub) 1:44:52 (English dub)
