@@ -96,7 +96,7 @@ Contents*
 
 [[Vortex#INDY 500]] 00:34
 
-[I Love Maria / Roboforce at 1:34:29](https://youtu.be/FQx5qUhlEAM?t=5669) 01:05
+[I Love Maria / Roboforce at 1:34:29] (https://youtu.be/sFfq6QLwQ4k?t=5669) 01:05
 
 [[Common-Sources:-Ninja-Kids-and-the-Samurai-Sword-(1986)#vortex-ye-]] 00:43
 
