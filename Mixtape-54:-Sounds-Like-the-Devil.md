@@ -79,7 +79,7 @@ Contents*
 
 [Sakura Killers at 0:07:00](https://youtu.be/f02aQiDRaPA?t=420) 01:11
 
-[I Love Maria v2 logo at 0:00:14](https://youtu.be/sFfq6QLwQ4k?t=14) 00:10
+[[Common Sources: I Love Maria (1988)#trailer music]] 00:10
 
 [Dragon Princess at 45:43](https://tubitv.com/movies/7954/dragon-princess?start=2743) 01:44
 
