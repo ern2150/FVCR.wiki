@@ -76,7 +76,7 @@ Contents:
 
 [[Common Sources: Spiderman (1978)#Creek copter]] 2:56
 
-[I Love Maria / Roboforce German opening] synth cover of normal opening song 1:07
+[[Common Sources: I Love Maria (1988)#synth intro]] synth cover of normal opening song 1:07
 
 [[Common Sources: Ninja Phantom Heroes (1987)#Tailed]] 3:29
 
@@ -102,7 +102,7 @@ Contents:
 
 [[Vortex#INDY 500]] 33s
 
-[I Love Maria / Roboforce at 1:34:28](https://youtu.be/FQx5qUhlEAM?t=5668) 1:03
+[[Common Sources: I Love Maria (1988)#vocal outro]] 1:03
 
 [[Common Sources: Ninja Operation - Knight and Warrior (1987)#Ninja Challenge]] 5:02
 
