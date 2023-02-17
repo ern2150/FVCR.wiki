@@ -31,7 +31,7 @@ https://archive.org/details/Roboforce (1:34:57 japanese dub / no subs - audio in
 
 https://v.qq.com/x/cover/87b1qqbol6trqjc/c00197wvq9o.html (1:35:37 mandarin dub including song/chinese? hardsubs - audio intro doesn't match)
 
-https://www.youtube.com/watch?v=FQx5qUhlEAM (1:35:41 german dub/sub - audio/video intro matches mixtape)
+[link broken] (1:35:41 german dub/sub - audio/video intro matches mixtape)
 
 https://archive.org/download/ilovemariadvdfiles (1:35:41 cumulative multi-non-english dub tracks / eng sub track 3 w multi-non-english sub tracks - audio intro doesn't match)
 
@@ -39,4 +39,10 @@ https://archive.org/download/Roboforce-dvdrip.x-264-cg/Roboforcedub-CG.mkv (1:35
 
 https://archive.org/details/i-love-maria (1:40:19 cantonese, english hardsubs - audio intro doesn't match)
 
- 
+https://archive.org/details/i-love-maria-roboforce (1:35:41)
+
+https://archive.org/details/roboforce-i-love-maria-1988-ve (1:35:41)
+
+https://archive.org/details/i-love-maria-roboforce-eng-subs (1:35:41, also includes 4:22 trailer) 
+
+https://youtu.be/sFfq6QLwQ4k (4:36 trailer)
