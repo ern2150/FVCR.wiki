@@ -16,7 +16,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### I Love Maria 01:24:23
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| | [I Love Maria at 1:24:23] (https://archive.org/details/Roboforce-dvdrip.x-264-cg?start=5063)
+| | [I Love Maria at 1:24:23](https://archive.org/details/Roboforce-dvdrip.x-264-cg?start=5063)
 
 ### vocal outro
 #### I Love Maria 01:34:28
