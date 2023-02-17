@@ -53,7 +53,7 @@ Contents*
 
 [skips ahead to 0:52:05] 04:14
 
-[I Love Maria v2 logo at 0:00:14](https://youtu.be/sFfq6QLwQ4k?t=14) 00:10
+[[Common Sources: I Love Maria (1988)#trailer music]] 00:10
 
 [Tiger Claws II at 0:52:11](https://youtu.be/EN2h_HdOpkM?t=3371) 00:14
 
