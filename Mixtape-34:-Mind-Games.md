@@ -72,7 +72,7 @@ Contents
 
 [[Vortex#AIP]] 9s
 
-[AJPW 19850314 at +11:34](https://youtu.be/oElBDZ0jjQ0?t=694) [(Damn you Blue Animask)](https://www.instagram.com/p/CMc4VkEhIMa/) / [Black Sabbath - Iron Man](https://youtu.be/5s7_WbiR79E) (missing from "New") 23s 
+[AJPW 19850314](https://youtu.be/5zEvA6RpC-U) [(Damn you Blue Animask)](https://www.instagram.com/p/CMc4VkEhIMa/) / [Black Sabbath - Iron Man](https://youtu.be/5s7_WbiR79E) (missing from "New") 23s 
 
 [[Vortex#Goodtimes]] 13s
 
