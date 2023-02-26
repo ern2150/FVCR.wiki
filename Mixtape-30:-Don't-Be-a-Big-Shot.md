@@ -108,7 +108,7 @@ Contents*
 
 [[Common Sources: Doberman Cop (1977)#Cycle]] 40s
 
-[Breathing Fire (1991) at 21:12](https://youtu.be/FZOHpA9xU18?t=1272) 58s
+[Breathing Fire (1991) at 21:12](https://tubitv.com/movies/640641?start=1272) 58s
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 33s
 
