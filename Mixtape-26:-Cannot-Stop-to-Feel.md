@@ -50,7 +50,7 @@ Contents*
 
 [[Vortex#isnt red isnt real]] 46s
 
-[Decline of Western Civilization (1981) at 1:08:55](https://youtu.be/j0GFOUPsv34?t=4135) 1:02
+[Decline of Western Civilization (1981) at 1:08:55](https://tubitv.com/movies/318032/the-decline-of-western-civilization?start=4135) 1:02
 
 ###### TWO YEARS LATER
 [[Common Sources: Ninja Terminator (1985)#Vortex TWO YEARS LATER HONG KONG]] 3s
