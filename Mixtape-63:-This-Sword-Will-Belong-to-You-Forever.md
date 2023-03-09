@@ -35,7 +35,7 @@ Contents
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 00:12
 
-[Roots Search (1986) at 0:15:28](https://youtu.be/CM2qRd0cStU?t=928) 00:22
+[Roots Search (1986) at 0:15:28](https://archive.org/details/roots-search-vhs?start=928) 00:22
 
 [[Vortex#ZODIAC]] 00:49
 
@@ -75,7 +75,7 @@ Contents
 
 [[Common Sources: Space Sheriff Shaider (1984)#Vortex Open the Strange Realm]] 00:16
 
-[Roots Search at 0:34:05](https://youtu.be/CM2qRd0cStU?t=2045) 02:22
+[Roots Search at 0:34:05](https://archive.org/details/roots-search-vhs?start=2045) 02:22
 
 [[Vortex#MY HERT]] 01:27
 
