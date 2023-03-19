@@ -111,7 +111,7 @@ Contents
 
 [Omega Cop at 1:25:14](https://tubitv.com/movies/671057/omega-cop) 02:07
 
-[Killer Angels (1989) at 1:06:48](https://youtu.be/OQtOzfzniLQ?t=4008) 02:47
+[Killer Angels (1989) at 1:06:48](https://youtu.be/1NhhPnTXr1I?t=4008) 02:47
 
 [Devil of Love at 1:02:10](https://youtu.be/9Vz5SfiUZQA?t=3730) 01:07
 
@@ -123,7 +123,7 @@ Contents
 
 [[Vortex#EMOTION]] 00:19
 
-[Killer Angels (1989) at 1:06:48](https://youtu.be/OQtOzfzniLQ?t=5158) 01:39
+[Killer Angels (1989) at 1:06:48](https://youtu.be/1NhhPnTXr1I?t=5158) 01:39
 
 [[Common-Sources:-Ninja-Kids-and-the-Samurai-Sword-(1986)#vortex-ye-]] 00:42
 
