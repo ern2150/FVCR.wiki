@@ -50,7 +50,7 @@ Contents*
 
 [Super Riders V3 (197?) aka Lee-Yin Super Rider 2 at 1:04:42](https://youtu.be/pBONstzJgSo?t=3882) 01:12
 
-[Dragon Hunt (1990) at 1:07:46](https://youtu.be/C6EKiXFfD-A?t=4066) 01:13
+[Dragon Hunt (1990) at 1:07:46](https://youtu.be/fLY6skscpsA?t=4066) 01:13
 
 [[Vortex#OH]] 00:02
 
@@ -58,7 +58,7 @@ Contents*
 
 [[Vortex#OLYMPIC]] 00:10
 
-[Dragon Hunt at 42:45](https://youtu.be/C6EKiXFfD-A?t=2565) 05:23
+[Dragon Hunt at 42:45](https://youtu.be/fLY6skscpsA?t=2565) 05:23
 
 [Media Home Entertainment logo at 0:01:34](https://youtu.be/4-SJXxV7jvU?t=94) 00:13
 
@@ -88,7 +88,7 @@ Contents*
 
 [[Vortex#FUN]] 00:17
 
-[Dragon Hunt at 52:54](https://youtu.be/C6EKiXFfD-A?t=3174) TITLE DROP 02:12
+[Dragon Hunt at 52:54](https://youtu.be/fLY6skscpsA?t=3174) TITLE DROP 02:12
 
 [[Vortex#Goodtimes]] 00:11
 
