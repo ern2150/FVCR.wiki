@@ -67,7 +67,7 @@ Contents
 
 [[Vortex#Seaside]] 01:01
 
-[Twin Dragon Encounter (1986) at 0:55:41](https://youtu.be/fMN8k_Xlhjs?t=3341) 02:23
+[Twin Dragon Encounter (1986) at 0:55:41](https://youtu.be/oDyJMt5Tp2E?t=3341) 02:23
 
 [[Vortex#Goodtimes]] 00:11
 
