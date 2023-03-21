@@ -6,7 +6,7 @@ Summary:
 
 Mixtapes retired: This officially merged Mixtape 31: Magic Hand, and Video Beam Volume 1.
 
-This megamix continues to include Vortex clips sequenced similar to "normal" Mixtapes from the same time in June 2021. 
+This megamix continues to include Vortex clips sequenced similar to "normal" Mixtapes from the same time in May 2021. 
 
 Broadcasts
 ----------
