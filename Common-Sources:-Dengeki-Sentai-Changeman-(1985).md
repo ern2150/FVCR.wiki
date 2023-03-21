@@ -36,5 +36,5 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Changeman 00:30:00
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Changeman ED](https://www.youtube.com/watch?v=iTTttzeu_M0)
+|  | [Changeman ED](https://archive.org/download/01KamenRiderStronger31/02%20-%20Changeman%2005.mp4?start=1124)
  
