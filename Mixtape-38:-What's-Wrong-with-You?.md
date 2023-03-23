@@ -135,7 +135,7 @@ unknown WAR? barbed wire ladder wrestling?? [screenshots](https://www.instagram.
 
 [Amazon Women on the Moon at 3:07](https://archive.org/details/Amazon.Women.on.the.moon.Vz?start=187) 20s
 
-[Malcolm Mclaren - Buffalo Gals](https://youtu.be/Y3cvCbYVOdg) "we just gotta call" 2:44 
+[Malcolm Mclaren - Buffalo Gals](https://youtu.be/eRwzMsfnzEk) "we just gotta call" 2:44 
 
 [JOKR-TV 198704?? at +5:15](https://archive.org/details/jpcm36_April1987?start=315) TV Science Report NEC 57s
 
