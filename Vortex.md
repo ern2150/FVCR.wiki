@@ -206,7 +206,7 @@ Grando Fair | [JONH January 1985 Commercials ~3:32](https://archive.org/details/
 #### RCA warning 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| | [If it isn't Red, it isn't Real.](https://www.youtube.com/watch?v=ioVgd2cewZ4)
+| | [If it isn't Red, it isn't Real.](https://youtu.be/xzhAMb4ZGk8) 
 
 ### Caution
 #### Caution Video Logo 00:00:00
