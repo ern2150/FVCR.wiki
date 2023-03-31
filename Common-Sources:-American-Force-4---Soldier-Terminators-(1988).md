@@ -63,4 +63,4 @@ Screenshot | Video Source | Music Source(s) | Notes
 
 Notes
 -----
-Alternate source with Transcript: https://youtu.be/-yr9Wuz9al8
+Alternate source with Transcript: [-yr9Wuz9al8]
