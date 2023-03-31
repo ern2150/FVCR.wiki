@@ -31,7 +31,7 @@ Contents*
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 00:12
 
-[Super Dragon's Dynamo (1981) at 0:05:10](https://youtu.be/eJu2tbG1oqk?t=310) 01:56
+[Super Dragon's Dynamo (1981) at 0:05:10](https://youtu.be/hzoWnPyGQ3Q?t=310) 01:56
 
 [[Vortex#ZODIAC]] 00:49
 
@@ -39,7 +39,7 @@ Contents*
 
 [[Vortex#SAMWON]] 00:25
 
-[Ninja Hunt (1986) at 0:22:42](https://youtu.be/-eaI1z9p1vc?t=1362) 00:27
+[Ninja Hunt (1986) at 0:22:42](https://archive.org/details/ninja-hunt-1987-cg?start=1362) 00:27
 
 [[Vortex#IFD]] 00:20
 
@@ -59,11 +59,11 @@ Contents*
 
 [[Vortex#Goodtimes]] 00:11
 
-[Super Dragon's Dynamo at 0:00:25](https://youtu.be/eJu2tbG1oqk?t=25) 01:08
+[Super Dragon's Dynamo at 0:00:25](https://youtu.be/hzoWnPyGQ3Q?t=25) 01:08
 
 [[Vortex#EMBASSY]] 00:05
 
-[Super Dragon's Dynamo at 0:14:52](https://youtu.be/eJu2tbG1oqk?t=892) 01:48
+[Super Dragon's Dynamo at 0:14:52](https://youtu.be/hzoWnPyGQ3Q?t=892) 01:48
 
 [[Vortex#FUN]] 00:17
 
@@ -75,13 +75,13 @@ Contents*
 
 [[Common Sources: Ocean Shores#Vortex Ocean Wave]] 00:31
 
-[Super Dragon's Dynamo at 0:24:26](https://youtu.be/eJu2tbG1oqk?t=1704) 02:09
+[Super Dragon's Dynamo at 0:24:26](https://youtu.be/hzoWnPyGQ3Q?t=1704) 02:09
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 00:21
 
 [[Common Sources: A Heroic Fight (1986)#When the phone rings]] 01:53
 
-[Super Dragon's Dynamo at 0:33:13](https://youtu.be/eJu2tbG1oqk?t=1993) 00:30
+[Super Dragon's Dynamo at 0:33:13](https://youtu.be/hzoWnPyGQ3Q?t=1993) 00:30
 
 [[Common Sources: Golden Harvest#Small G Harvest]] 00:25
 
@@ -89,15 +89,15 @@ Contents*
 
 [[Vortex#MY HERT]] 01:27
 
-[Super Dragon's Dynamo at 1:00:24](https://youtu.be/eJu2tbG1oqk?t=3624) 01:24
+[Super Dragon's Dynamo at 1:00:24](https://youtu.be/hzoWnPyGQ3Q?t=3624) 01:24
 
 [[Vortex#GPC]] 00:16
 
-[Ninja Hunt at 0:33:41](https://youtu.be/-eaI1z9p1vc?t=2021) 01:30
+[Ninja Hunt at 0:33:41](https://archive.org/details/ninja-hunt-1987-cg?start=2021) 01:30
 
 [[Vortex#CHAMP]] 00:29
 
-[Super Dragon's Dynamo at 0:38:04](https://youtu.be/eJu2tbG1oqk?t=2284) 00:35
+[Super Dragon's Dynamo at 0:38:04](https://youtu.be/hzoWnPyGQ3Q?t=2284) 00:35
 
 [[Vortex#OH]] 00:02
 
@@ -113,7 +113,7 @@ Contents*
 
 [[Vortex#EMOTION]] 00:19
 
-[Super Dragon's Dynamo at 0:44:44](https://youtu.be/eJu2tbG1oqk?t=2684) 01:43
+[Super Dragon's Dynamo at 0:44:44](https://youtu.be/hzoWnPyGQ3Q?t=2684) 01:43
 
 [[Common-Sources:-Ninja-Kids-and-the-Samurai-Sword-(1986)#vortex-ye-]] 00:42
 
@@ -141,7 +141,7 @@ Contents*
 
 [[Common-Sources:-Marshall-Sylver#vortex-scam-lord]] 00:13
 
-[Ninja Hunt at 0:53:57](https://youtu.be/-eaI1z9p1vc?t=3237) 01:05
+[Ninja Hunt at 0:53:57](https://archive.org/details/ninja-hunt-1987-cg?start=3237) 01:05
 
 [[Common-Sources:-Orochi-(1994)#vortex-chikara]] 00:34
 
