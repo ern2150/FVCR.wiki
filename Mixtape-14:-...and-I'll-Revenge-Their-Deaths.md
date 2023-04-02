@@ -40,7 +40,7 @@ Contents
 
 [[Common Sources: American Force 4 - Soldier Terminators (1988)#This Guys Got a Seiko]] 2:43
 
-Mystery Mountain Credits ([screenshots](https://www.instagram.com/p/CL0RbrRhXvo/) of credits from Fuji TV 19820509 movie "The Proud Ones", then advertising "Sun Rises Again" on 19820623?) 23s 
+Mystery Mountain Credits ([screenshots](https://www.instagram.com/p/CL0RbrRhXvo/) of [credits from a TV broadcast of the movie "The Proud Ones", then advertising "Sun Rises Again" the next weekend](https://github.com/ern2150/FVCR/issues/30) ) 23s 
  
 [JOTX-TV 198807xx at 15:18](https://archive.org/details/JPCM_52_1988?start=918) Beer suds, Sapporo, Amex  ([screenshots](https://www.instagram.com/p/CL0RtOphRaV/)) 3:10
 
