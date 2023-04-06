@@ -68,7 +68,7 @@ Contents
 
 [Humanoid Monster BEM Opening](https://youtu.be/ovvoyiStXks) 00:54
 
-[To Hell with the Devil at 34:23] 01:25
+[To Hell with the Devil at 34:23] Superstar fantasy 01:25
 
 [[Vortex#atlas]] 00:18
 
@@ -128,7 +128,7 @@ Contents
 
 [[Common-Sources:-Marshall-Sylver#vortex-scam-lord]] 00:12
 
-[To Hell with the Devil at 1:21:52] 05:02
+[To Hell with the Devil at 1:21:52] Arcade 05:02
 
 [[Common-Sources:-Orochi-(1994)#vortex-chikara]] 00:34
 
