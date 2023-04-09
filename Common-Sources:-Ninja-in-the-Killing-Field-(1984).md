@@ -63,7 +63,7 @@ Sources
 -------
 main "widescreen" source ([dreamscapes88 archive](https://archive.org/details/godfreyhoninjacollectionpart5/Ninja.in.the.Killing.Field.1984.HongKong.DvDRip.XViD.xDagger-CG.avi), [anarchivism archive](https://archive.org/details/BIONICNINJA/BIONIC_NINJA3.ISO), and [Wu Tang Collection](https://youtu.be/WRSCb8tn6_c), [lans546 (cc)](https://youtu.be/893qcNVPQQk) copies) 1:30:02, Filmark International Presents by 0:00:06
 
-gmgtv "widescreen" source ([tubi](https://tubitv.com/movies/686257/ninja-in-the-killing-fields) copy) 1:30:06, Filmark by 0:00:10 
+gmgtv/tubi "widescreen" source 1:30:06, Filmark by 0:00:10 
 
 4:3 squish and NTSC speedup source ([ProfessorCraigles](https://youtu.be/CxQ_IGiXxBo) copy) 1:25:50, Filmark by 0:00:04
 
