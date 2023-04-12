@@ -37,6 +37,7 @@ Contents
 
 [Tah Tien (1973) at 0:01:39](https://youtu.be/cs0vZm-21SU?t=99) 00:56
 
+##### Hero
 [The Hero at 1:25:50](https://youtu.be/I0rFqTRuy5c?t=5150) 00:24
 
 [[Common Sources: Scorpion Thunderbolt (1988)#Slip n splash]]
@@ -61,6 +62,7 @@ Contents
 
 [Malibu Beach Vampires (1991) at 0:01:45](https://youtu.be/8eY32TgXZTE?t=105) 00:30
 
+##### Raider
 [[Common Sources: Vampire Raiders vs. Ninja Queen (1988)#Beach vampire]]
 
 [Malibu Beach Vampires at 0:01:45](https://youtu.be/8eY32TgXZTE?t=4367) 00:30
@@ -69,6 +71,7 @@ Contents
 
 [Omega Cop at 1:25:14](https://tubitv.com/movies/671057/omega-cop) SUMMERTIME 02:07
 
+##### Briefcase
 [[Common Sources: Cobra against Ninja (1987)#Briefcase beach]] 00:52
 
 [[Vortex#BERL]] 00:45
