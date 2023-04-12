@@ -7,6 +7,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 Venom Rangers credits | [Venom Rangers ep 3 at 1:47](https://youtu.be/2c6YzK4RP6o?t=107) |  | “yongsa” "yooo moooooom"  
 
+### Springs
+#### Venom Rangers Ep 3 00:17:36
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Venom Rangers ep 3 at 17:36](https://youtu.be/2c6YzK4RP6o?t=1056) |
+
 ### Smallest Human Pyramid
 #### Venom Rangers Ep 3 00:33:46
 Screenshot | Video Source | Music Source(s) | Notes
