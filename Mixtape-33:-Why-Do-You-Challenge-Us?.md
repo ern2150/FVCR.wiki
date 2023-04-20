@@ -124,7 +124,7 @@ Contents:
 
 [[Common Sources: Hanuman vs 7 Ultramen (1974)#Hanuman pinball]] 2:55
 
-[ASICS Tiger ad at 3s](https://youtu.be/lGhDzAQODl8) アシックスタイガー [screenshot](https://www.instagram.com/p/CLWyM1aBY75/) 13s
+[ASICS Tiger ad at 3s] アシックスタイガー [screenshot](https://www.instagram.com/p/CLWyM1aBY75/) 13s
 
 [The Hi-Fi Dream ad at +00:14:28](https://youtu.be/3MXWhdlAzIg?t=868) 15s
 
