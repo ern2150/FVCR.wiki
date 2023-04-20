@@ -109,7 +109,7 @@
 #### Ninja the Protector 01:18:20
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-[Dining Room Fight 2](https://www.instagram.com/p/CL7X5HNBMNj/) | [Ninja The Protector at 78:20](https://youtu.be/EEhsUOTodYg?t=4700) |  [Herbie Hancock - Death Wish Soundtrack at 7:42](https://youtu.be/918PitSYsOI?t=462) | 
+[Dining Room Fight 2](https://www.instagram.com/p/CL7X5HNBMNj/) | [Ninja The Protector at 78:20](https://youtu.be/EEhsUOTodYg?t=4700) |  [Herbie Hancock - Death Wish Soundtrack at 7:42] | 
 
 ### Good Looking Swords
 #### Ninja the Protector 01:20:35
