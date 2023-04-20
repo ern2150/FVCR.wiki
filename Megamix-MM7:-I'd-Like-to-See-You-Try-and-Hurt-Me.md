@@ -82,7 +82,7 @@ Profiles in Interpol [(screenshots)](https://www.instagram.com/p/CPB7tY_NHPN/) f
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 20s
 
-[Ultracop 2000 (1992) at 43:16](https://youtu.be/k7x4-5Lgxvs?t=2596) +(Mixtape 31) 1:15
+[Ultracop 2000 (1992) at 43:16](https://youtu.be/2Wb4BxKgpSg?t=2596) +(Mixtape 31) 1:15
 
 [Ninja Heat (1972) at 2:45](https://youtu.be/38BGEvc8Nsw?t=165) +(Video Beam: 2020 Volume 1) 2:10
 
@@ -90,7 +90,7 @@ Profiles in Interpol [(screenshots)](https://www.instagram.com/p/CPB7tY_NHPN/) f
 
 [[Vortex#FUN]] 00:18
 
-[Ultracop 2000 (1992) at 51:14](https://youtu.be/k7x4-5Lgxvs?t=3074) +(Mixtape 31: Magic Hand) 3:29
+[Ultracop 2000 (1992) at 51:14](https://youtu.be/2Wb4BxKgpSg?t=3074) +(Mixtape 31: Magic Hand) 3:29
 
 [[Common Sources: Honor and Glory (1992)#Rings]] +(Mixtape 31: Magic Hand) 1:21
 
