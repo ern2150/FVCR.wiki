@@ -35,77 +35,77 @@ Contents
 
 [[Vortex#Original]] 00:25
 
-[Skinny Tiger, Fatty Dragon at 10:59](https://youtu.be/88OhiGpyBks?t=659) (+Mixtape 44) 01:1001:10
+[Skinny Tiger, Fatty Dragon at 10:59](https://youtu.be/88OhiGpyBks?t=659) (+Mixtape 44) 01:10
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 00:12
 
-[Rumored Detectives Tommy and Matsu 1 Opening](https://www.dailymotion.com/video/x5jeilr) (+Mixtape 45) 00:5600:56
+[Rumored Detectives Tommy and Matsu 1 Opening](https://www.dailymotion.com/video/x5jeilr) (+Mixtape 45) 00:56
 
 [[Vortex#ZODIAC]] 00:49
 
-[[Common Sources: Evil Cat (1987)#Arrow through the hert]] (+Mixtape 44) 00:5800:58
+[[Common Sources: Evil Cat (1987)#Arrow through the hert]] (+Mixtape 44) 00:58
 
 [[Vortex#MY HERT]] 01:27
 
-[[Common Sources: Angry Ranger (1991)#Moto Makeout]] (+Mixtape 45) 01:0901:10
+[[Common Sources: Angry Ranger (1991)#Moto Makeout]] (+Mixtape 45) 01:09
 
 [[Vortex#ARPA]] 00:20
 
-[[Common Sources: Evil Cat (1987)#My girl wants to]] (+Mixtape 45) 00:3300:33
+[[Common Sources: Evil Cat (1987)#My girl wants to]] (+Mixtape 45) 00:33
 
-[Rumored Detectives Tommy and Matsu 1 Ending](https://youtu.be/_Ym5AQqUvA0?t=55) (+Mixtape 45) 01:4501:45
+[Rumored Detectives Tommy and Matsu 1 Ending](https://youtu.be/_Ym5AQqUvA0?t=55) (+Mixtape 45) 01:45
 
-[Three Swordsmen Credits](https://www.dailymotion.com/video/x586hyv) (+Mixtape 44) 00:5300:53
+[Three Swordsmen Credits](https://www.dailymotion.com/video/x586hyv) (+Mixtape 44) 00:53
 
-[[Common Sources: Angry Ranger (1991)#Party]] (+Mixtape 44) 03:5903:59
+[[Common Sources: Angry Ranger (1991)#Party]] (+Mixtape 44) 03:59
 
 [[Vortex#FUN]] 00:17
 
-[Fatal Fury opening](https://youtu.be/cyGJ5_janc0) (+Mixtape 45) 00:0300:03
+[Fatal Fury opening](https://youtu.be/cyGJ5_janc0) (+Mixtape 45) 00:03
 
 [[Common Sources: Ocean Shores#Vortex GONG SHIN]] 00:04
 
-[Fatal Fury continues]() (+Mixtape 45) 00:3600:36
+[Fatal Fury continues]() (+Mixtape 45) 00:36
 
 [[Vortex#Seaside]] 01:01
 
 [Kickboxer King (1991) at 0:54:08](https://youtu.be/p8mELj0Sw6I?t=3248) 01:43
 
-[End theme to The Contract](https://www.youtube.com/watch?v=hx2DFce8or) (+Mixtape 44) 02:3102:34
+[End theme to The Contract](https://www.youtube.com/watch?v=hx2DFce8or) (+Mixtape 44) 02:31
 
-[Gorilla 8 Opening](https://youtu.be/umctWSKaL_s) (+Mixtape 45) 01:4101:41
+[Gorilla 8 Opening](https://youtu.be/umctWSKaL_s) (+Mixtape 45) 01:41
 
-[To Hell with the Devil at 34:23]() (+Mixtape 45) 01:2301:23
+[To Hell with the Devil at 34:23]() (+Mixtape 45) 01:23
 
-[[Common Sources: Heavenly Legend (1999)#Come fly with me]] (+Mixtape 44) 00:2900:29
+[[Common Sources: Heavenly Legend (1999)#Come fly with me]] (+Mixtape 44) 00:29
 
-[Hangman 2 Ending at 0:03:00](https://youtu.be/pyJcTarnS8Q?t=180) (+Mixtape 45) 01:3701:37
+[Hangman 2 Ending at 0:03:00](https://youtu.be/pyJcTarnS8Q?t=180) (+Mixtape 45) 01:37
 
 [Kickboxer King (1991) at 0:55:48](https://youtu.be/p8mELj0Sw6I?t=3348) 01:06
 
-[[Common Sources: A Heroic Fight (1986)#He wet em]] (+Mixtape 45) 01:4701:47
+[[Common Sources: A Heroic Fight (1986)#He wet em]] (+Mixtape 45) 01:47
 
 [[Vortex#Always Good]] 00:18
 
-[[Common Sources: A Heroic Fight (1986)#Cheer of Love]] (+Mixtape 45) 01:5701:57
+[[Common Sources: A Heroic Fight (1986)#Cheer of Love]] (+Mixtape 45) 01:57
 
 [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#Vortex HI-TORQUE]] 00:13
 
-[Truant Heroes at 16:15](https://archive.org/details/truant.-heroes.-1992.-dual?start=975) (+Mixtape 45) 03:0603:06
+[Truant Heroes at 16:15](https://archive.org/details/truant.-heroes.-1992.-dual?start=975) (+Mixtape 45) 03:06
 
 [[Vortex#OH]] 00:02
 
-[Hangman 2 Opening](https://youtu.be/pyJcTarnS8Q) (+Mixtape 45) 00:3000:30
+[Hangman 2 Opening](https://youtu.be/pyJcTarnS8Q) (+Mixtape 45) 00:30
 
-[[Common Sources: Angry Ranger (1991)#OH MY CAR]] (+Mixtape 45) 01:0101:01
+[[Common Sources: Angry Ranger (1991)#OH MY CAR]] (+Mixtape 45) 01:01
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 00:21
 
-[Rumored Detectives episode ?? (telephone freakout)](https://twitter.com/tHgInDiMdNuOr/status/1207271602036985856) (+Mixtape 45) 01:1001:10
+[Rumored Detectives episode ?? (telephone freakout)](https://twitter.com/tHgInDiMdNuOr/status/1207271602036985856) (+Mixtape 45) 01:10
 
-[Hangman 4 Opening](https://www.youtube.com/watch?v=N6qCtTYMsZQ) (+Mixtape 45) 00:4500:45
+[Hangman 4 Opening](https://www.youtube.com/watch?v=N6qCtTYMsZQ) (+Mixtape 45) 00:45
 
-[[Common Sources: A Heroic Fight (1986)#Party firearms]] (+Mixtape 45) 02:1202:12
+[[Common Sources: A Heroic Fight (1986)#Party firearms]] (+Mixtape 45) 02:12
 
 [[Vortex#A B Collection]] 00:44
 
@@ -115,9 +115,9 @@ Contents
 
 [[Vortex#EMOTION]] 00:19
 
-[Dawn Detectives 2 ending](https://www.dailymotion.com/video/x4bme98) (+Mixtape 45) 01:0201:02
+[Dawn Detectives 2 ending](https://www.dailymotion.com/video/x4bme98) (+Mixtape 45) 01:02
 
-[[Common Sources: Evil Cat (1987)#Hug fight]] (+Mixtape 45) 01:3001:30
+[[Common Sources: Evil Cat (1987)#Hug fight]] (+Mixtape 45) 01:30
 
 [[Common-Sources:-Ninja-Kids-and-the-Samurai-Sword-(1986)#vortex-ye-]] 00:42
 
