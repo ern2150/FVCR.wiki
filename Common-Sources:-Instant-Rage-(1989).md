@@ -53,3 +53,7 @@ White ninja Wilbur wears referee-ish shirt for street clothes, forms Arthur fist
 Guys dressed in black are pursued by Jeep police
 Lady surprised to be shot while trying to shoot Carol
 ```
+
+[archive godfrey ho collection 2](https://archive.org/details/godfreyhoninjacollectionpart2/instant+rage+.avi) 1:23:09
+
+[youtube Barulho](https://youtu.be/PZl64pscEAQ) (transcript) 1:23:00
