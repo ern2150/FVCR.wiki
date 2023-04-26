@@ -13,11 +13,17 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 rip flock | [Rage of a Ninja at 19:57](https://youtu.be/kP2RhC5SHeA?t=1197)
 
+### Shop til ya drop
+#### Rage of a Ninja 00:27:54
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+Purple serpentine | [Rage of a Ninja at 27:54](https://youtu.be/kP2RhC5SHeA?t=1674)
+
 ### BadminETon
 #### Rage of a Ninja 00:42:04
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-rip flock | [Rage of a Ninja at 42:04](https://youtu.be/kP2RhC5SHeA?t=2524)
+disco ET | [Rage of a Ninja at 42:04](https://youtu.be/kP2RhC5SHeA?t=2524)
 
 ### Purple v White n Black
 #### Rage of a Ninja 01:02:38
