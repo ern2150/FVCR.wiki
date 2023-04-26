@@ -21,11 +21,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 
 Versions
 --------
-[archive org godfrey collection 8](https://archive.org/details/godfreyhoninjacollectionpart8/angels+blood+mission.mp4) 1:30:52
+[archive org godfrey collection 8](https://archive.org/details/godfreyhoninjacollectionpart8/angels+blood+mission.mp4) 1:30:52, "American Commando - Angel's Blood Mission" at 0:00:33
 
-[youtube THE STREAM](https://youtu.be/KmsOeQlN2Hw) 1:29:47
+[youtube THE STREAM](https://youtu.be/KmsOeQlN2Hw) 1:29:47, title at 0:00:46
 
-[youtube Barulho](https://youtu.be/N-LORlQpBXY) 1:29:34
+[youtube Barulho](https://youtu.be/N-LORlQpBXY) 1:29:34, title at 0:00:33
 
-[tubi tv "episode 1" of "American Commando" series lol](https://tubitv.com/tv-shows/606495/s01-e01-angel-s-blood-mission) 1:29:18
+[youtube wu tang](https://youtu.be/oWxm2Nuwya4) 1:29:34, title at 0:00:33
+
+[tubi tv "episode 1" of "American Commando" series lol](https://tubitv.com/tv-shows/606495/s01-e01-angel-s-blood-mission) 1:29:18, title at 0:00:44
 
