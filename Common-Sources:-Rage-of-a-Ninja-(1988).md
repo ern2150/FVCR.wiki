@@ -19,6 +19,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 Purple serpentine | [Rage of a Ninja at 27:54](https://youtu.be/kP2RhC5SHeA?t=1674)
 
+### Purple blade
+#### Rage of a Ninja 00:36:34
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+post-injury preparation | [Rage of a Ninja at 36:34](https://youtu.be/kP2RhC5SHeA?t=2194)
+
 ### BadminETon
 #### Rage of a Ninja 00:42:04
 Screenshot | Video Source | Music Source(s) | Notes
