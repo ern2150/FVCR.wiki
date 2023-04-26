@@ -6,6 +6,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Enter the Victory at 00:45](https://archive.org/details/night-of-the-ninja.-1988.-drz?start=45) 
 
+### Opening titles
+#### Enter the Victory 00:03:22
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Enter the Victory at 03:22](https://archive.org/details/night-of-the-ninja.-1988.-drz?start=202) 
+
 ### Kick loop
 #### Enter the Victory 01:22:10
 Screenshot | Video Source | Music Source(s) | Notes
