@@ -13,6 +13,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 rip flock | [Rage of a Ninja at 19:57](https://youtu.be/kP2RhC5SHeA?t=1197)
 
+### Purple v White n Black
+#### Rage of a Ninja 01:02:38
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+purple wins | [Rage of a Ninja at 62:38](https://youtu.be/kP2RhC5SHeA?t=3758)
+
 ### Storm the gate
 #### Rage of a Ninja 01:23:55
 Screenshot | Video Source | Music Source(s) | Notes
