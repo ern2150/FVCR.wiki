@@ -1,5 +1,11 @@
 For some reason "Thunder Score" is listed as an alternate title for this movie, but they are _not_ the same (see below).
 
+### Drinks veranda
+#### Instant Rage 00:05:06
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Instant Rage at 5:06](https://archive.org/download/godfreyhoninjacollectionpart2/instant%20rage%20.mp4?start=306)
+
 ### Hanuman ruins
 #### Instant Rage 00:30:47
 Screenshot | Video Source | Music Source(s) | Notes
