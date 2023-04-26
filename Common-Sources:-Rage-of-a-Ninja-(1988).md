@@ -23,6 +23,12 @@ final showdown | [Rage of a Ninja at 86:12](https://youtu.be/kP2RhC5SHeA?t=5172)
 
 Versions
 --------
+the different zoom/crop levels on these, wow
+
+[youtube NinjaFlix]((https://youtu.be/kP2RhC5SHeA) 1:39:25
+
+[archive org godfrey ho 6](https://archive.org/details/godfreyhoninjacollectionpart6/rage+of+the+ninja.avi) 1:39:25 
+
 [archive org anarchivism](https://archive.org/details/rage-of-ninja) 1:39:24
 
 [tubi spanish](https://tubitv.com/movies/541376/rage-of-a-ninja-espa-ol) 1:27:53
