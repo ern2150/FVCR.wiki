@@ -21,7 +21,17 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 final showdown | [Rage of a Ninja at 86:12](https://youtu.be/kP2RhC5SHeA?t=5172)
 
-additional alt source: https://archive.org/details/rage-of-ninja
+Versions
+--------
+[archive org anarchivism](https://archive.org/details/rage-of-ninja) 1:39:24
+
+[tubi spanish](https://tubitv.com/movies/541376/rage-of-a-ninja-espa-ol) 1:27:53
+
+[tubi english](https://tubitv.com/movies/560517/rage-of-ninja) 1:21:58
+
+[youtube Ninja vs Samurai](https://youtu.be/ef_QQptJwAM) "Furia de Ninja" (spanish) 1:15:58
+
+
 
 Subtitles
 ---------
