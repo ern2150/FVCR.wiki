@@ -18,6 +18,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Angel's Blood Mission at 24:33](https://youtu.be/oWxm2Nuwya4?t=1473) 
 
+### Champ Bricks Car
+#### Angel's Blood Mission 00:25:46
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Angel's Blood Mission at 25:46](https://youtu.be/oWxm2Nuwya4?t=1546)
+
 ### Max is dead
 #### Angel's Blood Mission 00:39:25
 Screenshot | Video Source | Music Source(s) | Notes
