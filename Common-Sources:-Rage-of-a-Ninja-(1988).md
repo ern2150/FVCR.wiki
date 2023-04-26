@@ -13,6 +13,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 rip flock | [Rage of a Ninja at 19:57](https://youtu.be/kP2RhC5SHeA?t=1197)
 
+### BadminETon
+#### Rage of a Ninja 00:42:04
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+rip flock | [Rage of a Ninja at 42:04](https://youtu.be/kP2RhC5SHeA?t=2524)
+
 ### Purple v White n Black
 #### Rage of a Ninja 01:02:38
 Screenshot | Video Source | Music Source(s) | Notes
