@@ -6,8 +6,26 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Angel's Blood Mission at 12:43](https://youtu.be/oWxm2Nuwya4?t=763) 
 
+### John Foley
+#### Angel's Blood Mission 00:24:33
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Angel's Blood Mission at 24:33](https://youtu.be/oWxm2Nuwya4?t=1473) 
+
 ### Knife Juggler
 #### Angel's Blood Mission 01:05:17
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Angel's Blood Mission at 65:17](https://youtu.be/oWxm2Nuwya4?t=3917) | | feat. knife juggler
+
+
+Versions
+--------
+[archive org godfrey collection 8](https://archive.org/details/godfreyhoninjacollectionpart8/angels+blood+mission.mp4) 1:30:52
+
+[youtube THE STREAM](https://youtu.be/KmsOeQlN2Hw) 1:29:47
+
+[youtube Barulho](https://youtu.be/N-LORlQpBXY) 1:29:34
+
+[tubi tv "episode 1" of "American Commando" series lol](https://tubitv.com/tv-shows/606495/s01-e01-angel-s-blood-mission) 1:29:18
+
