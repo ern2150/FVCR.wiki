@@ -18,6 +18,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Enter the Victory at 06:45](https://archive.org/details/night-of-the-ninja.-1988.-drz?start=405) 
 
+### Warble Watch
+#### Enter the Victory 00:12:42
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Enter the Victory at 12:42](https://archive.org/details/night-of-the-ninja.-1988.-drz?start=762) 
+
 ### Kick loop
 #### Enter the Victory 01:22:10
 Screenshot | Video Source | Music Source(s) | Notes
