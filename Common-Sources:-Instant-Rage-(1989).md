@@ -12,6 +12,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Instant Rage at 10:58](https://archive.org/download/godfreyhoninjacollectionpart2/instant%20rage%20.mp4?start=658)
 
+### Voice of Gordon
+#### Instant Rage 00:12:41
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Instant Rage at 12:41](https://archive.org/download/godfreyhoninjacollectionpart2/instant%20rage%20.mp4?start=761)
+
 ### Hanuman ruins
 #### Instant Rage 00:30:47
 Screenshot | Video Source | Music Source(s) | Notes
