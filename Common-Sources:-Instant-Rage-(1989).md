@@ -6,6 +6,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Instant Rage at 5:06](https://archive.org/download/godfreyhoninjacollectionpart2/instant%20rage%20.mp4?start=306)
 
+### Sedan Lift
+#### Instant Rage 00:10:58
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Instant Rage at 10:58](https://archive.org/download/godfreyhoninjacollectionpart2/instant%20rage%20.mp4?start=658)
+
 ### Hanuman ruins
 #### Instant Rage 00:30:47
 Screenshot | Video Source | Music Source(s) | Notes
