@@ -7,6 +7,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 mike demands handbook | [Rage of a Ninja at 0:29](https://youtu.be/kP2RhC5SHeA?t=29) | [Clan of Xymox - A Day](https://www.youtube.com/watch?v=x3fsh8JefvM&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=279)
 
+### Flock of Seagulls Fatality
+#### Rage of a Ninja 00:19:57
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+rip flock | [Rage of a Ninja at 19:57](https://youtu.be/kP2RhC5SHeA?t=1197)
+
 ### Storm the gate
 #### Rage of a Ninja 01:23:55
 Screenshot | Video Source | Music Source(s) | Notes
