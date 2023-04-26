@@ -18,6 +18,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Instant Rage at 43:08](https://archive.org/download/godfreyhoninjacollectionpart2/instant%20rage%20.mp4?start=2588)
 
+### Hand O
+#### Instant Rage 00:49:29
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Instant Rage at 49:29](https://archive.org/download/godfreyhoninjacollectionpart2/instant%20rage%20.mp4?start=2969)
+
 ### Ref Ninja
 ### Black Denim
 #### Instant Rage 01:11:56
