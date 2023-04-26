@@ -11,3 +11,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|-
 hector and the kick loop | [Enter the Victory at 82:10](https://archive.org/details/night-of-the-ninja.-1988.-drz?start=4930)
+
+Versions
+--------
+[archive org anarchivism](https://archive.org/details/night-of-the-ninja.-1988.-drz) 1:26:28
+
+[tubi](https://tubitv.com/movies/659260/night-of-the-ninja) 1:26:29
