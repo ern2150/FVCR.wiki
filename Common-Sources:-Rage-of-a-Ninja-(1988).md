@@ -25,7 +25,7 @@ Versions
 --------
 the different zoom/crop levels on these, wow
 
-[youtube NinjaFlix]((https://youtu.be/kP2RhC5SHeA) 1:39:25
+[youtube NinjaFlix](https://youtu.be/kP2RhC5SHeA) 1:39:25
 
 [archive org godfrey ho 6](https://archive.org/details/godfreyhoninjacollectionpart6/rage+of+the+ninja.avi) 1:39:25 
 
