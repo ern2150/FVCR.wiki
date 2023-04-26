@@ -1,5 +1,11 @@
 AKA Advent Commando...
 
+### Corridor Champ
+#### Angel's Blood Mission 00:02:23
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Angel's Blood Mission at 2:23](https://youtu.be/oWxm2Nuwya4?t=143) 
+
 ### Columns
 #### Angel's Blood Mission 00:12:43
 Screenshot | Video Source | Music Source(s) | Notes
