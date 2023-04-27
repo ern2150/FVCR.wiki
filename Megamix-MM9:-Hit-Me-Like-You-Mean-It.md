@@ -71,7 +71,7 @@ Contents
 
 [Kickboxer King (1991) at 0:54:08](https://youtu.be/p8mELj0Sw6I?t=3248) 01:43
 
-[End theme to The Contract](https://www.youtube.com/watch?v=hx2DFce8or) (+Mixtape 44) 02:31
+[End theme to The Contract](https://youtu.be/hx2DFce8orA) (+Mixtape 44) 02:31
 
 [Gorilla 8 Opening](https://youtu.be/umctWSKaL_s) (+Mixtape 45) 01:41
 
