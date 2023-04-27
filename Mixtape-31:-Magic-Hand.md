@@ -115,7 +115,7 @@ Profiles in Interpol [(screenshots)](https://www.instagram.com/p/CPB7tY_NHPN/) f
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 20s
 
-[Ultracop 2000 (1992) at 43:16](https://youtu.be/k7x4-5Lgxvs?t=2596) 1:15
+[Ultracop 2000 (1992) at 43:16?](https://youtu.be/2Wb4BxKgpSg?t=2596) 1:15
 
 [[Common Sources: Honor and Glory (1992)#Rings]] 1:21
 
@@ -129,7 +129,7 @@ Beach Couple splash and workout [(screenshots)](https://www.instagram.com/p/CPML
 
 [[Common Sources: Golden Ninja Invasion (1987)#Magic Hand]] TITLE DROP 40s
 
-[Ultracop 2000 (1992) at 51:14](https://youtu.be/k7x4-5Lgxvs?t=3074) 3:29
+[Ultracop 2000 (1992) at 51:14?](https://youtu.be/2Wb4BxKgpSg?t=3074) 3:29
 
 [[Common Sources: Ninja Avengers (1987)#Crossfire]] 2:15
 
