@@ -3,7 +3,7 @@
 #### Ninja Warriors 00:07:23
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Ninja Warriors (1985) at 7:23](https://youtu.be/FKni-Vx-Zfc?t=) | | 
+|  | [Ninja Warriors (1985) at 7:23](https://youtu.be/FKni-Vx-Zfc?t=443) | | 
 
 ### Tightrope Blindfold
 #### Ninja Warriors 00:12:27
