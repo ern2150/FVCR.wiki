@@ -61,7 +61,7 @@ Technics CDer demo "Popular songs" [screenshots](https://www.instagram.com/p/CKK
 
 [[Common Sources: National#Carrying case]]  [screenshots](https://www.instagram.com/p/CKKnHOohPIL) 1:57
 
-[Carranger White Racer first appearance +05:40](https://youtu.be/NuDaMICtZG4?t=340) / [her theme](https://www.youtube.com/watch?v=lpFMGP7oO9A) bubbles match... 19s
+[Carranger White Racer first appearance +05:40](https://youtu.be/NuDaMICtZG4?t=340) bubbles match... 19s
 
 Nippon News Network Ident with unhelpfully generic subtitles ("Peace child") [screenshots](https://www.instagram.com/p/CKKnT9PBhTX) / Christmassy music? 24s
 
