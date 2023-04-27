@@ -82,7 +82,7 @@ Contents*
 
 [[Common Sources: Ninja the Protector (1986)#Fairy Tale]] 00:14
 
-[Ninja's Force trailer at 1:28:50 of Ninja Warriors](https://youtu.be/Sr4QHGPQ178?t=5330) 00:32
+[Ninja's Force trailer](https://youtu.be/SYPZb8fVbQY?t=504) "i'm getting sick and tired of you--OOF" 00:32
 
 [[Common Sources: Ninja the Protector (1986)#Sandy Cheeks]] 00:52
 
