@@ -49,7 +49,7 @@ Contents
 
 [[Common Sources: Legend of the Fist of the North Star (1993)#Vans a rockin]] 2:00
 
-[Challenge of the Ninja opening](https://archive.org/download/godfreyhoninjacollectionpart6/Godfrey%20Ho%20-%20Ninja%20Ultimate%20Challenge%20-%20%28FadeDVDRip%29%201986.mp4) 50s 
+[Challenge the Ninja opening](https://archive.org/download/godfreyhoninjacollectionpart6/Godfrey%20Ho%20-%20Ninja%20Ultimate%20Challenge%20-%20%28FadeDVDRip%29%201986.mp4) 50s 
 
 [big shithead called Mark] (skips ahead to 1:43) 1:30
 
