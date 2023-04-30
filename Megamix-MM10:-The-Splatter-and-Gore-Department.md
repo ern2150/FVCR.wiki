@@ -184,7 +184,7 @@ Nigel Mansell racing ad (can't find complete source?) [(screenshots)](https://ww
 
 [[Common Sources: Marshall Sylver#Vortex Scam Lord]] 12s
 
-(wrestling promo for [this event](https://www.wrestlingdata.com/index.php?befehl=shows&show=219464) with gradient frame) [(screenshots)](https://www.instagram.com/p/CakxEaQJhcm/) (+Mixtape 32) 43s
+[WAR 1994](https://archive.org/details/war-12-04-1994-mega-power?start=26) promo for [this event](https://www.wrestlingdata.com/index.php?befehl=shows&show=219464) with gradient frame) [(screenshots)](https://www.instagram.com/p/CakxEaQJhcm/) (+Mixtape 32) 43s
 
 [Ultracop 2000 0:59:44](https://youtu.be/2Wb4BxKgpSg?t=3584) (+Mixtape 43) 02:10
 
