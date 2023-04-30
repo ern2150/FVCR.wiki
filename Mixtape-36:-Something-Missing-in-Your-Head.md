@@ -177,7 +177,7 @@ Nigel Mansell racing ad (can't find complete source?) [(screenshots)](https://ww
 
 [Challenge the Ninja at 19:39](https://archive.org/download/godfreyhoninjacollectionpart6/Godfrey%20Ho%20-%20Ninja%20Ultimate%20Challenge%20-%20%28FadeDVDRip%29%201986.mp4?start=1199) "Billy, take it easy" 36s
 
-(?All Japan Women's match with Announcers and Recap and samba music?) 1:26
+[All Japan Women's match end with samba music Oct 1994](https://youtu.be/ZldYpkqNSOo?t=5041) 1:26
 
 [[Common Sources: Crocodile Fury (1988)#Beaded Curtain]] + Update is missing this 3:55
 
