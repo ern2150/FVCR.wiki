@@ -14,7 +14,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Scorpion Thunderbolt 00:33:47
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| | [Scorpion Thunderbolt at 33:47](https://archive.org/download/godfreyhoninjacollectionpart3/Scorpion%20Thunderbolt%20DVD-Rip%20English%20ripped%20by%20OnkelMP.mp4?start=2027) 
+| | [Scorpion Thunderbolt at 43:47](https://archive.org/download/godfreyhoninjacollectionpart3/Scorpion%20Thunderbolt%20DVD-Rip%20English%20ripped%20by%20OnkelMP.mp4?start=2627) 
 
 ### Towel interrogation
 #### Scorpion Thunderbolt 00:46:06
