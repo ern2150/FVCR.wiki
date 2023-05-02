@@ -5,6 +5,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [The Ultimate Ninja at 0:52](https://archive.org/details/ULTIMATENINJAPAL43?start=52) | | "Be a good ninja" Bruce the red ninja witnesses (younger?) master's death
 
+### Greatest Warrior in the World
+#### Ultimate Ninja 00:06:21
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [The Ultimate Ninja at 6:21](https://archive.org/details/ULTIMATENINJAPAL43?start=381)
+
 ### Victor asks Roger for help
 ### Me quit smoking why
 #### Ultimate Ninja 00:11:10
