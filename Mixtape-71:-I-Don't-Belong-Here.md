@@ -79,11 +79,11 @@ Contents
 
 [[Vortex#MY HERT]] 01:27
 
-[Rage of Wind continues]() 00:12
+[Rage of Wind continues] 00:12
 
 [[Common Sources: Crocodile Fury (1988)#Vortex Interrupting Croc]] 01:01
 
-[Rage of Wind continues]() 00:17
+[Rage of Wind continues] 00:17
 
 [The Fighter the Winner at 1:08:18](https://youtu.be/vn-nx3GIFRU?t=4098) 02:16
 
