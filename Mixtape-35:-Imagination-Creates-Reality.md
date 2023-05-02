@@ -60,7 +60,7 @@ Art-Wise ep 7 at 2:29 [(screenshots)](https://www.instagram.com/p/CMw4DfOhqeh/) 
 
 [Stray Sheep 3](https://youtu.be/D_c903fbjZU) [(JOCX Midnight)](https://www.instagram.com/p/CMxQX4_hNas/) 14s
 
-[All Japan Women’s 19941031](https://youtu.be/6pH03IT-c3c) [(AJWPW)](https://www.instagram.com/p/CMxQfLYBCJe/) 27s
+[All Japan Women’s 19941031 at 0:00:18](https://youtu.be/6pH03IT-c3c?t=18) [(AJWPW)](https://www.instagram.com/p/CMxQfLYBCJe/) 27s
 
 [[Vortex#Do you like]] 2:11
 
