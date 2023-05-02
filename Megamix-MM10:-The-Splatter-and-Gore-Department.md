@@ -142,7 +142,7 @@ Nigel Mansell racing ad (can't find complete source?) [(screenshots)](https://ww
 
 [Challenge the Ninja at 19:39](https://archive.org/download/godfreyhoninjacollectionpart6/Godfrey%20Ho%20-%20Ninja%20Ultimate%20Challenge%20-%20%28FadeDVDRip%29%201986.mp4?start=1199) "Billy, take it easy" (+Mixtape 36) 36s
 
-[All Japan Women's match end with samba music Oct 1994](https://youtu.be/ZldYpkqNSOo?t=5041) (+Mixtape 36) 1:26
+[All Japan Women’s 19941031 at 1:24:01](https://youtu.be/6pH03IT-c3c?t=5041) Samba! (+Mixtape 36) 1:26
 
 [War of the Robots at 1:38:00](https://youtu.be/CSYJlSVFIxI?t=5880) "When I think of all that's happened..." (+Mixtape 27) 0:30 
 
