@@ -1,4 +1,4 @@
-Title: Evil Is Never Invincible. This comes from a clip in mixtape , from the movie .
+Title: Evil Is Never Invincible. This comes from a clip in mixtape 37, from the movie Ninja the Magnificence.
 
 What is a Megamix?  See MM1, but basically, sequences from previous multiple mixtapes merged into one.
 
