@@ -128,7 +128,7 @@ Art-Wise ep 7 at 2:29 [(screenshots)](https://www.instagram.com/p/CMw4DfOhqeh/) 
 
 [[Common Sources: Ninja Commandments (1987)#Vortex STEVE]] 32s
 
-[Gone in 60 Seconds garage scene](https://youtu.be/rkurZWm52Uc) [(cars n hair)](https://www.instagram.com/p/CMxnMuAhzZr/) / [Phil Kachaturian - Lois Lane Blues](https://youtu.be/wFF1xBweMno) 2:33
+[Deadline Auto Theft (1983) at 0:49:46](https://youtu.be/uODdV7bWzVE?t=2986) [(cars n hair)](https://www.instagram.com/p/CMxnMuAhzZr/) / [Phil Kachaturian - Lois Lane Blues](https://youtu.be/wFF1xBweMno) 2:33
 
 [[Vortex#MY HERT]] 46s
 
