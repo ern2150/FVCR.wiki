@@ -149,7 +149,7 @@ Contents
 
 [[Common-Sources:-Ninja-Kill-(1987)#vortex-ninja-anthem]] 00:48
 
-[Final Score (1986) at 1:24:51](https://archive.org/download/godfreyhoninjacollectionpart7/Final+Score++UNCUT+(1986+Mike+Abbott+dir.+Arizal).mp4?start=5091) 00:44
+[Final Score (1986) at 1:24:51](https://archive.org/details/godfreyhoninjacollectionpart7/Final+Score++UNCUT+(1986+Mike+Abbott+dir.+Arizal).mp4?start=5091) 00:44
 
 [[Vortex#BERL]] 00:45
 
