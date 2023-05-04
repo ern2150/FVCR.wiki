@@ -62,7 +62,7 @@ Beach Couple splash and workout [(screenshots)](https://www.instagram.com/p/CPML
 
 [Vindicator at 1:20:37](https://youtu.be/KwGH1KIErG4?t=4837) "Karl" (+Mixtape 27) 4:11
 
-[Angel's Mission at 1:05:38](https://tubitv.com/movies/667982/angel-s-mission?t=3938) (jump cut over several scenes til) "Wow Watermelon juice" (+Mixtape 65) 48s
+[Angel's Mission at 1:05:38](https://archive.org/download/godfreyhoninjacollectionpart8/ANGELS%20MISSION.mp4?start=3938) (jump cut over several scenes til) "Wow Watermelon juice" (+Mixtape 65) 48s
 
 [Proud and Confidence at 0:10:14] bros in cars (+Mixtape 66) 01:13
 
