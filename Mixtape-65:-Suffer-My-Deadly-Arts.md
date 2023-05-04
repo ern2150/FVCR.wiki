@@ -34,13 +34,13 @@ Contents*
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 00:12
 
-[Angel's Mission (1990) at 0:23:43](https://tubitv.com/movies/667982/angel-s-mission?t=1423) 00:41
+[Angel's Mission (1990) at 0:23:43](https://archive.org/download/godfreyhoninjacollectionpart8/ANGELS%20MISSION.mp4?start=1423) 00:41
 
 [[Vortex#ZODIAC]] 00:49
 
 [[Common Sources: Venom Rangers (1984)#Very interesting]] 00:50
 
-[Angel's Mission at 0:01:29](https://tubitv.com/movies/667982/angel-s-mission?t=89) 03:30
+[Angel's Mission at 0:01:29](https://archive.org/download/godfreyhoninjacollectionpart8/ANGELS%20MISSION.mp4?start=89) 03:30
 
 [[Vortex#Visao]] 00:15
 
@@ -58,7 +58,7 @@ Contents*
 
 [[Vortex#FUN]] 00:17
 
-[Angel's Mission at 1:05:38](https://tubitv.com/movies/667982/angel-s-mission?t=3938) 03:43
+[Angel's Mission at 1:05:38](https://archive.org/download/godfreyhoninjacollectionpart8/ANGELS%20MISSION.mp4?start=3938) 03:43
 
 [New Killers in Town at 1:12:08](https://youtu.be/h063EgWi0Rs?t=4328) 01:39
 
@@ -66,7 +66,7 @@ Contents*
 
 [Red Hawk: Weapon of Death (1995) at 0:24:33](https://youtu.be/-RIZ_zMrpuU?t=1473) TITLE DROP (mostly) 01:49
 
-[Angel's Mission at 0:45:42](https://tubitv.com/movies/667982/angel-s-mission?t=2742) 01:54
+[Angel's Mission at 0:45:42](https://archive.org/download/godfreyhoninjacollectionpart8/ANGELS%20MISSION.mp4?start=2742) 01:54
 
 [Against All at 0:54:38] 00:19
 
@@ -80,11 +80,11 @@ Contents*
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 00:21
 
-[Angel's Mission at 1:14:43](https://tubitv.com/movies/667982/angel-s-mission?t=4483) 00:07
+[Angel's Mission at 1:14:43](https://archive.org/download/godfreyhoninjacollectionpart8/ANGELS%20MISSION.mp4?start=4483) 00:07
 
 [[Common Sources: Ocean Shores#Vortex GONG SHIN]] 00:04
 
-[Angel's Mission at 1:14:43](https://tubitv.com/movies/667982/angel-s-mission?t=4483) 00:39
+[Angel's Mission at 1:14:43](https://archive.org/download/godfreyhoninjacollectionpart8/ANGELS%20MISSION.mp4?start=4483) 00:39
 
 [[Vortex#Goodtimes]] 00:11
 
