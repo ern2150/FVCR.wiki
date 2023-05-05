@@ -6,7 +6,7 @@ Summary:
 
 Mixtapes retired: This officially merged mixtapes 39: The Kids Became Normal Again, and 40: Is There No End to It?  It also includes multiple clips from mixtape 42: Go and Destroy the Enemy Forever.
 
-This megamix continues to include Vortex clips sequenced similar to "normal" Mixtapes from the same time in August 2021 (as well as ones that haven't been seen recently, but were "normal" for the source mixtapes, as usual).  It also incorporates a few different edits from the ones in its component mixtapes, sometimes just later in the original source than the mixtape used.  It includes footage from movies that hadn't been seen in the original mixtapes, Slash, Fulltime Killer, and ?? Matt Dillon movie ??.
+This megamix continues to include Vortex clips sequenced similar to "normal" Mixtapes from the same time in August 2021 (as well as ones that haven't been seen recently, but were "normal" for the source mixtapes, as usual).  It also incorporates a few different edits from the ones in its component mixtapes, sometimes just later in the original source than the mixtape used.  It includes footage from movies that hadn't been seen in the original mixtapes, Slash, Fulltime Killer, and Remote Control.
 
 
 Broadcasts
@@ -199,4 +199,4 @@ black and white footage plays on tv, character in clown? outfit puts face in rol
 
 face-on view of guy with sign in background that says "NEW ARRIVALS"
 
-(there don't appear to be any Dillon movies that fit this bill, probably someone who looks like him instead)
+(there don't appear to be any Dillon movies that fit this bill, probably someone who looks like him instead... oh. duh.  Kevin Dillon.)
