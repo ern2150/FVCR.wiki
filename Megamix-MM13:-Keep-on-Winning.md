@@ -158,7 +158,7 @@ Yi-yi-yi-ye-ye (Renown Hanuman ad) [JOKR-TV 19860104 at 8:27](https://archive.or
 
 Asimov Robots (continues) 00:02
 
-[?? Matt Dillon puts in a tape talking about "your boyfriend playing Jack the Ripper"] 00:27
+[Remote Control (1988) at ?] "your boyfriend playing Jack the Ripper" 00:27
 
 [[Common-Sources:-Ninja-Terminator-(1985)#vortex-lets-find-out]] 00:26
 
@@ -181,22 +181,3 @@ Asimov Robots (continues) 00:02
 [Fulltime Killer (2001) at 1:30:46](https://youtu.be/rYoHLQ1wuuM?t=5426) 2:37
 
 [[Vortex#BERL]] 00:45
-
-
-Notes
------
-Movie with ?? Matt Dillon ??
-
-guy in a black tanktop stands in front of a Teen Wolf (1985) poster.
-
-TV on high pedestal switches to static
-
-VCR has vhs of MAGIC, he inserts a tape
-
-"See this, it's got your boyfriend playing Jack the Ripper in living black and white"
-
-black and white footage plays on tv, character in clown? outfit puts face in rollers
-
-face-on view of guy with sign in background that says "NEW ARRIVALS"
-
-(there don't appear to be any Dillon movies that fit this bill, probably someone who looks like him instead... oh. duh.  Kevin Dillon.)
