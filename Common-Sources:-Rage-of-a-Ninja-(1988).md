@@ -65,7 +65,7 @@ the different zoom/crop levels on these, wow
 
 [tubi english](https://tubitv.com/movies/560517/rage-of-ninja) 1:21:58
 
-[youtube Ninja vs Samurai](https://youtu.be/ef_QQptJwAM) "Furia de Ninja" (spanish) 1:15:58
+[youtube Ninja vs Samurai] "Furia de Ninja" (spanish) 1:15:58
 
 
 
