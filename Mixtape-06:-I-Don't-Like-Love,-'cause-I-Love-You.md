@@ -61,7 +61,7 @@ Contents:
 
 [Loughrans ad](https://archive.org/details/Loughrans_1984) 29s
 
-[Sharp 8300 VCR ad](https://www.youtube.com/watch?v=gOXBsfuRTN4) 30s
+[Sharp 8300 VCR ad](https://archive.org/details/Sharp_-_Video_Cassette_Recorder_1982) 30s
 
 [Vehicle Voltron Matchbox "Santa Line" ad](https://archive.org/details/Voltron_1986) 29s
 
