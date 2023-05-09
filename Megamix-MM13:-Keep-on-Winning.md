@@ -158,7 +158,7 @@ Yi-yi-yi-ye-ye (Renown Hanuman ad) [JOKR-TV 19860104 at 8:27](https://archive.or
 
 Asimov Robots (continues) 00:02
 
-[Remote Control (1988) at ?] "your boyfriend playing Jack the Ripper" 00:27
+[Remote Control (1988) at 0:37:20] "your boyfriend playing Jack the Ripper" 00:27
 
 [[Common-Sources:-Ninja-Terminator-(1985)#vortex-lets-find-out]] 00:26
 
