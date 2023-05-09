@@ -2,7 +2,7 @@
 #### Maskman Ep 1 00:00:00
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [Light Force Maskman](https://www.instagram.com/p/CKKowF_hMpZ/) | [Maskman Ep 1](https://archive.org/details/HikariSentaiMaskmanEpisode001) | [Hikari Sentai Maskman theme](https://www.youtube.com/watch?v=_1x_qmxxtGw)
+| [Light Force Maskman](https://www.instagram.com/p/CKKowF_hMpZ/) | [Maskman Ep 1](https://archive.org/details/HikariSentaiMaskmanEpisode001) | [Hikari Sentai Maskman theme]
 
 ### Introducing Red Mask
 #### Maskman Ep 1 00:01:33
