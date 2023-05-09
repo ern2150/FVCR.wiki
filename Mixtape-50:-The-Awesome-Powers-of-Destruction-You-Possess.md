@@ -80,7 +80,7 @@ Contents*
 
 [[Vortex#FUN]] 00:18
 
-[Lady Dragon at 12:28](https://youtu.be/9QkoF0itfZ4?t=748) 00:34
+[Lady Dragon at 12:28](https://youtu.be/dAinp8XxN00?t=748) 00:34
 
 [[Vortex#MY HERT]] 01:26
 
