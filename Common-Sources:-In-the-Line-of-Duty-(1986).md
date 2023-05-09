@@ -14,6 +14,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [In the Line of Duty at 0:29:33](https://www.dailymotion.com/video/x764z22)
 
+### Spark gun
+### the SONG
+#### In the Line of Duty 00:46:14
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [In the Line of Duty at 0:46:14](https://www.dailymotion.com/video/x764z22?start=2774)
 
 ### Vortex CCTV
 #### In the Line of Duty 01:03:30
