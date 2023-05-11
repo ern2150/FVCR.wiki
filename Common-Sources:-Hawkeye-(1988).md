@@ -33,5 +33,5 @@ Versions
 
 [godfrey ho archive org](https://archive.org/details/godfreyhoninjacollectionpart7/Hawkeye+(1988).mp4) 1:27:11 
 
-[Will S youtube](https://youtu.be/a-3ZBRkPr_k) 1:27:31  "Karate Cops"
+[Will S youtube] (removed) 1:27:31  "Karate Cops"
 
