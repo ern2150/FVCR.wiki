@@ -101,7 +101,7 @@ Contents
 
 [[Vortex#EMOTION]] 00:19
 
-[Cyclo (1995) at 1:27:03](https://youtu.be/oEXBLlmUDUo?t=5223) 03:47
+[Cyclo (1995) at 1:27:03](https://youtu.be/oEXBLlmUDUo?t=5223) TITLE DROP 03:47
 
 [[Common-Sources:-Ninja-Kids-and-the-Samurai-Sword-(1986)#vortex-ye-]] 00:42
 
