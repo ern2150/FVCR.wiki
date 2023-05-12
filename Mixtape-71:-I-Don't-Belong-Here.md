@@ -51,7 +51,7 @@ Contents
 
 [Death Ring (1983) at 0:12:02](https://youtu.be/ZNOAcp8IxGo?t=722) 01:19
 
-[[Common Sources: Crocodile Fury (1988)#Vortex Interrupting Croc]] 01:01
+[[Common Sources: Crocodile Fury (1988)#Vortex Interrupting Croc]] 00:10
 
 [The Fighter the Winner 0:26:00](https://youtu.be/vn-nx3GIFRU?t=1560) 01:11
 
