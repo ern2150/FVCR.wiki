@@ -81,7 +81,7 @@ Contents
 
 [Rage of Wind continues] 00:12
 
-[[Common Sources: Crocodile Fury (1988)#Vortex Interrupting Croc]] 01:01
+[[Common Sources: Crocodile Fury (1988)#Vortex Interrupting Croc]] 00:08
 
 [Rage of Wind continues] 00:17
 
