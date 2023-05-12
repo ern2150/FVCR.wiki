@@ -2,7 +2,7 @@ Title: Sounds Like the Devil
 
 Summary: Dragons, Killers, Victims, and ... Popeye?!
 
-End of Service: Superseded by MM17 "Ninja Challenge Card".
+End of Service: Superseded by MM17 "Ninja Challenge Card".  The Title Drop segment also appears in mixtape 84: Poor Doomed Humans.
 
 Broadcasts
 ----------
