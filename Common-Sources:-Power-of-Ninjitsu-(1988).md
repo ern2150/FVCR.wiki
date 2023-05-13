@@ -1,4 +1,4 @@
-aka Ninja Operation 5: Godfather the Master
+[aka](https://www.imdb.com/title/tt0199959/releaseinfo/?ref_=tt_dt_aka#akas) Ninja Operation 5: Godfather the Master
 
 ### Whisper Deal
 #### Power of Ninjitsu 00:01:44
@@ -31,3 +31,14 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Power of Ninjitsu at 1:29:43](https://youtu.be/EJfAcG_n0oI?t=5383)
+
+Versions
+--------
+https://archive.org/details/ThePowerOfNinjitsu 1:30:15 
+
+https://youtu.be/EJfAcG_n0oI 1:29:54 480p
+
+https://youtu.be/Twyts8SPhQY 1:23:09 360p cc
+
+
+忍者太保之教父魂 [Edited from](https://hkmdb.com/db/movies/view.mhtml?id=15145&display_set=eng) [Osaka Godfather](https://www.kmdb.or.kr/eng/db/kor/detail/movie/K/03954)
