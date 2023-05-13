@@ -36,7 +36,13 @@ Versions
 --------
 https://archive.org/details/ThePowerOfNinjitsu 1:30:15 
 
+https://youtu.be/DLZrdxGvbi8 1:30:15 240p cc
+
+https://tubitv.com/movies/542411/ninja-operation-5-godfather-the-master 1:30:08 369p
+
 https://youtu.be/EJfAcG_n0oI 1:29:54 480p
+
+https://youtu.be/-U-uMvqHwCc 1:29:54 480p cc
 
 https://youtu.be/Twyts8SPhQY 1:23:09 360p cc
 
