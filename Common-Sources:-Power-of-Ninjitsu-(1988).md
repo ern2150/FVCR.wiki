@@ -36,6 +36,8 @@ Versions
 --------
 https://archive.org/details/ThePowerOfNinjitsu 1:30:15 
 
+https://archive.org/details/godfreyhoninjacollectionpart3/Power+of+Ninjitsu+English+ripped+by+OnkelMP.avi 1:30:15
+
 https://youtu.be/DLZrdxGvbi8 1:30:15 240p cc
 
 https://tubitv.com/movies/542411/ninja-operation-5-godfather-the-master 1:30:08 (spanish) 369p
