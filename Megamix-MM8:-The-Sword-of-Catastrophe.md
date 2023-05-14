@@ -40,7 +40,7 @@ Contents
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 00:12
 
-[Sister Street Fighter: Fifth Level Fist (1976) at 3:45](https://tubitv.com/movies/563376/sister-street-fighter-fifth-level-fist) (+Mixtape 30) 02:05
+[Sister Street Fighter: Fifth Level Fist (1976) at 3:45](https://youtu.be/wo5P-ef0SwQ?t=225) (+Mixtape 30) 02:05
 
 [[Common Sources: Ninja Knight Thunder Fox (1990)#Forget about Luck]] (+Mixtape 28) 00:34
 
@@ -58,7 +58,7 @@ Contents
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 00:21
 
-[Sister Street Fighter at 30:09](https://tubitv.com/movies/563376/sister-street-fighter-fifth-level-fist) (+Mixtape 30) 00:21
+[Sister Street Fighter at 30:09](https://youtu.be/wo5P-ef0SwQ?t=1809) (+Mixtape 30) 00:21
 
 [China O'Brien (1990) at 1:04:40](https://archive.org/details/ChinaOBrien1?start=3880) (+Mixtape 30) 03:35
 
