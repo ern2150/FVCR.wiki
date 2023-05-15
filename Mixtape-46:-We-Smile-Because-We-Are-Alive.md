@@ -1,5 +1,7 @@
 Summary: you'll see the red blood
 
+End of Service: Parts of this mixtape (including the title drop) are included in Mixtape 73, which is not officially a Megamix.
+
 Broadcasts:
 -----------
 date | version | length | notes
@@ -156,6 +158,3 @@ Wounded Telephone Answerer from ?? [(screenshots)](https://www.instagram.com/p/C
 
 [[Vortex#BERL]] 00:00:47
 
-Notes:
-------
-Parts of this mixtape (including the title drop) are included in Mixtape 73, which is not officially a Megamix.
