@@ -4,6 +4,8 @@ Other Broadcasts: 20200721, 20200903, 20201115, 20210114, 20210311, 20210506, 20
 
 Summary: The Endlessly Challenging Soul
 
+End of Service: Parts of this mixtape are included in Mixtape 73, which is not officially a Megamix.
+
 Version 20210105 (Archive) Length: 00:57:33 
 
 Contents:
@@ -154,7 +156,3 @@ Contents:
 [Yeoh Ribbons](https://www.instagram.com/p/CL7dGITBaZY/) in [(Comet) Butterfly and Sword at 1:13:18](https://archive.org/details/butterfly-sword?t=4398) 2:45
 
 [[Vortex#BERL]] 46s
-
-Notes:
-------
-Parts of this mixtape are included in Mixtape 73, which is not officially a Megamix.
