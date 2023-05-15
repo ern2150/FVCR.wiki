@@ -1,3 +1,5 @@
+Title: We Smile Because We Are Alive.  This comes from a song toward the end of the animated short "Little Jumbo".
+
 Summary: you'll see the red blood
 
 End of Service: Parts of this mixtape (including the title drop) are included in Mixtape 73, which is not officially a Megamix.
