@@ -104,7 +104,7 @@ Wounded Telephone Answerer from ?? [(screenshots)](https://www.instagram.com/p/C
 
 [[Common Sources: Golden Harvest#Vortex Big G]] 00:00:23
 
-[Blue Jean Monster 1991 at 1:27:35](https://archive.org/details/blue-jean-monster-1991-dvd-rip-x-264-dk?t=5255) 00:00:29
+[[Common Sources: Blue Jean Monster (1991)#Shocking Panel]] 00:00:29
 
 [[Vortex#Champ]] 00:00:31
 
