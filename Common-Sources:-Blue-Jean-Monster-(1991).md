@@ -9,3 +9,10 @@
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 | | [Blue Jean Monster 1991 at 1:17:31](https://archive.org/details/blue-jean-monster-1991-dvd-rip-x-264-dk?start=4658)
+
+
+### Shocking Panel
+#### Blue Jean Monster 01:28:05
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Blue Jean Monster 1991 at 1:28:05](https://archive.org/details/blue-jean-monster-1991-dvd-rip-x-264-dk?t=5285)
