@@ -44,7 +44,7 @@ Beach Couple splash and workout [(screenshots)](https://www.instagram.com/p/CPML
 
 [How to Score More Points... (1988) at 1:40](https://youtu.be/GjBOqmpf11U?t=100) (Soccer) (+Mixtape 26) 13s
 
-[The Golden Triangle (1975) at 49:37](https://youtu.be/K2yAVxy2nx8?t=2823) (+Mixtape 20) 3:35  
+[The Golden Triangle (1975) at 49:37] (+Mixtape 20) 3:35  
 
 [[Vortex#OH]] 2s
 
