@@ -134,7 +134,7 @@ Wounded Telephone Answerer from ?? [(screenshots)](https://www.instagram.com/p/C
 
 [[Common Sources: National#Vortex THEN]] 00:00:10
 
-[Blue Jean Monster 1991 at 1:17:07](https://archive.org/details/blue-jean-monster-1991-dvd-rip-x-264-dk?t=4627) 00:00:12 "Hurry Up"
+[[Common Sources: Blue Jean Monster (1991)#Vortex HURRY OPEN]] 00:00:12
 
 [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 00:00:26
 
