@@ -113,7 +113,7 @@ Contents*
 
 [Thunderfist at 1:10:21](https://youtu.be/5epGIKYQgLY?t=4221) 04:18
 
-(That's Action 1990 feat. Robert Culp) [(screenshot)](https://www.instagram.com/p/Cj3jPvYpS74/) 00:03
+[That's Action (1990) feat. Robert Culp at 0:16:45] "Betcha never saw a fight scene like _that_ before" [(screenshot)](https://www.instagram.com/p/Cj3jPvYpS74/) 00:03
 
 [[Common-Sources:-Ninja-Kids-and-the-Samurai-Sword-(1986)#vortex-ye-]] 00:42
 
