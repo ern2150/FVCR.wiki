@@ -86,7 +86,7 @@ Contents
 
 [[Common Sources: Ninja American Warrior (1987)#Faker]] (+Mixtape 29) 01:18
 
-[[Common Sources: Ninja Knight Thunder Fox (1990)#Forget about Luck]] (+Mixtape 28) 00:23
+[[Common Sources: Ninja Knight Thunder Fox (1990)#Forget about Luck]] (starts later than the first time) (+Mixtape 28) 00:23
 
 [Thunder Kids Golden Adventure (1989) at 25:11](https://youtu.be/Z4xIVGsImNw?t=1511) (+Mixtape 28) 01:34
 
