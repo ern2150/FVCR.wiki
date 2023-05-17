@@ -94,7 +94,7 @@ Contents
 
 [[Common Sources: Ninja vs Ninja (1987)#Late credits]] (+Mixtape 29) 01:57
 
-[[Common Sources: Ninja in the Killing Field (1984)]] (+Mixtape 29) 00:36
+[[Common Sources: Ninja in the Killing Field (1984)#Frog]] (starts late) (+Mixtape 29) 00:36
 
 [[Common Sources: Ninja Strike Force (1988)#Gordon recovers sword]] (+Mixtape 28) ^Update omits this 02:55
 
