@@ -26,4 +26,6 @@ Screenshot | Video Source | Music Source(s) | Notes
 
 Versions
 ---------
-Angel the Kickboxer is an HK edit (similar to Bloody Mary Killer for Undefeatable)
+Angel the Kickboxer is an HK edit (similar to Bloody Mary Killer for Undefeatable):
+
+https://archive.org/details/godfreyhoninjacollectionpart8/ANGEL%20THE%20KICKBOXER.mp4
