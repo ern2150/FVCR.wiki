@@ -23,3 +23,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Honor and Glory 0:48:17](https://tubitv.com/movies/571717/honor-and-glory?t=2897)
+
+Versions
+---------
+Angel the Kickboxer is an HK edit (similar to Bloody Mary Killer for Undefeatable)
