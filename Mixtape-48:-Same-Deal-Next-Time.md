@@ -60,7 +60,7 @@ Contents*
 
 [[Common Sources: Ocean Shores#Vortex GONG SHIN]] 00:04
 
-[Kingergarten Ninja (1994) at 51:55](https://youtu.be/IcFcg0wGXOE?t=3115) 02:14
+[Kindergarten Ninja (1994) at 51:55](https://youtu.be/IcFcg0wGXOE?t=3115) 02:14
 
 [[Common Sources: Ninja the Protector (1986)#Same Deal Next Time]] TITLE DROP 00:28
 
