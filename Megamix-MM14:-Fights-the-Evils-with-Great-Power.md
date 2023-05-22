@@ -1,4 +1,4 @@
-Title: Fights the Evils with Great Power. This comes from a clip not in the mixtapes sourced for this megamix, but instead from an interview.
+Title: Fights the Evils with Great Power. This comes from a clip not in the mixtapes sourced for this megamix, but instead from an interview with John Woo.
 
 What is a Megamix?  See MM1, but basically, sequences from previous multiple mixtapes merged into one.
 
@@ -127,7 +127,7 @@ Contents
 
 [[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]] 00:56
 
-?? TITLE DROP 00:54
+[Interview with John Woo] TITLE DROP 00:54
 
 [[Vortex#Two Years Later Hong Kong]] 00:00:03
 
