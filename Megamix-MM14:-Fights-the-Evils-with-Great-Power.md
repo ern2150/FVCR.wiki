@@ -127,7 +127,7 @@ Contents
 
 [[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]] 00:56
 
-[Interview with John Woo] TITLE DROP 00:54
+[Interview with John Woo "Toward Hollywood" at 0:05:42](https://youtu.be/5phxx9WSXy8?t=342) TITLE DROP 00:54
 
 [[Vortex#Two Years Later Hong Kong]] 00:00:03
 
