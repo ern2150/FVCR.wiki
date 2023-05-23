@@ -1,6 +1,6 @@
 Title: Evil Is Excusable.  Halloween (and other specialty) tapes don't usually take their titles from text in clips included in the mixtape.
 
-Summary: Mix made out of spooky things to celebrate the season.  Compiled from footage already curated for Halloween 2020 as well as *other things.  Created as part of the 3-part series for October 2021, which then all aired back-to-back-to-back last Sunday of October to close the season.
+Summary: Mix made out of spooky things to celebrate the season.  Compiled from footage already curated for Halloween 2020 as well as *other things.  Created as part of the 3-part series for October 2021, which then all aired back-to-back-to-back last Sunday of October (coincidentally, Halloween itself) to close the season.
 
 End of Service: 
 
