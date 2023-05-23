@@ -18,6 +18,7 @@ Date | Version | Length (min)
 
 
 Contents:
+---------
 
 [How to Carve Great Faces for Halloween at 0:00:17](https://archive.org/details/HowToCarveGreatFacesForHalloween?start=17)  0:00:21
 
@@ -73,8 +74,31 @@ Disclaimer: OFFENSIVE TO SOME VIEWERS 10s [screenshot](https://www.instagram.com
 
 Grayskull and Tornado Juice vs Kendo Big Japan Wrestling [screenshots](https://www.instagram.com/p/CTzhkw0Lm4_/) 00:27
 
+[[Common Sources: Jerry Harris#Vortex EMERGENCY]] 21s
 
+[1-900-909-FRED](https://youtu.be/2P175IOQEjg)  0:00:28
 
----------
+[Aliens Japan CM](https://youtu.be/SvNiq09oqHg)  [screenshots](https://www.instagram.com/p/CTFEG3cLTiu/) 0:00:30 
 
-...to be continued...
+[13 Eyewitness News Halloween End Credits at +0:00:18](https://youtu.be/vR83IQSHs38?t=18)  0:00:47
+
+[[Common Sources: Devil's Sword (1984)#No boat here though]] 3:32
+
+?? (not usual crocodile fury footage, but similar) / Suspension Club Band - Seaside in the Twilight 00:51
+
+[Micro-Commando Diatron 5 at 0:43:09](https://youtu.be/oYJUfjsSiBY?t=2589) 1:05
+
+[The Horror Shop ad](https://youtu.be/fVM7lLQ78t8)  0:03:16
+
+[Halloween Safety (2nd ed) at 0:00:12](https://youtu.be/37Ru7NLfxww?t=12)  0:00:48
+
+[Long Branch Haunted Mansion ad](https://youtu.be/VwwnCqeU28w)  0:00:30
+
+[Love theme from Godzilla 1985](https://youtu.be/5C7sSLdx1zg)  0:02:33
+
+[Jason on Arsenio at +0:00:14](https://youtu.be/09yOZsZuxMY?t=14)  0:01:32
+
+[IWA Champ Forum 19940714](https://archive.org/details/iwajapanchampforum071494) 0:00:17 
+
+[IWA Champ Forum skips to 0:16:40, lots of edits] / [Misfits - Last Caress](https://youtu.be/F39UP1mjAnc) [screenshots](https://www.instagram.com/p/CTFIyLnLeeZ/) 0:03:51 
+
