@@ -79,6 +79,6 @@ Contents*:
 
 [Jason on Arsenio at +0:00:14](https://youtu.be/09yOZsZuxMY?t=14)  0:01:32
 
-[W*ing champ forum 01.08.1993 at 0:01:18](https://archive.org/details/champforumwithwingandmichinokuproaugust1st1993?start=78) 0:00:17 
+[IWA Champ Forum 19940714](https://archive.org/details/iwajapanchampforum071494) 0:00:17 
 
-Music Video: Jason vs New Jason at IWA 1994 / [Misfits - Last Caress](https://youtu.be/F39UP1mjAnc) [screenshots](https://www.instagram.com/p/CTFIyLnLeeZ/) 0:03:51 
+[IWA Champ Forum skips to 0:16:40, lots of edits] / [Misfits - Last Caress](https://youtu.be/F39UP1mjAnc) [screenshots](https://www.instagram.com/p/CTFIyLnLeeZ/) 0:03:51 
