@@ -72,7 +72,7 @@ Disclaimer: OFFENSIVE TO SOME VIEWERS 10s [screenshot](https://www.instagram.com
 
 [Night Warriors: Darkstalker's Revenge ep 3 at 2:27](https://youtu.be/ySqwJT2Fv4Y?t=147) / Misfits - I Remember Halloween 1:31
 
-Grayskull and Tornado Juice vs Kendo Big Japan Wrestling [screenshots](https://www.instagram.com/p/CTzhkw0Lm4_/) 00:27
+[Grayskull and Tornado Juice vs Kendo Big Japan Wrestling Scorpion Lumberjack Deathmatch](https://youtu.be/F2LearubEfQ?t=2017) [screenshots](https://www.instagram.com/p/CTzhkw0Lm4_/) 00:27
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 21s
 
