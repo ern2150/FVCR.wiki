@@ -14,7 +14,7 @@ Date | Version | Length (min)
 Contents*:
 ---------
 
-Disclaimer: Adult Nature 12s [screenshot](https://www.instagram.com/p/CTzhGnTLWUV/)  
+[Disclaimer: Adult Nature](https://youtu.be/-60ntwKNBfc) [screenshot](https://www.instagram.com/p/CTzhGnTLWUV/) 12s 
 
 [ABC Movie Broadcast of Aliens Disclaimer at 00:00:44](https://youtu.be/dJRYzJwzfjw?t=44) 9s  
 
