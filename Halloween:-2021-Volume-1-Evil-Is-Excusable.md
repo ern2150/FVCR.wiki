@@ -28,7 +28,7 @@ Contents:
 
 [Morton Downey Jr Slasher episode](https://youtu.be/aW_9jH8Us-w)  0:02:08
 
-Disclaimer: Adult Nature 12s [screenshot](https://www.instagram.com/p/CTzhGnTLWUV/)  
+[Disclaimer: Adult Nature](https://youtu.be/-60ntwKNBfc) [screenshot](https://www.instagram.com/p/CTzhGnTLWUV/) (HBO viewer advisory) 12s 
 
 [ABC Movie Broadcast of Aliens Disclaimer at 00:00:44](https://youtu.be/dJRYzJwzfjw?t=44) 9s  
 
