@@ -84,7 +84,7 @@ Grayskull and Tornado Juice vs Kendo Big Japan Wrestling [screenshots](https://w
 
 [[Common Sources: Devil's Sword (1984)#No boat here though]] 3:32
 
-?? (not usual crocodile fury footage, but similar) / Suspension Club Band - Seaside in the Twilight 00:51
+[Tah Tien at 1:02:42](https://youtu.be/cs0vZm-21SU?t=3762) / Suspension Club Band - Seaside in the Twilight 00:51
 
 [Micro-Commando Diatron 5 at 0:43:09](https://youtu.be/oYJUfjsSiBY?t=2589) 1:05
 
