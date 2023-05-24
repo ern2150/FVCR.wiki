@@ -111,7 +111,7 @@ Contents
 
 [[Vortex#BHANU]] 00:19
 
-[Thunder Kids 3: Hunt for Devil Boxer at 1:07:47](https://youtu.be/dfN7ABB16zY?t=4066) 00:38
+[[Common Sources: Thunder Kids 3 - The Hunt for the Devil Boxer (1991)#Laser]] 00:38
 
 [Truant Heroes at 16:15](https://archive.org/details/truant.-heroes.-1992.-dual?start=975) 03:06
 
