@@ -42,9 +42,9 @@ Contents*
 
 [[Common Sources: Golden Harvest#Small G Harvest]] 00:25
 
-[Thunder Kids 3: Hunt for Devil Boxer (1991) at 1:08:24](https://youtu.be/dfN7ABB16zY?t=4104) 01:25
+[[Common Sources: Thunder Kids 3 - The Hunt for the Devil Boxer (1991)#Antenna tower]] 01:25
 
-[Thunder Kids 3: Hunt for Devil Boxer "Magnum Video Presents"](https://tubitv.com/movies/673350/thunder-ninja-kids-the-hunt-for-the-devil-boxer) 00:20
+[[Common Sources: Thunder Kids 3 - The Hunt for the Devil Boxer (1991)#Magnum Video Presents]] 00:20
 
 [[Common Sources: Ninja Operation 3 - Licensed to Terminate (1987)#Big Favor]] 01:23
 
@@ -68,7 +68,7 @@ Contents*
 
 [[Vortex#CHAMP]] 00:29
 
-[Thunder Kids 3: Hunt for Devil Boxer at 0:02:44](https://youtu.be/dfN7ABB16zY?t=164) 00:52
+[[Common Sources: Thunder Kids 3 - The Hunt for the Devil Boxer (1991)#Fight dirty]] 00:52
 
 [[Vortex#OH]] 00:02
 
@@ -84,7 +84,7 @@ Contents*
 
 [[Vortex#BHANU]] 00:19
 
-[Thunder Kids 3: Hunt for Devil Boxer at 1:07:47](https://youtu.be/dfN7ABB16zY?t=4066) 00:38
+[[Common Sources: Thunder Kids 3 - The Hunt for the Devil Boxer (1991)#Laser]] 00:38
 
 [[Vortex#FUN]] 00:17
 
@@ -138,7 +138,7 @@ Contents*
 
 [[Common-Sources:-Marshall-Sylver#vortex-scam-lord]] 00:13
 
-[Thunder Kids 3: Hunt for Devil Boxer opening credits](https://youtu.be/dfN7ABB16zY) 02:30
+[[Common Sources: Thunder Kids 3 - The Hunt for the Devil Boxer (1991)#Opening credits]] 02:30
 
 [[Common-Sources:-Orochi-(1994)#vortex-chikara]] 00:34
 
