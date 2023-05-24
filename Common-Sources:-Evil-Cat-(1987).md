@@ -29,3 +29,11 @@
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 | | [Evil Cat at 1:22:37](https://archive.org/details/xiong.-mao.-aka.-evil.-cat.-1987.?start=4957)
+
+### Fence Finish
+### CANDINAVIAN
+### CANDYINAVAN
+#### Evil Cat 01:25:30
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Evil Cat at 1:25:30](https://archive.org/details/xiong.-mao.-aka.-evil.-cat.-1987.?start=5130)
