@@ -6,6 +6,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Thunder Kids 3: Hunt for Devil Boxer "Magnum Video Presents"](https://tubitv.com/movies/673350/thunder-ninja-kids-the-hunt-for-the-devil-boxer) | only on Tubi copy
 
+### Opening credits
+#### Thunder Kids 3 00:00:12
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Thunder Kids 3: Hunt for Devil Boxer opening credits](https://tubitv.com/movies/673350?t=12) 
+
 ### Fight dirty
 #### Thunder Kids 3 00:03:03
 Screenshot | Video Source | Music Source(s) | Notes
