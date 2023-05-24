@@ -68,7 +68,7 @@ Contents
 
 [[Common Sources: Ninja Strike Force (1988)#Credits]] (continues through the sword of catastrophe) 3:20
 
-[Thunder Kids 3: Hunt for the Devil Boxer at 69:44](https://youtu.be/dfN7ABB16zY?t=4184) screenshots: [Canadian Gi](https://www.instagram.com/p/CKkFyb2hLHn/) vs [Pink Ninja](https://www.instagram.com/p/CKkF8-vhW-6/) 3:00
+[[Common Sources: Thunder Kids-3 - The Hunt for the Devil Boxer (1991)#Canadian Gi vs Pink Ninja]] 3:00
 
 (skips backward to 23:54) screenshots: [Yellow tracksuit vs Red Ninjas](https://www.instagram.com/p/CKkGSW5Bf4T/) 2:32
 
