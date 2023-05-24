@@ -6,6 +6,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Thunder Kids 3: Hunt for Devil Boxer at 11:53](https://tubitv.com/movies/673350?t=713)
 
+
+### Antenna Tower
+#### Thunder Kids 3 01:21:57
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Thunder Kids 3: Hunt for Devil Boxer (1991) at 1:21:57](https://tubitv.com/movies/673350?t=4917)
+
 ### Canadian Gi vs Pink Ninja
 #### Thunder Kids 3 01:23:21
 Screenshot | Video Source | Music Source(s) | Notes
