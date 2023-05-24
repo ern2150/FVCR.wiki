@@ -1,5 +1,11 @@
 AKA Thunder Ninja Kids etc.
 
+### Magnum Video Presents
+#### Thunder Kids 3 00:00:00
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Thunder Kids 3: Hunt for Devil Boxer "Magnum Video Presents"](https://tubitv.com/movies/673350/thunder-ninja-kids-the-hunt-for-the-devil-boxer) | only on Tubi copy
+
 ### SayTAN
 #### Thunder Kids 3 00:11:53
 Screenshot | Video Source | Music Source(s) | Notes
