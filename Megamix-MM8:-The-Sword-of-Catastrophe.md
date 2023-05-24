@@ -104,7 +104,7 @@ Contents
 
 [[Vortex#OH]] 00:02
 
-[Thunder Kids 3 (1989) at 1:12:49](https://youtu.be/dfN7ABB16zY?t=4369) (+Mixtape 28) 00:56
+[[Common Sources: Thunder Kids 3 - The Hunt for the Devil Boxer (1991)#Canadian Gi vs Pink Ninja]] (+Mixtape 28) 00:56
 
 [[Vortex#A B Collection]] 00:44
 
