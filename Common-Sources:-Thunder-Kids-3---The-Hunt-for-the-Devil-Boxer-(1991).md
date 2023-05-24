@@ -18,7 +18,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Thunder Kids 3: Hunt for Devil Boxer at 11:53](https://tubitv.com/movies/673350?t=713)
 
-
+### Laser
+#### Thunder Kids 3 01:21:18
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Thunder Kids 3: Hunt for Devil Boxer at 1:21:18](https://tubitv.com/movies/673350?t=4878)
+ 
 ### Antenna Tower
 #### Thunder Kids 3 01:21:57
 Screenshot | Video Source | Music Source(s) | Notes
