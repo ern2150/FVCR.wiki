@@ -6,6 +6,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Thunder Kids 3: Hunt for Devil Boxer at 11:53](https://tubitv.com/movies/673350?t=713)
 
+### Canadian Gi vs Pink Ninja
+#### Thunder Kids 3 01:23:21
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [Canadian Gi](https://www.instagram.com/p/CKkFyb2hLHn/) vs [Pink Ninja](https://www.instagram.com/p/CKkF8-vhW-6/) | [Thunder Kids 3: Hunt for the Devil Boxer at 1:23:21](https://tubitv.com/movies/673350?t=5001)
+
+
 Versions
 --------
 YT: https://www.youtube.com/watch?v=dfN7ABB16zY 1:14:27
