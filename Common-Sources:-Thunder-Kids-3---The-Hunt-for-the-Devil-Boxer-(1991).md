@@ -12,7 +12,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Canadian Gi](https://www.instagram.com/p/CKkFyb2hLHn/) vs [Pink Ninja](https://www.instagram.com/p/CKkF8-vhW-6/) | [Thunder Kids 3: Hunt for the Devil Boxer at 1:23:21](https://tubitv.com/movies/673350?t=5001)
 
+### Hert Plate Satanist vs Canadian Gi
+#### Thunder Kids 3 01:26:24
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| [Hert plate Satanist vs Canadian Gi](https://www.instagram.com/p/CKkJTHKhqni/) | [Thunder Kids 3 at 1:26:24](https://tubitv.com/movies/673350?t=5184)
 
+ 
 Versions
 --------
 YT: https://www.youtube.com/watch?v=dfN7ABB16zY 1:14:27
