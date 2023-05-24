@@ -86,7 +86,7 @@ Contents
 
 [[Vortex#INDY 500]] 30s
 
-[Thunder Kids 3 at 1:12:49](https://youtu.be/dfN7ABB16zY?t=4369) screenshots: [Hert plate Satanist vs Canadian Gi](https://www.instagram.com/p/CKkJTHKhqni/) 2:30
+[[Common Sources: Thunder Kids 3 - The Hunt for the Devil Boxer (1991)#Hert plate Satanist vs Canadian Gi]] 2:30
 
 [Thunder Kids Golden Adventure at 20:24](https://youtu.be/Z4xIVGsImNw?t=1224) screenshots: [Bun Bois Beat Butt (but flee females)](https://www.instagram.com/p/CKkJ9AKhRbv/) 1:53
 
