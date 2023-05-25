@@ -1,3 +1,11 @@
+
+### It is I
+### Power level 24000
+#### Kamen Rider Stronger Ep 13 00:18:06
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Kamen Rider Stronger Ep 31 at 18:06](https://archive.org/details/01KamenRider88/02+-+Kamen+Rider+Stronger+13.mp4?start=1086)
+
 ### Credits
 #### Kamen Rider Stronger Ep 31 00:00:00
 Screenshot | Video Source | Music Source(s) | Notes
