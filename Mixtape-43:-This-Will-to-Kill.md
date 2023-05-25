@@ -112,7 +112,7 @@ Hawkeye (continues from previous source) 1:01
 
 [Broken Blade 0:07:10](https://youtu.be/QphDCvTN0h8?t=430) 02:19
 
-[Shogun's Ninja](https://youtu.be/qj4TVylxPNY) 00:20
+[Shogun's Ninja](https://archive.org/details/shoguns-ninja-1980) 00:20
 
 [Shaolin Red Master 0:00:09](https://youtu.be/XESf2EXcNwE?t=9) 04:00
 
