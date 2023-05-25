@@ -4,6 +4,12 @@
 |-------------|--------------|--------------|-------|
 | | [Evil Cat at 13:39](https://archive.org/details/xiong.-mao.-aka.-evil.-cat.-1987.?start=819)
 
+### Fresh fish
+#### Evil Cat 00:23:27
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Evil Cat at 23:27](https://archive.org/details/xiong.-mao.-aka.-evil.-cat.-1987.?start=1407)
+
 ### My girl wants to
 #### Evil Cat 00:54:00
 | Screenshots | Video Source | Music Source | Notes |
