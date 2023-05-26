@@ -47,7 +47,7 @@ Contents*:
 
 [(end of ad with date and cool font at +0:00:23)](https://youtu.be/ZNV5Tt4PK-o?t=23)  0:00:02
 
-[Castlevania: the Adventure ad](https://youtu.be/6yWCxi_jVlc)  0:00:15
+[Castlevania: the Adventure ad](https://youtu.be/6yWCxi_jVlc) (Gameboy bat) 0:00:15
 
 [Genesis Ghosts ad](https://youtu.be/8iEJOrv1bvU)  0:00:30
 
