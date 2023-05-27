@@ -69,3 +69,16 @@ Notes
 [Re-uses footage](https://hkmdb.com/db/movies/view.mhtml?id=15927&display_set=eng) from Queen Bee's Revenge [YouTube](https://youtu.be/3cc4ZKdcNUg) [IMDb](https://www.imdb.com/title/tt1110269/movieconnections/?ref_=tt_trv_cnn) [HKMDb](https://hkmdb.com/db/movies/view.mhtml?id=10464&display_set=eng).  
 Queen Bee / Queen Bee's Revenge stars [Lu I-Chan](https://hkmdb.com/db/people/view.mhtml?id=15430&display_set=eng) / [Yi-Chan Lu](https://www.imdb.com/name/nm1541265/?ref_=tt_cl_t_15).  
 Queen Bee's Revenge also stars [Sally Chen Sha-Li](https://hkmdb.com/db/people/view.mhtml?id=3851&display_set=eng) / [Sha-Li Chen](https://www.imdb.com/name/nm2023617/?ref_=tt_cl_t_1).
+
+Versions
+--------
+[translated titles](https://www.imdb.com/title/tt0199864/releaseinfo/?ref_=tt_dt_aka#akas)
+
+https://youtu.be/qJw7meWUEDU 1:26:42 480p
+
+https://youtu.be/9a6B_WI-jbQ 1:30:23 360p CC
+
+https://youtu.be/vvy2POPjsts 1:30:23 720p CC
+
+https://archive.org/details/DEATHCODNINAMER/DEATHCOD_NINAMER.ISO 1:30:23 ??p CC??
+
