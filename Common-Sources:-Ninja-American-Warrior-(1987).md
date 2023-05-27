@@ -46,17 +46,17 @@ White Ninja Black Boots defeats human and ninja guards | [Ninja American Warrior
 |-------------|--------------|--------------|-------|
 | | [Ninja American Warrior at 59:57](https://youtu.be/qJw7meWUEDU?t=3597)
 
-### Colorful Forest Search Party
-#### Ninja American Warrior 01:20:45
-| Screenshots | Video Source | Music Source | Notes |
-|-------------|--------------|--------------|-------|
-| [not-Catman and cronies aren't dummy proof](https://www.instagram.com/p/CKKxFj7BdBu) | [Ninja American Warrior at 80:45](https://youtu.be/qJw7meWUEDU?t=4845) | ? | |
-
 ### Warehouse fight
 #### Ninja American Warrior 01:16:25
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 |  | [Ninja American Warrior at 1:16:25](https://youtu.be/qJw7meWUEDU?t=4585)
+
+### Colorful Forest Search Party
+#### Ninja American Warrior 01:20:45
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| [not-Catman and cronies aren't dummy proof](https://www.instagram.com/p/CKKxFj7BdBu) | [Ninja American Warrior at 80:45](https://youtu.be/qJw7meWUEDU?t=4845) | ? | |
 
 ### Dummy Death
 #### Ninja American Warrior 01:22:15
