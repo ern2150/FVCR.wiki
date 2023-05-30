@@ -63,7 +63,7 @@ Newspaper employment ad?? [(screenshots)](https://www.instagram.com/p/CgKXEoTOXf
 
 [[Vortex#OLYMPIC]] 00:11
 
-[Z Gundam Hot Scramble game ad](https://youtu.be/qMeQV3NQqs4) 00:15
+[Z Gundam Hot Scramble game ad](https://youtu.be/0kqargINFTA) 00:15
 
 [Moon Light Cutter at 1:08:52](https://youtu.be/y8T8r8B-XLg?t=4132) 01:04
 
