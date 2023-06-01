@@ -22,6 +22,11 @@
 |-------------|--------------|--------------|-------|
 | | [Evil Cat at 1:04:53](https://archive.org/details/xiong.-mao.-aka.-evil.-cat.-1987.?start=3893)
 
+### Headless Hall
+#### Evil Cat 01:10:17
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Evil Cat at 1:10:17](https://archive.org/details/xiong.-mao.-aka.-evil.-cat.-1987.?start=4217)
 
 ### Hug fight
 #### Evil Cat 01:16:26
