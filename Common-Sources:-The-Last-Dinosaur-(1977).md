@@ -1,3 +1,9 @@
+### Opening Credits
+#### Last Dinosaur 00:02:21
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Last Dinosaur at 2:21](https://archive.org/details/TheLastDinosaur_201701?start=141)
+
 ### Gun is jammed
 #### Last Dinosaur 00:40:17
 Screenshot | Video Source | Music Source(s) | Notes
