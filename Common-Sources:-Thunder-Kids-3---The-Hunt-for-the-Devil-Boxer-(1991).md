@@ -30,6 +30,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Thunder Kids 3: Hunt for Devil Boxer at 17:44](https://tubitv.com/movies/673350?t=1064)
 
+### Bunny hop
+#### Thunder Kids 3 01:13:19
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Thunder Kids 3: Hunt for Devil Boxer at 1:13:19](https://tubitv.com/movies/673350?t=4399)
+
 ### Laser
 #### Thunder Kids 3 01:21:18
 Screenshot | Video Source | Music Source(s) | Notes
