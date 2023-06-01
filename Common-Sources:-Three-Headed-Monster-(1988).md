@@ -22,3 +22,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 3 Head v Ginseng | [Three Head King at 76:32](https://youtu.be/Z9mhIyV3JQE?t=4592) 
+
+### Heroine v Rock
+#### Three Headed Monster 01:21:35
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Three Head King at 81:35](https://youtu.be/Z9mhIyV3JQE?t=4895)
