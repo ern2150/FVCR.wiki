@@ -128,7 +128,7 @@ End Slate for FNN [screenshot](https://www.instagram.com/p/CYcDneTJ07J/) 4s
 
 [Moonwalker for Sega Japan ad](https://archive.org/details/twitter-1087874150541144064) 15s
 
-[Sorcerian ""](https://www.youtube.com/watch?v=VMwEjEHDbLA) 15s 
+[Sorcerian ""](https://www.youtube.com/watch?v=Rgu-csqQQuU&list=PLI3nMzZeur50p96A2Isv5_OkGQm4L_a51&index=13&t=45s) 15s 
 
 [Revenge of Shinobi and Super Monaco ""](https://www.youtube.com/watch?v=2kxghxCcfqo) 29s
 
