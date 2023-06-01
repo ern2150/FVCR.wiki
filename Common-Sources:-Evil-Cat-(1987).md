@@ -16,6 +16,12 @@
 |-------------|--------------|--------------|-------|
 | | [Evil Cat at 54:00](https://archive.org/details/xiong.-mao.-aka.-evil.-cat.-1987.?start=3240)
 
+### Make out session
+#### Evil Cat 00:57:42
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Evil Cat at 57:42](https://archive.org/details/xiong.-mao.-aka.-evil.-cat.-1987.?start=3462)
+
 ### Arrow through the hert
 #### Evil Cat 01:04:53
 | Screenshots | Video Source | Music Source | Notes |
