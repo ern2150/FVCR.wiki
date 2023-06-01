@@ -30,7 +30,7 @@ Contents
 
 [[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 00:23
 
-[[Common Sources: Evil Cat (1987)#NO]] (+Mixtape ) 00:17
+[[Common Sources: Evil Cat (1987)#NO]] 00:17
 
 [[Common Sources: Madballs#Vortex Lawn Ornaments]] 00:36
 
@@ -40,7 +40,7 @@ Contents
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 00:12
 
-[[Common Sources: Thunder Kids 3 - The Hunt for the Devil Boxer (1991)#saytan]] (+Mixtape ) 01:13
+[[Common Sources: Thunder Kids 3 - The Hunt for the Devil Boxer (1991)#saytan]] 01:13
 
 [[Vortex#ZODIAC]] 00:49
 
@@ -48,11 +48,11 @@ Contents
 
 [Demon City Shinjuku (1988) at 0:59:07](https://youtu.be/UpU6diKqOd0?t=3547) 01:24
 
-[[Common Sources: Kamen Rider Stronger (1975)#Cyberdemon Major Skull]] (+Mixtape ) 00:07
+[[Common Sources: Kamen Rider Stronger (1975)#Cyberdemon Major Skull]] 00:07
 
-[[Common Sources: Evil Cat (1987)#CANDYINAVAN]] (+Mixtape ) 01:19
+[[Common Sources: Evil Cat (1987)#CANDYINAVAN]] 01:19
 
-[[Common Sources: Thunder Kids 3 - The Hunt for the Devil Boxer (1991)#Fresh stuff]] (+Mixtape ) 00:52
+[[Common Sources: Thunder Kids 3 - The Hunt for the Devil Boxer (1991)#Fresh stuff]] 00:52
 
 [[Vortex#OH]] 00:02
 
@@ -66,7 +66,7 @@ Contents
 
 [Three Faces of Foley skips back to 16:08] 00:04
 
-[[Common Sources: Three Headed Monster (1988)#Tree snake]] (+Mixtape ) 02:32
+[[Common Sources: Three Headed Monster (1988)#Tree snake]] 02:32
 
 [Demon City Shinjuku at 0:00:13](https://youtu.be/UpU6diKqOd0?t=13) 02:31
 
@@ -84,7 +84,7 @@ Contents
 
 [[Vortex#Seaside]] 01:01
 
-[[Common Sources: Kamen Rider Stronger (1975)#Power level 24000]] (+Mixtape ) 00:05
+[[Common Sources: Kamen Rider Stronger (1975)#Power level 24000]] 00:05
 
 [[Common Sources: Ocean Shores#Vortex GONG SHIN]] 00:04
 
@@ -92,7 +92,7 @@ Contents
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 00:21
 
-[[Common Sources: Evil Cat (1987)#Fresh fish]] (+Mixtape ) 03:52
+[[Common Sources: Evil Cat (1987)#Fresh fish]] 03:52
 
 [[Vortex#A B Collection]] 00:44
 
