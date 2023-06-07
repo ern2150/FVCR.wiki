@@ -13,4 +13,5 @@ Screenshot | Video Source | Music Source(s) | Notes
 
 Notes
 -----
-Re-uses footage from Queen Bee's Revenge [IMDb](https://www.imdb.com/title/tt1110269/movieconnections/?ref_=tt_trv_cnn).
+Re-uses footage from Queen Bee's Revenge [IMDb](https://www.imdb.com/title/tt1110269/movieconnections/?ref_=tt_trv_cnn) and The Imprisoned [HKMDb](https://hkmdb.com/db/movies/view.mhtml?id=10463&display_set=eng).
+
