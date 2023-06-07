@@ -15,3 +15,18 @@ Notes
 -----
 Re-uses footage from [Queen Bee's Revenge](https://youtu.be/jPw4x7fE_ag) ([IMDb](https://www.imdb.com/title/tt1110269/movieconnections/?ref_=tt_trv_cnn)) and [The Imprisoned](https://youtu.be/A5nOm0pPu5I) ([HKMDb](https://hkmdb.com/db/movies/view.mhtml?id=10463&display_set=eng)).
 
+https://tubitv.com/movies/666888/death-code-ninja 1:29:57
+
+https://archive.org/download/DEATHCODNINAMER/DEATHCOD_NINAMER1.mp4 1:29:56
+
+https://www.dailymotion.com/video/x47qa88 1:29:55
+
+https://youtu.be/iZlbUJuSOdY 1:29:53 CC
+
+https://youtu.be/LxxRfZ0lC44 1:29:16 CC
+
+https://archive.org/details/death-code-ninja-2.40 1:26:42
+
+
+
+
