@@ -39,7 +39,7 @@ Contents*
 
 [[Vortex#SAMWON]] 00:25
 
-[Ninja Hunt (1986) at 0:22:42](https://archive.org/details/ninja-hunt-1987-cg?start=1362) 00:27
+[Ninja Hunt (1986) at 0:24:47](https://archive.org/details/ninja-hunt-1987-cg?start=1487) 00:27
 
 [[Vortex#IFD]] 00:20
 
@@ -93,7 +93,7 @@ Contents*
 
 [[Vortex#GPC]] 00:16
 
-[Ninja Hunt at 0:33:41](https://archive.org/details/ninja-hunt-1987-cg?start=2021) 01:30
+[Ninja Hunt at 0:37:39](https://archive.org/details/ninja-hunt-1987-cg?start=2021) 01:30
 
 [[Vortex#CHAMP]] 00:29
 
@@ -141,7 +141,7 @@ Contents*
 
 [[Common-Sources:-Marshall-Sylver#vortex-scam-lord]] 00:13
 
-[Ninja Hunt at 0:53:57](https://archive.org/details/ninja-hunt-1987-cg?start=3237) 01:05
+[Ninja Hunt at 0:59:06](https://archive.org/details/ninja-hunt-1987-cg?start=3546) 01:05
 
 [[Common-Sources:-Orochi-(1994)#vortex-chikara]] 00:34
 
