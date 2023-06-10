@@ -4,7 +4,7 @@ Other Broadcasts: 20200526, 20200630, 20200816, 20201220 (^weirdly more like the
 
 Summary: Fakeout city
 
-End of Service: Last Seen 20201220.
+End of Service: Last Seen 20201220.  Some footage re-used in Mixtape 69: Summertime.
 
 Version 20200531 (Archive) Length: 01:09:40 
 
