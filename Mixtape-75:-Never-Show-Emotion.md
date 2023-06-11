@@ -141,7 +141,7 @@ Contents
 
 [[Common-Sources:-Ninja-Kill-(1987)#vortex-ninja-anthem]] 00:48
 
-[Eath My Dust at 1:29:11](https://archive.org/download/vts-01-1_20210212/VTS_01_4.mp4?start=258) 00:45
+[Eat My Dust at 1:29:11](https://archive.org/download/vts-01-1_20210212/VTS_01_4.mp4?start=258) 00:45
 
 [[Vortex#BERL]] 00:45
 
