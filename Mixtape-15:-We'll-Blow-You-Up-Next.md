@@ -89,7 +89,7 @@ Contents
 
 [Agro’s Asthma Camp at 1:24](https://youtu.be/xsCZxXEswRU?t=84) / [Warner Chappell Music - Australian Frontier at 1:50](https://www.warnerchappellpm.com/track/MjYzNDgyNjctNjdmODBm/) [(screenshots)](https://www.instagram.com/p/CNLOzpOBGyA) "puffa" 3:19
 
-[[Common Sources: Royal Warriors (1988)#Camo Gordon meets Abbott]] 1:00
+[[Common Sources: Royal Warriors (1988)#Camo lackey meets Abbott]] 1:00
 
 [[Common Sources: Gosei Sentai Dairanger (1993)#Five Star Squad]] 1:13
 
