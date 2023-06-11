@@ -1,4 +1,4 @@
-Title: Devil Mountain.  Halloween (and other specialty) tapes don't usually take their titles from text in clips included in the mixtape.
+Title: Devil Mountain.  A goofy monster speaks this line ("Devil Mountain across the sea!") in the subtitles of the movie Three-Headed Monster.
 
 Summary: Mix made out of spooky things to celebrate the season.  Doesn't borrow as much from previous specials or mixtapes as Volume 1, but explores other parts of movies used in all prior mixtapes.  Innovative use of FUN as an overlay that links two segments.  Created as part of the 3-part series for October 2021, which then all aired back-to-back-to-back last Sunday of October (coincidentally, Halloween itself) to close the season.
 
