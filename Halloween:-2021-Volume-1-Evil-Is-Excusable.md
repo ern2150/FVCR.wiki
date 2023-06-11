@@ -1,4 +1,4 @@
-Title: Evil Is Excusable.  Halloween (and other specialty) tapes don't usually take their titles from text in clips included in the mixtape.
+Title: Evil Is Excusable. This line is spoken by a well-dressed dork from a Satanic Panic video called In the Name of Satan.
 
 Summary: Mix made out of spooky things to celebrate the season.  Compiled from footage already curated for Halloween 2020 as well as *other things.  Created as part of the 3-part series for October 2021, which then all aired back-to-back-to-back last Sunday of October (coincidentally, Halloween itself) to close the season.
 
@@ -38,7 +38,7 @@ Disclaimer: OFFENSIVE TO SOME VIEWERS 10s [screenshot](https://www.instagram.com
 
 [Geraldo: Satan's Underground Warning Signs](https://youtu.be/0rMJ4QTum2k) 1:30
 
-[In the Name of Satan at 1:26](https://youtu.be/v8mwOiksHs0?t=86) 21s
+[In the Name of Satan at 1:26](https://youtu.be/v8mwOiksHs0?t=86) TITLE DROP 21s
 
 [Mazes and Monsters](https://archive.org/details/Mazes_And_Monsters_TBS_WOC_1995-02-11) 1:24
 
