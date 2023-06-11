@@ -55,7 +55,7 @@ Contents:
 
 [[Vortex#OH]] 00:02
 
-[[Common Sources: Three Headed Monster (1988)#Look Closer]] 01:38
+[[Common Sources: Three Headed Monster (1988)#Look Closer]] TITLE DROP 01:38
 
 [Guyver Bio-Booster ep 1 at 10:51](https://youtu.be/06fHYBuJjhg?t=651) 02:27
 
