@@ -1,4 +1,4 @@
-Title: Halloween 2020 Volume 3: Evil Is Excusable
+Title: Halloween 2020 Volume 3: Evil Is Excusable.  "Evil Is Excusable" is spoken by a well-dressed dork from a Satanic Panic video called In the Name of Satan.
 
 Summary: WARNING
 
@@ -24,7 +24,7 @@ Disclaimer: OFFENSIVE TO SOME VIEWERS 10s [screenshot](https://www.instagram.com
 
 [Geraldo: Satan's Underground Warning Signs](https://youtu.be/0rMJ4QTum2k) 1:30
 
-[In the Name of Satan at 1:26](https://youtu.be/v8mwOiksHs0?t=86) 21s
+[In the Name of Satan at 1:26](https://youtu.be/v8mwOiksHs0?t=86) TITLE DROP 21s
 
 [Mazes and Monsters](https://archive.org/details/Mazes_And_Monsters_TBS_WOC_1995-02-11) 1:24
 
