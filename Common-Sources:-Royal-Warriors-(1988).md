@@ -20,7 +20,7 @@ aka Ninja Operation 7 aka Hands of Death
 |-------------|--------------|--------------|-------|
 [purple v gordon place bets](https://www.instagram.com/p/CNLM0heBeom/) | [Royal Warriors at 53:45](https://archive.org/details/ninjaoperation7?start=3225) |
 
-### Camo Gordon meets Abbott 
+### Camo lackey meets Abbott 
 #### Royal Warriors 01:02:25
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
