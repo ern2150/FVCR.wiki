@@ -103,7 +103,7 @@ Contents
 
 [[Common Sources: Ninja the Protector (1986)#Ladalski approaches]] (+Mixtape 48) (starts late) 02:06
 
-[Coji-Coji ED 2](https://youtu.be/GCTkgHryURY?t=1344) (+Mixtape 47) 01:30
+[Coji-Coji ED 2](https://youtu.be/BRrFA1_7_EE?t=1344) (+Mixtape 47) 01:30
 
 [[Common Sources: Ninja the Protector (1986)#Fairy Tale]] (+Mixtape 48) 00:14
 
