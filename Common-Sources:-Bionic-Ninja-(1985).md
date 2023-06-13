@@ -58,7 +58,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 
 Versions
 --------
-This is the Bionic Ninja starring Kelly Steve, which has some fun [IMDb AKAs](https://www.imdb.com/title/tt0199811/releaseinfo/?ref_=tt_dt_aka#akas).  Confusingly, IMDb lists another "Bionic Ninja" which stars Mike Abbott, but this isn't that.
+This is the Bionic Ninja starring Kelly Steve, which has some fun [IMDb AKAs](https://www.imdb.com/title/tt0199811/releaseinfo/?ref_=tt_dt_aka#akas).  Confusingly (also mistakenly?), IMDb lists another "Bionic Ninja" which stars Mike Abbott (it's an AKA of [[Common-Sources:-Ninja-Knight-Thunder-Fox-(1990)]]), but this isn't that.
 
 https://youtu.be/-xatX3MsHAY 1:30:33 CC (no thumbnails tho)
 
