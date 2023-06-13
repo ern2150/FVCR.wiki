@@ -68,3 +68,4 @@ https://archive.org/details/bionic-ninja-1-4.3 1:30:36
 
 https://youtu.be/-ch4S8TKheY 1:27:00 CC
 
+https://archive.org/download/godfreyhoninjacollectionpart8/BIONIC%20NINJA%20-%201985%20-%20Leo%20Fong%20Kelly%20Steve.mp4 1:30:38
