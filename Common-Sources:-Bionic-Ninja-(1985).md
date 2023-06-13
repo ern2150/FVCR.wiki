@@ -1,4 +1,3 @@
-aka Ninja Eliminator aka Ninja Assassins (not that one) aka La fuerza del ninja (nope not that one either)
 
 ### International Crisis
 #### Bionic Ninja 00:01:22
@@ -56,3 +55,16 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Bionic Ninja at 1:30:04](https://youtu.be/-xatX3MsHAY?t=5404)
+
+Versions
+--------
+This is the Bionic Ninja starring Kelly Steve, which has some fun [IMDb AKAs](https://www.imdb.com/title/tt0199811/releaseinfo/?ref_=tt_dt_aka#akas).  Confusingly, IMDb lists another "Bionic Ninja" which stars Mike Abbott, but this isn't that.
+
+https://youtu.be/-xatX3MsHAY 1:30:33 CC (no thumbnails tho)
+
+https://archive.org/download/BIONICNINJA/BIONIC_NINJA.mp4 1:30:36
+
+https://archive.org/details/bionic-ninja-1-4.3 1:30:36
+
+https://youtu.be/-ch4S8TKheY 1:27:00 CC
+
