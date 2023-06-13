@@ -60,6 +60,8 @@ https://youtu.be/x0OrOf_zydk 1:18:06 cc
 
 https://www.dailymotion.com/video/xxsbkm 1:18:06
 
+https://www.dailymotion.com/video/x22kp7j 1:18:06
+
 https://tubitv.com/movies/627689/ninja-empire 1:18:06
 
 https://archive.org/details/godfreyhoninjacollectionpart7/Ninja+Empire+1988+filmark.mp4 1:18:06
@@ -68,4 +70,4 @@ https://archive.org/details/ninjaempire 1:18:06
 
 https://archive.org/details/Ninja_Empire_1990 1:18:06
 
-
+https://www.dailymotion.com/video/x8ldsry 1:18:02
