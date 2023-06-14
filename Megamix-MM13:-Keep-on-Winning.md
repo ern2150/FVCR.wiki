@@ -72,7 +72,7 @@ Yi-yi-yi-ye-ye (Renown Hanuman ad) [JOKR-TV 19860104 at 8:27](https://archive.or
 
 [[Common Sources: Fatal Glory (1988)#Nightclub ZOO]] (+Mixtape 39) 1:09
 
-[Golden Fists of a Duo tic tac toe fight] "Don't force me!" "Lemme go!" (+Mixtape 39) 1:20
+[Golden Fists of a Duo pre-Don't Force Me] 0:05
 
 [[Common Sources: Ocean Shores#Vortex GONG SHIN]] 31s
 
