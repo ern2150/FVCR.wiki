@@ -166,7 +166,7 @@ Contents:
 
 [[Common Sources: Ultraman Leo (1974)#Spike]] 4:09
 
-[[Common Sources: Death Code Ninja (1987)#Mike v Stu]] 8:00
+[[Common Sources: Death Code Ninja (1987)#Mike v Stu]] TITLE DROP 8:00
 
 [[Common Sources: Lethal Panther (1991)#Sunset]] 12s
 
