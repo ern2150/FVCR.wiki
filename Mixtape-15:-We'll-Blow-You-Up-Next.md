@@ -101,7 +101,7 @@ Contents
 
 [[Common Sources: Fatal Glory (1988)#Mis led]] 6:14 
 
-[[Common Sources: Dengeki Sentai Changeman (1985)#Low Poly Bazookad]] 5:40
+[[Common Sources: Dengeki Sentai Changeman (1985)#We'll Blow You Up Next]] 5:40
 
 [[Common Sources: Catman in Boxer's Blow (1993)#OK Pussycat]] 5:10
 
@@ -198,7 +198,7 @@ The 20201122 Update version, Length 1:10:30, has enough differences to warrant i
 
 [[Common Sources: Fatal Glory (1988)#Mis led]]* 06:13
 
-[[Common Sources: Dengeki Sentai Changeman (1985)#Low Poly Bazookad]]* 05:42
+[[Common Sources: Dengeki Sentai Changeman (1985)#We'll Blow You Up Next]]* 05:42
 
 ###### Update Catman
 [[Common Sources: Catman in Boxer's Blow (1993)#OK Pussycat]]* 05:11
