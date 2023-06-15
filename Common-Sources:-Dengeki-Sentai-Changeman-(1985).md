@@ -26,6 +26,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 | [Low Poly Man](https://www.instagram.com/p/CKzEDk0BiXc/) | [Changeman episode 5 at 6:00](https://youtu.be/6t6YE6N5xZE?t=360) | ? | Space Beast Warrior Pickara attacks Changeman til “He’s gone?” |
 
 ### Low Poly Bazookad
+### We'll Blow You Up Next
 #### Changeman Ep 5 00:12:00
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
