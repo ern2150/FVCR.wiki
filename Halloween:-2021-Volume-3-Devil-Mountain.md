@@ -139,7 +139,7 @@ Contents:
 
 [[Common-Sources:-Marshall-Sylver#vortex-scam-lord]] 00:13
 
-[Demon City Shinjuku at 1:10:01](https://youtu.be/UpU6diKqOd0?t=4201) 01:40
+[Demon City Shinjuku at 1:10:01](https://archive.org/details/DemonCityShinjukuRemastered?start=4201) 01:40
 
 [[Common-Sources:-Orochi-(1994)#vortex-chikara]] 00:34
 
