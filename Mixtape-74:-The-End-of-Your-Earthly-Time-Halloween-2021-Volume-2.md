@@ -46,7 +46,7 @@ Contents
 
 [Loyal Hero (1992) at 0:01:32](https://youtu.be/2yJRlAK3ywA?t=92) 00:56
 
-[Demon City Shinjuku (1988) at 0:59:07](https://youtu.be/UpU6diKqOd0?t=3547) 01:24
+[Demon City Shinjuku (1988) at 0:59:07](https://archive.org/details/DemonCityShinjukuRemastered?start=3547) 01:24
 
 [[Common Sources: Kamen Rider Stronger (1975)#Cyberdemon Major Skull]] 00:07
 
@@ -68,7 +68,7 @@ Contents
 
 [[Common Sources: Three Headed Monster (1988)#Tree snake]] 02:32
 
-[Demon City Shinjuku at 0:00:13](https://youtu.be/UpU6diKqOd0?t=13) 02:31
+[Demon City Shinjuku at 0:00:13](https://archive.org/details/DemonCityShinjukuRemastered?start=13) 02:31
 
 [[Common Sources: BMX Plus - Freestyle's Raddest Tricks (1985)#Vortex HI-TORQUE]] 00:13
 
