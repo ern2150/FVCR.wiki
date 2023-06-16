@@ -85,7 +85,7 @@ Newspaper employment ad?? [(screenshots)](https://www.instagram.com/p/CgKXEoTOXf
 
 [Thunder Prince at 1:04:26](https://youtu.be/qG6dOA6wRKU?t=3866) 00:57
 
-[Coji-Coji ED 2](https://youtu.be/GCTkgHryURY?t=1344) 01:30
+[Coji-Coji ED 2](https://youtu.be/qvNAGmG33Fc?t=1344) 01:30
 
 [[Common Sources: A Heroic Fight (1986)#Cheese grater]] 02:39
 
