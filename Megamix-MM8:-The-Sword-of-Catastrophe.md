@@ -150,7 +150,7 @@ Contents
 
 [[Common-Sources:-Marshall-Sylver#vortex-scam-lord]] 00:13
 
-[L.A. Streetfighters (1985) at 1:10:17](https://youtu.be/JsU2P-tMxgI?t=4217) (+Mixtape 30) 00:33
+[L.A. Streetfighters (1985) at 1:10:17](https://tubitv.com/movies/673888/l-a-streetfighters?start=4217) (+Mixtape 30) 00:33
 
 [[Common-Sources:-Orochi-(1994)#vortex-chikara]] 00:34
 
