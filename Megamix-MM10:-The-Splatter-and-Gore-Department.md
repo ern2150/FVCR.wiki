@@ -64,7 +64,7 @@ Contents
 
 [Last Ninja 0:02:05](https://archive.org/details/the-last-ninja-1983?start=125) (+Mixtape 43) 00:50
 
-[Evil Ed (1995) opening](https://youtu.be/TaG_oBGGC4E?t=19) (+Mixtape 32) 2:17
+[Evil Ed (1995) opening](https://tubitv.com/movies/475406/evil-ed?t=19) (+Mixtape 32) 2:17
 
 [[Vortex#IFD]] 19s
 
