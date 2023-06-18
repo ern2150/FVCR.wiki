@@ -128,7 +128,7 @@ Contents
 
 [[Vortex#GIMME FIVE]] 00:26
 
-[Evil Ed at 0:59:23](https://youtu.be/TaG_oBGGC4E?t=3563) 00:15
+[Evil Ed at 0:59:23](https://tubitv.com/movies/475406/evil-ed?t=3563) 00:15
 
 [[Common Sources: Space Sheriff Shaider (1984)#Vortex Video Beam]] 00:12
 
