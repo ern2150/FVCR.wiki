@@ -77,7 +77,7 @@ Contents*
 
 [[Vortex#Caution]] 11s
 
-[Evil Ed (1995) opening](https://youtu.be/TaG_oBGGC4E?t=19) 2:17
+[Evil Ed (1995) opening](https://tubitv.com/movies/475406/evil-ed?t=19) 2:17
 
 [[Vortex#A B Collection]] 44s
 
