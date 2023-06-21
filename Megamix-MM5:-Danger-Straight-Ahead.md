@@ -88,7 +88,7 @@ Contents
 
 [[Common Sources: Ninja Dragon (1985)#Shot through the hat]] +(Mixtape 12) 02:21
 
-[Women in Prison opener] +(Mixtape 12) 00:58
+[Women in Prison opener](https://youtu.be/rcbKhAWErFE) +(Mixtape 12) 00:58
 
 [[Common Sources: Rivals of the Dragon (1980)#Pants pistol]] +(Mixtape 12) 01:57
 
