@@ -28,6 +28,11 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [American Commando 2 Hunting Express at 1:18:47](https://archive.org/download/godfreyhoninjacollectionpart7/American%20Commando%202%20Hunting%20Express%20%281987%29.mp4?t=4727) | **argh
 
+### Gazebo
+#### Hunting Express 01:28:03
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [American Commando 2 Hunting Express at 1:28:03](https://archive.org/download/godfreyhoninjacollectionpart7/American%20Commando%202%20Hunting%20Express%20%281987%29.mp4?t=5283)
 
 Music Research
 --------------
