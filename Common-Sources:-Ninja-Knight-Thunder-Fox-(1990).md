@@ -6,6 +6,13 @@ aka "The Ninja Empire"...
 |-------------|--------------|--------------|-------|
 |  | [Ninja Empire credits](https://www.youtube.com/watch?v=hxHaStLBLAk) | | (This source is a highlight reel but contains the unique title card)
 
+### Good morning
+### When the phone rings
+#### Ninja Knight Thunder Fox 00:02:51
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Ninja Knight Thunder Fox at 2:51](https://archive.org/details/godfreyhoninjacollectionpart5/Ninja+Knight+-+Thunder+Fox+DVD-Rip+English+by+OnkelMP.avi?start=171) |
+
 ### Is it clean?
 #### Ninja Knight Thunder Fox 00:12:11
 | Screenshots | Video Source | Music Source | Notes |
