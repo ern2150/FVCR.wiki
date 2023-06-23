@@ -497,6 +497,12 @@ See [[Common Sources: Ninja Squad (1986)#Vortex 10 Years Later]]
 |-------------|--------------|--------------|-------|
 |  | [Little Heroes (1999) at 1:24:53](https://youtu.be/ELngyPdLKDg?t=5093)
 
+### ECINCIDENCE
+#### New York Chinatown (1982) 00:00:20
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+|  |[New York Chinatown (1982) opening at 0:00:20](https://youtu.be/c0zhwMeDmWo?t=20)
+
 ### BERL
 #### GREATEST SPORTS LEGENDS
 | Screenshots | Video Source | Music Source | Notes |
