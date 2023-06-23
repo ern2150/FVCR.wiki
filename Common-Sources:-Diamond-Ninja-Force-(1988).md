@@ -1,3 +1,10 @@
+### Pigtails
+### Master I bring good news
+#### Diamond Ninja Force 00:08:08
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+|  | [Diamond Ninja Force at 8:08](https://archive.org/details/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.avi?t=488)
+
 ### GARPHONE
 ### HELLO
 #### Diamond Ninja Force 00:34:00
