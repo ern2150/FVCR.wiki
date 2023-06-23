@@ -19,6 +19,12 @@ aka "The Ninja Empire"...
 |-------------|--------------|--------------|-------|
 | | [Ninja Knight Thunder Fox at 12:11](https://archive.org/details/godfreyhoninjacollectionpart5/Ninja+Knight+-+Thunder+Fox+DVD-Rip+English+by+OnkelMP.avi?start=731) |
 
+### One of your chicks got loose
+#### Ninja Knight Thunder Fox 00:13:34
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Ninja Knight Thunder Fox at 13:34](https://archive.org/details/godfreyhoninjacollectionpart5/Ninja+Knight+-+Thunder+Fox+DVD-Rip+English+by+OnkelMP.avi?start=814) |
+
 ### Sword Practice with Brad
 #### Ninja Knight Thunder Fox 00:26:34
 | Screenshots | Video Source | Music Source | Notes |
