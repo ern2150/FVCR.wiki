@@ -18,6 +18,12 @@ aka "The Ninja Empire"...
 |-------------|--------------|--------------|-------|
 | | [Ninja Knight Thunder Fox at 26:34](https://archive.org/details/godfreyhoninjacollectionpart5/Ninja+Knight+-+Thunder+Fox+DVD-Rip+English+by+OnkelMP.avi?start=1594) |
 
+### aaa
+#### Ninja Knight Thunder Fox 00:41:12
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Ninja Knight Thunder Fox at 41:12](https://archive.org/details/godfreyhoninjacollectionpart5/Ninja+Knight+-+Thunder+Fox+DVD-Rip+English+by+OnkelMP.avi?start=2472) |
+
 ### Forget about Luck
 #### Ninja Knight Thunder Fox 00:51:20
 | Screenshots | Video Source | Music Source | Notes |
