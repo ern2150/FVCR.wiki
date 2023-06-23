@@ -6,6 +6,12 @@ aka "The Ninja Empire"...
 |-------------|--------------|--------------|-------|
 |  | [Ninja Empire credits](https://www.youtube.com/watch?v=hxHaStLBLAk) | | (This source is a highlight reel but contains the unique title card)
 
+### Is it clean?
+#### Ninja Knight Thunder Fox 00:12:11
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Ninja Knight Thunder Fox at 12:11](https://archive.org/details/godfreyhoninjacollectionpart5/Ninja+Knight+-+Thunder+Fox+DVD-Rip+English+by+OnkelMP.avi?start=731) |
+
 ### Sword Practice with Brad
 #### Ninja Knight Thunder Fox 00:26:34
 | Screenshots | Video Source | Music Source | Notes |
