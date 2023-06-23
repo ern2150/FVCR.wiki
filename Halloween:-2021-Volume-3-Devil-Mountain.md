@@ -27,7 +27,7 @@ Contents:
 
 [[Common Sources: Toshiba#Vortex Mary]] 01:01
 
-[New York Chinatown (1982) opening at 0:00:20](https://youtu.be/c0zhwMeDmWo?t=20) 00:15
+[[Vortex#ECINCIDENCE]] 00:15
 
 [[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 00:23
 
