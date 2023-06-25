@@ -82,3 +82,6 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Space Sheriff Shaider Ep 7 at 15:33](https://archive.org/details/uchuu-keiji-shaider-collection-03/%5BMf%5D+Uchuu+Keiji+Shaider+Blu-Ray+07.m4v?start=933) | | 
 
+Versions
+-
+https://archive.org/details/METAL_HEROES_03_Uchuu_Keiji_Shaider
