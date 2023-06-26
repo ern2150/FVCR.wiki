@@ -74,12 +74,14 @@ Versions
 --------
 [translated titles](https://www.imdb.com/title/tt0199864/releaseinfo/?ref_=tt_dt_aka#akas)
 
-https://youtu.be/qJw7meWUEDU 1:26:42 480p
+https://youtu.be/qJw7meWUEDU 1:26:42 480p letter and pillarboxed but sharp picture, "Ninja: American Warrior" at 0:00:22
 
-https://youtu.be/9a6B_WI-jbQ 1:30:23 360p CC
+https://youtu.be/9a6B_WI-jbQ 1:30:23 360p CC full width but blurry picture, title at 0:00:19
 
-https://youtu.be/vvy2POPjsts 1:30:23 720p CC
+https://youtu.be/vvy2POPjsts 1:30:23 720p CC blurry slight pillarboxing and music replacement, title at 0:00:19
 
-https://archive.org/details/DEATHCODNINAMER/DEATHCOD_NINAMER.ISO 1:30:23 ??p CC??
+https://archive.org/details/DEATHCODNINAMER/DEATHCOD_NINAMER.ISO 1:30:23 ??p CC?? blurry slight pillarbox, title at 0:00:20
 
-https://archive.org/download/godfreyhoninjacollectionpart5/Ninja.American.Warrior.1987.DvDRip.XViD.xDagger-CG.mp4 1:30:23 ??p CC??
+https://archive.org/download/godfreyhoninjacollectionpart5/Ninja.American.Warrior.1987.DvDRip.XViD.xDagger-CG.mp4 1:30:23 ??p CC?? blurry letter and pillarboxed, title at 0:00:19
+
+[private] 1:26:41 720p? full width sharp picture, title at 0:00:22
