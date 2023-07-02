@@ -77,7 +77,7 @@ Contents
 
 [[Vortex#CHAIYO]] 00:31
 
-[Jaka Sembung / The Warrior (Prima) at 1:13:43](https://youtu.be/87QJzPUuiB0?t=4423) +(Mixtape 06) 04:11
+[Jaka Sembung / The Warrior (Prima) at 1:13:43](hhttps://archive.org/details/ndasmuua/Barry+Prima-+JAKA+SEMBUNG+SANG+PENAKLUK+-+HD%E2%99%A1720p+FULL+FILM.mp4?start=4423) +(Mixtape 06) 04:11
 
 [[Vortex#CHAMP]] 00:29
 
