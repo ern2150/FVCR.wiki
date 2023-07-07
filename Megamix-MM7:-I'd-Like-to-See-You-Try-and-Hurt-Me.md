@@ -50,7 +50,7 @@ Contents
 
 [Kung Fu Warrior (1980) at 1:31](https://youtu.be/pmsb4LRFg8s?t=91) +(Video Beam: 2020 Volume 1) 1:02
 
-Mysterious car and hats [(screenshots)](https://www.instagram.com/p/CPBY1XDNSrZ/) +(Mixtape 31: Magic Hand) 23s
+[Ultracop 2000 at 0:49:33](https://youtu.be/2Wb4BxKgpSg?t=2973) +(Mixtape 31: Magic Hand) 23s
 
 [[Vortex#ARPA]] 00:20
 
