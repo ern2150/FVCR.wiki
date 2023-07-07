@@ -63,7 +63,7 @@ Contents*
 
 [[Common Sources: Golden Queen's Commando (1984)#Opening]] 7s
 
-Mysterious car and hats [(screenshots)](https://www.instagram.com/p/CPBY1XDNSrZ/) from ?? / ?? 23s
+[Ultracop 2000 at 0:49:33](https://youtu.be/2Wb4BxKgpSg?t=2973) Mysterious car and hats [(screenshots)](https://www.instagram.com/p/CPBY1XDNSrZ/) 23s
 
 [[Vortex#SCF]] 17s
 
