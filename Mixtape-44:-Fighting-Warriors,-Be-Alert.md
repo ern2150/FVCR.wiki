@@ -52,7 +52,7 @@ Contents:
 
 [[Common Sources: Golden Harvest#Vortex Big G]] 00:18
 
-[China Dragon 1995 at 14:11] (unstable source) 01:41
+[China Dragon 1995 at 14:11](https://youtu.be/5QUOO_p-JSM?t=851) 01:41
 
 [[Vortex#Olympic]] 00:10
 
@@ -60,7 +60,7 @@ Contents:
 
 [[Vortex#Goodtimes]] 00:12
 
-[China Dragon 1995 at 28:06] (unstable source) 00:47
+[China Dragon 1995 skips ahead to 28:06]  00:47
 
 [[Common Sources: Ocean Shores#Vortex GONG SHIN]] 00:05
 
