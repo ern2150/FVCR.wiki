@@ -51,7 +51,7 @@ Contents
 
 [[Common Sources: Ocean Shores#Vortex GONG SHIN]] 00:04
 
-[Bloodmoon continues] 01:57
+[Bloodmoon continues] TITLE DROP 01:57
 
 [All for the Winner (1990) at 0:00:28](https://youtu.be/0OerL2VbpJI?t=28) 00:24
 
