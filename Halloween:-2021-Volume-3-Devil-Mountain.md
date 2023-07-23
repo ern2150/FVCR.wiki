@@ -79,7 +79,7 @@ Contents:
 
 [Tales from the Far Side Vol 1 at 0:13:36](https://archive.org/download/tales-from-the-far-side-1995/Tales%20From%20The%20Far%20Side%20-%201995.ia.mp4?t=817)  0:02:49
 
-[Theatre Bizarre The Howling intro](https://youtu.be/jflN6ohKiBw)  0:00:29
+[Theatre Bizarre The Howling intro] (source unstable)  0:00:29
 
 [[Common Sources: Evil Cat (1987)#Makeout session]] 02:00
 
