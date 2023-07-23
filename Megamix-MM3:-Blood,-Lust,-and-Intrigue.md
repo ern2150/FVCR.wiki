@@ -121,7 +121,7 @@ Contents
 
 [[Common-Sources:-Marshall-Sylver#vortex-scam-lord]] 00:13
 
-[Against All (1990) credits](https://v.qq.com/x/cover/mon5qpn4q4dqy66/r00199ctyx8.html) *NEW* 01:24
+[Against All (1990) credits] (source unstable) *NEW* 01:24
 
 [[Common-Sources:-Orochi-(1994)#vortex-chikara]] 00:34
 
