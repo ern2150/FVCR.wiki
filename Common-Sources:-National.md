@@ -114,6 +114,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [jasmine penguin viss](https://www.instagram.com/p/CK2NWv-hID5/) | [Panasonic J23 Karaoke Demonstration at 13:06](https://youtu.be/h1Dl522DlZ4?t=786) | [C MUSIC - Maiden’s Heart](https://cmusic.jp/sounds/AL00540009/item_detail)
 
+### X O
+#### Panasonic J23 00:09:35
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Panasonic J23 Karaoke Demonstration at 9:35](https://youtu.be/h1Dl522DlZ4?t=575)
+
 ### 3D VHS
 #### National Panasonic Demonstration 00:02:00
 Screenshot | Video Source | Music Source(s) | Notes
