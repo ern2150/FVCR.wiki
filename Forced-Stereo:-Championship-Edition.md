@@ -13,7 +13,7 @@ Contents
 5:07.0 | [[Common Sources: GoLion#GOLION]] | (same as video) |  
 6:21.0 | [[Common Sources: Ninja Powerforce (1988)#Credits]] | [Alan Parsons Project - Sirius](https://open.spotify.com/track/2xJx8pSq5spfqpOA7yf8f6?si=89dea88d346a49ea), original audio, [Mammagamma](https://www.youtube.com/watch?v=N47SWUcYhQU&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=61) |  
 8:32.0 | [ULTRAMAN ZOFFY lsd opener](https://youtu.be/AAY-G_7bNLY) and sea monster/baltan footage | [Hudson People - Trip to Your Mind](https://www.youtube.com/watch?v=13e-w0PfBak&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=355) |  
-13:37.0 | [[Common Sources: Hard Justice (1988)#Kom Mee]] | [Heatwave - Lay It on Me](https://www.youtube.com/watch?v=vETgfX8nnnc&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=356) | from Forced Stereo Volume One
+13:37.0 | [[Common Sources: Hard Justice (1988)#Kom Mee]] | [Heatwave - Lay It on Me](https://youtu.be/UEjsKj-ZcM4) | from Forced Stereo Volume One
 16:07.0 | [Hot Yachts Cold Water](https://youtu.be/7dBg1ZHdGeA) | [Air Suspension Club - Seaside in the Twilight](https://www.youtube.com/watch?v=Py4wWx_LY3c&list=PLBbOMhtEZWjk5CaGWMLH5GEceqTICinZS&index=1) | also from FS1
 17:09.0 | [IFD vs chickens (Majestic Thunderbolt end)](https://youtu.be/iz4W_7Ih6FI?t=5032) | [Xabungle end credits](https://www.youtube.com/watch?v=TFtxRRi3ewI&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=98), original audio for shots and end music |  
 20:35.0 | [Fender bender turns into suitcase brawl then boat brawl (Return of the Valuables / Cantonese Connection)](https://youtu.be/Zy8-9ki63J8?t=3768) | [Delegation - Darlin (I Think About You)](https://www.youtube.com/watch?v=TLChM4nQpJI&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=357) |  
