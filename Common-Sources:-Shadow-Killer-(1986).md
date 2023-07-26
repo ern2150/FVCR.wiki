@@ -24,3 +24,15 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Blessed Missile](https://www.instagram.com/p/CKKxXTkhjc3) | [Shadow Killer at 82:46](https://youtu.be/TFOW13U9Keo?t=4966) | | 
 
+Versions
+--------
+https://youtu.be/7_GY20L0xTs 1:21:42 CC 480p Spanish hardsubs
+
+https://youtu.be/yp0p11DkEXo 1:22:49 CC 360p
+
+https://youtu.be/QllyTbTDvc4 1:26:18 CC 480p
+
+https://youtu.be/TFOW13U9Keo 1:26:18 480p
+
+https://www.dailymotion.com/video/x8mje62 1:26:18 480p
+
