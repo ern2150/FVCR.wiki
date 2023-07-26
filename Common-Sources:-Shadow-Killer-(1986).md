@@ -28,7 +28,9 @@ Versions
 --------
 https://youtu.be/7_GY20L0xTs 1:21:42 CC 480p Spanish hardsubs
 
-https://youtu.be/yp0p11DkEXo 1:22:49 CC 360p
+[private FS DVDRip x264] 1:22:41 704x560, "The Shadow Killer" at 0:00:14
+
+https://youtu.be/yp0p11DkEXo 1:22:49 CC 360p, "Frauenlager der Ninja" at 0:00:18
 
 https://youtu.be/QllyTbTDvc4 1:26:18 CC 480p
 
@@ -36,4 +38,4 @@ https://youtu.be/TFOW13U9Keo 1:26:18 480p
 
 https://www.dailymotion.com/video/x8mje62 1:26:18 480p
 
-https://archive.org/download/godfreyhoninjacollectionpart3/shadowkillers%5Bcg%5D.mp4 1:26:39 672x368
+https://archive.org/download/godfreyhoninjacollectionpart3/shadowkillers%5Bcg%5D.mp4 1:26:39 672x368, "The Shadow Killer" at 0:00:39
