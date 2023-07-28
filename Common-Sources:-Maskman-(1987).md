@@ -72,4 +72,4 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Maskman Ep 00:20:00
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| [Burning Aura](https://www.instagram.com/p/CKKvt95hYva) | [Maskman Ai No Soldier](https://www.youtube.com/watch?v=tDuAp6rheD4&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=197) | | |
+| [Burning Aura](https://www.instagram.com/p/CKKvt95hYva) | [Maskman Ai No Soldier] | | |
