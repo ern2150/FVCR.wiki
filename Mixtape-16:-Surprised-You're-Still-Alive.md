@@ -154,7 +154,7 @@ Contents:
 
 [Toshiba Digital PCM VCR ad](https://archive.org/details/HiFi_A-900PCM_CM_Toshiba_Hifi_VCR_1987) / [Kate Bush - Wuthering Heights](https://www.youtube.com/watch?v=-1pMMIe4hb4&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=176) 30s
 
-[Nikko Securities bike lady ad] (follows from previous JOTX source) / [Shibugakitai - Lover's Boulevard (シブがき隊 恋人達のＢｌｖｄ)](https://youtu.be/CzeOOuOz-e8?t=67) 28s
+[Nikko Securities bike lady ad] (follows from previous JOTX source) / [Shibugakitai - Lover's Boulevard (シブがき隊 恋人達のＢｌｖｄ)] 28s
 
 [Attack of the Super Monsters at 1:14:16](https://archive.org/details/AttackOfTheSuperMonsters?start=4456) 7:23
 
