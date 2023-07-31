@@ -41,3 +41,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 Gordon's butt vs sports fan | [Scorpion Thunderbolt at 82:34](https://archive.org/download/godfreyhoninjacollectionpart3/Scorpion%20Thunderbolt%20DVD-Rip%20English%20ripped%20by%20OnkelMP.mp4?start=4954) 
+
+Versions
+--------
+main version 1:25:57 
+
+https://archive.org/details/Scorpion_Thunderbolt_1988 / https://youtu.be/uliGJ7qmy5I 1:24:34 480p
+
+
+
