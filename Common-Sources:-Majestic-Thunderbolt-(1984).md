@@ -41,3 +41,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Majestic Thunderbolt at +1:26:40](https://archive.org/details/godfreyhoninjacollectionpart2/Majestic+Thunderbolt.1985.Richard.Harisson+%5BJP+VHS+Rip+UNCUT.avi?start=5144) |  | 
+
+Versions
+--------
+https://youtu.be/iz4W_7Ih6FI 1:27:50 480p
