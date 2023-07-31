@@ -74,3 +74,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Notes
 -----
 Main source: https://archive.org/details/ULTIMATENINJAPAL43 eng dub, no subs
+
+https://youtu.be/sdbBFeqVqug 1:23:32 CC 360p
+
+https://youtu.be/4_MHw3AiVO0 1:23:42 CC 480p
+
+
