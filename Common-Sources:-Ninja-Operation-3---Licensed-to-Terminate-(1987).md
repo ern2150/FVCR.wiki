@@ -50,3 +50,9 @@ believe me | [Ninja Operation 3: Licensed to Terminate at 1:07:16](https://archi
 |-------------|--------------|--------------|-------|
 [Death Challenge Devil Rock](https://www.instagram.com/p/CLFsRt_BmCn/) | [Ninja Operation 3: Licensed to Terminate at 87:20](https://archive.org/details/godfreyhoninjacollectionpart7/Ninja+Operation+3+Licensed+to+Terminate+(1986).mp4?start=5240) | [Dead Can Dance - Threshold]
 
+Versions
+--------
+https://youtu.be/r4rQZZfsykA 1:30:37 CC 240p
+
+https://youtu.be/Sk2HW4cpKFU 1:27:13 CC 360p
+
