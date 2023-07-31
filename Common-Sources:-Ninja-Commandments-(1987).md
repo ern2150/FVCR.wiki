@@ -27,3 +27,16 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Ninja Commandments at 83:52](https://archive.org/details/NinjaCommandments?t=5032)
+
+Versions
+--------
+https://archive.org/details/4e-5ad-952733246ed-8fdf-3fd-6614b-3d-3c 1:27:17
+
+https://youtu.be/gesJl6M81oc / https://youtu.be/id8JT_C3nwk 1:27:29 CC 480p
+
+https://tubitv.com/movies/592587/ninja-commandments / https://www.dailymotion.com/video/x8mntmu / https://archive.org/details/ninja-commandments-592587 1:27:29 369p
+
+https://youtu.be/InGKOiOe6Ms 1:27:42 CC 360p
+
+https://archive.org/download/NinjaCommandments/Ninja%20Commandments.iso ???
+
