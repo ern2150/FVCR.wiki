@@ -178,6 +178,6 @@ Asimov Robots (continues) 00:02
 
 [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 47s
 
-[Fulltime Killer (2001) at 1:30:46](https://youtu.be/rYoHLQ1wuuM?t=5426) 2:37
+[Fulltime Killer (2001) at 1:30:46](https://youtu.be/baw0QYR1z1E?t=5426) 2:37
 
 [[Vortex#BERL]] 00:45
