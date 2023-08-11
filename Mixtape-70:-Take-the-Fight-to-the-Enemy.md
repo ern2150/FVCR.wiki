@@ -147,7 +147,7 @@ Contents
 
 [[Common-Sources:-Marshall-Sylver#vortex-scam-lord]] 00:13
 
-[[Common Sources: Instant Rage (1989)#Voice of Gordon]] 00:50
+[[Common Sources: Instant Rage (1989)#Voice of Gordon]] TITLE DROP 00:50
 
 [Crackdown Mission at 1:29:09](https://archive.org/details/crackdownmission/01+American+Commando+5+-+Fury+In+Red+(1988)+NTSC.mkv?start=5349) 01:31
 
