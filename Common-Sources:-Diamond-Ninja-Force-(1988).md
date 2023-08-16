@@ -11,6 +11,12 @@
 |-------------|--------------|--------------|-------|
 |  | [Diamond Ninja Force at 8:08](https://archive.org/details/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.avi?t=488)
 
+### Focus CANDLES
+#### Diamond Ninja Force 00:31:14
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Diamond Ninja Force at 31:14](https://archive.org/details/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.avi?t=1874) |
+
 ### GARPHONE
 ### HELLO
 #### Diamond Ninja Force 00:34:00
