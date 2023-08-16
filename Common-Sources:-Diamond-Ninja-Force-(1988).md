@@ -30,6 +30,12 @@ bye-bye daddy | [Diamond Ninja Force at 34:52](https://archive.org/details/godfr
 |-------------|--------------|--------------|-------|
 |  | [Diamond Ninja Force at 41:06](https://archive.org/details/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.avi?t=2466)
 
+### Stoned Ghost
+#### Diamond Ninja Force 00:54:16
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+|  | [Diamond Ninja Force at 54:16](https://archive.org/details/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.avi?t=3256)
+
 ### If I See Him, I'll Kill Him
 #### Diamond Ninja Force 01:09:05
 | Screenshots | Video Source | Music Source | Notes |
