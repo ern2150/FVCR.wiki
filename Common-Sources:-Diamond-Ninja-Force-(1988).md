@@ -50,6 +50,6 @@ bye-bye daddy | [Diamond Ninja Force at 34:52](https://archive.org/details/godfr
 
 Versions
 --------
-[archive godfrey ho collection 4](https://archive.org/details/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.avi) 1:32:25, Sho Kosugi intro, 0:02:45 "DIAMOND NINJA FORCE"
+[archive godfrey ho collection 4](https://archive.org/details/godfreyhoninjacollectionpart4/DiamondNinjaForce-Cg.avi) / [collection 8](https://archive.org/details/godfreyhoninjacollectionpart8/Diamond+Ninja+Force.mp4) 1:32:25, Sho Kosugi intro, 0:02:45 "DIAMOND NINJA FORCE"
 
 https://tubitv.com/movies/100003656/diamond-ninja-force 1:23:18 720p, 0:00:27 "DIAMOND NINJA FORCE"
