@@ -1,4 +1,4 @@
-Title: If I See Him, I'll Kill Him.  This quote is from the movie Diamond Ninja Force.
+Title: If I See Him, I'll Kill Him!  This quote is from the very-clippable movie Diamond Ninja Force.
 
 Summary: Earliest title drop (to that point)!
 
