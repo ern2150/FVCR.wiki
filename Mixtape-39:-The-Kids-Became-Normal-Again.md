@@ -70,7 +70,7 @@ box factory white fight?? [screenshots](https://www.instagram.com/p/CfHatiMuDf1/
 
 [[Common Sources: Fatal Glory (1988)#Nightclub ZOO]] 1:09
 
-[Golden Fists of a Duo tic tac toe fight] "Don't force me!" "Lemme go!" 1:20
+[[Common Sources: Golden Fists of a Duo (1981)#Tic Tac Toe]] "Don't force me!" "Lemme go!" 1:20
 
 [[Common Sources: Ocean Shores#Vortex Ocean Wave]] 31s
 
@@ -104,7 +104,7 @@ box factory white fight?? [screenshots](https://www.instagram.com/p/CfHatiMuDf1/
 
 [[Vortex#Caution]] 11s
 
-[Golden Fists of a Duo universal soldier] 1:53
+[[Common Sources: Golden Fists of a Duo (1981)#Universal Soldier]] 1:53
 
 [[Vortex#A B Collection]] 45s
 
