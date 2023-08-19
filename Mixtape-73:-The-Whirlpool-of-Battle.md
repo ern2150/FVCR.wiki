@@ -77,7 +77,7 @@ Contents
 
 [Malibu Beach Vampires (1991) at 0:02:50](https://youtu.be/8eY32TgXZTE?t=170) 01:36
 
-[Golden Fists of a Duo at 1:20:47] 01:02
+[[Common Sources: Golden Fists of a Duo (1981)#Rain fight]] 01:02
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 00:21
 
@@ -93,7 +93,7 @@ Contents
 
 [[Common Sources: Bionic Ninja (1985)#Bye]] 00:30
 
-[Golden Fists of a Duo at 1:00:48] 02:30
+[[Common Sources: Golden Fists of a Duo (1981)#Last Thing on My Mind]] 02:30
 
 [[Vortex#Goodtimes]] 00:11
 
