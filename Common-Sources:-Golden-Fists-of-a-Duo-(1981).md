@@ -5,6 +5,12 @@
 |-------------|--------------|--------------|-------|
 | | [Golden Fists of a Duo at 2:00](https://youtu.be/_wMSQ8CCW_M?t=120)
 
+### Bridge Flash Backs?
+#### Golden Fists of a Duo 00:05:55
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Golden Fists of a Duo at 5:55](https://youtu.be/_wMSQ8CCW_M?t=355)
+
 ### Universal Soldier
 #### Golden Fists of a Duo 00:17:14
 | Screenshots | Video Source | Music Source | Notes |
