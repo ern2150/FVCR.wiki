@@ -58,7 +58,7 @@ box factory white fight?? [screenshots](https://www.instagram.com/p/CfHatiMuDf1/
 
 [[Vortex#Bhanu]] 18s
 
-[Golden Fists of a Duo titles] 2:00
+[[Common Sources: Golden Fists of a Duo (1981)#Golden Fists of a Dud]] 2:00
 
 [[Vortex#CHAMP]] 28s
 
