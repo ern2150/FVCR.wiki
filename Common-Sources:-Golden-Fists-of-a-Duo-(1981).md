@@ -25,6 +25,12 @@
 |-------------|--------------|--------------|-------|
 | | [Golden Fists of a Duo at 50:23](https://youtu.be/_wMSQ8CCW_M?t=3023)
 
+### Last Thing on My Mind
+#### Golden Fists of a Duo 01:00:01
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Golden Fists of a Duo at 1:00:01](https://youtu.be/_wMSQ8CCW_M?t=3601)
+
 ### Rain Fight
 #### Golden Fists of a Duo 01:21:00
 | Screenshots | Video Source | Music Source | Notes |
