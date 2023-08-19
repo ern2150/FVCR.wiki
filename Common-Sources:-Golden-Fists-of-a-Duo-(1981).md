@@ -25,6 +25,11 @@
 |-------------|--------------|--------------|-------|
 | | [Golden Fists of a Duo at 50:23](https://youtu.be/_wMSQ8CCW_M?t=3023)
 
+### Rain Fight
+#### Golden Fists of a Duo 01:21:00
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Golden Fists of a Duo at 1:21:00](https://youtu.be/_wMSQ8CCW_M?t=4860)
 
 Versions
 --------
