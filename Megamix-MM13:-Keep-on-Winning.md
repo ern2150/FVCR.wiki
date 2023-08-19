@@ -60,7 +60,7 @@ Yi-yi-yi-ye-ye (Renown Hanuman ad) [JOKR-TV 19860104 at 8:27](https://archive.or
 
 [[Vortex#SEASIDE]] 1:03
 
-[Golden Fists of a Duo titles] (+Mixtape 39) 2:00
+[[Common Sources: Golden Fists of a Duo (1981)#Golden Fists of a Dud]] (+Mixtape 39) 2:00
 
 [[Vortex#CHAMP]] 28s
 
@@ -72,7 +72,7 @@ Yi-yi-yi-ye-ye (Renown Hanuman ad) [JOKR-TV 19860104 at 8:27](https://archive.or
 
 [[Common Sources: Fatal Glory (1988)#Nightclub ZOO]] (+Mixtape 39) 1:09
 
-[Golden Fists of a Duo pre-Don't Force Me] 0:05
+[[Common Sources: Golden Fists of a Duo (1981)#Tic Tac Toe]] 0:05
 
 [[Common Sources: Ocean Shores#Vortex GONG SHIN]] 31s
 
@@ -110,7 +110,7 @@ Yi-yi-yi-ye-ye (Renown Hanuman ad) [JOKR-TV 19860104 at 8:27](https://archive.or
 
 [[Vortex#atlas]] 18s
 
-[Golden Fists of a Duo universal soldier] (+Mixtape 39) 1:53
+[[Common Sources: Golden Fists of a Duo (1981)#Universal Soldier]] (+Mixtape 39) 1:53
 
 [[Vortex#FUN]] 17s
 
@@ -130,7 +130,7 @@ Yi-yi-yi-ye-ye (Renown Hanuman ad) [JOKR-TV 19860104 at 8:27](https://archive.or
 
 [[Vortex#EMOTION]] 19s
 
-[Golden Fists of a Duo bridge flashbacks] 1:03
+[[Common Sources: Golden Fists of a Duo (1981)#Bridge flash backs]] 1:03
 
 [[Common Sources: Ninja Kids and the Samurai Sword (1986)#Vortex YE-]] 00:56
 
