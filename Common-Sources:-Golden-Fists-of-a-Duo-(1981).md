@@ -5,6 +5,14 @@
 |-------------|--------------|--------------|-------|
 | | [Golden Fists of a Duo at 2:00](https://youtu.be/_wMSQ8CCW_M?t=120)
 
+### Don't Force Me
+### Let Me Go
+#### Golden Fists of a Duo 00:50:23
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Golden Fists of a Duo at 50:23](https://youtu.be/_wMSQ8CCW_M?t=3023)
+
+
 Versions
 --------
  aka Xian hei an tiao zhan / Jie tou xiao ba wang
