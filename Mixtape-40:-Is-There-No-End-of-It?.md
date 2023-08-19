@@ -137,7 +137,7 @@ Asimov Robots (continues) 00:02
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 18s
 
-[Golden Fists of a Duo 0:05:55] 01:03
+[[Common Sources: Golden Fists of a Duo (1981)#Bridge flash backs]] 01:03
 
 [[Common Sources: Fatal Glory (1988)#motorbike escape]] 03:05
 
