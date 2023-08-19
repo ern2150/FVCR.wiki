@@ -5,6 +5,12 @@
 |-------------|--------------|--------------|-------|
 | | [Golden Fists of a Duo at 2:00](https://youtu.be/_wMSQ8CCW_M?t=120)
 
+### Universal Soldier
+#### Golden Fists of a Duo 00:17:14
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Golden Fists of a Duo at 17:14](https://youtu.be/_wMSQ8CCW_M?t=1034)
+
 ### Don't Force Me
 ### Tic Tac Toe
 ### Let Me Go
