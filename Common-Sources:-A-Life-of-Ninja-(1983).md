@@ -4,47 +4,52 @@ aka Deadly Life of a Ninja aka Ninja Grand Masters of Death (not to be confused 
 #### Life of Ninja 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| | [Life of Ninja](https://youtu.be/g7Bey4sJRTU)
+| | [Life of Ninja](https://youtu.be/6vbFjb6xSmk)
 
 ### Face plates
 #### Life of Ninja 00:04:01
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| | [Life of Ninja at 4:01](https://youtu.be/g7Bey4sJRTU?t=241)
+| | [Life of Ninja at 4:01](https://youtu.be/6vbFjb6xSmk?t=241)
 
 ### Ceremony
 #### Life of Ninja 00:05:32
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| | [Life of Ninja at 5:32](https://youtu.be/g7Bey4sJRTU?t=332)
+| | [Life of Ninja at 5:32](https://youtu.be/6vbFjb6xSmk?t=332)
 
 ### Moving by stealth
 #### Life of Ninja 00:16:50
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| | [Life of Ninja at 16:50](https://youtu.be/g7Bey4sJRTU?t=1010)
+| | [Life of Ninja at 16:50](https://youtu.be/6vbFjb6xSmk?t=1010)
 
 ### Far-fetched
 #### Life of Ninja 00:17:35
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| | [Life of Ninja at 16:50](https://youtu.be/g7Bey4sJRTU?t=1010)
+| | [Life of Ninja at 16:50](https://youtu.be/6vbFjb6xSmk?t=1010)
 
 ### Makeout
 #### Life of Ninja 00:22:28
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
- Makeout Session | [Life of Ninja at 22:28](https://youtu.be/g7Bey4sJRTU?t=1348) | [James Last - Glow](https://www.youtube.com/watch?v=j0GWzP9iWp8) 
+ Makeout Session | [Life of Ninja at 22:28](https://youtu.be/6vbFjb6xSmk?t=1348) | [James Last - Glow](https://www.youtube.com/watch?v=j0GWzP9iWp8) 
 
 ### Parking garage
 #### Life of Ninja 01:02:06
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| | [Life of Ninja at 1:02:06](https://youtu.be/g7Bey4sJRTU?t=3726)
+| | [Life of Ninja at 1:02:06](https://youtu.be/6vbFjb6xSmk?t=3726)
 
 ### Big Boi bare room brawl
 #### Life of Ninja 01:07:52
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| | [Life of Ninja at 1:07:52](https://youtu.be/g7Bey4sJRTU?t=4072)
+| | [Life of Ninja at 1:07:52](https://youtu.be/6vbFjb6xSmk?t=4072)
 
+Versions
+--------
+https://youtu.be/6vbFjb6xSmk 1:27:55 CC 360p, "a life of ninja" at 0:00:24, "the end" at 1:27:54
+
+https://youtu.be/9w2ZKUIHaE4 1:26:57 CC 480p letter and pillarboxed, "ninja masters of death" at 0:00:29, "ninja grand" at 0:01:01, credits at 1:25:40
