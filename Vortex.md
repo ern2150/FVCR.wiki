@@ -27,7 +27,7 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 #### Sega Bomberman ad 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| | [Segata Sanshiro Soccer Sega Saturn ad](https://youtu.be/otXeC5Fstzo)
+| | [Segata Sanshiro Soccer Sega Saturn ad](https://youtu.be/gc3AK8k90xw?feature=shared&t=76)
 
 ### Samwon
 #### Samwon Video Logo 00:00:52
