@@ -56,3 +56,4 @@ https://youtu.be/r4rQZZfsykA 1:30:37 CC 240p
 
 https://youtu.be/Sk2HW4cpKFU 1:27:13 CC 360p
 
+https://archive.org/details/01-ninja-operation-3-widescreen-16.10 1:26:50 720x576
