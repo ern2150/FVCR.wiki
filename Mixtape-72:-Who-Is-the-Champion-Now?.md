@@ -41,7 +41,7 @@ Contents
 
 [Great Land of Small at 0:42:20](https://youtu.be/S2AFvjbtOvo?t=2540) 01:30
 
-[Segata Bomberman ad](https://youtu.be/Zh8cXfLJPaU?t=6) 00:01
+[[Vortex#SEGATA]] 00:01
 
 [Deaf Mute Heroine (1971) opening credits](https://www.youtube.com/watch?v=gZ08Hgp5Kq8) 02:18
 
