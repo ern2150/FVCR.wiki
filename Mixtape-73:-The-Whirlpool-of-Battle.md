@@ -45,7 +45,7 @@ Contents
 
 [[Vortex#ZODIAC]] 00:49
 
-[Stranglehold (1994) at 0:04:18](https://youtu.be/fUo16WWTByA?t=258) 00:30
+[Stranglehold (1994) at 0:04:18](https://youtu.be/WzHIiBBmYEs?t=258) 00:30
 
 [[Vortex#SAMWON]] 00:25
 
@@ -153,7 +153,7 @@ Contents
 
 [[Vortex#GIMME FIVE]] 00:26
 
-[Stranglehold at 0:41:11](https://youtu.be/fUo16WWTByA?t=2471) 01:17
+[Stranglehold at 0:41:11](https://youtu.be/WzHIiBBmYEs?t=2471) 01:17
 
 [[Common Sources: Space Sheriff Shaider (1984)#Vortex Video Beam]] 00:12
 
