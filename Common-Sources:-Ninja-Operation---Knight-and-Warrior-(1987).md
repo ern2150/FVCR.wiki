@@ -153,11 +153,15 @@ Screenshot | Video Source | Music Source(s) | Notes
 
 Versions
 --------
-https://youtu.be/MmQ2830LTiI 1:29:48 CC 360p, 0:00:29 "NiNjA: SILENT ASSASSIN"
+https://youtu.be/MmQ2830LTiI, https://youtu.be/R74n2ABIUOg, https://archive.org/details/godfreyhoninjacollectionpart5/Ninja+Silent+Assassin-1988-Godfrey+Ho.wmv 1:29:48 CC 360p, 0:00:29 "NiNjA: SILENT ASSASSIN"
 
 https://youtu.be/JNgfixFG6zY 1:29:44 CC 360p, 0:00:25 "NiNjA: SILENT ASSASSIN"
 
-https://archive.org/details/godfreyhoninjacollectionpart7/black+ninja.mp4# 1:25:52 480x360, 0:00:20 "BLACK NINJA"
+https://tubitv.com/movies/568089/black-ninja 1:26:26 "369p", 0:00:01 "BLACK NINJA" (hollow white on black)
+
+https://youtu.be/1z0oy7B4m60 1:26:24 CC 480p, 0:00:01 "BLACK NINJA" (hollow white on black)
+
+https://archive.org/details/godfreyhoninjacollectionpart7/black+ninja.mp4# 1:25:52 480x360, 0:00:20 "BLACK NINJA" (white on red)
 
 https://youtu.be/xzKW7-votfk 1:25:31 CC "1080p", 0:00:48 "NINJA OPERATION KNIGHT and WARRIOR"
 
