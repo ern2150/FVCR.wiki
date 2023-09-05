@@ -153,18 +153,18 @@ Screenshot | Video Source | Music Source(s) | Notes
 
 Versions
 --------
-https://youtu.be/MmQ2830LTiI, https://youtu.be/R74n2ABIUOg, https://archive.org/details/godfreyhoninjacollectionpart5/Ninja+Silent+Assassin-1988-Godfrey+Ho.wmv 1:29:48 CC 360p, 0:00:29 "NiNjA: SILENT ASSASSIN"
+https://youtu.be/MmQ2830LTiI, https://youtu.be/R74n2ABIUOg, https://archive.org/details/godfreyhoninjacollectionpart5/Ninja+Silent+Assassin-1988-Godfrey+Ho.wmv 1:29:48 CC 360p, 0:00:29 "NiNjA: SILENT ASSASSIN", 0:58:48 "take your shirt off"
 
-https://youtu.be/JNgfixFG6zY 1:29:44 CC 360p, 0:00:25 "NiNjA: SILENT ASSASSIN"
+https://youtu.be/JNgfixFG6zY 1:29:44 CC 360p, 0:00:25 "NiNjA: SILENT ASSASSIN", 0:58:44 "take your shirt off"
 
-https://tubitv.com/movies/568089/black-ninja 1:26:26 "369p", 0:00:01 "BLACK NINJA" (hollow white on black)
+https://tubitv.com/movies/568089/black-ninja 1:26:26 "369p", 0:00:01 "BLACK NINJA" (hollow white on black), 0:55:28 "take your shirt off"
 
-https://youtu.be/1z0oy7B4m60 1:26:24 CC 480p, 0:00:01 "BLACK NINJA" (hollow white on black)
+https://youtu.be/1z0oy7B4m60 1:26:24 CC 480p, 0:00:01 "BLACK NINJA" (hollow white on black), 0:55:26 "take your shirt off"
 
-https://archive.org/details/godfreyhoninjacollectionpart7/black+ninja.mp4# 1:25:52 480x360, 0:00:20 "BLACK NINJA" (white on red)
+https://archive.org/details/godfreyhoninjacollectionpart7/black+ninja.mp4# 1:25:52 480x360, 0:00:20 "BLACK NINJA" (white on red), 0:56:12 "take your shirt off"
 
-https://youtu.be/xzKW7-votfk 1:25:31 CC "1080p", 0:00:48 "NINJA OPERATION KNIGHT and WARRIOR"
+https://youtu.be/xzKW7-votfk 1:25:31 CC "1080p", 0:00:48 "NINJA OPERATION KNIGHT and WARRIOR", 0:55:50 "take your shirt off"
 
-https://youtu.be/1NL8Stuu7io, https://www.dailymotion.com/video/x8mf2qr 1:25:18 CC 480p, 0:00:35 "NINJA OPERATION KNIGHT and WARRIOR"
+https://youtu.be/1NL8Stuu7io, https://www.dailymotion.com/video/x8mf2qr 1:25:18 CC 480p, 0:00:35 "NINJA OPERATION KNIGHT and WARRIOR", 0:55:37 "take your shirt off"
 
  
