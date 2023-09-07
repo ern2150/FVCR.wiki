@@ -46,7 +46,7 @@ https://youtu.be/EJfAcG_n0oI 1:29:54 480p
 
 https://youtu.be/-U-uMvqHwCc 1:29:54 480p cc
 
-https://youtu.be/Twyts8SPhQY 1:23:09 360p cc
+[Twyts8SPhQY deleted] 1:23:09 360p cc
 
 
 忍者太保之教父魂 [Edited from](https://hkmdb.com/db/movies/view.mhtml?id=15145&display_set=eng) [Osaka Godfather](https://www.kmdb.or.kr/eng/db/kor/detail/movie/K/03954) / [Osaka Daebu (1986)](https://www.imdb.com/title/tt0318521/)
