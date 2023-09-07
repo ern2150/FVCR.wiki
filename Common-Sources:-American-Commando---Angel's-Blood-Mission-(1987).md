@@ -48,7 +48,7 @@ Versions
 --------
 [archive org godfrey collection 8](https://archive.org/details/godfreyhoninjacollectionpart8/angels+blood+mission.mp4) 1:30:52, "American Commando - Angel's Blood Mission" at 0:00:33
 
-[youtube THE STREAM](https://youtu.be/KmsOeQlN2Hw) 1:29:47 (transcript), title at 0:00:46
+[youtube THE STREAM KmsOeQlN2Hw] deleted 1:29:47 (transcript), title at 0:00:46
 
 [youtube Barulho](https://youtu.be/N-LORlQpBXY) 1:29:34 (transcript), title at 0:00:33
 
