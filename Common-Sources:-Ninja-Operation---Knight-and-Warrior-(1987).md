@@ -163,7 +163,7 @@ https://youtu.be/1z0oy7B4m60 1:26:24 CC 480p, 0:00:01 "BLACK NINJA" (hollow whit
 
 https://archive.org/details/godfreyhoninjacollectionpart7/black+ninja.mp4# 1:25:52 480x360, 0:00:20 "BLACK NINJA" (white on red), 0:56:12 "take your shirt off"
 
-https://youtu.be/xzKW7-votfk 1:25:31 CC "1080p", 0:00:48 "NINJA OPERATION KNIGHT and WARRIOR", 0:55:50 "take your shirt off"
+[xzKW7-votfk deleted] 1:25:31 CC "1080p", 0:00:48 "NINJA OPERATION KNIGHT and WARRIOR", 0:55:50 "take your shirt off"
 
 https://youtu.be/1NL8Stuu7io, https://www.dailymotion.com/video/x8mf2qr 1:25:18 CC 480p, 0:00:35 "NINJA OPERATION KNIGHT and WARRIOR", 0:55:37 "take your shirt off"
 
