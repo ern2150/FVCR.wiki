@@ -42,9 +42,11 @@ https://youtu.be/DLZrdxGvbi8 1:30:15 240p cc, "THE POWER OF NINJITSU" at 0:00:16
 
 https://tubitv.com/movies/542411/ninja-operation-5-godfather-the-master 1:30:08 (spanish) 369p, "NINJA OPERATION 5 GODFATHER THE MASTER" at 0:00:31 
 
-https://youtu.be/EJfAcG_n0oI 1:29:54 480p, "THE POWER OF NINJITSU" at 0:00:14 
+https://youtu.be/P6lTYaNktvE 1:30:08 cc (spanish) 480p, "NINJA OPERATION 5 GODFATHER THE MASTER" at 0:00:31 
 
-https://youtu.be/-U-uMvqHwCc 1:29:54 480p cc, "THE POWER OF NINJITSU" at 0:00:14
+https://youtu.be/EJfAcG_n0oI, https://www.dailymotion.com/video/x8mh7k4 1:29:54 480p, "THE POWER OF NINJITSU" at 0:00:14 
+
+https://youtu.be/jHSId-uAb70, https://youtu.be/-U-uMvqHwCc 1:29:54 480p cc, "THE POWER OF NINJITSU" at 0:00:14
 
 [Twyts8SPhQY deleted] 1:23:09 360p cc
 
