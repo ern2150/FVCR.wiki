@@ -63,7 +63,9 @@ Screenshot | Video Source | Music Source(s) | Notes
  
 Versions
 --------
-YT: https://www.youtube.com/watch?v=dfN7ABB16zY 1:14:27
+YT: https://www.youtube.com/watch?v=dfN7ABB16zY 1:14:27 (english)
+
+https://youtu.be/rYdHTmMD0UM 1:27:32 (mandarin?) 
 
 vs
 
