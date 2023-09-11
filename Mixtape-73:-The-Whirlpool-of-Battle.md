@@ -59,7 +59,7 @@ Contents
 
 [[Common Sources: Voltes V (1977)#Opening]] (+Mixtape 41) 01:09
 
-[Bloodmoon at 1:01:12](https://youtu.be/g1EZ_adN0mc?t=3672) 02:54
+[[Common Sources: Bloodmoon (1997)#Vending]] 02:54
 
 [[Common Sources: Ultraman 80 (1980)#GET MAD]] (+Mixtape 41) 01:26
 
