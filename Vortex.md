@@ -107,7 +107,7 @@ exploding Rubik's cube | [Viz Video logo](https://youtu.be/fNfwaga0vWw)
 #### Just for Kids video intro 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Noel tracking](https://www.instagram.com/p/CLWvIFPh28Y/) | [Just for Kids intro](https://youtu.be/WBSawletUGA) |
+| [Noel tracking](https://www.instagram.com/p/CLWvIFPh28Y/) | [Just for Kids intro](https://youtu.be/Q1f-LhoMHms?t=16) |
 
 ### Olympic
 #### Olympic Video Logo 00:00:00
