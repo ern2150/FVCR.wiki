@@ -21,3 +21,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Bloodmoon at 1:35:44](https://youtu.be/g1EZ_adN0mc?t=5744)
+
+Versions
+--------
+https://youtu.be/g1EZ_adN0mc, https://youtu.be/ojcw-4RWS_Y 1:38:45 CC 480p
+
+https://youtu.be/MqZF-lC0mTQ, https://youtu.be/Nxp_mknXvyY 1:42:44 CC 360p
+
+(numerous language dub copies on youtube but none are longer than the above)
+
+
