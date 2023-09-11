@@ -4,3 +4,8 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Bloodmoon (1997) at 0:03:17](https://youtu.be/g1EZ_adN0mc?t=197)
 
+### Who is the champion now
+#### Bloodmoon 00:28:19
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Bloodmoon at 0:28:19](https://youtu.be/g1EZ_adN0mc?t=1699)
