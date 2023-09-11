@@ -47,7 +47,7 @@ Contents
 
 [[Vortex#ZODIAC]] 00:49
 
-[Bloodmoon at 0:28:19](https://youtu.be/g1EZ_adN0mc?t=1699) 00:06
+[[Common Sources: Bloodmoon (1997)#Who is the champion now]] 00:06
 
 [[Common Sources: Ocean Shores#Vortex GONG SHIN]] 00:04
 
@@ -71,7 +71,7 @@ Contents
 
 [[Vortex#FUN]] 00:17
 
-[Bloodmoon at 1:35:44](https://youtu.be/g1EZ_adN0mc?t=5744) 01:28
+[[Common Sources: Bloodmoon (1997)#No slaughter of the innocent]] 01:28
 
 [[Vortex#MY HERT]] 01:27
 
