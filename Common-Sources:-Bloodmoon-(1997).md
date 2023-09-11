@@ -24,9 +24,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 
 Versions
 --------
-https://youtu.be/g1EZ_adN0mc, https://youtu.be/ojcw-4RWS_Y 1:38:45 CC 480p
+https://youtu.be/g1EZ_adN0mc, https://youtu.be/ojcw-4RWS_Y 1:38:45 CC 480p 16x9
 
-https://youtu.be/MqZF-lC0mTQ, https://youtu.be/Nxp_mknXvyY 1:42:44 CC 360p
+https://youtu.be/MqZF-lC0mTQ, https://youtu.be/Nxp_mknXvyY 1:42:44 CC 360p 4x3
 
 (numerous language dub copies on youtube but none are longer than the above)
 
