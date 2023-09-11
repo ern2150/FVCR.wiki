@@ -79,7 +79,7 @@ Contents
 
 [D&B Films Co Ltd logo](https://youtu.be/LQ02Jl_tMXQ) 00:22
 
-[Bloodmoon (1997) at 0:03:17](https://youtu.be/g1EZ_adN0mc?t=197) 01:38
+[[Common Sources: Bloodmoon (1997)#Blood on the moon tonight]] 01:38
 
 [MACW 19830122 "Mind Games" at 0:46:57](https://youtu.be/u9EJlXbFVyQ?t=2817) 00:13
 
