@@ -9,3 +9,10 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Bloodmoon at 0:28:19](https://youtu.be/g1EZ_adN0mc?t=1699)
+
+
+### No slaughter of the innocent
+#### Bloodmoon 01:35:44
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Bloodmoon at 1:35:44](https://youtu.be/g1EZ_adN0mc?t=5744)
