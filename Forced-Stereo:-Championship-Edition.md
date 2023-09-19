@@ -40,7 +40,7 @@ Contents
 79:41.5 | [[Common Sources: Ninja Strike Force (1988)#Vortex ZOO]] | [Simon & Garfunkel - At the Zoo](https://youtu.be/6xKLBne1CoI) | Premiere
 81:05.5 | [Future Cops Jazzy Jeff](https://youtu.be/9F6000SeXKo) | [Capcom Sound Team - Jazzy NYC '99](https://www.youtube.com/watch?v=f8f0yxg9CuM) | Premiere
 83:41.0 | [[Vortex#2YL8RHK]], [[Vortex#HONG KONG]] | (same as video) | from many mixtapes
-83:51.0 | [Island Rydeen](https://www.youtube.com/watch?v=wJZYFUFMNOU&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=1) | [Senor Coconut - Rydeen](https://youtu.be/W8uOezuEweA?t=47) | Premiere
+83:51.0 | [Island Rydeen](https://youtu.be/Yxep-gS-Btg) | [Senor Coconut - Rydeen](https://youtu.be/W8uOezuEweA?t=47) | Premiere
 87:09.0 | Character Profiles: Hanuman | [Rainbow TV Show Full Theme](https://youtu.be/15_q-UxEI7I) | Premiere
 90:08.0 | [Gary Numaninja](https://youtu.be/wQW0_rBq5RQ?t=4441), [THEN](https://youtu.be/MJAUqovXhTA?t=126), Hurry Open [[Common Sources: Blue Jean Monster (1991)#Vortex HURRY OPEN]], [Dancing Inside](https://youtu.be/oYHryZObkbk?t=2606) | (same as video) | from mixtapes old and new
 91:12.5 | [Mugen Marvels](https://youtu.be/zPR_BWS-7Cw) | [Marvel vs Capcom 2 - River Stage](https://youtu.be/HczHuO_ch-s) | Premiere
