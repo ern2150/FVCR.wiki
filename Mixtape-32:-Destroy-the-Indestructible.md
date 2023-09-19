@@ -131,7 +131,7 @@ Contents*
 
 [[Vortex#OH]] 2s
 
-[YMO - Kimi ni Mune kyun](https://www.youtube.com/watch?v=VDtXzU_t4ds&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=57) 3:06
+[YMO - Kimi ni Mune kyun](https://youtu.be/DUmG1SlR8fs) 3:06
 
 [L.A. Crackdown at 9:42](https://archive.org/details/la.-crackdown.-1988.dvdrip?start=582) 48s
 
