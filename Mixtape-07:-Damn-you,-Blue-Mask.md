@@ -73,7 +73,7 @@ Nippon News Network Ident with unhelpfully generic subtitles ("Peace child") [sc
 
 [WAR Super J Cup 1995 - Liger v Ultimo](https://youtu.be/shb6QGgwhy8) 12:36 (!)
 
-[YMO - Rydeen](https://www.youtube.com/watch?v=wJZYFUFMNOU&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=1) 4:04
+[YMO - Rydeen](https://youtu.be/Yxep-gS-Btg) 4:04
 
 [[Common Sources: Ninja Powerforce (1988)#Gordon vs Red Ninja]] 56s
 
