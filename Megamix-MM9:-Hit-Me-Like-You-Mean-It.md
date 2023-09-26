@@ -35,7 +35,7 @@ Contents
 
 [[Vortex#Original]] 00:25
 
-[Skinny Tiger, Fatty Dragon at 10:59](https://youtu.be/88OhiGpyBks?t=659) (+Mixtape 44) 01:10
+[Skinny Tiger, Fatty Dragon at 10:59](https://youtu.be/lKNqUSbf90M?t=659) (+Mixtape 44) 01:10
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 00:12
 
