@@ -24,7 +24,7 @@ Contents:
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 00:10
 
-[Skinny Tiger, Fatty Dragon at 10:59](https://youtu.be/88OhiGpyBks?t=659) 01:09
+[Skinny Tiger, Fatty Dragon at 10:59](https://youtu.be/lKNqUSbf90M?t=659) 01:09
 
 [[Vortex#Zodiac]] 00:50
 
