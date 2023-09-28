@@ -82,7 +82,7 @@ Contents:
 
 [[Vortex#Bhanu]] 00:19
 
-[Skinny Tiger Fatty Dragon at 99:13](https://youtu.be/88OhiGpyBks?t=5953) 01:14
+[Skinny Tiger Fatty Dragon at 99:13](https://youtu.be/lKNqUSbf90M?t=5953) 01:14
 
 [Saga of the Phoenix at 39:38](https://archive.org/details/saga.of.the.-phoenix.-1990.-chinese.-720p.-blu-ray.-h-264.-aac-vxt?t=2378) 01:00
 
