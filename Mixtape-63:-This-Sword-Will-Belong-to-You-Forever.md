@@ -127,7 +127,7 @@ Contents
 
 [[Common Sources: Midnight Warrior (1989)#Vortex Shit Theyre Gonna Love This]] 00:20
 
-[screenshots of mysterious viewer?](https://www.instagram.com/p/CmHsY14J0K-/) 00:07
+[Prince Paul - A Prince Among Thieves music video](https://youtu.be/6GQfY5zGKJ0?feature=shared) [screenshots](https://www.instagram.com/p/CmHsY14J0K-/) 00:07
 
 [[Common Sources: Space Sheriff Shaider (1984)#Vortex Video Beam]] 00:12
 
