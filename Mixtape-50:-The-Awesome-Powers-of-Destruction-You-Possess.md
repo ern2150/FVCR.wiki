@@ -68,7 +68,7 @@ Contents*
  
 [[Vortex#OLYMPIC]] 00:11
 
-[Bruce Lee Superstar at 10s](https://youtu.be/jpoybqmb97M?t=10) 01:09
+[Bruce Lee Superstar at 10s](https://youtu.be/jpoybqmb97M?t=10) (distinct from "Young Bruce Lee" because of the credits used here) 01:09
 
 [[Vortex#CHAIYO]] 00:32
 
