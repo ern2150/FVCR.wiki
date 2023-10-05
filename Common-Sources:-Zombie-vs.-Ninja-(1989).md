@@ -41,3 +41,12 @@ kirby ambush | [Zombie v Ninja ~ 60:14](https://youtu.be/R-z5JCB7GZg?t=3614) |  
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 stay in frame kirby | [Zombie v Ninja ~ 87:40](https://youtu.be/R-z5JCB7GZg?t=5260)
+
+Versions
+--------
+https://youtu.be/R-z5JCB7GZg 1:29:44 CC 480p, 0:02:52 "Zodiac America: the Super Master"
+
+
+
+https://archive.org/details/zombie-vsninja-hd 1:28:39 HD, 0:00:15 "Zombie vs Ninja"
+
