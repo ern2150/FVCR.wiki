@@ -103,7 +103,7 @@ Contents*
 
 [Ninja Death I at 1:13:30](https://archive.org/details/NinjaDeathTrilogy/Ninja_Death_I-xvid.avi?start=4410) 02:16
 
-[Black Eagle's Blade (1981) at 0:00:16](https://youtu.be/inK_nzeP3T4?t=16) 01:43
+[Black Eagle's Blade (1981) at 0:00:16](https://youtu.be/Pse0Q8FcwIk?t=16) 01:43
 
 [Kung Fu Attraction (1978) opening](https://youtu.be/aUxue0DFFCk) 00:45
 
