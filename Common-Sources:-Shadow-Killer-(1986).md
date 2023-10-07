@@ -26,16 +26,16 @@ Screenshot | Video Source | Music Source(s) | Notes
 
 Versions
 --------
-https://youtu.be/7_GY20L0xTs 1:21:42 CC 480p Spanish hardsubs, "SHADOW KILLERS TIGER FORCE" overlaid on "Frauenlager der Ninja" at 0:00:16
+https://youtu.be/7_GY20L0xTs 1:21:42 CC 480p Spanish hardsubs, "SHADOW KILLERS TIGER FORCE" overlaid on "Frauenlager der Ninja" at 0:00:16, "The End" disappears 1:21:42 
 
-[private FS DVDRip x264] 1:22:41 704x560, "The Shadow Killer" at 0:00:14
+[private FS DVDRip x264] 1:22:41 704x560, "The Shadow Killer" at 0:00:14, "The End" disappears 1:22:38
 
-https://youtu.be/yp0p11DkEXo 1:22:49 CC 360p, "Frauenlager der Ninja" at 0:00:18
+https://youtu.be/yp0p11DkEXo 1:22:49 CC 360p, "Frauenlager der Ninja" at 0:00:18, "The End" disappears 1:22:48
 
-https://youtu.be/QllyTbTDvc4 1:26:18 CC 480p, "The Shadow Killer" at 0:00:17
+https://youtu.be/QllyTbTDvc4 1:26:18 CC 480p, "The Shadow Killer" at 0:00:17, "The End" disappears 1:26:10
 
-https://youtu.be/TFOW13U9Keo 1:26:18 480p, "The Shadow Killer" at 0:00:17
+https://youtu.be/TFOW13U9Keo 1:26:18 480p, "The Shadow Killer" at 0:00:17, "The End" disappears 1:26:10
 
-https://www.dailymotion.com/video/x8mje62 1:26:18 480p, "The Shadow Killer" at 0:00:17
+https://www.dailymotion.com/video/x8mje62 1:26:18 480p, "The Shadow Killer" at 0:00:17, "The End" disappears 1:26:10
 
-https://archive.org/download/godfreyhoninjacollectionpart3/shadowkillers%5Bcg%5D.mp4 1:26:39 672x368, "The Shadow Killer" at 0:00:39
+https://archive.org/download/godfreyhoninjacollectionpart3/shadowkillers%5Bcg%5D.mp4 1:26:39 672x368, "The Shadow Killer" at 0:00:39, "The End" disappears 1:26:32
