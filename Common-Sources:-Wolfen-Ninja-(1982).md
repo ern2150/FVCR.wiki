@@ -46,7 +46,7 @@ Versions
 --------
 
 Old master interrupts sidekick's sleep
---------------------------------------
+
 Mandarin?:
 https://youtu.be/IoD0GbpHRUI
 
