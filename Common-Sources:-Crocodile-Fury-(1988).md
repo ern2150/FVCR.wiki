@@ -50,3 +50,10 @@ witch death | [Crocodile Fury at 1:25:33](https://youtu.be/z8U2VB5sX_U?t=5133)
 Notes
 -----
 Some sources have white greek hardsubs
+
+Versions
+--------
+https://youtu.be/z8U2VB5sX_U 1:26:50 CC 480p
+
+https://youtu.be/gpRgVysAPPw?feature=shared 1:30:54 CC (french) 360p
+
