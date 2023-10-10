@@ -44,9 +44,10 @@ Gordon's butt vs sports fan | [Scorpion Thunderbolt at 82:34](https://archive.or
 
 Versions
 --------
-main version 1:25:57 
+main version 1:25:56, "Scorpion Thunderbolt" 0:00:12, "The End" at end of runtime 
 
-https://archive.org/details/Scorpion_Thunderbolt_1988 / https://youtu.be/uliGJ7qmy5I 1:24:34 480p
+https://archive.org/details/Scorpion_Thunderbolt_1988 / https://youtu.be/uliGJ7qmy5I 1:24:34 480p (blurry), "Scorpion Thunderbolt" 0:00:22, "The End" at end of runtime 
 
+https://youtu.be/QvMAvT8K-nU?feature=shared 1:30:22 (trailer before feature) 240p (sharp), "Scorpion Thunderbolt" 0:04:02, "The End" fades at 1:29:48
 
-
+https://tubitv.com/movies/541377/scorpion-thunderbolt-espa-ol 1:26:33 (spanish) 368p (sharp), "Scorpion Thunderbolt" 0:00:51, "The End" at 1:26:19
