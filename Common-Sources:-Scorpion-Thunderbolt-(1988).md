@@ -51,3 +51,5 @@ https://archive.org/details/Scorpion_Thunderbolt_1988 / https://youtu.be/uliGJ7q
 https://youtu.be/QvMAvT8K-nU?feature=shared 1:30:22 (trailer before feature) 240p (sharp), "Scorpion Thunderbolt" 0:04:02, "The End" fades at 1:29:48
 
 https://tubitv.com/movies/541377/scorpion-thunderbolt-espa-ol 1:26:33 (spanish) 368p (sharp), "Scorpion Thunderbolt" 0:00:51, "The End" at 1:26:19
+
+[private] 1:26:24, "Scorpion Thunderbolt" 0:00:35, "The End" fades at 1:26:21
