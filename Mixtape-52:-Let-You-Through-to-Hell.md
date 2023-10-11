@@ -42,7 +42,7 @@ Contents*
 
 [[Vortex#CHAMP]] 00:30
 
-[Legend of the Liquid Sword (1993) at 8:39](https://youtu.be/HB1AQLVc2Uk?t=519) 01:01
+[Legend of the Liquid Sword (1993) at 8:39](https://www.facebook.com/100070364494738/videos/legend-of-the-liquid-sword-1993-笑侠楚留香-笑俠楚留香-1993-eng-sub/195899801796784/?t=519) 01:01
 
 [[Vortex#FUN]] 00:18
 
@@ -86,11 +86,11 @@ Contents*
 
 [[Vortex#ARPA]] 00:20
 
-[Legend of the Liquid Sword (1993) at 1:16:42](https://youtu.be/HB1AQLVc2Uk?t=4602) 00:31
+[Legend of the Liquid Sword (1993) skips ahead to 1:16:42] 00:31
 
 [[Common Sources: Golden Harvest#Small G Harvest]] 00:25
 
-[Legend of the Liquid Sword (1993) at 47:14](https://youtu.be/HB1AQLVc2Uk?t=2834) 02:54
+[Legend of the Liquid Sword (1993) skips back to 47:14] 02:54
 
 [[Vortex#ATLAS]] 00:19
 
