@@ -32,7 +32,7 @@ Contents
 
 [[Vortex#Original]] 25s
 
-box factory white fight?? [screenshots](https://www.instagram.com/p/CfHatiMuDf1/) 1:39
+[Inferno Thunderbolt (1985) at 1:19:47](https://tubitv.com/movies/541935/inferno-thunderbolt-espa-ol) box factory white fight [screenshots](https://www.instagram.com/p/CfHatiMuDf1/) 1:39
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 11s
 
