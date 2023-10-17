@@ -152,7 +152,7 @@ Contents*
 
 [[Common-Sources:-Ninja-Strike-Force-(1988)#vortex-swoledon]] 00:31
 
-[Wake Up to Kill 3 at 1:23:09](https://youtu.be/4WgPtO7eUjY?t=4989) (+ omits this) 02:00 
+[[Common Sources: Wake Up to Kill 3 (1990)#Lee]] (+ omits this) 02:00 
 
 [[Common Sources: Official Exterminator - Kill for Love (1988)#Mark v Mike]] (* omits this) 01:53 
 
