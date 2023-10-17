@@ -75,7 +75,7 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 ### Always Good Video Logo 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-Always Good | [Always Good Film logo](https://youtu.be/bTTDqX1FxxM) | [Kiss - Fanfare](https://www.youtube.com/watch?v=CLghcXJWSGw&t=45s)
+Always Good | [Always Good Film logo](https://youtu.be/qLD0KeXmAIg) | [Kiss - Fanfare](https://www.youtube.com/watch?v=CLghcXJWSGw&t=45s)
 
 ### Viz
 ### Viz Video Logo 00:00:00
