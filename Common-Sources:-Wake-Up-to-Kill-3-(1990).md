@@ -6,6 +6,14 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Wake Up to Kill 3 at 0:00:33](https://youtu.be/4WgPtO7eUjY?t=33)
 
+### Title
+### Shred
+### Satriani
+#### Wake Up to Kill 3 00:08:07
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Wake Up to Kill 3 at 0:08:07](https://youtu.be/4WgPtO7eUjY?t=487)
+
 ### Lee
 #### Wake Up to Kill 3 01:23:09
 Screenshot | Video Source | Music Source(s) | Notes
