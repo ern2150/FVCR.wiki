@@ -73,7 +73,7 @@ Contents
 
 [Platoon the Warrior at 0:43:26](https://youtu.be/E6VLzZRWWlk?t=2606) 00:48
 
-[Wake Up to Kill 3 at 0:00:33](https://youtu.be/4WgPtO7eUjY?t=33) 00:11
+[[Common Sources: Wake Up to Kill 3 (1990)#Marty]] 00:11
 
 [Death Chase at 1:23:17](https://youtu.be/H-3rPeBooSE?t=4997) 01:04
 
@@ -93,7 +93,7 @@ Contents
 
 [Eat My Dust at 1:09:17](https://archive.org/download/vts-01-1_20210212/VTS_01_4.mp4?start=310) 02:09
 
-[Wake Up to Die 3 at 0:08:07](https://youtu.be/4WgPtO7eUjY?t=487) 01:49
+[[Common Sources: Wake Up to Kill 3 (1990)#Shred]] 01:49
 
 [[Common-Sources:-Ninja-Kids-and-the-Samurai-Sword-(1986)#vortex-ye-]] 00:42
 
