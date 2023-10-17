@@ -107,7 +107,7 @@ Contents
 
 [[Common-Sources:-Ninja-Strike-Force-(1988)#vortex-swoledon]] 00:31
 
-[Wake Up to Kill 3 at 1:23:09](https://youtu.be/4WgPtO7eUjY?t=4989) 02:00
+[[Common Sources: Wake Up to Kill 3 (1990)#Lee]] 02:00
 
 [[Vortex#BERL]] 00:47
 
