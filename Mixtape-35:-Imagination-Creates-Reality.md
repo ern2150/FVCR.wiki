@@ -2,8 +2,6 @@ Title (as of 20210321): Imagination Creates Reality
 Versions: 20200517 (New), 20200804 (Archive), 20200519 (Repeat)  
 Other Broadcasts: 20200616, 20200719, 20200827, 20201112, 20210107
 
-It appears (according to the Codex) the Archive version is missing a Green Ranger Katas and a Chinese Ghost Story commercial compared to the usual broadcast edition.
-
 Summary: First Jack Ready
 
 End of Service: Superseded by MM12 "Evil Is Never Invincible".
@@ -24,7 +22,7 @@ Contents
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 22s
 
-[[Vortex#Zodiac]] 44s
+[[Vortex#Zodiac]] (^see below for JOAX ident) 44s
 
 Art-Wise ep 7 at 2:29 [(screenshots)](https://www.instagram.com/p/CMw4DfOhqeh/) / [David Sancious - Suite Cassandra](https://youtu.be/uQfuUag74g8) 43s
 
@@ -54,7 +52,7 @@ Art-Wise ep 7 at 2:29 [(screenshots)](https://www.instagram.com/p/CMw4DfOhqeh/) 
 
 [[Vortex#IFD]] 19s
 
-[[Vortex#JM Chair]] 20s
+[[Vortex#JM Chair]] (^see below for Green Ranger Katas before) 20s
 
 [[Vortex#Chaiyo]] 31s
 
@@ -146,7 +144,7 @@ Good Trip, Dream Mood ep ? intro [(mountain flowers)](https://www.instagram.com/
 
 [[Vortex#OH]] 2s
 
-[[Common Sources: Shadow Ninja (1980)#Credits]] 20s
+[[Common Sources: Shadow Ninja (1980)#Credits]] (^see below for Claymation T-Rex before this) 20s
 
 [[Common-Sources: Ninja's Extreme Weapons (1988)#massage boss]] 3:12
 
@@ -160,6 +158,16 @@ Good Trip, Dream Mood ep ? intro [(mountain flowers)](https://www.instagram.com/
 
 [[Vortex#BERL]] 47s
 
+
+Versions
+--------
+^Earlier versions included these clips:
+
+[JOAX confetti sign on](https://archive.org/details/JOAXTV_SignOn_12-15_89) 00:25
+
+[Power Rangers Karate Club Level 1 at +0:37:55](https://youtu.be/pVtGP0yAKLA?feature=shared&t=2275) Green Ranger Katas 00:50
+
+[JOCX-TV 19890113 at +3:15](https://archive.org/details/1980_CM_5_1989_1_13_80s_Japanese_commercials_Part_5_Fuji_TV_January_1989?start=195) Claymation T-Rex, Historical Drama Series (“Kogarashi Monjiro” “Zenigata Heiji”, musical “Awakening from a Dream”), Chinese Ghost Story, Irreconcilable Differences, "Kiriko Kubo's Cynical Hysteria Hour", Peacock King, Siegfried and Roy,  "Friday Interesting Variety Show", "Spring Vacation Nature Experience Australia Farm" (Koala)
 
 
 
