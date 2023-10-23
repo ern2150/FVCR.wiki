@@ -136,7 +136,7 @@ Nigel Mansell racing ad [(screenshots)](https://www.instagram.com/p/CMxn0HjB_5M/
 
 [All Japan Women’s 19941031 at 41:03](https://youtu.be/6pH03IT-c3c?t=2463) [(catch the big egg wave)](https://www.instagram.com/p/CMxoPzAhpJJ/) 7:37
 
-Good Trip, Dream Mood ep ? intro [(mountain flowers)](https://www.instagram.com/p/CMxopE8hWyv/) 1:10
+Good Trip, Dream Mood ep ? intro [(mountain flowers)](https://www.instagram.com/p/CMxopE8hWyv/) (^see below for rap ads) 1:10
 
 [[Vortex#Seaside]] 1:00
 
@@ -166,6 +166,8 @@ Versions
 [JOAX confetti sign on](https://archive.org/details/JOAXTV_SignOn_12-15_89) 00:25
 
 [Power Rangers Karate Club Level 1 at +0:37:55](https://youtu.be/pVtGP0yAKLA?feature=shared&t=2275) Green Ranger Katas 00:50
+
+[JORX-TV 19890129 at +6:15](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=375) Essential Conditioning Shampoo, Remi Hirano Jusco rapping
 
 [JOCX-TV 19890113 at +3:15](https://archive.org/details/1980_CM_5_1989_1_13_80s_Japanese_commercials_Part_5_Fuji_TV_January_1989?start=195) Claymation T-Rex, Historical Drama Series (“Kogarashi Monjiro” “Zenigata Heiji”, musical “Awakening from a Dream”), Chinese Ghost Story, Irreconcilable Differences, "Kiriko Kubo's Cynical Hysteria Hour", Peacock King, Siegfried and Roy,  "Friday Interesting Variety Show", "Spring Vacation Nature Experience Australia Farm" (Koala)
 
