@@ -130,7 +130,7 @@ Contents:
 
 [[Vortex#OH]] 2s 
 
-[Jaka Sembung / The Warrior (Prima) at 1:13:43](https://archive.org/details/ndasmuua/Barry+Prima-+JAKA+SEMBUNG+SANG+PENAKLUK+-+HD%E2%99%A1720p+FULL+FILM.mp4?start=4423) "trulyheisthegreatestsorcerori'veeverseen" 4:11
+[Jaka Sembung / The Warrior (Prima) at 1:13:43](https://archive.org/details/the-warrior_202211?start=4423) "trulyheisthegreatestsorcerori'veeverseen" 4:11
 
 [[Vortex#PROJECTOR]] 17s
 
