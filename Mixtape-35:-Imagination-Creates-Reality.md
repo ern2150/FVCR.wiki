@@ -167,7 +167,7 @@ Versions
 
 [Power Rangers Karate Club Level 1 at +0:37:55](https://youtu.be/pVtGP0yAKLA?feature=shared&t=2275) Green Ranger Katas 00:50
 
-[JORX-TV 19890129 at +6:15](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=375) Essential Conditioning Shampoo, Remi Hirano Jusco rapping
+[JORX-TV 19890129 at +6:15](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=375) Essential Conditioning Shampoo, Remi Hirano Jusco rapping 00:45
 
 [JOCX-TV 19890113 at +3:15](https://archive.org/details/1980_CM_5_1989_1_13_80s_Japanese_commercials_Part_5_Fuji_TV_January_1989?start=195) Claymation T-Rex, Historical Drama Series (“Kogarashi Monjiro” “Zenigata Heiji”, musical “Awakening from a Dream”), Chinese Ghost Story, Irreconcilable Differences, "Kiriko Kubo's Cynical Hysteria Hour", Peacock King, Siegfried and Roy,  "Friday Interesting Variety Show", "Spring Vacation Nature Experience Australia Farm" (Koala)
 
