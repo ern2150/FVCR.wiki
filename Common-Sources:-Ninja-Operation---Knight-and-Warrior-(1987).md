@@ -153,7 +153,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 
 Versions
 --------
-https://youtu.be/MmQ2830LTiI, https://youtu.be/R74n2ABIUOg, https://archive.org/details/godfreyhoninjacollectionpart5/Ninja+Silent+Assassin-1988-Godfrey+Ho.wmv 1:29:48 CC 360p, 0:00:29 "NiNjA: SILENT ASSASSIN", 0:58:48 "take your shirt off"
+[MmQ2830LTiI] deleted, https://youtu.be/R74n2ABIUOg, https://archive.org/details/godfreyhoninjacollectionpart5/Ninja+Silent+Assassin-1988-Godfrey+Ho.wmv 1:29:48 CC 360p, 0:00:29 "NiNjA: SILENT ASSASSIN", 0:58:48 "take your shirt off"
 
 https://youtu.be/JNgfixFG6zY 1:29:44 CC 360p, 0:00:25 "NiNjA: SILENT ASSASSIN", 0:58:44 "take your shirt off"
 
