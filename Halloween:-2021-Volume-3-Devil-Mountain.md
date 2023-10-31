@@ -31,7 +31,7 @@ Contents:
 
 [[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 00:23
 
-[Red Dwarf "Polymorph" at 00:53](https://archive.org/details/red-dwarf-s03-1989/Red+Dwarf+303+Polymorph.avi?start=53) 00:18
+[Red Dwarf "Polymorph" at 00:53](https://www.dailymotion.com/video/x8blb11?start=53) 00:18
 
 [[Common Sources: Madballs#Vortex Lawn Ornaments]] 00:36
 
