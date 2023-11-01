@@ -28,6 +28,6 @@ https://archive.org/details/invinciblespacestreaker / https://youtu.be/WkRNfQ0sj
 
 https://youtu.be/0JUwNgFMCyg?feature=shared 1:19:57 360p (no English, no subs)
 
-https://youtu.be/DKFmPz3zKTU?feature=shared 1:21:58 360p (no audio)
+https://youtu.be/DKFmPz3zKTU?feature=shared 1:21:58 360p (no audio) Chinese/English hardsubs
 
 https://vimeo.com/709428048 1:22:00 540p Chinese/English hardsubs
