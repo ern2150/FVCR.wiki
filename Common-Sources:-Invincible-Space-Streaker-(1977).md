@@ -30,4 +30,4 @@ https://youtu.be/0JUwNgFMCyg?feature=shared 1:19:57 360p (no English, no subs)
 
 https://youtu.be/DKFmPz3zKTU?feature=shared 1:21:58 360p (no audio) Chinese/English hardsubs
 
-https://vimeo.com/709428048 1:22:00 540p Chinese/English hardsubs
+[fb](https://www.facebook.com/ZhangZheSheng/videos/1977-特攝國片飛天遁地金剛人無敵飛金剛中文發音字幕/10154054490799531/?locale=zh_TW) / https://vimeo.com/709428048 1:22:00 540p Chinese/English hardsubs
