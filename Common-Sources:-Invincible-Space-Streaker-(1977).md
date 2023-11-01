@@ -21,3 +21,13 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Invincible Space Streaker 1977 at 1:04:15](https://youtu.be/WkRNfQ0sje4?t=3855)
+
+Versions
+--------
+https://archive.org/details/invinciblespacestreaker / https://youtu.be/WkRNfQ0sje4?feature=shared 1:08:51 480p (no English, no subs)
+
+https://youtu.be/0JUwNgFMCyg?feature=shared 1:19:57 360p (no English, no subs)
+
+https://youtu.be/DKFmPz3zKTU?feature=shared 1:21:58 360p (no audio)
+
+https://vimeo.com/709428048 1:22:00 540p Chinese/English hardsubs
