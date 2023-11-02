@@ -79,3 +79,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ninja Warriors (1985) at 85:09](https://youtu.be/FKni-Vx-Zfc?t=5109) 
+
+Versions
+--------
+https://youtu.be/FKni-Vx-Zfc 1:27:57 CC "480p", "Ninja Warriors" at 0:02:59 (trailer first), "The End" at 1:26:18 (trailers after)
+
+https://archive.org/details/americanninja_202311 1:23:44 720x576, "American Ninja" at 0:00:10, "The End" at 1:23:41
