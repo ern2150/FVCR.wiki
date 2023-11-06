@@ -24,3 +24,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Ninja Knight Brothers of Blood 1988 at 1:22:52](https://archive.org/details/godfreyhoninjacollectionpart7/Official+Exterminator+Kill+for+Love.mp4?start=4972)
+
+
+Versions
+--------
+https://archive.org/details/godfreyhoninjacollectionpart7/Official+Exterminator+Kill+for+Love.mp4 1:24:48 408x300
+
+https://tubitv.com/movies/560516/official-exterminator 1:29:50 "369p"
+
+https://archive.org/details/official-exterminator-560516 1:29:51 656x480
