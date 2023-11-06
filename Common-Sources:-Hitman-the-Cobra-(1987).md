@@ -24,6 +24,8 @@ Screenshot | Video Source | Music Source(s) | Notes
 |  | [Hitman the Cobra at 83:44](https://youtu.be/SNvkO6LKJT4?t=5024)
 
 
-Notes
+Versions
 -----
-Source with Greek subtitles in white on black transparent box has different timing than others
+https://archive.org/details/hitman.the.-cobra.-1987 1:29:43 720x576, 0:00:09 "Hitman the Cobra", 1:29:36 "The End" (white on black)
+
+https://youtu.be/SNvkO6LKJT4 1:24:19 "480p" white greek hardsubs on transparent black rectangle, 0:00:10 "Hitman the Cobra", 1:24:16 "The End" (white on red)
