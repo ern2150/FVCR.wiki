@@ -49,7 +49,7 @@ Contents*
 
 [[Common Sources: Wolfen Ninja (1982)#NO WONDER YOURE SO BRAVE]] 2:03
 
-[Bloodfight at 1:30:01](https://youtu.be/3FwbjYzgvQc?t=5401) 3:26
+[[Common Sources: Bloodfight (1989)#Yell]] 3:26
 
 [[Common Sources: Ninja Warriors (1985)#Peel out]] 2:24
 
