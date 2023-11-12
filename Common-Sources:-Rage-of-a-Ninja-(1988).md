@@ -55,17 +55,13 @@ Versions
 --------
 the different zoom/crop levels on these, wow
 
-[youtube NinjaFlix](https://youtu.be/kP2RhC5SHeA) 1:39:25
+[archive org anarchivism](https://archive.org/details/rage-of-ninja) / [archive org godfrey ho 6](https://archive.org/details/godfreyhoninjacollectionpart6/rage+of+the+ninja.avi) / [youtube NinjaFlix](https://youtu.be/kP2RhC5SHeA) 1:39:25, "Rage of a Ninja" 0:00:36, "The End" 1:27:11 (bizarre modern news after, then movie tries to repeat)
 
-[archive org godfrey ho 6](https://archive.org/details/godfreyhoninjacollectionpart6/rage+of+the+ninja.avi) 1:39:25 
-
-[archive org anarchivism](https://archive.org/details/rage-of-ninja) 1:39:24
+[tubi english](https://tubitv.com/movies/560517/rage-of-ninja) 1:21:58 (cropped), "Rage of a Ninja" 0:00:31, "The End" 1:21:56
 
 [tubi spanish](https://tubitv.com/movies/541376/rage-of-a-ninja-espa-ol) 1:27:53
 
-[tubi english](https://tubitv.com/movies/560517/rage-of-ninja) 1:21:58
-
-[youtube Ninja vs Samurai] "Furia de Ninja" (spanish) 1:15:58
+[youtube Ninja vs Samurai deleted] "Furia de Ninja" (spanish) 1:15:58
 
 
 
