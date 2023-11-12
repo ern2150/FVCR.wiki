@@ -12,15 +12,15 @@ Contents
 --------
 [[Mixtape 28: Forget about Luck#Opening]] thru EMOTION, 24 segments, 9:02 
 
-[Terrorvision at 6:55](https://youtu.be/HImF4wnL7jE?t=415) "guzzle my heinies..." 38s
+[[Common Sources: Terrorvision (1986)#Guzzle my Heinies]] 38s
 
 [[Common Sources: Space Sheriff Shaider (1984)#Vortex Open the Strange Realm]] 20s
 
-[Terrorvision at 7:34](https://youtu.be/HImF4wnL7jE?t=454) "jeez-us!" 40s
+[[Common Sources: Terrorvision (1986)#Jeezus]] 40s
 
 [[Mixtape 26: Cannot Stop to Feel#TWO YEARS LATER]] thru THEN, 4 segments, 1:28
 
-[Terrorvision at 15:28](https://youtu.be/HImF4wnL7jE?t=928) "dumbest movie i ever saw" 1:10
+[[Common Sources: Terrorvision (1986)#Dumbest movie]] 1:10
 
 [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 26s
 
