@@ -156,7 +156,7 @@ Contents
 
 [[Common-Sources:-Ninja-Kill-(1987)#vortex-ninja-anthem]] 00:48
 
-[Bloodfight (1989) at 1:31:41](https://youtu.be/-V0rakpJygs?t=5501) (+Mixtape 30) 02:03
+[[Common Sources: Bloodfight (1989)#Yell]] (+Mixtape 30) 02:03
 
 [[Vortex#BERL]] 00:45
 
