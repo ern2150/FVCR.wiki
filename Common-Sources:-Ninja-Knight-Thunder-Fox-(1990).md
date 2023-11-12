@@ -72,7 +72,7 @@ Ninja Knight Thunder Fox aka Ninja Empire title parade:
  NINJA KNIGHT 
 _THUNDER FOX_
 ```
-https://tubitv.com/movies/592885/ninja-knight-thunder-fox
+https://tubitv.com/movies/592885/ninja-knight-thunder-fox, title at 0:00:29, "The End" at 1:22:58
 
 ```
 Ninja 
