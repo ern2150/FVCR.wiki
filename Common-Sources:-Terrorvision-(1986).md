@@ -16,3 +16,10 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Terrorvision at 15:28](https://youtu.be/HImF4wnL7jE?t=928) "dumbest movie i ever saw"
+
+
+### Grandpa head
+#### Terrorvision 00:32:36
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Terrorvision at 32:36](https://youtu.be/HImF4wnL7jE?t=1956)
