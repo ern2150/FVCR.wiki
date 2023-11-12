@@ -62,7 +62,7 @@ Contents
 
 [[Vortex#ARPA]] 00:20
 
-[Bloodfight (1989) at 1:13:05](https://youtu.be/3FwbjYzgvQc?t=4385) 02:48
+[[Common Sources: Bloodfight (1989)#Up that hill]] 02:48
 
 [Kung Fu the Invisible Fist at 0:13:24](https://youtu.be/X868bPJ57Yw?t=804) 01:50
 
@@ -138,7 +138,7 @@ Contents
 
 [[Common-Sources:-Orochi-(1994)#vortex-chikara]] 00:34
 
-[Bloodfight at 1:18:27](https://youtu.be/3FwbjYzgvQc?t=4707) 00:00
+[[Common Sources: Bloodfight (1989)#Still that hill]] 01:00
 
 [[Common-Sources:-Ninja-Kill-(1987)#vortex-ninja-anthem]] 00:48
 
