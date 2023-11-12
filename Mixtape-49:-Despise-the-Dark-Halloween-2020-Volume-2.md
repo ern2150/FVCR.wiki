@@ -33,7 +33,7 @@ Contents*
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 00:12
 
-[Terrorvision at 32:36](https://youtu.be/HImF4wnL7jE?t=1956) 00:11
+[[Common Sources: Terrorvision (1986)#Grandpa head]] 00:11
 
 [[Vortex#ZODIAC]] 00:51
 
