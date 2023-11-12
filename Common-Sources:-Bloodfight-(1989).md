@@ -17,6 +17,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Bloodfight at 1:18:27](https://tubitv.com/movies/498647/bloodfight?t=4707)
 
+### Yell
+#### Bloodfight 01:30:01
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Bloodfight at 1:30:01](https://tubitv.com/movies/498647/bloodfight?t=5401)
+
 Versions
 --------
 https://tubitv.com/movies/498647/bloodfight 1:36:29
