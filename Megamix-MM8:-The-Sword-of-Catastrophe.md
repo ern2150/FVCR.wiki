@@ -126,7 +126,7 @@ Contents
 
 [[Common-Sources:-National#vortex-then]] 00:09
 
-[Terrorvision (1986) at 6:55](https://youtu.be/HImF4wnL7jE?t=415) (+Mixtape 29) 00:39
+[[Common Sources: Terrorvision (1986)#Guzzle my Heinies]] (+Mixtape 29) 00:39
 
 [[Common Sources: Space Sheriff Shaider (1984)#Vortex Open the Strange ]] (+Mixtape 29) 00:21
 
@@ -138,7 +138,7 @@ Contents
 
 [[Common Sources: Future Cops (1993)#Vortex BIPSON]] 00:07
 
-[Terrorvision at 15:28](https://youtu.be/HImF4wnL7jE?t=928) (+Mixtape 29) 01:09
+[[Common Sources: Terrorvision (1986)#Dumbest movie]] (+Mixtape 29) 01:09
 
 [[Common Sources: Space Sheriff Shaider (1984)#Vortex Video Beam]] 00:12
 
