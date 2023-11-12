@@ -84,7 +84,7 @@ Contents*
 
 [[Common Sources: National#Vortex THEN]] 9s
 
-[Bloodfight at 10:34](https://youtu.be/3FwbjYzgvQc?t=604) 1:52
+[[Common Sources: Bloodfight (1989)#Old footage]] 1:52
 
 [[Common Sources: Ninja Terminator (1985)#Vortex Lets Find Out]] 26s
 
