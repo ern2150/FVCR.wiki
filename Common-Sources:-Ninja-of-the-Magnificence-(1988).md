@@ -54,9 +54,9 @@ Edit points
 | 0:17:41=0:18:03 | 0:13:31=0:13:52 | -0:15:59+0:17:23 | Kirby, Shaolin have 21s "Lee" defeats a white "ninja" while "squeak" cheers, missing from Arahan.  Arahan has 84s of "Lee"/"squeak" quality raft time missing from other sources.
 | -0:20:33 | -0:16:39 | +0:20:02-0:22:30 | Arahan has 148s of unique "Claire" dialog.
 | -0:21:07 | -0:17:15 | +0:23:13-0:23:30 | Arahan has 27s of "Claire" discovering "squeak".
-| 0:21:56 | -0:18:11 | +0:24:20-0:24:35 | Kirby has Ross hear white ninja report. Arahan has "Claire" sneaking around before "Lee" gets to the roof. 
+| 0:21:56 | -0:18:11 | +0:24:20-0:24:35 | Kirby has Ross hear white ninja report. Arahan has 15s of "Claire" sneaking around before "Lee" gets to the roof. 
 | 0:30:40 | -0:26:57 | -0:33:38 | Kirby has Ferris kill white ninja.
-| 0:32:08 | | | (movies touch)
+| 0:32:08 | -0:27:15 | +0:33:55-0:35:18 | Kirby has Ferris talk with "Lee". Arahan has 83s of "Claire" sneaking around before "Lee" and "squeak" emerge from cave.
 | 0:44:15
 | 0:57:50 | | | (movies touch)
 | 0:59:12
