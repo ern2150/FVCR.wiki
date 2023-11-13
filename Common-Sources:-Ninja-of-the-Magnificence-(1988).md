@@ -41,4 +41,4 @@ https://youtu.be/ZiF9ZWU6P1k?feature=shared 1:26:24 480p, 0:00:34 "Ninja of the 
 
 https://tubitv.com/movies/100005210/shaolin-terminator 1:18:47 (eliminates Pierre Kirby scenes, much better framing and quality)
 
-https://youtu.be/G9QirNQ88oc 1:26:50 (original movie "Arahan")
+https://youtu.be/G9QirNQ88oc 1:26:50 (original movie "Arahan"), 0:00:55 start point for Elton Chong movie in other edits, 1:26:34 end point in other edits
