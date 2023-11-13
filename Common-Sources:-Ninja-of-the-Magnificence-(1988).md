@@ -55,7 +55,7 @@ Edit points
 | -0:20:33 | -0:16:39 | +0:20:02-0:22:30 | Arahan has 148s of unique "Claire" dialog.
 | -0:21:07 | -0:17:15 | +0:23:13-0:23:30 | Arahan has 27s of "Claire" discovering "squeak".
 | 0:21:56 | -0:18:11 | +0:24:20-0:24:35 | Kirby has Ross hear white ninja report. Arahan has "Claire" sneaking around before "Lee" gets to the roof. 
-| 0:30:40 
+| 0:30:40 | -0:26:57 | -0:33:38 | Kirby has Ferris kill white ninja.
 | 0:32:08 | | | (movies touch)
 | 0:44:15
 | 0:57:50 | | | (movies touch)
