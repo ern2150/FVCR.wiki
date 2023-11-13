@@ -57,7 +57,7 @@ Edit points
 | 0:21:56 | -0:18:11 | +0:24:20-0:24:35 | Kirby has Ross hear white ninja report. Arahan has 15s of "Claire" sneaking around before "Lee" gets to the roof. 
 | 0:30:40 | -0:26:57 | -0:33:38 | Kirby has Ferris kill white ninja.
 | 0:32:08 | -0:27:15 | +0:33:55-0:35:18 | Kirby has Ferris talk with "Lee". Arahan has 83s of "Claire" sneaking around before "Lee" and "squeak" emerge from cave.
-| 0:44:15
+| 0:44:15 | +0:39:41-0:39:45 | +0:48:47-0:49:30 | Kirby has Ferris confront Ross. Shaolin has 4s mountain establishing shot post-waterfall.  Arahan has unique 43s "Claire" sneaks past guards scene.
 | 0:57:50 | | | (movies touch)
 | 0:59:12
 | 1:13:34
