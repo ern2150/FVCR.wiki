@@ -39,3 +39,6 @@ https://youtu.be/8rihVrtF_DI?feature=shared 1:26:29 CC 720p, 0:00:39 "Ninja of t
 
 https://youtu.be/ZiF9ZWU6P1k?feature=shared 1:26:24 480p, 0:00:34 "Ninja of the Magnificence"
 
+https://tubitv.com/movies/100005210/shaolin-terminator 1:18:47 (eliminates Pierre Kirby scenes, much better framing and quality)
+
+https://youtu.be/G9QirNQ88oc 1:26:50 (original movie "Arahan")
