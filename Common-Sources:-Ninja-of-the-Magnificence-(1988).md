@@ -49,8 +49,8 @@ Edit points
 |--|--|--|--|
 | 0:00:25 | 0:00:17-0:00:41 | 0:00:24-0:00:55 | Kirby credits use part of original
 | 0:08:29 | -0:06:39 | -0:06:34 
-| 0:12:55 | +0:10:17-0:10:24 | | Shaolin adds 7 seconds missing from Kirby
-| 0:14:16
+| 0:12:55 | +0:10:17-0:10:24 | +0:10:06-0:13:23 | Kirby has "Ross" talk to "Old Fox", jumps to monk "Lee" walking through flowers. Shaolin has 7 seconds of establishing shot of a hat-wearing character, Arahan has 3+ minutes of backstory for monk "Lee" missing from other sources
+| 0:14:16 | 
 | 0:21:56
 | 0:30:40
 | 0:32:08 | | | (movies touch)
