@@ -47,9 +47,9 @@ Edit points
 -----------
 | Kirby | Shaolin | Arahan | notes |
 |--|--|--|--|
-| 0:00:25 | | | Kirby credits use part of original
-| 0:08:29
-| 0:12:55
+| 0:00:25 | 0:00:17-0:00:41 | 0:00:24-0:00:55 | Kirby credits use part of original
+| 0:08:29 | -0:06:39 | -0:06:34 
+| 0:12:55 | +0:10:17-0:10:24 | | Shaolin adds 7 seconds missing from Kirby
 | 0:14:16
 | 0:21:56
 | 0:30:40
