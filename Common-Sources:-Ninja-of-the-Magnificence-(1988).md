@@ -53,6 +53,7 @@ Edit points
 | 0:14:16 | +0:11:13-0:11:16 | -0:13:43+0:13:47-0:13:50 | Shaolin has 3s establishing "forest mist" shot (maybe stolen/repeated from later in the movie).  Arahan is missing tree-knife throw (maybe just that copy), but has 3s of "squeak" kid proudly carrying a rabbit missing from other sources.
 | 0:17:41=0:18:03 | 0:13:31=0:13:52 | -0:15:59+0:17:23 | Kirby, Shaolin have 21s "Lee" defeats a white "ninja" while "squeak" cheers, missing from Arahan.  Arahan has 84s of "Lee"/"squeak" quality raft time missing from other sources.
 | -0:20:33 | -0:16:39 | +0:20:02-0:22:30 | Arahan has 148s of unique "Claire" dialog.
+| -0:21:07 | -0:17:15 | +0:23:13-0:23:30 | Arahan has 27s of "Claire" discovering "squeak".
 | 0:21:56 | -0:18:11 | +0:24:20-0:24:35 | Arahan has "Claire" sneaking around before "Lee" gets to the roof. 
 | 0:30:40
 | 0:32:08 | | | (movies touch)
