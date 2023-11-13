@@ -55,6 +55,7 @@ Edit points
 | -0:20:33 | -0:16:39 | +0:20:02-0:22:30 | Arahan has 148s of unique "Claire" dialog.
 | -0:21:07 | -0:17:15 | +0:23:13-0:23:30 | Arahan has 27s of "Claire" discovering "squeak".
 | 0:21:56 | -0:18:11 | +0:24:20-0:24:35 | Kirby has Ross hear white ninja report. Arahan has 15s of "Claire" sneaking around before "Lee" gets to the roof. 
+| -0:23:14 | -0:18:52 | +0:25:15-0:25:51 | Arahan has unique 36s "Lee" sneaking into "garbage boss"' chicken coop scene.
 | 0:30:40 | -0:26:57 | -0:33:38 | Kirby has Ferris kill white ninja.
 | 0:32:08 | -0:27:15 | +0:33:55-0:35:18 | Kirby has unique Ferris talk with "Lee" (footage probably repeated from later in original). Arahan has 83s of "Claire" sneaking around before "Lee" and "squeak" emerge from cave.
 | 0:44:15 | +0:39:41-0:39:45 | +0:48:47-0:49:30 | Kirby has Ferris confront Ross. Shaolin has 4s mountain establishing shot post-waterfall.  Arahan has unique 43s "Claire" sneaks past guards scene.
