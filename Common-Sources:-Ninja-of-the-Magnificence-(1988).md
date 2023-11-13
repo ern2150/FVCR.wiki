@@ -33,7 +33,7 @@
 
 Versions
 --------
-https://www.dailymotion.com/video/x8la5yc / https://archive.org/details/ninja.-of.-the.-magnificence.-vhs-rip.-xvid 1:27:18, 0:00:41 "Ninja of the Magnificence", 0:03:02 Elton Chong movie starts, 1:26:30 "The End"
+https://www.dailymotion.com/video/x8la5yc / https://archive.org/details/ninja.-of.-the.-magnificence.-vhs-rip.-xvid 1:27:18, 0:00:41 "Ninja of the Magnificence", 0:03:02 Elton Chong movie starts, 1:24:00 Elton Chong movie ends, 1:26:30 "The End"
 
 https://youtu.be/8rihVrtF_DI?feature=shared 1:26:29 CC 720p, 0:00:39 "Ninja of the Magnificence", 0:03:00 Elton Chong movie starts, 1:23:58 Elton Chong movie ends
 
