@@ -61,5 +61,6 @@ Edit points
 | 0:44:15 | +0:39:41-0:39:45 | +0:48:47-0:49:30 | Kirby has Ferris confront Ross. Shaolin has 4s mountain establishing shot post-waterfall.  Arahan has unique 43s "Claire" sneaks past guards scene.
 | 0:57:50 | 0:52:02~=0:52:38 | --1:01:12 | Kirby has Ross talk to "balding boss", Shaolin has "leopard print boss" instead of Ross.  Arahan is missing the snake-biting section from before this, and appears to be missing the conversation with "balding boss" altogether (at least this copy).
 | 0:59:12 | -0:53:37 | +1:02:08-1:02:15 | Kirby has Ferris kill black ninja. Arahan has unique 7s of "squeak" morning the loss of Claire.
+| 1:08:51=1:09:51 | 1:02:44=1:03:44 | -1:10:57+1:12:17 | Arahan is missing the "field suture" scene, but instead injects the "balding boss" scene, this time, with another monk character (who might be missing from the other versions).
 | 1:13:34 | -1:07:48 | +1:16:20-1:16:54 | Kirby has Ross yell at black ninja. Arahan has unique 34s of "squeak" waking up.
 | 1:23:58 | 1:18:30- | 1:26:35- | Kirby added ending. (Shaolin and Arahan have credits of their own and end here.)
