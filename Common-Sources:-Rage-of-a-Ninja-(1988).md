@@ -68,3 +68,10 @@ the different zoom/crop levels on these, wow
 Subtitles
 ---------
 White, Dutch, bottom, left justified
+
+Edit points
+-----------
+| Dutch subs | cropped | spanish | notes 
+|--|--|--|--|
+| 0:12:50+0:15:53 | 0:13:14-0:14:21 | 0:13:20+0:15:32 | Dutch subs version is faster speed than cropped, cropped edits around nudity, spanish has additional edit
+
