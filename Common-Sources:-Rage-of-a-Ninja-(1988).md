@@ -73,5 +73,5 @@ Edit points
 -----------
 | Dutch subs | cropped | spanish | notes 
 |--|--|--|--|
-| 0:12:50+0:15:53 | 0:13:14-0:14:21 | 0:13:20+0:15:32 | Dutch subs version is faster speed than cropped, cropped edits around nudity, spanish has additional edit
-
+| 0:12:50+0:15:53 | 0:13:14-0:14:21 | 0:13:20+-0:15:32 | Dutch subs version is faster speed than cropped, cropped edits around nudity, spanish has smaller edit
+| 0:35:06+0:36:23 | -0:34:18 | 0:35:29+-0:36:11 | cropped edits around nudity, spanish has smaller edit
