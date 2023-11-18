@@ -26,10 +26,10 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Voltes V Ep 2 00:03:08
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Voltes V Ep 2 at 3:08](https://archive.org/download/ChdenjiMachineVoltesVEpisode01InvasionFromOuterSpace06041977_201808/Ch%C5%8Ddenji%20Machine%20Voltes%20V%20-%20Episode%2002%20-%20The%20Fate%20of%20Planet%20Earth%20%2806-11-1977%29.mp4?start=188)
+|  | [Voltes V Ep 2 at 3:08](https://archive.org/details/choudenji-machine-voltes-v_20230523/Choudenji_Machine_Voltes_V_02.mp4?start=188)
 
 ### Rage
 #### Voltes V Ep 2 00:19:33
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  | [Voltes V Ep 2 at 19:33](https://archive.org/download/ChdenjiMachineVoltesVEpisode01InvasionFromOuterSpace06041977_201808/Ch%C5%8Ddenji%20Machine%20Voltes%20V%20-%20Episode%2002%20-%20The%20Fate%20of%20Planet%20Earth%20%2806-11-1977%29.mp4?start=1170)
+|  | [Voltes V Ep 2 at 19:33](https://archive.org/details/choudenji-machine-voltes-v_20230523/Choudenji_Machine_Voltes_V_02.mp4?start=1170)
