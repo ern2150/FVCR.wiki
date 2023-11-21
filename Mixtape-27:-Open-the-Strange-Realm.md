@@ -68,7 +68,7 @@ Contents*
 
 [[Common Sources: Space Sheriff Shaider (1984)#Stop Stoning Dog]] (+40s) 13s 
 
-[War of the Robots at 11:29](https://youtu.be/CSYJlSVFIxI?t=689) (+50s) 45s 
+[War of the Robots at 11:29](https://youtu.be/4gY4WSEfWAs?t=689) (+50s) 45s 
 
 [[Common Sources: Space Sheriff Shaider (1984)#Peto Peto]] 2:04 
 
@@ -80,7 +80,7 @@ Contents*
 
 [[Common Sources: Orochi (1994)#Castle collapse]] (+skips this) 4:39 
 
-[War of the Robots at 1:38:00](https://youtu.be/CSYJlSVFIxI?t=5880) "When I think of all that's happened..." (+39s) 2:06 
+[War of the Robots at 1:38:00](https://youtu.be/4gY4WSEfWAs?t=5880) "When I think of all that's happened..." (+39s) 2:06 
 
 [[Common Sources: Space Sheriff Shaider (1984)#DOOT]] DOOT continues (+2:50) 41s 
 
