@@ -102,7 +102,7 @@ Hawkeye (continues from previous source) (+Mixtape 32) 1:01
 
 [[Vortex#atlas]] 18s
 
-[War of the Robots at 11:29](https://youtu.be/CSYJlSVFIxI?t=689) (+Mixtape 27) 45s 
+[War of the Robots at 11:29](https://youtu.be/4gY4WSEfWAs?t=689) (+Mixtape 27) 45s 
 
 [[Common Sources: Space Sheriff Shaider (1984)#Peto Peto]] (+Mixtape 27) 2:04 
 
@@ -144,7 +144,7 @@ Nigel Mansell racing ad (can't find complete source?) [(screenshots)](https://ww
 
 [All Japan Women’s 19941031 at 1:24:01](https://youtu.be/6pH03IT-c3c?t=5041) Samba! (+Mixtape 36) 1:26
 
-[War of the Robots at 1:38:00](https://youtu.be/CSYJlSVFIxI?t=5880) "When I think of all that's happened..." (+Mixtape 27) 0:30 
+[War of the Robots at 1:38:00](https://youtu.be/4gY4WSEfWAs?t=5880) "When I think of all that's happened..." (+Mixtape 27) 0:30 
 
 [[Common Sources: Orochi (1994)#Out of this world]] (+Mixtape 27) 0:47
 
