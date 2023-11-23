@@ -77,7 +77,7 @@ Contents
 
 [[Vortex#CHAIYO]] 00:31
 
-[Jaka Sembung / The Warrior (Prima) at 1:13:43](https://archive.org/details/the-warrior_202211?start=4423) +(Mixtape 06) 04:11
+[Jaka Sembung / The Warrior (Prima) at 1:16:50](https://archive.org/details/the-warrior_202211?start=4610) +(Mixtape 06) 04:11
 
 [[Vortex#CHAMP]] 00:29
 
