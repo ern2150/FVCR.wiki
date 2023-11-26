@@ -42,7 +42,10 @@ Versions
 
 https://archive.org/details/vampire-raiders-vs-ninja-queen 1:30:04 (garbage quality), 0:00:17 THE VAMPIRE RAIDERS
 
-Mixed Up
+Mixed Up  
 https://youtu.be/YhR3wbyCCgM 1:24:39 (chinese) 720p, 0:00:00-0:02:10 cartoon title sequence, 1:22:46 bloopers
 
 https://youtu.be/ef9VwjnXXms 1:24:57 (chinese) 480p, 0:00:00-0:00:18 video logo, 0:00:18-0:02:28 cartoon title sequence, 1:23:05 bloopers
+
+Spanish  
+https://youtu.be/YhUtLhRdWRU (castillian)
