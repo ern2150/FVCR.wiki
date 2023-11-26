@@ -43,7 +43,7 @@ Contents:
 
 [Boy God at ~1:20:00](https://youtu.be/6dUiY85El98?t=4808) 20s
 
-[Minako Honda - Temptation](https://youtu.be/88-TzL5wMA4) 1:43
+[Minako Honda - Temptation](https://www.facebook.com/1Q80S/videos/temptation-誘惑-by-minako-honda-1985/2336635773044813/) 1:43
 
 [[Common Sources: Gosei Sentai Dairanger (1993)#Kou won't do homework]] 30s
 
