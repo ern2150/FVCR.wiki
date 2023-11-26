@@ -5,27 +5,27 @@ aka [Vampire Raiders](https://www.imdb.com/title/tt0202052/releaseinfo?ref_=tt_d
 #### Vampire Raiders Ninja Queen 00:24:08
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-Beach Jiangshi Attack | [Vampire Raiders v Ninja Queen at 24:08](https://youtu.be/ROj2xOiyUSY?t=1448)  
+Beach Jiangshi Attack | [Vampire Raiders v Ninja Queen at 24:08](https://archive.org/details/vampire-raiders-vs-ninja-queen?start=1448)  
 
 ### Columns
 ### Confidence
 #### Vampire Raiders Ninja Queen 00:28:40
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-Columns Fountain Meeting | [Vampire Raiders v Ninja Queen at 28:40](https://youtu.be/ROj2xOiyUSY?t=1720) |  | "I have confidence. I can destroy them all."
+Columns Fountain Meeting | [Vampire Raiders v Ninja Queen at 28:40](https://archive.org/details/vampire-raiders-vs-ninja-queen?start=1720) |  | "I have confidence. I can destroy them all."
 
 ### Conspiracy
 #### Vampire Raiders Ninja Queen 00:29:47
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-one ringy dingy | [Vampire Raiders v Ninja Queen at 29:47](https://youtu.be/ROj2xOiyUSY?t=1787) |  | "Mr. Ho!"
+one ringy dingy | [Vampire Raiders v Ninja Queen at 29:47](https://archive.org/details/vampire-raiders-vs-ninja-queen?start=1787) |  | "Mr. Ho!"
 
 
 ### Car go boom
 #### Vampire Raiders Ninja Queen 00:40:33
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-push car go boom, lady ninja intervenes | [Vampire Raiders v Ninja Queen at 40:33](https://youtu.be/ROj2xOiyUSY?t=2433) |  | "We'll see what happens"
+push car go boom, lady ninja intervenes | [Vampire Raiders v Ninja Queen at 40:33](https://archive.org/details/vampire-raiders-vs-ninja-queen?start=2433) |  | "We'll see what happens"
 
 
 ### Colorful Ninjas
@@ -34,11 +34,11 @@ push car go boom, lady ninja intervenes | [Vampire Raiders v Ninja Queen at 40:3
 #### Vampire Raiders Ninja Queen 00:50:50
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-Purple v Black & Yellow | [Vampire Raiders v Ninja Queen at 50:50](https://youtu.be/ROj2xOiyUSY?t=3050) 
+Purple v Black & Yellow | [Vampire Raiders v Ninja Queen at 50:50](https://archive.org/details/vampire-raiders-vs-ninja-queen?start=3050) 
 
 Versions
 --------
-https://youtu.be/ROj2xOiyUSY 1:26:15 CC 360p, 0:00:15 VAMPIRE RAIDERS NINJA QUEEN
+[ROj2xOiyUSY deleted] 1:26:15 CC 360p, 0:00:15 VAMPIRE RAIDERS NINJA QUEEN
 
 https://archive.org/details/vampire-raiders-vs-ninja-queen 1:30:04 (garbage quality), 0:00:17 THE VAMPIRE RAIDERS
 
