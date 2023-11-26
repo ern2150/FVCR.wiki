@@ -73,7 +73,7 @@ End Slate for FNN [screenshot](https://www.instagram.com/p/CYcDneTJ07J/) 4s
 
 [[Vortex#PROJECTOR]] 22s
 
-[Minako Honda - Marilyn](https://www.youtube.com/watch?v=We9HWo_zqnw) 2:56
+[Minako Honda - Marilyn](https://www.facebook.com/100064132235272/videos/本田美奈子-1986年のマリリンminako-honda-1986-nen-no-marilyn-1986-marilyn1986/) 2:56
 
 [[Common Sources: Thunder Score (1986)#flower basket]] 1:17
 
