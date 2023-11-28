@@ -43,3 +43,17 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Golden Queen's Commando at 1:20:20](https://archive.org/download/godfreyhoninjacollectionpart2/Golden%20Queens%20Commando.1983.Brigitte%20Lin.%5BWidescreen%5D%20EngDub.mp4?start=4820)
+
+
+Versions
+--------
+https://archive.org/details/godfreyhoninjacollectionpart2/Golden+Queens+Commando.1983.Brigitte+Lin.%5BWidescreen%5D+EngDub.avi 1:30:35 608x320
+
+https://www.youtube.com/watch?v=ZesTe3BOs8I 1:30:34 CC 240p
+
+https://tubitv.com/movies/611347/golden-queens-commando 1:31:04 "360p"
+
+https://archive.org/details/golden-queens-commando-1982 1:26:21 480p
+
+
+
