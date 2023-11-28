@@ -53,7 +53,7 @@ https://www.youtube.com/watch?v=ZesTe3BOs8I 1:30:34 CC 240p
 
 https://tubitv.com/movies/611347/golden-queens-commando 1:31:04 "360p"
 
-https://archive.org/details/golden-queens-commando-1982 1:26:21 480p
+https://archive.org/details/golden-queens-commando-1982 1:26:21 480p, "Jackie Chan's Crime Force"
 
 
 
