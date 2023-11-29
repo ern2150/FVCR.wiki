@@ -27,6 +27,8 @@ https://archive.org/details/the-last-dinosaur-tv-recording-vhs 2:04:23 (beginnin
 
 Edit points
 -----------
+
 | 106m | TV | notes |
 |--|--|--|
-| 0:00:25+0:03:00 | 0:00:17-0:00:41 | notes
+| 0:00:15+0:11:58 | -0:00:05 | TV edit missing opening
+| -0:21:24 | 0:09:28+0:12:27 | TV goes to commercial
