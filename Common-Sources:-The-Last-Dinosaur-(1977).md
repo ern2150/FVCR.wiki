@@ -24,3 +24,9 @@ https://archive.org/details/TheLastDinosaur_201701 1:46:21 4x3
 https://archive.org/details/the-last-dinosaur-1977 1:46:21 (correct aspect?)
 
 https://archive.org/details/the-last-dinosaur-tv-recording-vhs 2:04:23 (beginning cut off?)
+
+Edit points
+-----------
+| 106m | TV | notes |
+|--|--|--|
+| 0:00:25+0:03:00 | 0:00:17-0:00:41 | notes
