@@ -19,11 +19,13 @@ T-Rex v Triceratops | [Last Dinosaur at 49:09](https://archive.org/details/TheLa
 
 Versions
 --------
-https://archive.org/details/TheLastDinosaur_201701 1:46:21 4x3
+https://archive.org/details/TheLastDinosaur_201701 1:46:21 (incorrect aspect, retains fadeout end)
 
-https://archive.org/details/the-last-dinosaur-1977 1:46:21 (correct aspect?)
+https://archive.org/details/the-last-dinosaur-1977 1:46:12 (correct aspect, but cuts off at end)
 
-https://archive.org/details/the-last-dinosaur-tv-recording-vhs 2:04:23 (beginning cut off?)
+https://archive.org/details/the-last-dinosaur-1977. 1:46:21 (correct aspect, but artifacty, retains fadeout end)
+
+https://archive.org/details/the-last-dinosaur-tv-recording-vhs 2:04:23 (beginning cut off)
 
 Edit points
 -----------
@@ -38,3 +40,4 @@ Edit points
 | -1:01:45 | 0:58:52+1:01:10 | TV adds commercials
 | 1:18:47=1:18:59 | 1:18:19=1:18:31 | TV station bug
 | -1:23:02 | 1:22:19+1:25:08 | TV adds commercials
+| 1:46:11*- | 1:48:22+1:48:52 | TV sponsor slates, *1:46:21 version retains roar in quality at timecode
