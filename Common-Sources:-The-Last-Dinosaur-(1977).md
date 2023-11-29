@@ -31,4 +31,6 @@ Edit points
 | 106m | TV | notes |
 |--|--|--|
 | 0:00:15+0:11:58 | -0:00:05 | TV edit missing opening
+| 0:15:30=0:15:40 | 0:03:38=0:03:48 | TV station bug lol
 | -0:21:24 | 0:09:28+0:12:27 | TV goes to commercial
+| -0:32:12 | 0:23:17+0:12:27 | TV goes to commercial
