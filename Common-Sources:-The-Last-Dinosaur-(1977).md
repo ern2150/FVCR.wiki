@@ -15,3 +15,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 T-Rex v Triceratops | [Last Dinosaur at 49:09](https://archive.org/details/TheLastDinosaur_201701?start=2949)
+
+
+Versions
+--------
+https://archive.org/details/TheLastDinosaur_201701 1:46:21 4x3
+
+https://archive.org/details/the-last-dinosaur-1977 1:46:21 (correct aspect?)
+
+https://archive.org/details/the-last-dinosaur-tv-recording-vhs 2:04:23 (beginning cut off?)
