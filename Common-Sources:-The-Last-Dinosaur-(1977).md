@@ -32,5 +32,7 @@ Edit points
 |--|--|--|
 | 0:00:15+0:11:58 | -0:00:05 | TV edit missing opening
 | 0:15:30=0:15:40 | 0:03:38=0:03:48 | TV station bug lol
-| -0:21:24 | 0:09:28+0:12:27 | TV goes to commercial
-| -0:32:12+0:32:20 | 0:23:17+0:26:16 | TV goes to commercial, loses some Caveman cross-fade
+| -0:21:24 | 0:09:28+0:12:27 | TV adds commercials
+| 0:32:12+-0:32:20 | 0:23:17-+0:26:16 | TV adds commercials, removes Caveman cross-fade
+| 0:46:15+-0:46:21 | 0:40:10-+0:43:30 | TV adds commercials, removes stomp noise
+| -1:01:45 | 0:58:52-+1:01:10 | TV adds commercials
