@@ -52,6 +52,7 @@ Versions
 --------
 https://archive.org/details/godfreyhoninjacollectionpart2/Ninja+Champion+DVD-Rip+English+ripped+by+OnkelMP.avi 1:27:06
 
+https://archive.org/details/NinjaChampion1985 (DVD ISO has English, Italian softsubs) 1:27:09
 
 https://youtu.be/4LCzVZg13sk 1:27:04 CC 360p
 
