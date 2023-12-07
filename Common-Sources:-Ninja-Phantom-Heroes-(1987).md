@@ -54,7 +54,7 @@ https://youtu.be/fT9seChshp8 1:18:48
 
 https://www.dailymotion.com/video/x21hrjq 1:18:21
 
-https://youtu.be/FSHSu-GLcE0 1:18:06 cc
+[FSHSu-GLcE0 deleted] 1:18:06 cc
 
 https://youtu.be/x0OrOf_zydk 1:18:06 cc
 
