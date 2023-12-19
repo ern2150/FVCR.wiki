@@ -52,7 +52,7 @@ Contents*
 
 [Roller Blade (1986) at 0:08:16](https://archive.org/details/rollerblade?start=496) 01:48
 
-[Music World logo](https://youtu.be/mHGbM-Qo1-c) 00:11
+[Music World logo](https://archive.org/details/MonsterTrucksInAction?start=17) (from "Monster Trucks in Action") 00:11
 
 [Against All at 0:11:06] 03:27
 
