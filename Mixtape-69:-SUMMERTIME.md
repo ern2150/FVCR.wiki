@@ -72,7 +72,7 @@ Beach Couple splash and workout [(screenshots)](https://www.instagram.com/p/CPML
 
 [[Vortex#CHAMP]] 00:28
 
-[Young Ones Summer Holiday at 33:13](https://youtu.be/fyickHKUYpY?t=1993) 55s
+[Young Ones Summer Holiday at 33:13](https://youtu.be/YeoW411cBVk?t=1993) 55s
 
 [[Common Sources: National#Yay motorcycles]] (+Mixtape 33) 21s
 
