@@ -39,7 +39,7 @@ Contents
 
 [[Vortex#Original]] 00:25
 
-[Young Bruce Lee (1980) at 0:01:35](https://youtu.be/yvgCGJ6vfkY?t=95) "Legend of Bruce Lee" title matching mixtape here: https://youtu.be/wxaF1O62SKY?t=97 00:50
+[Young Bruce Lee (1980) at 0:01:35](https://youtu.be/yvgCGJ6vfkY?t=95) 00:50
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 00:12
 
