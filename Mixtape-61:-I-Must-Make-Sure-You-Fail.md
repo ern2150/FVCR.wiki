@@ -38,7 +38,7 @@ Contents
 
 [[Vortex#ZODIAC]] 00:49
 
-[Kickfighter / Final Run (1989) at 0:01:32] 02:38
+[Kickfighter / Final Run (1989) at 0:01:32](https://archive.org/details/borntofight-5?start=92) 02:38
 
 [[Vortex#SAMWON]] 00:25
 
@@ -66,7 +66,7 @@ Contents
 
 [Guardian Angel feat. Yukari Oshima (1994, not the Cynthia Rothrock one) at 0:27:10] 02:27
 
-[Kickfighter at 29:13] 01:05
+[Kickfighter at 29:13](https://archive.org/details/borntofight-5?start=1753) 01:05
 
 [[Vortex#OH]] 00:02
 
@@ -86,7 +86,7 @@ Contents
 
 [[Vortex#CHAMP]] 00:29
 
-[Kickfighter at 0:35:58] 00:59
+[Kickfighter at 0:35:58](https://archive.org/details/borntofight-5?start=2158) 00:59
 
 [[Vortex#MY HERT]] 01:27
 
@@ -140,7 +140,7 @@ Contents
 
 [[Common-Sources:-Marshall-Sylver#vortex-scam-lord]] 00:13
 
-[Kickfighter at 1:23:15] 00:23
+[Kickfighter at 1:23:15](https://archive.org/details/borntofight-5?start=4995) 00:23
 
 [[Common-Sources:-Orochi-(1994)#vortex-chikara]] 00:34
 
