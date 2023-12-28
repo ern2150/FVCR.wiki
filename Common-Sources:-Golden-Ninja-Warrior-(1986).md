@@ -10,6 +10,12 @@
 |-------------|--------------|--------------|-------|
 [Chivalry ain’t dead](https://www.instagram.com/p/CMdBX92B1EE/) | [Golden Ninja Warrior at 31:11](https://archive.org/details/godfreyhoninjacollectionpart4/Golden.Ninja.Warrior.1986.DVDRIP.XViD%5Bdrguildo%5D-CG.avi?start=1871)
 
+### What do you want
+#### Golden Ninja Warrior 00:44:00
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Golden Ninja Warrior at 44:00](https://archive.org/details/godfreyhoninjacollectionpart4/Golden.Ninja.Warrior.1986.DVDRIP.XViD%5Bdrguildo%5D-CG.avi?start=2640)
+
 ### Storm the gate
 #### Golden Ninja Warrior 01:08:41
 | Screenshots | Video Source | Music Source | Notes |
