@@ -5,6 +5,14 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Midnight Warrior at 0:20:21](https://youtu.be/VvSgKPCN1Xo?feature=shared&t=1211)
 
+### School for Ants
+### Model Ceremony
+### Chopper Fireball
+#### Midnight Warrior 00:58:24
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Midnight Warrior at 0:58:24](https://youtu.be/VvSgKPCN1Xo?feature=shared&t=3504)
+
 ### Vortex Shit They're Gonna Love This
 ### Video Control Room
 ### Footage of Chopper Fireball
