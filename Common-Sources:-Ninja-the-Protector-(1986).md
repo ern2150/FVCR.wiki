@@ -111,6 +111,12 @@
 |-------------|--------------|--------------|-------|
 | | [Ninja The Protector at 69:07](https://youtu.be/EEhsUOTodYg?t=4147)
 
+### Gordon sleeps
+#### Ninja the Protector 01:13:10
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Ninja The Protector at 73:10](https://youtu.be/EEhsUOTodYg?feature=shared&t=4390)
+
 ### Dining Room Fight
 #### Ninja the Protector 01:15:57
 | Screenshots | Video Source | Music Source | Notes |
