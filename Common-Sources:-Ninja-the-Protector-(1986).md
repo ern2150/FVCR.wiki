@@ -16,7 +16,7 @@
 #### Ninja the Protector 00:05:03
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| | [Ninja the Protector at 1:55](https://youtu.be/EEhsUOTodYg?feature=shared&t=303) |
+| | [Ninja the Protector at 5:03](https://youtu.be/EEhsUOTodYg?feature=shared&t=303) |
 
 ### Same Deal Next Time
 #### Ninja the Protector 00:08:19
@@ -57,6 +57,12 @@
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 [only a ninja can arrest another](https://www.instagram.com/p/CMdOthQBFm2/) | [Ninja the Protector at 22:24](https://youtu.be/EEhsUOTodYg?t=1344)
+
+### a Little Company
+#### Ninja the Protector 00:25:05
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+|  | [Ninja the Protector at 25:05](https://youtu.be/EEhsUOTodYg?feature=shared&t=1505) |
 
 ### Blue Blocks
 #### Ninja the Protector 00:31:11
