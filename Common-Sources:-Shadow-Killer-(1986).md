@@ -24,6 +24,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | [Blessed Missile](https://www.instagram.com/p/CKKxXTkhjc3) | [Shadow Killer at 82:46](https://youtu.be/TFOW13U9Keo?t=4966) | | 
 
+### she WENT
+#### Shadow Killer 01:25:30
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Shadow Killer at 85:30](https://youtu.be/TFOW13U9Keo?feature=shared&t=5130)
+
 Versions
 --------
 https://youtu.be/7_GY20L0xTs 1:21:42 CC 480p Spanish hardsubs, "SHADOW KILLERS TIGER FORCE" overlaid on "Frauenlager der Ninja" at 0:00:16, "The End" disappears 1:21:42 
