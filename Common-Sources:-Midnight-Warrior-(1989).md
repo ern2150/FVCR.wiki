@@ -5,6 +5,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Midnight Warrior at 0:20:21](https://youtu.be/VvSgKPCN1Xo?feature=shared&t=1211)
 
+### Let's go
+#### Midnight Warrior 00:30:21
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+| | [Midnight Warrior at 0:30:21](https://youtu.be/VvSgKPCN1Xo?feature=shared&t=1821)
+
 ### School for Ants
 ### Model Ceremony
 ### Chopper Fireball
