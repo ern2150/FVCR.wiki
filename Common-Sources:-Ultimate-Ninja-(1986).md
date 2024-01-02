@@ -52,11 +52,17 @@ Screenshot | Video Source | Music Source(s) | Notes
 |  |  [Ultimate Ninja at 21:26](https://archive.org/details/ULTIMATENINJAPAL43?start=1286)
 
 
-### I want his head or yours instead
-#### Ultimate Ninja 00:44:14
+### Bamboo
+#### Ultimate Ninja 01:00:32
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-|  |  [Ultimate Ninja at 44:14](https://archive.org/details/ULTIMATENINJAPAL43?start=2654)
+|  |  [Ultimate Ninja at 1:00:32](https://archive.org/details/ULTIMATENINJAPAL43?start=3632)
+
+### Stu flips
+#### Ultimate Ninja 00:49:23
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  |  [Ultimate Ninja at 49:23](https://archive.org/details/ULTIMATENINJAPAL43?start=2963)
 
 ### Stu flips
 #### Ultimate Ninja 00:49:23
