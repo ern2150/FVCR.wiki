@@ -13,6 +13,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 [Exploding boats](https://www.instagram.com/p/CLFrfrUBBNU/) | [Ninja USA at 2:50](https://youtu.be/sbsIuwWd0O8?t=170) 
 
+### Ninja City
+#### Ninja USA 00:12:17
+Screenshot | Video Source | Music Source(s) | Notes
+-|-|-|- 
+|  | [Ninja USA at 12:17](https://youtu.be/sbsIuwWd0O8?feature=shared&t=737)
+
 ### Mustache Meeting
 #### Ninja USA 00:16:23
 Screenshot | Video Source | Music Source(s) | Notes
