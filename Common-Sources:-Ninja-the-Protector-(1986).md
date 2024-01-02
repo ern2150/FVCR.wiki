@@ -12,6 +12,12 @@
 |-------------|--------------|--------------|-------|
 | | [Ninja the Protector at 1:55](https://youtu.be/EEhsUOTodYg?t=115) |
 
+### Playboy
+#### Ninja the Protector 00:05:03
+| Screenshots | Video Source | Music Source | Notes |
+|-------------|--------------|--------------|-------|
+| | [Ninja the Protector at 1:55](https://youtu.be/EEhsUOTodYg?feature=shared&t=303) |
+
 ### Same Deal Next Time
 #### Ninja the Protector 00:08:19
 | Screenshots | Video Source | Music Source | Notes |
