@@ -51,7 +51,7 @@ Items common to multiple mixtapes.  Sometimes called the "intro vortex" even tho
 #### TIGA Video Logo 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [TIGA](https://www.instagram.com/p/CLWv1S8BRJ8/) | [TIGA video logo](https://youtu.be/DuXT51ZlX-Y) |
+| [TIGA](https://www.instagram.com/p/CLWv1S8BRJ8/) | [TIGA video logo](https://youtu.be/CeRsgIZVL9U) |
 
 ### AIP
 #### AIP Video Logo 00:00:00
