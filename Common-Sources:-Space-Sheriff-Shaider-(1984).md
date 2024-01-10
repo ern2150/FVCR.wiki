@@ -84,4 +84,4 @@ Screenshot | Video Source | Music Source(s) | Notes
 
 Versions
 -
-https://archive.org/details/METAL_HEROES_03_Uchuu_Keiji_Shaider
+[METAL_HEROES_03_Uchuu_Keiji_Shaider] deleted
