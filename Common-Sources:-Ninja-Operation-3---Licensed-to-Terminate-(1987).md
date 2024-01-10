@@ -52,8 +52,8 @@ believe me | [Ninja Operation 3: Licensed to Terminate at 1:07:16](https://archi
 
 Versions
 --------
-https://youtu.be/r4rQZZfsykA 1:30:37 CC 240p
+[r4rQZZfsykA] deleted 1:30:37 CC 240p
 
-[Sk2HW4cpKFU deleted] 1:27:13 CC 360p
+[Sk2HW4cpKFU] deleted 1:27:13 CC 360p
 
 https://archive.org/details/01-ninja-operation-3-widescreen-16.10 1:26:50 720x576
