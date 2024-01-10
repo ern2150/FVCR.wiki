@@ -76,8 +76,6 @@ Versions
 
 https://youtu.be/qJw7meWUEDU 1:26:42 480p letter and pillarboxed but sharp picture, "Ninja: American Warrior" at 0:00:22
 
-https://youtu.be/9a6B_WI-jbQ 1:30:23 360p CC full width but blurry picture, title at 0:00:19
-
 https://youtu.be/vvy2POPjsts 1:30:23 720p CC blurry slight pillarboxing and music replacement, title at 0:00:19
 
 https://archive.org/details/DEATHCODNINAMER/DEATHCOD_NINAMER.ISO 1:30:23 ??p CC?? blurry slight pillarbox, title at 0:00:20
