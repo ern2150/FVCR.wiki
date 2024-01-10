@@ -38,7 +38,7 @@ https://archive.org/details/ThePowerOfNinjitsu 1:30:15, "THE POWER OF NINJITSU" 
 
 https://archive.org/details/godfreyhoninjacollectionpart3/Power+of+Ninjitsu+English+ripped+by+OnkelMP.avi 1:30:15, "THE POWER OF NINJITSU" at 0:00:16 
 
-https://youtu.be/zX6eXGaY-Bc, https://youtu.be/DLZrdxGvbi8 1:30:15 240p cc, "THE POWER OF NINJITSU" at 0:00:16 
+[zX6eXGaY-Bc] deleted, https://youtu.be/DLZrdxGvbi8 1:30:15 240p cc, "THE POWER OF NINJITSU" at 0:00:16 
 
 https://tubitv.com/movies/542411/ninja-operation-5-godfather-the-master 1:30:08 (spanish) 369p, "NINJA OPERATION 5 GODFATHER THE MASTER" at 0:00:31 
 
