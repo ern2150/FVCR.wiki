@@ -50,7 +50,7 @@ https://youtu.be/EKMX6WEveSA 1:25:32 cc
 
 https://youtu.be/UhlpG4qi1L0 1:25:18 spanish audio/cc, english hardsubs
 
-https://youtu.be/fT9seChshp8 1:18:48
+[fT9seChshp8] deleted 1:18:48
 
 https://www.dailymotion.com/video/x21hrjq 1:18:21
 
