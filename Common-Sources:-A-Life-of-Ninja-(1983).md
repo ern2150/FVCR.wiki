@@ -52,4 +52,4 @@ Versions
 --------
 https://youtu.be/6vbFjb6xSmk 1:27:55 CC 360p, "a life of ninja" at 0:00:24, "the end" at 1:27:54
 
-https://youtu.be/9w2ZKUIHaE4 1:26:57 CC 480p letter and pillarboxed, "ninja masters of death" at 0:00:29, "ninja grand" at 0:01:01, credits at 1:25:40
+[9w2ZKUIHaE4] private-ized 1:26:57 CC 480p letter and pillarboxed, "ninja masters of death" at 0:00:29, "ninja grand" at 0:01:01, credits at 1:25:40
