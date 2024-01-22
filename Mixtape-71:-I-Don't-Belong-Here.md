@@ -49,13 +49,13 @@ Contents
 
 [Crackdown Mission at 1:02:00](https://archive.org/details/crackdownmission/01+American+Commando+5+-+Fury+In+Red+(1988)+NTSC.mkv?start=3720) 01:47
 
-[Death Ring (1983) at 0:12:02](https://youtu.be/ZNOAcp8IxGo?t=722) 01:19
+[Death Ring (1983) at 0:12:02](https://youtu.be/Fmq9eGojhqM?t=722) 01:19
 
 [[Common Sources: Crocodile Fury (1988)#Vortex Interrupting Croc]] 00:10
 
 [The Fighter the Winner 0:26:00](https://youtu.be/vn-nx3GIFRU?t=1560) 01:11
 
-[Death Ring at 0:29:32](https://youtu.be/ZNOAcp8IxGo?t=1772) 01:03
+[Death Ring at 0:29:32](https://youtu.be/Fmq9eGojhqM?t=1772) 01:03
 
 [Fight Back to School (1991) at 0:01:30](https://youtu.be/zN17NfnhYqk?t=90) 01:15
 
@@ -89,7 +89,7 @@ Contents
 
 [Tai Seng logo](https://youtu.be/_1JGUhrccrg) 00:22
 
-[Death Ring at 1:14:18](https://youtu.be/ZNOAcp8IxGo?t=4458) 01:46
+[Death Ring at 1:14:18](https://youtu.be/Fmq9eGojhqM?t=4458) 01:46
 
 [Rage of Wind at 0:03:56](https://youtu.be/ck1aL-wenQ4?t=236) 01:39
 
@@ -141,7 +141,7 @@ Contents
 
 [[Common Sources: Ultimate Ninja (1986)#Greatest Warrior in the World]] 00:38
 
-[Death Ring 1:23:47](https://youtu.be/ZNOAcp8IxGo?t=5027) 01:41
+[Death Ring 1:23:47](https://youtu.be/Fmq9eGojhqM?t=5027) 01:41
 
 [[Vortex#CHAMP]] 00:29
 
