@@ -96,7 +96,7 @@ Contents*
 
 [[Vortex#HANABI]] 02:41
 
-[Bandits, Prostitutes, and Silver (1977) at 1:18:06](https://youtu.be/UfgwA2cLK9A?t=4686) 03:48
+[Bandits, Prostitutes, and Silver (1977) at 1:18:06](https://www.dailymotion.com/video/x8pqpsy?t=4686) 03:48
 
 [[Vortex#A B Collection]] 00:44
 
