@@ -37,11 +37,11 @@ Contents*
 
 [[Vortex#ZODIAC]] 00:49
 
-[The Victim at 0:00:16](https://youtu.be/IJABUTca-NQ?t=16) 00:41
+[The Victim at 0:00:16](https://youtu.be/frptG22Gzds?t=16) 00:41
 
 [Cinema City Company Limited CCC logo](https://youtu.be/WiYztN6eAEM) 00:16
 
-[The Victim at 0:07:26](https://youtu.be/IJABUTca-NQ?t=446) 01:55
+[The Victim at 0:07:26](https://youtu.be/frptG22Gzds?t=446) 01:55
 
 [[Vortex#OLYMPIC]] 00:10
 
@@ -65,7 +65,7 @@ Contents*
 
 [[Vortex#OH]] 00:02
 
-[The Victim at 0:13:22](https://youtu.be/IJABUTca-NQ?t=802) 00:05
+[The Victim at 0:13:22](https://youtu.be/frptG22Gzds?t=802) 00:05
 
 [[Vortex#GPC]] 00:16
 
@@ -91,7 +91,7 @@ Contents*
 
 [[Vortex#MY HERT]] 01:27
 
-[The Victim at 1:23:17](https://youtu.be/IJABUTca-NQ?t=4997) 00:33
+[The Victim at 1:23:17](https://youtu.be/frptG22Gzds?t=4997) 00:33
 
 [[Common Sources: Golden Harvest#Small G Harvest]] 00:25
 
@@ -125,7 +125,7 @@ Contents*
 
 [Dragon Princess at 1:07:18](https://tubitv.com/movies/7954/dragon-princess?start=4038) 00:03
 
-[The Victim at 0:00:57](https://youtu.be/IJABUTca-NQ?t=57) 00:34
+[The Victim at 0:00:57](https://youtu.be/frptG22Gzds?t=57) 00:34
 
 [[Common-Sources:-Ninja-Terminator-(1985)#vortex-harry-look]] 01:03
 
@@ -163,7 +163,7 @@ Contents*
 
 [[Common-Sources:-Ninja-Strike-Force-(1988)#vortex-swoledon ]] 00:31
 
-[The Victim at 1:25:10](https://youtu.be/IJABUTca-NQ?t=5110) 00:39
+[The Victim at 1:25:10](https://youtu.be/frptG22Gzds?t=5110) 00:39
 
 [[Vortex#BERL]] 00:45
 
