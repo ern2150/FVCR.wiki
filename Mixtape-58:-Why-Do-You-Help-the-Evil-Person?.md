@@ -69,7 +69,7 @@ Contents*
 
 [[Common Sources: Ocean Shores#Vortex Ocean Wave]] 00:31
 
-[Bandits, Prostitutes and Silver (1977) aka Battle of Shaolin at 0:00:19](https://youtu.be/UfgwA2cLK9A?t=19) 01:44
+[Bandits, Prostitutes and Silver (1977) aka Battle of Shaolin at 0:00:19](https://www.dailymotion.com/video/x8pqpsy?t=19) 01:44
 
 [[Common Sources: Golden Harvest#Small G Harvest]] 00:25
 
