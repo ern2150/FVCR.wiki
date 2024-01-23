@@ -105,7 +105,7 @@ Contents
 
 [Art-Wise ep 9 at 0:01:27] 01:46
 
-[Superior Youngster (1973) at 1:19:40](https://youtu.be/CI0TJKv3JyY?feature=shared&t=4780) 00:56
+[Superior Youngster (1973) at 1:19:40](https://youtu.be/sVXwcErVSQg?t=4780) 00:56
 
 [[Vortex#Seaside]] 01:01
 
