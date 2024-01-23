@@ -43,7 +43,7 @@ Contents*
 
 [[Vortex#SAMWON]] 00:25
 
-[Ninja Swords of Death (1978) credits through...](https://youtu.be/qDyAXT3woI8?t=8) TITLE DROP 01:45
+[Ninja Swords of Death (1978) credits through...](https://www.dailymotion.com/video/x8p50lm?t=8) TITLE DROP 01:45
 
 [Top Mission (1987) at 0:10:24](https://youtu.be/KfwaOVFmvGk?t=625) 00:48
 
@@ -53,7 +53,7 @@ Contents*
 
 [[Vortex#OH]] 00:02
 
-[Ninja Swords of Death at 14:12](https://youtu.be/qDyAXT3woI8?t=852) 01:04
+[Ninja Swords of Death at 14:12](https://www.dailymotion.com/video/x8p50lm?t=852) 01:04
 
 [Master Arts Video MAV griffon logo](https://youtu.be/sOObU4GjllA) 00:23
 
@@ -75,7 +75,7 @@ Contents*
 
 [[Vortex#FUN]] 00:17
 
-[Ninja Swords of Death at 1:08:43](https://youtu.be/qDyAXT3woI8?t=4103) 01:11
+[Ninja Swords of Death at 1:08:43](https://www.dailymotion.com/video/x8p50lm?t=4103) 01:11
 
 [[Common Sources: Ocean Shores#Vortex GONG SHIN]] 00:04
 
@@ -91,7 +91,7 @@ Contents*
 
 [Weapons of Death (1981) at 1:21:51](https://youtu.be/NQQbEeS6NDI?t=4911) 01:33
 
-[Ninja Swords of Death at 1:25:33](https://youtu.be/qDyAXT3woI8?t=5133) "Man must behave good" 00:38
+[Ninja Swords of Death at 1:25:33](https://www.dailymotion.com/video/x8p50lm?t=5133) "Man must behave good" 00:38
 
 [[Vortex#ARPA]] 00:20
 
@@ -101,7 +101,7 @@ Contents*
 
 [[Common Sources: American Force 4 - Soldier Terminators (1988)#BigAH]] 02:16
 
-[Ninja Swords of Death at 0:16:30](https://youtu.be/qDyAXT3woI8?t=990) 02:15
+[Ninja Swords of Death at 0:16:30](https://www.dailymotion.com/video/x8p50lm?t=990) 02:15
 
 [VIDEO TREASURES logo](https://youtu.be/sXs08E5HXvI) 00:11
 
@@ -109,7 +109,7 @@ Contents*
 
 [[Vortex#22]] (^omits this) 00:13
 
-[Ninja Swords of Death at 1:02:32](https://youtu.be/qDyAXT3woI8?t=3752) 00:44
+[Ninja Swords of Death at 1:02:32](https://www.dailymotion.com/video/x8p50lm?t=3752) 00:44
 
 [[Vortex#Seaside]] 01:01
 
@@ -125,7 +125,7 @@ Contents*
 
 [[Vortex#CHAIYO]] 00:31
 
-[Ninja Swords of Death at 1:18:34](https://youtu.be/qDyAXT3woI8?t=4714) 03:21
+[Ninja Swords of Death at 1:18:34](https://www.dailymotion.com/video/x8p50lm?t=4714) 03:21
 
 [[Vortex#A B Collection]] 00:44
 
