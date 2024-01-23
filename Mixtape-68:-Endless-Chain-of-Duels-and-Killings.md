@@ -51,7 +51,7 @@ Contents
 
 [[Vortex#Goodtimes]] 00:11
 
-[Leg Fighters (1980) at 0:03:55](https://youtu.be/xGsQnhGGfRY?t=235) 02:49
+[Leg Fighters (1980) at 0:03:55](https://www.dailymotion.com/video/x8m9k9o?t=235) 02:49
 
 [[Vortex#SAMWON]] 00:25
 
@@ -81,7 +81,7 @@ Contents
 
 [[Vortex#MY HERT]] 01:27
 
-[Leg Fighters credits](https://youtu.be/xGsQnhGGfRY) 03:28
+[Leg Fighters credits](https://www.dailymotion.com/video/x8m9k9o) 03:28
 
 [Danger Has Two Faces at 0:42:00](https://archive.org/details/danger.-has.-two.-faces.-1984?start=2520) 02:30
 
@@ -133,7 +133,7 @@ Contents
 
 [[Common-Sources:-Marshall-Sylver#vortex-scam-lord]] 00:13
 
-[Leg Fighters at 1:30:08](https://youtu.be/xGsQnhGGfRY?t=5408) 01:13
+[Leg Fighters at 1:30:08](https://www.dailymotion.com/video/x8m9k9o?t=5408) 01:13
 
 [[Common-Sources:-Orochi-(1994)#vortex-chikara]] 00:34
 
