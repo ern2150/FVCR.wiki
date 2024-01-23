@@ -73,7 +73,7 @@ Contents*
 
 [[Vortex#FUN]] 00:17
 
-[Thunderfist at 0:37:18](https://youtu.be/5epGIKYQgLY?t=2238) 01:48
+[Thunderfist at 0:37:18](https://youtu.be/qM8vqAXY8aA?t=2238) 01:48
 
 [[Vortex#Goodtimes]] 00:11
 
@@ -83,7 +83,7 @@ Contents*
 
 [Dragon Princess at 45:43](https://tubitv.com/movies/7954/dragon-princess?start=2743) 01:44
 
-[Thunderfist at 0:08:07](https://youtu.be/5epGIKYQgLY?t=487) 00:04
+[Thunderfist at 0:08:07](https://youtu.be/qM8vqAXY8aA?t=487) 00:04
 
 [[Common Sources: Ocean Shores#Vortex GONG SHIN]] 00:04
 
@@ -111,7 +111,7 @@ Contents*
 
 [[Vortex#ARPA]] 00:20
 
-[Thunderfist at 1:10:21](https://youtu.be/5epGIKYQgLY?t=4221) 04:18
+[Thunderfist at 1:10:21](https://youtu.be/qM8vqAXY8aA?t=4221) 04:18
 
 [That's Action (1990) feat. Robert Culp at 0:16:45] "Betcha never saw a fight scene like _that_ before" [(screenshot)](https://www.instagram.com/p/Cj3jPvYpS74/) 00:03
 
