@@ -93,10 +93,10 @@ Easy:
 - [DOMOVIDEO warning and logo](https://youtu.be/xexqAX2ZSEc), medium? difficulty to look at the comments which identify the copyright music as [Isao Tomita - Allegro Marcato](https://youtu.be/ahpVVwF9QC8?t=15) as well as [Isao Tomita - Close Encounters at 0:45](https://youtu.be/JMhnLWthfDY?t=45)
 - scrubbed Super Platoon to appropriate moment after credits [Super Platoon at 11:02](https://youtu.be/qET370uwI3M?t=662)
 - recognized 3D model of VHS tape from Mixtape 17, scrubbed National demo to appropriate moment near end [National demonstration at 6:29](https://youtu.be/JWy5qHjSJQE?t=389)
-- Ninja USA is in the Codex and I recognized the costar (temporarily forgot “HEY...good lookin swords” guy is in this _and_ Protector) so scrubbed from beginning [Ninja in the USA at 16:23](https://youtu.be/sbsIuwWd0O8?t=983)
+- Ninja USA is in the Codex and I recognized the costar (temporarily forgot “HEY...good lookin swords” guy is in this _and_ Protector) so scrubbed from beginning [Ninja in the USA at 16:23]
 - Ninja the Protector is in the Codex and is fairly easy to recognize because it has "old" Richard Harrison.  The "fashion show" scene transitions to Gordon getting some money.  [Ninja the Protector at 10:31](https://youtu.be/EEhsUOTodYg?t=631)
 - I could classify this as "Medium" difficulty because it requires actually listening, ha, when the clip says "This wraps up _what's great for handycam camcorders 98_", and the first result is [Sony 1998 Handycam Camcoder demo tape at 8:55](https://youtu.be/JDy4p57nUGk?t=535).
-- Ninja USA ringside [Ninja in the USA at 55:50](https://youtu.be/sbsIuwWd0O8?t=3350)
+- Ninja USA ringside [Ninja in the USA at 55:50]
 - King Dark's Wreath Minion hates dogs in [Hanuman and the 5 Kamen Riders at 9:34](https://youtu.be/yOSSptr3MZo?t=574)
 - Three friends walk into a freeze frame in [The Fairy and the Devil at 87:32](https://youtu.be/6Ea7VAw5Cr0?t=5252)
 - Mom nearly burns down the house in [Haunted House Elf at 38:19](https://youtu.be/O0A-U404Gng?t=2299)
@@ -105,8 +105,8 @@ Easy:
 - Rogue’s gallery in [Hanuman and the 5 Kamen Riders at 45:34](https://youtu.be/yOSSptr3MZo?t=2734)
 - Boy digs up baby ginseng monstrosity in [Three Headed Monster at 2:08](https://youtu.be/Z9mhIyV3JQE?t=128)
 - Monks? hunt ginseng in [Three Headed Monster at 6:50](https://youtu.be/Z9mhIyV3JQE?t=410)
-- A bridge too far in [Ninja in the USA at 68:48](https://youtu.be/sbsIuwWd0O8?t=4127)
-- Assault on the compound roof in [Ninja in the USA at 77:17](https://youtu.be/sbsIuwWd0O8?t=4637)
+- A bridge too far in [Ninja in the USA at 68:48]
+- Assault on the compound roof in [Ninja in the USA at 77:17]
 
 Medium:  
 - Used tilde-A and keyword VHS: [VISÃO VIDEO apresenta](https://youtu.be/we3K4KtmQzw)  
