@@ -41,7 +41,7 @@ Contents*
 
 [international HOME VIDEO prasentiert logo and scene from The Intruder (1986) opener] 00:24
 
-[BEST FILM VIDEO logo from 18 Weapons of Kung Fu opener](https://youtu.be/gN8NzopmV2Q) 00:10
+[BEST FILM VIDEO logo](https://youtu.be/hi8L-9RZ9Yg) 00:10
 
 [continues from same source] 02:07
 
