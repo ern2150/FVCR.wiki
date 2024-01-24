@@ -49,7 +49,7 @@ Contents
 
 [Platoon the Warrior at 0:13:57](https://youtu.be/E6VLzZRWWlk?t=837) 00:53
 
-[Death Chase (1988) at 0:20:29](https://youtu.be/H-3rPeBooSE?t=1229) 02:30
+[Death Chase (1988) at 0:20:29](https://archive.org/details/video_archive_553-cd-207/Death+Chase+(1988)+VHSRip.mp4?start=1229) 02:30
 
 [Platoon the Warrior at 0:18:53](https://youtu.be/E6VLzZRWWlk?t=1133) 01:00
 
