@@ -46,7 +46,7 @@ https://tubitv.com/movies/542411/ninja-operation-5-godfather-the-master 1:30:08 
 
 https://youtu.be/EJfAcG_n0oI 1:29:54 480p, "THE POWER OF NINJITSU" at 0:00:14 
 
-https://youtu.be/jHSId-uAb70, https://youtu.be/-U-uMvqHwCc 1:29:54 480p cc, "THE POWER OF NINJITSU" at 0:00:14
+https://youtu.be/jHSId-uAb70, [-U-uMvqHwCc] deleted 1:29:54 480p cc, "THE POWER OF NINJITSU" at 0:00:14
 
 [Twyts8SPhQY deleted] 1:23:09 360p cc
 
