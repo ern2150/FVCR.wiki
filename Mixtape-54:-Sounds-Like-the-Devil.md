@@ -49,7 +49,7 @@ Contents*
 
 [[Vortex#Seaside]] 01:01
 
-[Bruce Lee in New Guinea at 0:00:04](https://youtu.be/SYZByP98zek?t=4) 02:03
+[Bruce Lee in New Guinea at 0:00:04](https://tubitv.com/movies/703613/bruce-lee-in-new-guinea?t=4) 02:03
 
 [[Vortex#SAMWON]] 00:25
 
@@ -99,7 +99,7 @@ Contents*
 
 [[Vortex#ATLAS]] 00:18
 
-[Bruce Lee in New Guinea at 0:33:40](https://youtu.be/SYZByP98zek?t=2020) 01:03
+[Bruce Lee in New Guinea at 0:33:40](https://tubitv.com/movies/703613/bruce-lee-in-new-guinea?t=2020) 01:03
 
 [[Vortex#A B Collection]] 00:44
 
