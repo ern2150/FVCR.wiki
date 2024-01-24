@@ -50,8 +50,12 @@ aka Deadly Life of a Ninja aka Ninja Grand Masters of Death (not to be confused 
 
 Versions
 --------
+[HKMDb](https://hkmdb.com/db/movies/view.mhtml?id=6462&display_set=eng)
+[IMDb](https://www.imdb.com/title/tt0199134/releaseinfo/?ref_=tt_dt_aka#akas)
+
 [6vbFjb6xSmk] deleted 1:27:55 CC 360p, "a life of ninja" at 0:00:24, "the end" at 1:27:54
 
 [9w2ZKUIHaE4] private-ized 1:26:57 CC 480p letter and pillarboxed, "ninja masters of death" at 0:00:29, "ninja grand" at 0:01:01, credits at 1:25:40
 
-https://youtu.be/XdDVtBEQGTY?feature=shared
+[XdDVtBEQGTY] deleted
+
