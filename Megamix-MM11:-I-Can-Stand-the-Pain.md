@@ -111,7 +111,7 @@ Contents
 
 [Space Thunder Kids at 45:45](https://youtu.be/nW7rsQbxujc?t=2745) feat. questionable gravity (+Mixtape 20) (starts very late) 32s
 
-[Cobra Thunderbolt at 80:20](https://youtu.be/Oc5ipVlJrfk?t=4820) "select ten volunteers... it's Michael Jam" (+Mixtape 20) 2:40
+[Cobra Thunderbolt at 80:20](https://archive.org/details/godfreyhoninjacollectionpart7/Cobra+Thunderbolt+1984+Thai+tech+tank+targets+terrorists.mp4?start=4820) "select ten volunteers... it's Michael Jam" (+Mixtape 20) 2:40
 
 [Iron Angels 3 at 77:59](https://archive.org/details/iron-angels-1989?start=4679) feat. TWO flying men (+Mixtape 20) 2:34
 
