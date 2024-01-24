@@ -47,7 +47,7 @@ Contents*
 
 [[Vortex#OLYMPIC]] 00:10
 
-[Green Dragon Inn (1977) at 0:01:48](https://youtu.be/fIqLXvGEtig?t=108) TITLE DROP 00:41
+[Green Dragon Inn (1977) at 0:01:48](https://youtu.be/QwWPtCJVUXc?t=108) TITLE DROP 00:41
 
 [[Vortex#CHAIYO]] 00:31
 
@@ -151,7 +151,7 @@ Contents*
 
 [[Common-Sources:-Ninja-Strike-Force-(1988)#vortex-swoledon ]] 00:31
 
-[Green Dragon Inn at 1:31:45](https://youtu.be/fIqLXvGEtig?t=5505) 01:39
+[Green Dragon Inn at 1:31:45](https://youtu.be/QwWPtCJVUXc?t=5505) 01:39
 
 [[Vortex#BERL]] 00:45
 
