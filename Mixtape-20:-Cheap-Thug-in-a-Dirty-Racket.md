@@ -63,7 +63,7 @@ Contents
 
 [Space Thunder Kids at 40:57](https://youtu.be/nW7rsQbxujc?t=2457) feat. questionable gravity 5:20
 
-[Cobra Thunderbolt at 80:20](https://youtu.be/Oc5ipVlJrfk?t=4820) "select ten volunteers... it's Michael Jam" 2:40
+[Cobra Thunderbolt at 80:20](https://archive.org/details/godfreyhoninjacollectionpart7/Cobra+Thunderbolt+1984+Thai+tech+tank+targets+terrorists.mp4?start=4820) "select ten volunteers... it's Michael Jam" 2:40
 
 [Iron Angels 3 at 77:59](https://archive.org/details/iron-angels-1989?start=4679) feat. TWO flying men 2:34
 
