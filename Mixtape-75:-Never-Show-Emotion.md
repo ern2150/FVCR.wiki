@@ -75,7 +75,7 @@ Contents
 
 [[Common Sources: Wake Up to Kill 3 (1990)#Marty]] 00:11
 
-[Death Chase at 1:23:17](https://youtu.be/H-3rPeBooSE?t=4997) 01:04
+[Death Chase at 1:23:17](https://archive.org/details/video_archive_553-cd-207/Death+Chase+(1988)+VHSRip.mp4?start=4997) 01:04
 
 [Hollywood Hot Tubs (1984) at 1:32:49](https://archive.org/details/yt-1s.com-hollywood-hot-tubs-1984-full-tvrip-2-k-60-fps?start=5569) 00:27
 
