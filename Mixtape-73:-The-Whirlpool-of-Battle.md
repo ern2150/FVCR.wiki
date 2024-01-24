@@ -109,7 +109,7 @@ Contents
 
 [Akai Sweet Pea on Spring Song 2 feat. Traffic Light Trio](https://youtu.be/8dVXGNHNBjQ?t=859) (+Mixtape 46) 01:37
 
-[Timeburst the Final Alliance (1989) at 1:28:41](https://youtu.be/JtM1M9v_oaw?t=5321) 01:16
+[Timeburst the Final Alliance (1989) at 1:28:41](https://youtu.be/noPTPg2sB-k?t=5321) 01:16
 
 [[Vortex#MY HERT]] 01:27
 
