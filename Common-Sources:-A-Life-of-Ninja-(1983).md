@@ -4,49 +4,49 @@ aka Deadly Life of a Ninja aka Ninja Grand Masters of Death (not to be confused 
 #### Life of Ninja 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| | [Life of Ninja](https://youtu.be/XdDVtBEQGTY)
+| | [Life of Ninja](https://www.dailymotion.com/video/x8mplbz)
 
 ### Face plates
 #### Life of Ninja 00:04:01
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| | [Life of Ninja at 4:01](https://youtu.be/XdDVtBEQGTY?t=241)
+| | [Life of Ninja at 4:01](https://www.dailymotion.com/video/x8mplbz?t=241)
 
 ### Ceremony
 #### Life of Ninja 00:05:32
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| | [Life of Ninja at 5:32](https://youtu.be/XdDVtBEQGTY?t=332)
+| | [Life of Ninja at 5:32](https://www.dailymotion.com/video/x8mplbz?t=332)
 
 ### Moving by stealth
 #### Life of Ninja 00:16:50
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| | [Life of Ninja at 16:50](https://youtu.be/XdDVtBEQGTY?t=1010)
+| | [Life of Ninja at 16:50](https://www.dailymotion.com/video/x8mplbz?t=1010)
 
 ### Far-fetched
 #### Life of Ninja 00:17:35
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| | [Life of Ninja at 16:50](https://youtu.be/XdDVtBEQGTY?t=1010)
+| | [Life of Ninja at 16:50](https://www.dailymotion.com/video/x8mplbz?t=1010)
 
 ### Makeout
 #### Life of Ninja 00:22:28
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
- Makeout Session | [Life of Ninja at 22:28](https://youtu.be/XdDVtBEQGTY?t=1348) | [James Last - Glow](https://www.youtube.com/watch?v=j0GWzP9iWp8) 
+ Makeout Session | [Life of Ninja at 22:28](https://www.dailymotion.com/video/x8mplbz?t=1348) | [James Last - Glow](https://www.youtube.com/watch?v=j0GWzP9iWp8) 
 
 ### Parking garage
 #### Life of Ninja 01:02:06
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| | [Life of Ninja at 1:02:06](https://youtu.be/XdDVtBEQGTY?t=3726)
+| | [Life of Ninja at 1:02:06](https://www.dailymotion.com/video/x8mplbz?t=3726)
 
 ### Big Boi bare room brawl
 #### Life of Ninja 01:07:52
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| | [Life of Ninja at 1:07:52](https://youtu.be/XdDVtBEQGTY?t=4072)
+| | [Life of Ninja at 1:07:52](https://www.dailymotion.com/video/x8mplbz?t=4072)
 
 Versions
 --------
@@ -59,3 +59,4 @@ Versions
 
 [XdDVtBEQGTY] deleted
 
+https://www.dailymotion.com/video/x8mplbz
