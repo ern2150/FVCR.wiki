@@ -45,7 +45,7 @@ Contents*
 
 [Fearless Dragons (1980) at 0:47:10](https://youtu.be/vb_qmOkGdiY?t=2830) 00:20
 
-[18 Weapons of Kung Fu opener](https://youtu.be/gN8NzopmV2Q) "BEST FILM VIDEO" 00:10
+[Best Film video logo](https://youtu.be/hi8L-9RZ9Yg) "BEST FILM VIDEO" 00:10
 
 [Demon Strike at 1:09:27](https://youtu.be/NXsOeoR_xzw?t=4167) 00:50
 
