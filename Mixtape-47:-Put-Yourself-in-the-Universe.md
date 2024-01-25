@@ -33,7 +33,7 @@ Contents
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 00:12
 
-[Miraculous Flower at 1:04:35](https://youtu.be/eSf-7WwtzfE?t=3885) 00:28
+[Miraculous Flower at 1:04:35](https://youtu.be/DLJuGcbNWXY?t=3885) 00:28
 
 [[Vortex#ZODIAC]] 00:51
 
@@ -53,7 +53,7 @@ Newspaper employment ad?? [(screenshots)](https://www.instagram.com/p/CgKXEoTOXf
 
 [Fujicolor Blimp / Omega Tribe - Super Chance](https://youtu.be/BtFEZllIwvY) 00:16
 
-[Miraculous Flower at 1:02:49](https://youtu.be/eSf-7WwtzfE?t=3769) 01:40
+[Miraculous Flower at 1:02:49](https://youtu.be/DLJuGcbNWXY?t=3769) 01:40
 
 [[Common-Sources:-Doberman-Cop-(1977)#vortex-toei]] 00:15
 
