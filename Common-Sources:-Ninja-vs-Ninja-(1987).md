@@ -17,7 +17,7 @@ Spoil the whole movie I guess | [Ninja vs Ninja at 5:58](https://www.dailymotion
 #### Ninja vs Ninja  00:59:20
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-Roof Knife Tape Fight ... Splat | [Ninja vs Ninja at 59:20](https://www.dailymotion.com/video/x8mf5qit=3560)
+Roof Knife Tape Fight ... Splat | [Ninja vs Ninja at 59:20](https://www.dailymotion.com/video/x8mf5qi?t=3560)
 
 ### Freeze frame
 #### Ninja vs Ninja  01:13:43
