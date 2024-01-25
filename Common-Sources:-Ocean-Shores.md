@@ -12,7 +12,7 @@ Ocean Shores Logo Ribbon, Spoken
 ### Ocean Shores Video Logo 00:00:16 
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Hi I'm Gong Shin](https://www.instagram.com/p/CKcb89GB4dU/) | [Ocean Shores video logo serpent at 0:16](https://youtu.be/ETMZBuCew0o?t=16) |
+| [Hi I'm Gong Shin](https://www.instagram.com/p/CKcb89GB4dU/) | [Ocean Shores video logo serpent at 0:16](https://youtu.be/aDGN9O9dBic?t=16) |
 
 Ocean Shores Logo Wave
 
@@ -20,4 +20,4 @@ Ocean Shores Logo Wave
 ### Ocean Shores Video Presentation 00:00:00
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
-| [Ocean Shores Wave](https://www.instagram.com/p/CKccGpLBsjg/) | [Ocean Shores video logo wave](https://youtu.be/2jueU05oleU) |
+| [Ocean Shores Wave](https://www.instagram.com/p/CKccGpLBsjg/) | [Ocean Shores video logo wave](https://youtu.be/aDGN9O9dBic) |
