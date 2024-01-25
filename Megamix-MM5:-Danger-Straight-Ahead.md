@@ -92,7 +92,7 @@ Contents
 
 [[Common Sources: Rivals of the Dragon (1980)#Pants pistol]] +(Mixtape 12) 01:57
 
-[Ninja Checkmate opener](https://youtu.be/qUxBLG2CTJI) +(Mixtape 12) 02:32
+[Ninja Checkmate opener](https://www.dailymotion.com/video/x8m9jli) +(Mixtape 12) 02:32
 
 [[Common Sources: Silver Dragon Ninja (1986)#THIS IS ONLY A PHYSICAL DEATH]] +(Mixtape 12) 02:42
 
