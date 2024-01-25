@@ -34,7 +34,7 @@ Contents*
 
 [[Vortex#Original]] 00:25
 
-[Devil Hunters (1989) at 0:17:52](https://youtu.be/9mGwLZuwVcQ?t=1072) 01:45
+[Devil Hunters (1989) at 0:17:52](https://archive.org/details/devil-hunters?start=1072) 01:45
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 00:12
 
@@ -46,7 +46,7 @@ Contents*
 
 [[Vortex#SAMWON]] 00:25
 
-[Devil Hunters at 1:20:23](https://youtu.be/9mGwLZuwVcQ?t=4823) 01:52
+[Devil Hunters at 1:20:23](https://archive.org/details/devil-hunters?start=4823) 01:52
 
 [Close Escape (1989) opening credits](https://youtu.be/yiaWt5Q_YgI?t=20) 01:14
 
@@ -64,7 +64,7 @@ Contents*
 
 [Haunted Cop Shop (1987) at 0:02:57] 02:13
 
-[Devil Hunters at 0:25:53](https://youtu.be/9mGwLZuwVcQ?t=1553) 01:15
+[Devil Hunters at 0:25:53](https://archive.org/details/devil-hunters?start=1553) 01:15
 
 [Devil Hunters skips til 0:43:56] 02:42
 
@@ -74,7 +74,7 @@ Contents*
 
 [[Vortex#FUN]] 00:17
 
-[Devil Hunters at 0:32:47](https://youtu.be/9mGwLZuwVcQ?t=1967) 02:49
+[Devil Hunters at 0:32:47](https://archive.org/details/devil-hunters?start=1967) 02:49
 
 [Deadly Kick at 0:45:22](https://youtu.be/Y6FQIHQAmKo?t=2722) 02:12
 
