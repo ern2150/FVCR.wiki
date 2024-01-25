@@ -119,7 +119,7 @@ Contents*
 
 [caloriemate astronauts ad](https://archive.org/details/CalorieMate_85) 30s
 
-[Bruce Lee the Invincible (1978) at 9:53](https://youtu.be/qnOiLYoHNkg?t=593) bald Grand Master copies fighting styles from desert animals 2:24
+[Bruce Lee the Invincible (1978) at 9:53](https://youtu.be/8IPwHfuYB88?t=593) bald Grand Master copies fighting styles from desert animals 2:24
 
 [[Common Sources: Ninja Avengers (1987)#A dead man will never be a problem]] 1:15
 
