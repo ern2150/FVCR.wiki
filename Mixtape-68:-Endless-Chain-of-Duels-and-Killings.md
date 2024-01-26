@@ -67,7 +67,7 @@ Contents
 
 [[Vortex#Seaside]] 01:01
 
-[Blade of Doom (1982) at 1:30:58](https://vimeo.com/467180225t=5458) 01:26
+[Blade of Doom (1982) at 1:30:58](https://vimeo.com/467180225?t=5458) 01:26
 
 [Danger Has Two Faces credits](https://archive.org/details/danger.-has.-two.-faces.-1984) 02:24
 
