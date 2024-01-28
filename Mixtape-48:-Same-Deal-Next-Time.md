@@ -40,7 +40,7 @@ Contents*
 
 [[Vortex#ZODIAC]] 00:51
 
-[Ninjas vs. Bruce Lee at 0:29:05](https://youtu.be/NdRkszUSCFs?t=1745) 02:26
+[Ninjas vs. Bruce Lee at 0:29:05](https://youtu.be/LoSjy0QUxTo?t=1745) 02:26
 
 [[Vortex#FUN]] 00:17
 
