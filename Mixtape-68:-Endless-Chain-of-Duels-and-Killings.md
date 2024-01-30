@@ -139,7 +139,7 @@ Contents
 
 [[Common-Sources:-Ninja-Kill-(1987)#vortex-ninja-anthem]] 00:48
 
-[New Mr Vampire (1986) at 1:24:48](https://youtu.be/rsYXJ_51A4A?t=5088) 00:49
+[New Mr Vampire (1986) at 1:24:48](https://youtu.be/wjH-Q0Mhmz8?t=5088) 00:49
 
 [[Vortex#BERL]] 00:45
 
