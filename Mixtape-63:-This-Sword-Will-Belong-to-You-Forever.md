@@ -71,7 +71,7 @@ Contents
 
 [[Vortex#Seaside]] 01:01
 
-[Great Land of Small (1986) at 0:46:12](https://youtu.be/y9uaPXNlg8Y?t=2772) 01:53
+[[Common-Sources:-Great-Land-of-Small-(1987)#i-hate-water]] 01:53
 
 [[Common Sources: Space Sheriff Shaider (1984)#Vortex Open the Strange Realm]] 00:16
 
