@@ -98,7 +98,7 @@ Contents
 
 [JVC how to make a video letter at 2:40](https://youtu.be/9iehYaYZwAM?t=160) +(Mixtape 11) 05:22
 
-[Master of Flying Guillotine at 50:03](https://youtu.be/sTRXDrdR3zI?t=3003) +(Mixtape 11) 00:10
+[Master of Flying Guillotine at 50:03](https://youtu.be/w11jAtQrQHk?t=3003) +(Mixtape 11) 00:10
 
 [Defend Yourself at 47:02](https://youtu.be/k2gyZ6ZFtuM?t=2822) +(Mixtape 12) 01:38
 
