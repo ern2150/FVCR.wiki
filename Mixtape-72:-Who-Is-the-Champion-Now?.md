@@ -39,7 +39,7 @@ Contents
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 00:12
 
-[Great Land of Small at 0:42:20](https://youtu.be/y9uaPXNlg8Y?t=2540) 01:30
+[[Common-Sources:-Great-Land-of-Small-(1987)#la-la-la]] 01:30
 
 [[Vortex#SEGATA]] 00:01
 
