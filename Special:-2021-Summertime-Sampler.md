@@ -25,7 +25,7 @@ Contents
 
 [JOCX Sunset (not twilight)](https://archive.org/details/1989_1_13_Fuji_TV_Sea_Idents_January_1989) 00:29
 
-[Great Land of Small (1986) at 0:46:12](https://youtu.be/y9uaPXNlg8Y?t=2772) 01:53
+[[Common-Sources:-Great-Land-of-Small-(1987)#i-hate-water]] 01:53
 
 [[Common Sources: Space Sheriff Shaider (1984)#Vortex Open the Strange Realm]] 00:16
 
