@@ -139,7 +139,7 @@ Contents*
 
 [[Common-Sources:-Ninja-Kids-and-the-Samurai-Sword-(1986)#vortex-ye-]] 00:42
 
-[Dark Lady of Kung Fu (1983) at 1:30:14](https://youtu.be/QFFEYMWypqM?t=5414) 00:42
+[Dark Lady of Kung Fu (1983) at 1:30:14](https://tubitv.com/movies/100003677/dark-lady-of-kung-fu?t=5414) 00:42
 
 [[Common-Sources:-Ninja-Terminator-(1985)#vortex-2yl8rhk]] 00:03
 
