@@ -38,7 +38,7 @@ Contents*
 
 [[Vortex#SAMWON]] 00:25
 
-[Dark Lady of Kung Fu (1983) at 0:00:08](https://youtu.be/QFFEYMWypqM?t=8) 02:12
+[Dark Lady of Kung Fu (1983) at 0:00:08](https://tubitv.com/movies/100003677/dark-lady-of-kung-fu?t=8) 02:12
 
 [[Common Sources: Golden Harvest#Small G Harvest]] 00:25
 
@@ -106,7 +106,7 @@ Contents*
 
 [[Vortex#EMOTION]] 00:19
 
-[Dark Lady of Kung Fu at 1:31:02](https://youtu.be/QFFEYMWypqM?t=5462) 01:01
+[Dark Lady of Kung Fu at 1:31:02](https://tubitv.com/movies/100003677/dark-lady-of-kung-fu?t=5462) 01:01
 
 [[Common-Sources:-Ninja-Kids-and-the-Samurai-Sword-(1986)#vortex-ye-]] 00:42
 
