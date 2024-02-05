@@ -63,9 +63,9 @@ Screenshot | Video Source | Music Source(s) | Notes
  
 Versions
 --------
-YT: https://www.youtube.com/watch?v=dfN7ABB16zY 1:14:27 (english)
+[dfN7ABB16zY] deleted 1:14:27 (english)
 
-[rYdHTmMD0UM deleted] 1:27:32 (mandarin?) 
+[rYdHTmMD0UM] deleted 1:27:32 (mandarin?) 
 
 archive: https://archive.org/details/hunt-for-the-devil-boxer-hd 1:28:51
 
