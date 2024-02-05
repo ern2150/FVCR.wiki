@@ -24,7 +24,7 @@ Contents
 
 [[Special: 2021 Summertime Sampler#Hero]] thru Hanabi, 8 segments 08:21
 
-[Ninjas vs Bruce Le (Concord of Bruce) (1977) at 1:15:00](https://youtu.be/LoSjy0QUxTo?t=4500) (+Mixtape 32) 2:35
+[Ninjas vs Bruce Le (Concord of Bruce) (1977) at 1:15:00] (+Mixtape 32) 2:35
 
 [Lethal Extortion at 1:32:34](https://archive.org/details/lethal-extortion-1993-batch-slap-vhsrip?start=5554) (+Mixtape 63) 02:56
 
