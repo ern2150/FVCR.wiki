@@ -36,7 +36,7 @@ https://youtu.be/7_GY20L0xTs 1:21:42 CC 480p Spanish hardsubs, "SHADOW KILLERS T
 
 [private FS DVDRip x264] 1:22:41 704x560, "The Shadow Killer" at 0:00:14, "The End" disappears 1:22:38
 
-https://youtu.be/yp0p11DkEXo 1:22:49 CC 360p, "Frauenlager der Ninja" at 0:00:18, "The End" disappears 1:22:48
+[yp0p11DkEXo] deleted 1:22:49 CC 360p, "Frauenlager der Ninja" at 0:00:18, "The End" disappears 1:22:48
 
 https://youtu.be/QllyTbTDvc4 1:26:18 CC 480p, "The Shadow Killer" at 0:00:17, "The End" disappears 1:26:10
 
