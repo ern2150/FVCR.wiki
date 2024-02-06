@@ -30,3 +30,12 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 | | [Thunder Kids 2: Wonderful Mission at 1:26:54](https://youtu.be/Xfy-lJ-74Ws?t=5214)
+
+
+Versions
+--------
+https://tubitv.com/movies/664867/thunder-ninja-kids-wonderful-mission CC 1:30:30
+
+https://www.dailymotion.com/video/x245z8k 1:30:30
+
+https://youtu.be/Xfy-lJ-74Ws CC 1:30:07
