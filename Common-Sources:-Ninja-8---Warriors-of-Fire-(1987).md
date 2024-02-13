@@ -2,7 +2,7 @@
 #### Warriors of Fire 00:45:20
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-[(screenshots)](https://www.instagram.com/p/CLPildXB1YI/) | [Ninja 8: Warriors of Fire at 45:20](https://youtu.be/-HKai6ycVHg?t=2719) 
+[(screenshots)](https://www.instagram.com/p/CLPildXB1YI/) | [Ninja 8: Warriors of Fire at 45:20](https://youtu.be/kGhoQHsEhxg?t=2719) 
 
 ### Shotgun countdown
 ### 霰弹枪倒计时
@@ -15,7 +15,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Warriors of Fire 01:06:15
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| | [Ninja 8 - Warriors of Fire at 1:06:15](https://youtu.be/-HKai6ycVHg?t=3975)
+| | [Ninja 8 - Warriors of Fire at 1:06:15](https://youtu.be/kGhoQHsEhxg?t=3975)
 
 ### What
 ### Incomprehensible
@@ -23,7 +23,7 @@ Screenshot | Video Source | Music Source(s) | Notes
 #### Warriors of Fire 01:23:56
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
-| | [Ninja 8 - Warriors of Fire at 1:23:56](https://youtu.be/-HKai6ycVHg?t=5036) | | feat. Jon Isgar as Red Ninja
+| | [Ninja 8 - Warriors of Fire at 1:23:56](https://youtu.be/kGhoQHsEhxg?t=5036) | | feat. Jon Isgar as Red Ninja
 
 Notes
 -----
