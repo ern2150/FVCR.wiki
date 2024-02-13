@@ -46,7 +46,7 @@ https://youtu.be/ni21OW8jZZ8 1:31:02 cc
 
 https://tubitv.com/movies/715441/sho-kosugi-ninja-theatre-vol-6-ninja-phantom-heroes 1:31:02
 
-https://youtu.be/EKMX6WEveSA 1:25:32 cc
+[EKMX6WEveSA] deleted 1:25:32 cc
 
 https://youtu.be/UhlpG4qi1L0 1:25:18 spanish audio/cc, english hardsubs
 
