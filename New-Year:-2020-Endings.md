@@ -117,7 +117,7 @@ Contents*
 
 [Challenge 1991 at 1:17:20](https://youtu.be/2JJVUJXEldg?t=4640) [Thai movie](https://www.thaiworldview.com/tv/movie.php?choix=Action&page=4&nb1=3&nb2=11) 2:56 
 
-[Blood on the Sun 1972 at 57:21](https://youtu.be/KrEDqDiyZ6A?t=3441) 1:07
+[Blood on the Sun 1972 at 57:21](https://youtu.be/83V7U5ugMIA?t=3441) 1:07
 
 [[Common Sources: Matching Escort (1982)#Heart flower]] 3:06
 
