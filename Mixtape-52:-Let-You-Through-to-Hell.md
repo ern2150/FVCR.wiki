@@ -38,7 +38,7 @@ Contents*
 
 [[Vortex#ZODIAC]] 00:51
 
-[Blood on the Sun (1972) at 4:54](https://youtu.be/KrEDqDiyZ6A?t=294) 01:09
+[Blood on the Sun (1972) at 4:54](https://youtu.be/83V7U5ugMIA?t=294) 01:09
 
 [[Vortex#CHAMP]] 00:30
 
@@ -160,7 +160,7 @@ Contents*
 
 [[Common-Sources:-Ninja-Strike-Force-(1988)#vortex-swoledon]] 00:31
 
-[Blood on the Sun (1972) at 55:11](https://youtu.be/KrEDqDiyZ6A?t=3311) 03:10
+[Blood on the Sun (1972) at 55:11](https://youtu.be/83V7U5ugMIA?t=3311) 03:10
 
 [[Vortex#BERL]] 00:47
 
