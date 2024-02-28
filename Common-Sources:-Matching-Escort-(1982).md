@@ -33,11 +33,14 @@ Screenshot | Video Source | Music Source(s) | Notes
 
 Versions
 --------
-https://www.dailymotion.com/video/x8r3ncs (retains cartoon title card)
+https://hkmdb.com/db/movies/view.mhtml?id=9309&display_set=eng
 
-[uSC_Cs8cXDU] deleted
+https://www.imdb.com/title/tt0086599/releaseinfo/?ref_=tt_dt_aka#akas
 
-https://www.dailymotion.com/video/x8qzbyd / [LRZWnGwJxRs] private / https://www.youtube.com/watch?v=uIYFRwuGRzQ / [hsl4BWQrXkg] deleted "Fury of Silver Fox"
 
-https://www.youtube.com/watch?v=ubG7W_7iczc "Venus the Cavalier"
+[uSC_Cs8cXDU] deleted / https://www.dailymotion.com/video/x8r3ncs (retains cartoon title card) 1:33:36
+
+https://www.dailymotion.com/video/x8qzbyd / [LRZWnGwJxRs] private / https://www.youtube.com/watch?v=uIYFRwuGRzQ (spanish hardsubs) / [hsl4BWQrXkg] deleted "Fury of Silver Fox" CC 1:25:11
+
+https://www.youtube.com/watch?v=ubG7W_7iczc "Venus the Cavalier" 1:25:11
 
