@@ -38,7 +38,7 @@ https://hkmdb.com/db/movies/view.mhtml?id=9309&display_set=eng
 https://www.imdb.com/title/tt0086599/releaseinfo/?ref_=tt_dt_aka#akas
 
 
-[uSC_Cs8cXDU] deleted / https://www.dailymotion.com/video/x8r3ncs (retains cartoon title card, slightly faster than 88m) 1:33:36, extra 3-minute scene around 32-33min mark with sleeping master and fighting water
+[uSC_Cs8cXDU] deleted / https://www.dailymotion.com/video/x8r3ncs (retains cartoon title card, slightly faster than 88m) 1:33:36, extra 3-minute scene around 32-33min mark with sleeping master and fighting water, mixtape scene/song around 63 minute mark burial at sea missing from other versions
 
 https://youtu.be/5TYhU-LNJao / https://tubitv.com/movies/713900/venus-the-cavalier 1:28:49 
 
