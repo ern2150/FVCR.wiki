@@ -42,6 +42,6 @@ https://www.imdb.com/title/tt0086599/releaseinfo/?ref_=tt_dt_aka#akas
 
 https://www.dailymotion.com/video/x8qzbyd / [LRZWnGwJxRs] private / https://www.youtube.com/watch?v=uIYFRwuGRzQ (spanish hardsubs) / [hsl4BWQrXkg] deleted "Fury of Silver Fox" CC 1:25:11
 
-https://www.youtube.com/watch?v=ubG7W_7iczc "Venus the Cavalier" 1:25:11
+https://www.youtube.com/watch?v=ubG7W_7iczc "Venus the Cavalier" 1:25:11 (faster)
 
 https://youtu.be/5TYhU-LNJao / https://tubitv.com/movies/713900/venus-the-cavalier 1:28:49
