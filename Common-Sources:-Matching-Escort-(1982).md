@@ -2,6 +2,7 @@ similar to Wolfen Ninja, the akas have different edits: Venus the Cavalier, Fury
 
 ### Uncle Bao
 ### Who these men are
+### Forest Foot First Fatality
 #### Matching Escort 00:09:08
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
