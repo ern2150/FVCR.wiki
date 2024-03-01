@@ -41,6 +41,8 @@ https://www.imdb.com/title/tt0086599/releaseinfo/?ref_=tt_dt_aka#akas
 
 [uSC_Cs8cXDU] deleted / https://www.dailymotion.com/video/x8r3ncs (retains cartoon title card, slightly faster than 88m) 1:33:36, extra 3-minute scene around 32-33min mark with sleeping master and fighting water, mixtape scene/song around 63 minute mark burial at sea missing from other versions
 
+[private video] there's a completely separate english dub that retains these scenes but misses out on the song as well as the cartoon title sequence (similar to Wolfen Ninja)
+
 https://youtu.be/5TYhU-LNJao / https://tubitv.com/movies/713900/venus-the-cavalier 1:28:49 
 
 https://www.dailymotion.com/video/x8qzbyd / [LRZWnGwJxRs] private / https://www.youtube.com/watch?v=uIYFRwuGRzQ (spanish hardsubs) / [hsl4BWQrXkg] deleted "Fury of Silver Fox" CC 1:25:11
