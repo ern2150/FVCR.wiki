@@ -40,3 +40,14 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|-
 | | [Lethal Panther at 1:26:45](https://archive.org/download/godfreyhoninjacollectionpart2/Lethal%20Panther%20%281990%29%20GUNBAYvhsrip.mp4?start=5205) 
+
+Versions
+--------
+https://www.imdb.com/title/tt0099378/releaseinfo/?ref_=tt_dt_aka#akas
+
+https://hkmdb.com/db/movies/view.mhtml?id=7479&display_set=eng
+
+https://archive.org/download/godfreyhoninjacollectionpart2/Lethal%20Panther%20%281990%29%20GUNBAYvhsrip.mp4 1:35:31
+
+https://youtu.be/UnUaS0UH-KI 1:30:52 (not english, hardsubs)
+
