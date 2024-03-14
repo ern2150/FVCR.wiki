@@ -36,7 +36,7 @@ Contents
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 00:12
 
-[Kung Fu the Invisible Fist (1972) at 1:23:59](https://youtu.be/e7SJ1DTyBHM?t=5039) 01:28
+[Kung Fu the Invisible Fist (1972) at 1:23:59](https://youtu.be/X868bPJ57Yw?t=5039) 01:28
 
 [[Vortex#ZODIAC]] 00:49
 
@@ -64,7 +64,7 @@ Contents
 
 [[Common Sources: Bloodfight (1989)#Up that hill]] 02:48
 
-[Kung Fu the Invisible Fist at 0:13:24](https://youtu.be/e7SJ1DTyBHM?t=804) 01:50
+[Kung Fu the Invisible Fist at 0:13:24](https://youtu.be/X868bPJ57Yw?t=804) 01:50
 
 [She Shoots Straight (1990) at 1:24:16](https://archive.org/details/she-shoots-straight-laserdisc-rip?start=5056) 01:15
 
@@ -98,7 +98,7 @@ Contents
 
 [[Vortex#EMOTION]] 00:19
 
-[Kung Fu the Invisible Fist at 0:49:42](https://youtu.be/e7SJ1DTyBHM?t=2982) 00:42
+[Kung Fu the Invisible Fist at 0:49:42](https://youtu.be/X868bPJ57Yw?t=2982) 00:42
 
 [[Common-Sources:-Ninja-Kids-and-the-Samurai-Sword-(1986)#vortex-ye-]] 00:42
 
