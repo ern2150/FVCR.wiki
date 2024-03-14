@@ -37,7 +37,7 @@ Contents*
 
 [[Vortex#ZODIAC]] 00:51
 
-[Rainbow - What's wrong with Bungle at 2:51](https://youtu.be/WuCfn7aPGcc?t=171) 00:41
+[Rainbow - What's wrong with Bungle at 2:51](https://youtu.be/KPm1rLaStBk?t=171) 00:41
 
 [[Vortex#OLYMPIC]] 00:11
 
