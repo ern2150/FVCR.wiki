@@ -89,7 +89,7 @@ Contents*
 
 [[Vortex#INDY 500]] 00:34
 
-[Weapons of Death (1981) at 1:21:51](https://youtu.be/NQQbEeS6NDI?t=4911) 01:33
+[Weapons of Death (1981) at 1:21:51](https://youtu.be/x6HzBIgwTI4?t=4911) 01:33
 
 [Ninja Swords of Death at 1:25:33](https://www.dailymotion.com/video/x8p50lm?t=5133) "Man must behave good" 00:38
 
