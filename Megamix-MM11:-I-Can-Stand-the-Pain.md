@@ -123,7 +123,7 @@ Contents
 
 [[Vortex#EMOTION]] 00:19
 
-[Rainbow - What's Wrong with Bungle? at 4:32](https://youtu.be/WuCfn7aPGcc?t=272) (+Mixtape 38) 2:26 
+[Rainbow - What's Wrong with Bungle? at 4:32](https://youtu.be/KPm1rLaStBk?t=272) (+Mixtape 38) 2:26 
 
 [[Common Sources: Scorpion Thunderbolt (1988)#Plumber]] (+Mixtape 38) 1:38
 
