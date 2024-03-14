@@ -28,7 +28,7 @@ Versions
 --------
 https://archive.org/details/godfreyhoninjacollectionpart6/undefeatable-Cynthia+RothRock+-Ripped+by+the+Uploaderman.avi
 
-https://youtu.be/XnOp-EJXTts?feature=shared
+[XnOp-EJXTts] deleted
 
 https://youtu.be/2Ev53o4CVg8?feature=shared
 
