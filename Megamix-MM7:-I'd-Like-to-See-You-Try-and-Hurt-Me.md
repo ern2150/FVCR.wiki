@@ -94,7 +94,7 @@ Profiles in Interpol [(screenshots)](https://www.instagram.com/p/CPB7tY_NHPN/) f
 
 [[Common Sources: Honor and Glory (1992)#Rings]] +(Mixtape 31: Magic Hand) 1:21
 
-[9 Deaths of the Ninja at 5:51](https://youtu.be/GlRXLTrNU-Y?t=351) +(Video Beam: 2020 Volume 1) 2:48
+[9 Deaths of the Ninja at 5:51](https://youtu.be/So61lfnCouw?t=351) +(Video Beam: 2020 Volume 1) 2:48
 
 [Kindergarten Ninja (1994) at 1:49](https://youtu.be/IcFcg0wGXOE?t=109) +(Mixtape 31: Magic Hand) 1:22
 
