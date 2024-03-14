@@ -120,7 +120,7 @@ Contents*
 
 [Kung Fu Warrior (1980) Opening](https://youtu.be/pmsb4LRFg8s) (cuts out movie title) 1:06
 
-[9 Deaths of the Ninja at 5:51](https://youtu.be/GlRXLTrNU-Y?t=351) James Bond-style credits 2:48
+[9 Deaths of the Ninja at 5:51](https://youtu.be/So61lfnCouw?t=351) James Bond-style credits 2:48
 
 [Ninja Heat (1972) at 56:20](https://youtu.be/38BGEvc8Nsw?t=3380) roof fight 4:53
 
