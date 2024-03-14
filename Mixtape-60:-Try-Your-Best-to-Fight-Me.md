@@ -45,7 +45,7 @@ Contents*
 
 [Ninja Swords of Death (1978) credits through...](https://www.dailymotion.com/video/x8p50lm?t=8) TITLE DROP 01:45
 
-[Top Mission (1987) at 0:10:24](https://youtu.be/KfwaOVFmvGk?t=625) 00:48
+[Top Mission (1987) at 0:10:24](https://archive.org/details/top-mission?start=625) 00:48
 
 [[Common Sources: Golden Harvest#Small G Harvest Vortex]] 00:25
 
@@ -57,7 +57,7 @@ Contents*
 
 [Master Arts Video MAV griffon logo](https://youtu.be/sOObU4GjllA) 00:23
 
-[Top Mission at 0:18:46](https://youtu.be/KfwaOVFmvGk?t=1126) 00:56
+[Top Mission at 0:18:46](https://archive.org/details/top-mission?start=1126) 00:56
 
 [[Vortex#OLYMPIC]] 00:10
 
@@ -65,7 +65,7 @@ Contents*
 
 [[Vortex#Goodtimes]] 00:11
 
-[Top Mission at 0:31:16](https://youtu.be/KfwaOVFmvGk?t=1876) 00:24
+[Top Mission at 0:31:16](https://archive.org/details/top-mission?start=1876) 00:24
 
 [[Common Sources: Cobra against Ninja (1987)#Ringo railroaded]] 00:45
 
@@ -79,7 +79,7 @@ Contents*
 
 [[Common Sources: Ocean Shores#Vortex GONG SHIN]] 00:04
 
-[Top Mission at 0:13:07](https://youtu.be/KfwaOVFmvGk?t=787) 00:26
+[Top Mission at 0:13:07](https://archive.org/details/top-mission?start=787) 00:26
 
 [[Common Sources: Ninja 8 - Warriors of Fire (1987)#霰弹枪倒计时]] 01:47
 
@@ -95,7 +95,7 @@ Contents*
 
 [[Vortex#ARPA]] 00:20
 
-[Top Mission at 1:16:22](https://youtu.be/KfwaOVFmvGk?t=4582) 00:38
+[Top Mission at 1:16:22](https://archive.org/details/top-mission?start=4582) 00:38
 
 [[Common Sources: Cobra against Ninja (1987)#I caused him to lose alot of money]] 00:30
 
@@ -117,7 +117,7 @@ Contents*
 
 [[Vortex#CHAMP]] 00:29
 
-[Top Mission at 1:20:51](https://youtu.be/KfwaOVFmvGk?t=4851) 01:05
+[Top Mission at 1:20:51](https://archive.org/details/top-mission?start=4851) 01:05
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 00:36
 
@@ -163,7 +163,7 @@ Contents*
 
 [[Common-Sources:-Marshall-Sylver#vortex-scam-lord]] 00:13
 
-[Top Mission at 0:50:50](https://youtu.be/KfwaOVFmvGk?t=3050) 01:36
+[Top Mission at 0:50:50](https://archive.org/details/top-mission?start=3050) 01:36
 
 [[Common-Sources:-Orochi-(1994)#vortex-chikara]] 00:34
 
