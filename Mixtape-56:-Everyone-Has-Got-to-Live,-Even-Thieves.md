@@ -31,7 +31,7 @@ Contents*
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 00:12
 
-[Strife for Mastery (1978) at 0:08:06](https://youtu.be/tb_c0iPilKg?t=486) 00:58
+[Strife for Mastery (1978) at 0:08:06](https://youtu.be/4KIZgcH1IgU?t=486) 00:58
 
 [[Vortex#ZODIAC]] 00:49
 
@@ -59,7 +59,7 @@ Contents*
 
 [[Vortex#MY HERT]] 01:27
 
-[Strife for Mastery (1978) at 0:09:32](https://youtu.be/tb_c0iPilKg?t=572) TITLE DROP 02:02
+[Strife for Mastery (1978) at 0:09:32](https://youtu.be/4KIZgcH1IgU?t=572) TITLE DROP 02:02
 
 [[Vortex#Goodtimes]] 00:11
 
@@ -73,11 +73,11 @@ Contents*
 
 [Malibu Beach Vampires (1991) at 0:01:45](https://youtu.be/8eY32TgXZTE?t=105) 00:30
 
-[Strife for Mastery at 0:12:20](https://youtu.be/tb_c0iPilKg?t=740) 01:39
+[Strife for Mastery at 0:12:20](https://youtu.be/4KIZgcH1IgU?t=740) 01:39
 
 [Expendables (1988) at 1:27:08](https://youtu.be/gMwlzIQh3b8?t=5228) 01:30
 
-[Strife for Mastery at 0:12:20](https://youtu.be/tb_c0iPilKg?t=5038) 01:52
+[Strife for Mastery at 0:12:20](https://youtu.be/4KIZgcH1IgU?t=5038) 01:52
 
 [Malibu Beach Vampires (1991) at 0:01:45](https://youtu.be/8eY32TgXZTE?t=4367) 00:30
 
@@ -97,7 +97,7 @@ Contents*
 
 [[Vortex#OH]] 00:02
 
-[Strife for Mastery at 0:00:04](https://youtu.be/tb_c0iPilKg?t=4) 01:46
+[Strife for Mastery at 0:00:04](https://youtu.be/4KIZgcH1IgU?t=4) 01:46
 
 [[Vortex#GPC]] 00:16
 
@@ -109,7 +109,7 @@ Contents*
 
 [continues] 01:10
 
-[Strife for Mastery at 0:42:14](https://youtu.be/tb_c0iPilKg?t=2532) 01:24
+[Strife for Mastery at 0:42:14](https://youtu.be/4KIZgcH1IgU?t=2532) 01:24
 
 [[Vortex#A B Collection]] 00:44
 
@@ -121,7 +121,7 @@ Contents*
 
 [[Common-Sources:-Ninja-Kids-and-the-Samurai-Sword-(1986)#vortex-ye-]] 00:42
 
-[Strife for Mastery at 0:31:40](https://youtu.be/tb_c0iPilKg?t=1900) 01:31
+[Strife for Mastery at 0:31:40](https://youtu.be/4KIZgcH1IgU?t=1900) 01:31
 
 [[Common-Sources:-Ninja-Terminator-(1985)#vortex-2yl8rhk]] 00:03
 
