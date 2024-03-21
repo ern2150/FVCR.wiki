@@ -109,7 +109,7 @@ Contents*
 
 [[Common Sources: Ninja Kill (1987)#Vortex Ninja Anthem]] 48s
 
-[Bergola Ijo (1983) at 37:33](https://youtu.be/sSyp3lrondE?t=2253) 1:45
+[Bergola Ijo (1983) at 37:33](https://youtu.be/guQoLxo98o0?t=2253) 1:45 
 
 [Janet Jackson / maclord ad](https://archive.org/details/NationalMacLord_Janet_1985) 15s
 
