@@ -149,7 +149,7 @@ unknown WAR? barbed wire ladder wrestling?? [screenshots](https://www.instagram.
 
 [[Vortex#SEASIDE]] 1:02
 
-[Rainbow - What's Wrong with Bungle? at 4:32](https://youtu.be/WuCfn7aPGcc?t=272) TITLE DROP 2:26 
+[Rainbow - What's Wrong with Bungle? at 4:32](https://www.youtube.com/watch?v=KPm1rLaStBk) TITLE DROP 2:26 
 
 [[Common Sources: Scorpion Thunderbolt (1988)#Plumber]] 1:38
 
