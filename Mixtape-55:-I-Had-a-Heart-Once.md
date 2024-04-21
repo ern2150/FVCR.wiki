@@ -1,4 +1,4 @@
-Title: I Had a Heart Once
+Title: I Had a Heart Once.  This quote comes from the movie "Shaolin Fox Conspiracy" aka "The Jade Dagger" aka "Duel at Forest" aka "Jade Badger" aka...
 
 Summary: 
 
@@ -71,7 +71,7 @@ Contents*
 
 [[Vortex#MY HERT]] 01:27
 
-[Shaolin Fox Conspiracy at 0:40:32](https://youtu.be/z6xt990b9eE?t=2432) 02:09
+[Shaolin Fox Conspiracy at 0:40:32](https://youtu.be/z6xt990b9eE?t=2432) TITLE DROP 02:09
 
 [[Common Sources: Jerry Harris#Vortex EMERGENCY]] 00:21
 
