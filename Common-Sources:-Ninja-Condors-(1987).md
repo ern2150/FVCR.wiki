@@ -47,6 +47,10 @@ Versions
 --------
 [nt9W-ZDiAw0] deleted
 
-https://youtu.be/t1JRYmttYko?feature=shared "NINJA CONDOR 13"
+https://youtu.be/t1JRYmttYko?feature=shared 720p? CC 1:30:59 "NINJA CONDOR 13"
 
 [_v2mbEjRhZk] deleted "NINJA, CONDORS"
+
+https://youtu.be/nt9W-ZDiAw0?feature=shared 480p CC 1:30:32 "NINJA, CONDORS"
+
+[private] 720p? CC 1:31:00
