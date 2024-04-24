@@ -1,4 +1,4 @@
-Title: Let You Through to Hell
+Title: Let You Through to Hell!  This dialog is from Enter the Invincible Hero.
 
 Summary: 
 
@@ -46,7 +46,7 @@ Contents*
 
 [[Vortex#FUN]] 00:18
 
-[Enter the Invincible Hero (1977) at 2:54](https://youtu.be/B9kMJS-Z3TA?t=174) 02:12
+[Enter the Invincible Hero (1977) at 2:54](https://youtu.be/B9kMJS-Z3TA?t=174) TITLE DROP 02:12
 
 [Gunbuster end credits ep 2 at 23:38](https://archive.org/download/gunbuster-collection/Gunbuster%20ep2%20%281988%29%20%5BENG%20SUB%5D.mp4?start=1418) 01:25
 
