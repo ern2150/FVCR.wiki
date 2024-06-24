@@ -181,3 +181,5 @@ Vader vs Inoki? [screen](https://www.instagram.com/p/CLW9c12hrBY/) [shots](https
 Versions
 --------
 ^The 20201220 airing of this mixtape omits the music videos (including the Tigamask ring training), and has the same length (1:00:44) as when the mixtape was New, so it might be an accidental re-airing of that version.
+
+Masked Rider Shin aka [Shin Kamen Rider Prologue](https://www.imdb.com/title/tt0157028/releaseinfo/?ref_=tt_dt_aka#akas) 1992
