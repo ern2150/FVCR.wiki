@@ -134,7 +134,7 @@ Contents*
 
 [JOCH-TV 19850105 at +16:35](https://archive.org/details/JPCM16?start=995) Ham robot 15s
 
-?cowboy hamburger steaky gyutiful?? 29s
+[cowboy hamburger steaky gyutiful in JOKR-TV 19871101 at +16:24](https://archive.org/details/1980_CM_6_1987_1_11_80s_Japanese_commercials_Part_6_TBS_11_1_87?start=984) 29s
 
 [[Common Sources: Ultraman 80 (1980)#Car acting strangely]] 1:51
 
