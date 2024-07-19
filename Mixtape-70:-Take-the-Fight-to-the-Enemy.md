@@ -91,7 +91,7 @@ Contents
 
 [Crackdown Mission at 0:31:53](https://archive.org/details/crackdownmission/01+American+Commando+5+-+Fury+In+Red+(1988)+NTSC.mkv?start=1913) 00:17
 
-[Crackdown Mission skips ahead to 1:04:19] 00:33
+[Crackdown Mission skips ahead to 1:04:19] feat. Moonshadow 00:33
 
 [The Fighter, the Winner at 0:11:33](https://youtu.be/vn-nx3GIFRU?t=693) 01:49
 
