@@ -33,7 +33,7 @@ Contents
 
 [[Common Sources: MegaKidsTV#Vortex VIDEWO]] 11s
 
-[JOKR-TV 198704xx at 12:35](https://archive.org/details/jpcm36_April1987?start=755) TheTVjp (ザテレビジョン) promo for [School Drama starring Etsuko Shihomi](https://www.fami-geki.com/detail/index.php?fami_id=00585) 16s
+[JOKR-TV 198704xx at 12:35](https://archive.org/details/jpcm36_April1987?start=755) TheTVjp (ザテレビジョン) promo for [Detective TV Movie Drama starring Etsuko Shihomi](https://www.fami-geki.com/detail/index.php?fami_id=00585) 16s
 
 [[Vortex#Zodiac]] 49s
 
