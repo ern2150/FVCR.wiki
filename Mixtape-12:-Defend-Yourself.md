@@ -20,7 +20,7 @@ Contents:
 
 [[Common Sources: Ninja Dragon (1985)#HAH]] 2:23
 
-[JORX-TV 19890123 at 23:59](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=1439) They Live ad [(screenshots)](https://www.instagram.com/p/CK7VUvBB4ZN/) 15s
+[JORX-TV 19890123 at 22:59](https://archive.org/details/1980_CM_8_1989_1_29_80s_Japanese_commercials_Part_8_TBS_23_1_89?start=1379) They Live ad [(screenshots)](https://www.instagram.com/p/CK7VUvBB4ZN/) 15s
 
 [DIY Sushi Art ad] (follows from previous source) [(screenshot)](https://www.instagram.com/p/CK7VvzYB6iE/) 15s
 
