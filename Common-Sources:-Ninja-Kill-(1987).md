@@ -31,6 +31,8 @@ Screenshot | Video Source | Music Source(s) | Notes
 | [Face off](https://www.instagram.com/p/CLW_LXUhcji/), [Cymbalism](https://www.instagram.com/p/CLW_P6NBWJ9/), [Gordon wins](https://www.instagram.com/p/CLW_WTVhkGj/) | [Ninja Kill at 84:47](https://youtu.be/_WN2sK0Jhz8?t=5087) |  | 
 
 #### Sources
+https://archive.org/details/ninja-kill 1:30:45 720x412 (several bonus features)
+
 https://youtu.be/_WN2sK0Jhz8 1:27:04 CC 480p
 
 https://archive.org/details/godfreyhoninjacollectionpart5/Ninja.Kill.VHSRip.DJ-Poney.avi 1:27:05 600x480
