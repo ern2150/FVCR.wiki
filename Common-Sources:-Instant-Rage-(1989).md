@@ -80,4 +80,4 @@ Lady surprised to be shot while trying to shoot Carol
 
 [archive godfrey ho collection 2](https://archive.org/details/godfreyhoninjacollectionpart2/instant+rage+.avi) 1:23:09
 
-[youtube Barulho](https://youtu.be/PZl64pscEAQ) (transcript) 1:23:00
+[youtube wu tang](https://youtu.be/4yrdM1n2TIQ) 1:22:58 360p
