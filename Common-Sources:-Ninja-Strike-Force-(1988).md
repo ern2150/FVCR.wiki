@@ -37,3 +37,17 @@ aka Ninja Operation 2: Way of Challenge
 | Screenshots | Video Source | Music Source | Notes |
 |-------------|--------------|--------------|-------|
 | [Gordon recovers Catastrophe sword](https://www.instagram.com/p/CKkIok7h87q/) | [Ninja Strike Force at 84:20](https://youtu.be/4TrHv7-9whQ?t=5060) | ?CrazyZoq-Fot-PiqSong?,[Alphaville - Sounds Like a Melody](https://www.youtube.com/watch?v=8COJPsHiVH8&list=PLJtR8g5T43rswvQtnj7YwHNckhZT8oMXc&index=145) | |
+
+#### Sources
+https://archive.org/details/ninja-strike-force-1988 1:30:00 768x576
+
+https://archive.org/details/ninja-strike-force-vhs-rip 1:28:27 512x384
+
+https://youtu.be/4TrHv7-9whQ 1:28:20 CC 480p
+
+https://www.amazon.com/gp/video/detail/B078MK9M13 1:26:18 CC ??
+
+https://youtu.be/ZkCtfIyRCC0 1:26:16 CC 480p
+
+
+
