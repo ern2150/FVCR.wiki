@@ -67,6 +67,7 @@ Cast listed elsewhere:
 Tommy Cheng	"Dirección"  
 Godfrey Ho	"as Victor Sears"  
 (sources can't agree who is behind pseudonym Sears)  
+Patrick Frbezar  
 Chester Howe  
 Chatchai Plengpanich	"Thai footage"  
 Mark Tyler  
@@ -80,7 +81,7 @@ Boss Cole aka Martin
 Asian Godfather  
 Jones aka "that bastard"  
 "the white ninja"  
-"the white ninja"  
+Woods	(guy in shades at beginning, referred to by this name at end)  
 
 
 Characters listed elsewhere:  
@@ -89,7 +90,6 @@ Jake
 Mr. Pitcher  
 Ninja Master  
 Stanley  
-Woods  
 General Peter
 John
 
