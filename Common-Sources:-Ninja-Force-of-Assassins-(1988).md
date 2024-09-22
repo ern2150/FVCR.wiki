@@ -81,7 +81,7 @@ Dialog referring to characters:
 Boss Cole aka Martin  
 Asian Godfather aka Jones aka "that bastard"  
 "the white ninja"  
-Stanley
+Stanley  
 Woods	(guy in shades at beginning, referred to by this name at cocktail party, and at end)  
 
 
@@ -90,8 +90,8 @@ Freddy
 Jake	("Jack from Interpol?")  
 Mr. Pitcher  
 Ninja Master  
-General Peter
-John
+General Peter  
+John  
 
 
 
