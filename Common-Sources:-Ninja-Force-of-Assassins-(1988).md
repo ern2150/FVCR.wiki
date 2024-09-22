@@ -67,7 +67,8 @@ Cast listed elsewhere:
 Tommy Cheng	"Dirección"  
 Godfrey Ho	"as Victor Sears"  
 (sources can't agree who is behind pseudonym Sears)  
-Patrick Frbezar  
+Patrick Frbezar 	(plays Stanley)  
+Ernest Mauser	(plays Boss Cole)  
 Chester Howe  
 Chatchai Plengpanich	"Thai footage"  
 Mark Tyler  
@@ -81,15 +82,15 @@ Boss Cole aka Martin
 Asian Godfather  
 Jones aka "that bastard"  
 "the white ninja"  
-Woods	(guy in shades at beginning, referred to by this name at end)  
+Stanley
+Woods	(guy in shades at beginning, referred to by this name at cocktail party, and at end)  
 
 
 Characters listed elsewhere:  
 Freddy  
-Jake  
+Jake	("Jack from Interpol?")  
 Mr. Pitcher  
 Ninja Master  
-Stanley  
 General Peter
 John
 
