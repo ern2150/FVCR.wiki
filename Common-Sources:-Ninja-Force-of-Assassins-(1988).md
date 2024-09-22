@@ -79,8 +79,7 @@ Thai footage:
 		
 Dialog referring to characters:  
 Boss Cole aka Martin  
-Asian Godfather  
-Jones aka "that bastard"  
+Asian Godfather aka Jones aka "that bastard"  
 "the white ninja"  
 Stanley
 Woods	(guy in shades at beginning, referred to by this name at cocktail party, and at end)  
