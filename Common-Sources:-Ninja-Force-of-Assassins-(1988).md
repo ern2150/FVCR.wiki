@@ -18,3 +18,44 @@ Screenshot | Video Source | Music Source(s) | Notes
 Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ninja Force of Assassins at 1:23:21](https://archive.org/details/NinjaForceOfAssassins?start=5001)
+
+#### Notes
+Multiple movie databases have incomplete cast lists.
+Gathering as much as is out there, including from details on the packaging of releases of the film.
+
+Cast/Crew:
+
+Directed by  
+Godfrey Ho (as Victor Sears). 
+
+Writing Credits (in alphabetical order)   
+Godfrey Ho  
+Wilfred Scott	
+
+Cast (in credits order)  
+Mark Tyler  
+Chester Howe  
+Michel Stevens  
+
+Rest of cast listed alphabetically:  
+Mark Coston  
+Jim Davis  		
+Edgar Fox  
+Alfred Hope  
+Louis Hill  
+Shirley Long  
+George Maxwell  
+Chatchai Plengpanich  
+		
+Character Names  
+Boss Cole
+Freddy  
+Jake  
+Mr. Pitcher  
+Ninja Master  
+Stanley  
+Woods
+
+
+Produced by   
+Tomas Tang  
