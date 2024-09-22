@@ -81,14 +81,19 @@ Dialog referring to characters:
 Boss Cole aka Martin  
 Asian Godfather aka Jones aka "that bastard"  
 "the white ninja"  
-Stanley  
+Stanley 	(guy at cocktail party who hates Woods, and at end)  
 Woods	(guy in shades at beginning, referred to by this name at cocktail party, and at end)  
-
+Boss Pitcher aka leader of "Ghost Shadow Squad"  
+Jack	(guy who becomes co-blue-ninjas with Woods at end)
+Vicky	"local lady cop"  
+Commissioner	(US flag behind him, sends Jack on mission)
+Frankie 	(Wood's henchman)  
+Gordon 	(Wood's henchman, attacks Woods at end with Stanley)  
+  
 
 Characters listed elsewhere:  
 Freddy  
-Jake	("Jack from Interpol?")  
-Mr. Pitcher  
+Jake	  
 Ninja Master  
 General Peter  
 John  
