@@ -19,6 +19,17 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ninja Force of Assassins at 1:23:21](https://archive.org/details/NinjaForceOfAssassins?start=5001)
 
+#### Sources
+https://archive.org/details/NinjaForceOfAssassins (audio goes quiet from 0:03:22 to 0:05:20)
+
+https://archive.org/details/godfreyhoninjacollectionpart2/Ninja+Force+of+Assassins+English+ripped+by+OnkelMP.avi (same temp quiet)
+
+https://youtu.be/zNOgXQ1jrMg (same temp quiet)
+
+https://www.youtube.com/watch?v=0CSQsWTKbNw (Castilian audio)
+
+
+
 #### Notes
 Multiple movie databases have incomplete cast lists.
 Gathering as much as is out there, including from details on the packaging of releases of the film.
@@ -53,16 +64,24 @@ Victor Sears	"director"
 
 
 Cast listed elsewhere:  
+Tommy Cheng	"Dirección"  
 Godfrey Ho	"as Victor Sears"  
+(sources can't agree who is behind pseudonym Sears)  
 Chester Howe  
-Chatchai Plengpanich  
+Chatchai Plengpanich	"Thai footage"  
 Mark Tyler  
+
+Thai footage:  
+ นักฆ่าหน้าหยก	[thaiworldview listing](https://www.thaiworldview.com/tv/movie.php?choix=Action&page=1&nb1=1&nb2=88)  
+ 1987 is "buddhist era 2530"  
 		
 Dialog referring to characters:  
 Boss Cole aka Martin  
 Asian Godfather  
 Jones aka "that bastard"  
 "the white ninja"  
+"the white ninja"  
+
 
 Characters listed elsewhere:  
 Freddy  
@@ -71,5 +90,8 @@ Mr. Pitcher
 Ninja Master  
 Stanley  
 Woods  
+General Peter
+John
+
 
 
