@@ -23,39 +23,53 @@ Screenshot | Video Source | Music Source(s) | Notes
 Multiple movie databases have incomplete cast lists.
 Gathering as much as is out there, including from details on the packaging of releases of the film.
 
-Cast/Crew:
-
-Directed by  
-Godfrey Ho (as Victor Sears). 
-
-Writing Credits (in alphabetical order)   
-Godfrey Ho  
-Wilfred Scott	
-
-Cast (in credits order)  
-Mark Tyler  
-Chester Howe  
-Michel Stevens  
-
-Rest of cast listed alphabetically:  
-Mark Coston  
-Jim Davis  		
-Edgar Fox  
-Alfred Hope  
+On-screen credits:  
+ 	"FILMARK INTERNATIONAL PRESENTS"  
+ 	"a TOMAS TANG PRODUCTION of"  
+ 	"a VICTOR SEARS film"  
+ 	"NINJA, FORCE OF ASSASSINS @ FILMARK INTERNATIONAL LTD. ALL RIGHTS RESERVED"  
+Jim Davis	"starring"  
 Louis Hill  
+George Maxwell	"also starring"  
+Michel Stevens  
+Edgar Fox  
+Mark Coston  
 Shirley Long  
-George Maxwell  
+Alfred Hope	"and"  
+Wilfred Scott	"screenplay"  
+Tomas Tang	"production designer"  
+Gary Kay	"special effects"  
+Jackie Ma	"action director"  
+Anthony Mang	"photography"  
+Rudy James	"effects"  
+Tim Lee 	"music"  
+Sally Nichols	"dialogues"  
+Sandy Lang	"costumes"  
+Cathy Joe	"make-up"  
+Mel Daly	"casting"  
+Dallie Yeung	"associate producer"  
+Tomas Tang	"producer"  
+Victor Sears	"director"  
+
+
+Cast listed elsewhere:  
+Godfrey Ho	"as Victor Sears"  
+Chester Howe  
 Chatchai Plengpanich  
+Mark Tyler  
 		
-Character Names  
-Boss Cole
+Dialog referring to characters:  
+Boss Cole aka Martin  
+Asian Godfather  
+Jones aka "that bastard"  
+"the white ninja"  
+
+Characters listed elsewhere:  
 Freddy  
 Jake  
 Mr. Pitcher  
 Ninja Master  
 Stanley  
-Woods
+Woods  
 
 
-Produced by   
-Tomas Tang  
