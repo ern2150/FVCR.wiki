@@ -85,7 +85,7 @@ Asian Godfather aka Jones aka "that bastard"
 Stanley 	(guy at cocktail party who hates Woods, and at end)  
 Woods   	(guy in shades at beginning, referred to by this name at cocktail party, and at end)  
 Boss Pitcher aka leader of "Ghost Shadow Squad"  
-Jack    	(guy from Interpol who becomes co-blue-ninjas with Woods at end)  
+Jack    	(guy from Interpol, Woods' old war buddy, co-blue-ninjas at end)  
 Vicky aka "local lady cop" aka Joe's girl	(undercover inside Pitcher's gang, Jack calls her on phone)  
 Commissioner	(US flag behind him, sends Jack on mission)  
 Frankie 	(Wood's henchman)  
