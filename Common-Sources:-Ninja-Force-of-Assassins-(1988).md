@@ -91,10 +91,13 @@ Commissioner	(US flag behind him, sends Jack on mission)
 Frankie 	(Wood's henchman)  
 Gordon  	(Wood's henchman, attacks Woods at end with Stanley)  
 Joe aka "cop"  	(son of fallen Jones aka "the detective")  
+"Porter"	(in danger due to Jones' death, Cole deals drugs with him aka "the Americans")
 Mr. Henry Chu	(whom Joe kills from the back of a motorcycle)  
-"Boney" 	(with Joe/Vicky, calls Jack)  
+"Boney" 	(with Joe/Vicky, calls Jack, whole family killed by gang later)  
 Jessie  	(another "lady cop" Joe knows)  
-Freddy  	(plainclothes Interpol cop who stops Jessie from being kidnapped)
+Freddy  	(plainclothes Interpol cop who stops Jessie from being kidnapped)  
+"Mr. West"	("from the States", about to receive the case from Pitcher)  
+Bo      	(brings Pitcher the case)  
 
 
 Characters listed elsewhere:  
