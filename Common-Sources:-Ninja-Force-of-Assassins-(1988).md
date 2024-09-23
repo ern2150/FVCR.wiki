@@ -68,7 +68,7 @@ Tommy Cheng	"Dirección"
 Godfrey Ho	"as Victor Sears"  
 (sources can't agree who is behind pseudonym Sears)  
 Patrick Frbezar 	(plays Stanley)  
-Ernest Mauser	(plays Boss Cole)  
+Ernest Mauser   	(plays Boss Cole)  
 Chester Howe  
 Chatchai Plengpanich	"Thai footage"  
 Mark Tyler  
@@ -80,20 +80,24 @@ Thai footage:
 Dialog referring to characters:  
 Boss Cole aka Martin  
 Asian Godfather aka Jones aka "that bastard"  
-"the white ninja"  
+"white ninja"  
+"black ninja"	(guy at beginning that asks for a token)  
 Stanley 	(guy at cocktail party who hates Woods, and at end)  
-Woods	(guy in shades at beginning, referred to by this name at cocktail party, and at end)  
+Woods   	(guy in shades at beginning, referred to by this name at cocktail party, and at end)  
 Boss Pitcher aka leader of "Ghost Shadow Squad"  
-Jack	(guy who becomes co-blue-ninjas with Woods at end)
-Vicky	"local lady cop"  
+Jack    	(guy from Interpol who becomes co-blue-ninjas with Woods at end)
+Vicky aka "local lady cop" aka Joe's girl	(undercover inside Pitcher's gang, Jack calls her on phone)  
 Commissioner	(US flag behind him, sends Jack on mission)
 Frankie 	(Wood's henchman)  
-Gordon 	(Wood's henchman, attacks Woods at end with Stanley)  
-  
+Gordon  	(Wood's henchman, attacks Woods at end with Stanley)  
+Joe aka "cop"  	(son of fallen Jones aka "the detective")  
+Mr. Henry Chu	(whom Joe kills from the back of a motorcycle)  
+"Boney" 	(with Joe/Vicky, calls Jack)  
+Jessie  	(another "lady cop" Joe knows)  
+Freddy  	(plainclothes Interpol cop who stops Jessie from being kidnapped)
+
 
 Characters listed elsewhere:  
-Freddy  
-Jake	  
 Ninja Master  
 General Peter  
 John  
