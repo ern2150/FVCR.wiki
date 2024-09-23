@@ -69,8 +69,8 @@ Godfrey Ho	"as Victor Sears"
 (sources can't agree who is behind pseudonym Sears)  
 Patrick Frbezar 	(plays Stanley)  
 Ernest Mauser   	(plays Boss Cole)  
-Chester Howe  
 Chatchai Plengpanich	"Thai footage"  
+Chester Howe      	also in [[Common Sources: Fatal Command (1986)]] according to IFD's site  
 Mark Tyler      	also in [[Common Sources: Fatal Command (1986)]] according to IFD's site  
 
 Thai footage:  
