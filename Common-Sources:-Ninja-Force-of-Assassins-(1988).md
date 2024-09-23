@@ -71,7 +71,7 @@ Patrick Frbezar 	(plays Stanley)
 Ernest Mauser   	(plays Boss Cole)  
 Chester Howe  
 Chatchai Plengpanich	"Thai footage"  
-Mark Tyler  
+Mark Tyler      	also in [[Common Sources: Fatal Command (1986)]] according to IFD's site  
 
 Thai footage:  
  นักฆ่าหน้าหยก	[thaiworldview listing](https://www.thaiworldview.com/tv/movie.php?choix=Action&page=1&nb1=1&nb2=88)  
