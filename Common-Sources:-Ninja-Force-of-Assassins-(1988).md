@@ -76,7 +76,12 @@ Mark Tyler      	also in [[Common Sources: Fatal Command (1986)]] according to I
 Thai footage:  
  นักฆ่าหน้าหยก	[thaiworldview listing](https://www.thaiworldview.com/tv/movie.php?choix=Action&page=1&nb1=1&nb2=88)  
  1987 is "buddhist era 2530"  
-		
+Kanchana Jindawat	(plays "Jessie" in the Filmark version)  
+Apiradee Pawaputanon	(plays "Vicky" in the Filmark version)  
+Chatchai Plengpanich	(plays "Joe" in the Filmark version)  
+Krai Kanchit    	(plays "Pitcher" in the Filmark version)  
+
+			
 Dialog referring to characters:  
 Boss Cole aka Martin  
 Asian Godfather aka Jones aka "that bastard"  
