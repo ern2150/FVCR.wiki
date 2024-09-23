@@ -80,12 +80,12 @@ Thai footage:
 Dialog referring to characters:  
 Boss Cole aka Martin  
 Asian Godfather aka Jones aka "that bastard"  
-"white ninja"  
-"black ninja"	(guy at beginning that asks for a token)  
+"white ninja"	(one dies at the beginning, but another keeps popping up throughout)  
+"black ninja"	(allies with shades guy at beginning, battles white ninja throughout)  
 Stanley 	(guy at cocktail party who hates Woods, and at end)  
-Woods   	(guy in shades at beginning, referred to by this name at cocktail party, and at end)  
+Woods   	(guy in shades at beginning who works for Cole, referred to by this name at cocktail party, and at end)  
 Boss Pitcher aka leader of "Ghost Shadow Squad"  
-Jack    	(guy from Interpol, Woods' old war buddy, co-blue-ninjas at end)  
+Jack    	(guy from Interpol, Woods' old war buddy, supposedly blue ninja at end)  
 Vicky aka "local lady cop" aka Joe's girl	(undercover inside Pitcher's gang, Jack calls her on phone)  
 Commissioner	(US flag behind him, sends Jack on mission)  
 Frankie 	(Wood's henchman)  
@@ -99,11 +99,6 @@ Freddy  	(plainclothes Interpol cop who stops Jessie from being kidnapped)
 "Mr. West"	("from the States", about to receive the case from Pitcher)  
 Bo      	(brings Pitcher the case)  
 
-
-Characters listed elsewhere:  
-Ninja Master  
-General Peter  
-John  
 
 
 
