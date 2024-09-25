@@ -35,6 +35,7 @@ https://youtu.be/Z9mhIyV3JQE 1:25:24 (chinese, english hardsubs) 480p, 0:00:35 "
 
 https://youtu.be/XZZePnG0-qc 1:25:41 (japanese hardsubs, occasional audio flutter) 360p, 0:00:06 ""三頭魔王" (stylized), 0:00:19 "三頭魔王" (block red), 1:24:48 credits
 
-[Uyz9NzHQa08] deleted 1:27:00 (chinese, english hardsubs) 360p, 0:00:54 "三頭魔王" (grey), 1:25:19 credits
+[Uyz9NzHQa08] deleted, https://archive.org/details/ginseng-king-1988 1:27:00 (chinese, english hardsubs) 360p, 0:00:54 "三頭魔王" (grey), 1:25:19 credits
 
 https://youtu.be/UF1zFQIs1kM 2:17:06 (yeah right,japanese hardsubs, occasional audio flutter) 360p, 0:00:06 ""三頭魔王" (stylized), 0:00:19 "三頭魔王" (block red), 1:24:48 credits, part of film repeats at 1:25:43
+
