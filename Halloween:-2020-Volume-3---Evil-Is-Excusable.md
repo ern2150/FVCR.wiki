@@ -32,7 +32,7 @@ Disclaimer: OFFENSIVE TO SOME VIEWERS 10s [screenshot](https://www.instagram.com
 
 [Mazes and Monsters at 25:11](https://archive.org/details/Mazes_And_Monsters_TBS_WOC_1995-02-11?start=1511) 44s
 
-[Elm Street the Making of a Nightmare at 3:50](https://archive.org/details/elm-street-the-making-of-a-nightmare-mediahoarderz.com?t=230) 39s
+[Elm Street the Making of a Nightmare at 4:46](https://archive.org/details/elm-street-the-making-of-a-nightmare-mediahoarderz.com?t=286) 39s
 
 [Savini on Letterman 19840613 at 2:26](https://youtu.be/d_F_m0YlxG0?t=146) 5:19
 
@@ -50,7 +50,7 @@ Disclaimer: OFFENSIVE TO SOME VIEWERS 10s [screenshot](https://www.instagram.com
 
 [[Common Sources: Undefeatable (1993)#Hand-eye coordination]] 33s
 
-[Elm Street the Making of a Nightmare at 27:41](https://archive.org/details/elm-street-the-making-of-a-nightmare-mediahoarderz.com?t=1661) 55s
+[Elm Street the Making of a Nightmare at 28:38](https://archive.org/details/elm-street-the-making-of-a-nightmare-mediahoarderz.com?t=1718) 55s
 
 [[Common Sources: The Super Inframan (1975)#Squish]] 24s
 
