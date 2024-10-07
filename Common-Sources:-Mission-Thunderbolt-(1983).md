@@ -71,11 +71,13 @@ Not finding content-based changes, eg no shots are missing, these are really pla
 
 Sources
 -------
-https://archive.org/details/godfreyhoninjacollectionpart2/Mission_Thunderbolt.VHSRip.Xvid.DJ-Poney.avi
+https://archive.org/details/godfreyhoninjacollectionpart2/Mission_Thunderbolt.VHSRip.Xvid.DJ-Poney.avi (starts with IFD white on red 4x3, "LONDON" at 0:00:04, ends at movie end) 1:24:40 "480p"
 
 https://youtu.be/vEVMB97NDB0 (starts with "LONDON", greek hardsubs, ends at movie end) 1:24:55 "480p"
 
 https://youtu.be/ypoUyM00Z4o (starts with "Crown Entertainment", "LONDON" at 0:00:08, ends at movie end, diff speed) 1:28:27 "480p"
+
+https://archive.org/details/mission.-thunderbolt.-1983 (starts with IFD white on black logo, "LONDON" at 0:00:06, ends at movie end, probably same speed as Crown Entertainment version) 1:28:24 720p
 
 https://tubitv.com/movies/699600/mission-thunderbolt (starts with IFD widescreen, "LONDON" at 0:00:18, ends at movie end, can't just be diff speed, surely) 1:32:21 720p
 
