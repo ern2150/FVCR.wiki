@@ -38,3 +38,9 @@ Screenshot | Video Source | Music Source(s) | Notes
 -|-|-|- 
 |  | [Ninja Powerforce at 85:40](https://youtu.be/S3_FHgiD3qs?t=5140) | | 
 
+
+Sources
+-------
+[qvsIxxRSO1E] deleted (at 0:00:35 "NINJA OPERATION 4 THUNDERBOLT ANGELS", sped up) 1:26:28
+
+https://tubitv.com/movies/100003680/ninja-powerforce 1:29:15 "480p"
