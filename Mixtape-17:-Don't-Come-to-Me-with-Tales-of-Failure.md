@@ -60,7 +60,7 @@ Contents
 
 [[Common Sources: Battle Fever J (1979)#Closing]] 52s
 
-[Tough Ninja Shadow Warrior at 1:24:51](https://youtu.be/xmwvIbQPUx4?t=5091) [(screenshots)](https://www.instagram.com/p/CKzBykPBqG5/) TITLE DROP 4:56
+[Tough Ninja Shadow Warrior at 1:24:51](https://www.dailymotion.com/video/x8v4k3i?t=5091) [(screenshots)](https://www.instagram.com/p/CKzBykPBqG5/) TITLE DROP 4:56
 
 [[Common Sources: Toshiba#Sports]] 2:03
 
