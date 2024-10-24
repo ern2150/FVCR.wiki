@@ -125,7 +125,7 @@ Contents*
 
 [[Vortex#CHAIYO]] 00:31
 
-[Ninja Swords of Death at 1:18:34](https://www.dailymotion.com/video/x8p50lm?t=4714) 03:21
+[Ninja Swords of Death at 1:18:34](https://www.dailymotion.com/video/x8p50lm?t=4714) "Give my life back" 03:21
 
 [[Vortex#A B Collection]] 00:44
 
