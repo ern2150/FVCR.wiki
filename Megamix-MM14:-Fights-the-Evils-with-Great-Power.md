@@ -4,7 +4,7 @@ What is a Megamix?  See MM1, but basically, sequences from previous multiple mix
 
 Summary: 
 
-Mixtapes retired: This officially merged mixtapes 47: Put Yourself in the Universe, and 48: Same Deal Next Time.  It also includes multiple clips from mixtape 42: Go and Destroy the Enemy Forever.  It also includes a clip from mixtape 41.
+Mixtapes retired: This officially merged mixtapes 47: Put Yourself in the Universe, and 48: Same Deal Next Time.  It also includes a clip from mixtape 41.
 
 This megamix continues to include Vortex clips sequenced similar to "normal" Mixtapes from the same time in September 2021.  It also incorporates a few different edits from the ones in its component mixtapes, sometimes just later in the original source than the mixtape used.  It includes footage from movies that hadn't been seen in the original mixtapes, including Young/Legend of Bruce Lee, Starry/Scorpio Trio, and Fatal/Deadly Target.
 
