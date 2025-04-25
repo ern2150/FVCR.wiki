@@ -85,7 +85,7 @@ Soldier Champion freeze-frame under [[Vortex#FUN]] overlay 00:05
 
 [[Common Sources: Ninja Knight Thunder Fox (1990)#One of your chicks got loose]] 00:21
 
-"Don't wanna be... radioactive" ??? [screenshots](https://www.instagram.com/p/CwAutalO91k/) 01:06
+[Rock and the Alien (1988) at 0:31:00](https://archive.org/details/rock-and-the-alien-1988?start=1860) "Don't wanna be... radioactive" 01:06
 
 [Guvyer Bio-Booster ep 6 at 6:51](https://youtu.be/kH4DBTYDnLg?t=411) 00:39
 
