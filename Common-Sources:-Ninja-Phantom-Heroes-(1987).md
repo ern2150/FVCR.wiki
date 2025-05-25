@@ -40,34 +40,34 @@ IMDb is confusing this with "Ninja Knight Thunder Fox" because they share an AKA
 
 [HKMDb](https://hkmdb.com/db/movies/view.mhtml?id=15929&display_set=eng) has the right movie.  It lists ["Struggle for Leader"](https://hkmdb.com/db/movies/view.mhtml?id=6470&display_set=eng) as the original movie.
 
-https://youtu.be/6pD_UqU4FaI 1:29:35
+https://youtu.be/6pD_UqU4FaI 480p 1:29:35
 
-https://youtu.be/ni21OW8jZZ8 1:31:02 cc
+https://youtu.be/ni21OW8jZZ8 480p 1:31:02 cc
 
-https://tubitv.com/movies/715441/sho-kosugi-ninja-theatre-vol-6-ninja-phantom-heroes 1:31:02
+https://tubitv.com/movies/715441/sho-kosugi-ninja-theatre-vol-6-ninja-phantom-heroes 480p 1:31:02
 
 [EKMX6WEveSA] deleted 1:25:32 cc
 
-https://youtu.be/UhlpG4qi1L0 1:25:18 spanish audio/cc, english hardsubs
+https://youtu.be/UhlpG4qi1L0 480p 1:25:18 spanish audio/cc, english hardsubs
 
 [fT9seChshp8] deleted 1:18:48
 
-https://www.dailymotion.com/video/x21hrjq 1:18:21
+[x21hrjq] deleted 1:18:21
 
 [FSHSu-GLcE0] deleted 1:18:06 cc
 
 [x0OrOf_zydk] deleted 1:18:06 cc
 
-https://www.dailymotion.com/video/xxsbkm 1:18:06
+[xxsbkm] deleted 1:18:06
 
 [link deleted] 1:18:06
 
-https://tubitv.com/movies/627689/ninja-empire 1:18:06
+https://tubitv.com/movies/627689/ninja-empire 720p (mutant upscale crop) 1:18:06
 
-https://archive.org/details/godfreyhoninjacollectionpart7/Ninja+Empire+1988+filmark.mp4 1:18:06
+https://archive.org/details/godfreyhoninjacollectionpart7/Ninja+Empire+1988+filmark.mp4 480p 1:18:06
 
-https://archive.org/details/ninjaempire 1:18:06
+https://archive.org/details/ninjaempire 320p 1:18:06
 
-https://archive.org/details/Ninja_Empire_1990 1:18:06
+https://archive.org/details/Ninja_Empire_1990 320p 1:18:06
 
-https://www.dailymotion.com/video/x8ldsry 1:18:02
+[x8ldsry] deleted 1:18:02
