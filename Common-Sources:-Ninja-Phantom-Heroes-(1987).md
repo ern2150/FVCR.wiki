@@ -40,7 +40,7 @@ IMDb is confusing this with "Ninja Knight Thunder Fox" because they share an AKA
 
 [HKMDb](https://hkmdb.com/db/movies/view.mhtml?id=15929&display_set=eng) has the right movie.  It lists ["Struggle for Leader"](https://hkmdb.com/db/movies/view.mhtml?id=6470&display_set=eng) as the original movie.
 
-https://youtu.be/6pD_UqU4FaI 480p 1:29:35
+https://youtu.be/6pD_UqU4FaI 480p 1:29:35 (no cc) / https://youtu.be/9hy2U1ZKqcw cc
 
 https://youtu.be/ni21OW8jZZ8 480p 1:31:02 cc
 
