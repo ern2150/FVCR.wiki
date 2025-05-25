@@ -62,7 +62,7 @@ https://youtu.be/UhlpG4qi1L0 480p 1:25:18 spanish audio/cc, english hardsubs
 
 [link deleted] 1:18:06
 
-https://tubitv.com/movies/627689/ninja-empire 720p (mutant upscale crop) 1:18:06
+https://tubitv.com/movies/627689/ninja-empire / https://watch.plex.tv/watch/movie/ninja-empire 720p (mutant upscale crop) 1:18:06
 
 https://archive.org/details/godfreyhoninjacollectionpart7/Ninja+Empire+1988+filmark.mp4 480p 1:18:06
 
