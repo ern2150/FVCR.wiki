@@ -45,4 +45,14 @@ Screenshot | Video Source | Music Source(s) | Notes
 [Bush murder party](https://www.instagram.com/p/CMxhSa_BBAL/) | [Ninja Demon’s Massacre at 73:43](https://youtu.be/BsXrzeYJlic?t=4423) | [Danupoul Kaewkarn - The Gift (ของขวัญ)](https://www.youtube.com/watch?v=vHjr5tzv_R8)
 
 
-aka ดวงนักเลง (2526)
+aka ดวงนักเลง (2526) [T4YQ-lSXOcQ] (truncated) 1:02:20
+
+Tubi [659189] 1:29:28 1280x720x23.976/44100x32
+
+Youtube [BsXrzeYJlic] 1:25:48 640x480x25/48000x32
+
+Youtube [G11Fd5qd9xQ] cc 1:23:24 640x360x25/44100x32
+
+rl [DVDRip.x264] (damaged) 1:29:02 720x480x23.976/48000x32
+
+Internet Archive [OnkelMP VHS Rip] (damaged) 1:29:02 512x384x25/44100x32
