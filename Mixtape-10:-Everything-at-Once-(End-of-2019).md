@@ -178,3 +178,85 @@ Animal Musicians of Bremen ブレーメンの音楽隊 on Japanese TV take a bow
 [[Common Sources: Shadow Killer (1986)#Miss in the woods]] 5:07
 
 [[Vortex#BERL]] 48s
+
+
+Versions
+--------
+"End of 2019 vhs mixtape"
+
+[[Mixtape 09: I Know What It Takes to Be Invincible#Opening]] thru VIDEWO 58s
+
+[[Vortex#Olympic]] 10s
+
+[[Common Sources: Ocean Shores#Vortex Ocean Wave]] 31s
+
+[[Vortex#IFD]] 19s
+
+[[Common Sources: Ninja Terminator (1985)#Vortex HARRY LOOK]] 1:05
+
+[[Common Sources: National#Vortex EZ Movie]] 29s
+
+End Slate for FNN [screenshot](https://www.instagram.com/p/CYcDneTJ07J/) 4s
+
+[Kamen No Ninja Akakage ep 4 Opening] 1:28
+
+[Telop Blue Slate for TOMY] (continues from previous) 9s
+
+[[Common Sources: Scorpion Thunderbolt (1988)#Towel Interrogation]] 58s
+
+[[Vortex#BOOMERANG]] 1:25
+
+[[Mixtape 06: I Don't Like Love, 'cause I Love You#Alpha]] thru Zar vertical 4:23  
+
+[[Common Sources: Scorpion Thunderbolt (1988)#Scorpion Witch Queen of the Vampires]] 2:39
+
+[[Vortex#Mexico City]] feat. Stan Hansen 2:21
+
+[[Common Sources: Kamen Rider Stronger (1975)#Cyberdemon Major Skull]] 1:23
+
+[[Vortex#Seaside]] 23s
+
+[[Common Sources: Scorpion Thunderbolt (1988)#Butt]] 1:17
+
+[[Vortex#PROJECTOR]] 22s
+
+[Minako Honda - Marilyn](https://www.facebook.com/100064132235272/videos/本田美奈子-1986年のマリリンminako-honda-1986-nen-no-marilyn-1986-marilyn1986/) 2:56
+
+[[Common Sources: Thunder Score (1986)#flower basket]] 1:17
+
+[[Common Sources: Kamen Rider (1971)#Rollercoaster]] 1:37
+
+[Akakage ep 4 at 2:50] TOMY slot car ad (continues from previous Akakage source) 14s
+
+[TOMY samurai board game ad] (continues from previous) 15s
+
+[JNN end slates](https://archive.org/download/JNN_1987_1_11_JNN_Newscope_TBS_11_1_87/JNNNewsscope.mp4?start=1004) 11s
+
+[Ninja Puppets Cold Medicine ad] (follows from previous source) [(screenshots)](https://www.instagram.com/p/CYj6ZESJ4af/) feat. Kumiko Okae 岡江久美子 14s
+
+[Buy NEC C&C products and win an Alaska Aurora cruise] (follows from previous) feat. Yuki Saito 斉藤由貴 16s
+
+[[Common Sources: Thunder of Gigantic Serpent (1988)#Mosler vs bridge]] 3:40
+
+[[Common Sources: Gary Coleman - For Safety's Sake (1986)#Control Room]] 1:46
+
+[[Common Sources: Ninja USA (1985)#Credits]] 2:55
+
+[[Common Sources: National#National VHD Vol 1]] 2:00
+
+[[Common Sources: Salamander OVA (1988)#Giant skull]] 1:47
+
+[[Common Sources: Ninja Squad (1986)#Billy]] 3:14
+
+[[Vortex#Indy 500]] 33s
+
+[[Common Sources: Ninja Masters of Death (1985)#Nasty Methods to Get Rich]] 4:10
+
+[[Common Sources: Ninja the Protector (1986)#Credits]] 1:40
+
+[[Mixtape 06: I Don't Like Love, 'cause I Love You#post title drop]] thru SAIGODA 09:51
+
+[[Mixtape 06: I Don't Like Love, 'cause I Love You#stick up]] thru BERL interrupted, 4 segments 02:14
+
+[[Common Sources: Shadow Killer (1986)#Miss in the woods]] 5:07
+
