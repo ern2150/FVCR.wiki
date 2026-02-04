@@ -48,7 +48,7 @@ Contents
 
 [[Common Sources: Doberman Cop (1977)#Cycle]] (+Mixtape 30) 00:40
 
-[Top Mission (1987) aka Fire Mission credits](https://archive.org/details/godfreyhoninjacollectionpart3/Top+Mission+DVD-Rip+Eng%2BGer+released+by+OnkelMP.avi) (+Mixtape 28) 01:45
+[Top Mission (1987) credits](https://archive.org/details/godfreyhoninjacollectionpart3/Top+Mission+DVD-Rip+Eng%2BGer+released+by+OnkelMP.avi) (+Mixtape 28) 01:45
 
 [[Common Sources: Thunder of Gigantic Serpent (1988)#Finish him off]] (+Mixtape 28) 00:55
 
