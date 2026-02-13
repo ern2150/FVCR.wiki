@@ -41,10 +41,9 @@ Contents*
 
 [international HOME VIDEO prasentiert logo and scene from The Intruder (1986) opener] 00:24
 
-
 [BEST FILM VIDEO logo](https://youtu.be/hi8L-9RZ9Yg) 00:10
 
-[18 Weapons of Kung Fu (1980)] 02:07
+[18 Weapons of Kung Fu (1980) at 0:00:10](https://www.dailymotion.com/video/x6k73nh) 02:07
 
 [Guyver Bio-Booster Armor ep 11 at 0:07:10](https://youtu.be/Kfaa3gTcHjM?t=430) 01:07
 
