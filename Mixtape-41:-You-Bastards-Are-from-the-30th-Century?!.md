@@ -56,7 +56,7 @@ Contents:
 
 [[Common Sources: Ninja Warriors from Beyond (1987)#Cemetery]] 3:52
 
-[Shadow Car Assassin](https://www.instagram.com/p/CL7K9laBVtY/) in ?? 44s
+[Shadow Car Assassin](https://www.instagram.com/p/CL7K9laBVtY/) in [Desperate Prodigal at 47:30](https://youtu.be/2SBLZ83UZeM?t=2850) 44s
 
 [[Vortex#MY HERT]] 1:23
 
