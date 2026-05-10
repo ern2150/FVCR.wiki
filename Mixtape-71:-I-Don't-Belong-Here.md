@@ -45,7 +45,7 @@ Contents
 
 [Eternal Film logo](https://youtu.be/_6cXYGjtfd0) 00:16
 
-[Snake Strikes Back (1980) at 1:2711](https://youtu.be/6_a3rmDsRig?t=4885) 01:17
+[Snake Strikes Back (1980) at 1:27:11](https://youtu.be/6_a3rmDsRig?t=4885) 01:17
 
 [Crackdown Mission at 1:02:00](https://archive.org/details/crackdownmission/01+American+Commando+5+-+Fury+In+Red+(1988)+NTSC.mkv?start=3720) 01:47
 
