@@ -40,7 +40,7 @@ Contents*
 
 [[Common Sources: Battle Fever J (1979)#Rear-view]] 2:01
 
-destroy your losings from _Winning Lotto: Lottery Strategies by Fran and David Wilhite_ 26s [screenshots](https://www.instagram.com/p/CUpeNeZgP-b/) [more info](https://letterboxd.com/film/winning-lotto-lottery-strategies/)
+destroy your losings from [_Winning Lotto: Lottery Strategies by Fran and David Wilhite_ at 17:03](https://youtu.be/_Nr4-ENzNKM?t=1023) 26s [screenshots](https://www.instagram.com/p/CUpeNeZgP-b/) [more info](https://letterboxd.com/film/winning-lotto-lottery-strategies/)
 
 [[Common Sources: American Force 4 - Soldier Terminators (1988)#Hill to die on]] 6:23
 
