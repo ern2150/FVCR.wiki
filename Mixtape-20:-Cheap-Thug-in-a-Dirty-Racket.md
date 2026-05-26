@@ -55,7 +55,7 @@ Contents
 
 [[Common Sources: Noble War (1984)#Hanuman v Sun]] 5:13
 
-[Revenge of the Lady Fighter opening](https://youtu.be/nx2X6nD6WrE) 2:25
+[Revenge of the Lady Fighter opening](https://www.dailymotion.com/video/x9ammy6) 2:25
 
 [[Common Sources: Thunder Score (1986)#Slinky]] 2:40
 
