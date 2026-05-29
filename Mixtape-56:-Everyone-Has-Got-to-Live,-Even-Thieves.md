@@ -77,7 +77,7 @@ Contents*
 
 [Expendables (1988) at 1:27:08](https://youtu.be/gMwlzIQh3b8?t=5228) 01:30
 
-[Strife for Mastery at 0:12:20](https://youtu.be/4KIZgcH1IgU?t=5038) 01:52
+[Strife for Mastery at 1:23:58](https://youtu.be/4KIZgcH1IgU?t=5038) 01:52
 
 [Malibu Beach Vampires (1991) at 0:01:45](https://youtu.be/8eY32TgXZTE?t=4367) 00:30
 
