@@ -22,7 +22,7 @@ Contents
 
 ECINCIDENCE [New York Chinatown (1982) opening at 0:00:20](https://youtu.be/c0zhwMeDmWo?t=20) 00:06
 
-[[Common Sources: Survival of a Dragon (1978)#Lady falls into vortex]] 03:16 (from Mixtape 51)
+[[Common Sources: Survival of a Dragon (1978)#Lady falls into vortex]] 00:16 (from Mixtape 51)
 
 [[Common Sources: Ocean Shores#Vortex FOR-BIDDEN]] 00:23
 
