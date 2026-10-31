@@ -1,4 +1,4 @@
-Title: The Awesome Power(s) of Destruction You Possess
+Title: The Awesome Power(s) of Destruction You Possess.  This comes from the godawful anime Genocyber.
 
 Summary: Dragons and Bikers and Chiba oh my!
 
@@ -136,7 +136,7 @@ Contents*
 
 [[Common-Sources:-Marshall-Sylver#vortex-scam-lord]] 00:13
 
-[Genocyber at 1:35:35](https://youtu.be/zxx3TdrFG0M?t=5735) 00:37
+[Genocyber at 1:35:35](https://youtu.be/zxx3TdrFG0M?t=5735) 00:37 TITLE DROP
 
 [[Common-Sources:-Orochi-(1994)#vortex-chikara]] 00:34
 
