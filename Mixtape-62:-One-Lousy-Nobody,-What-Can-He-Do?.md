@@ -1,4 +1,4 @@
-Title: One Lousy Nobody, What Can He Do?
+Title: One Lousy Nobody, What Can He Do?  Spoken by Mike Abbott himself in Official Exterminator 2 - Heaven's Hell.
 
 Summary: 
 
@@ -123,7 +123,7 @@ Contents
 
 [[Vortex#EMOTION]] 00:19
 
-[Killer Angels (1989) at 1:06:48](https://www.dailymotion.com/video/x8gjhbh?t=5158) 01:39
+[Killer Angels (1989) at 1:25:58](https://www.dailymotion.com/video/x8gjhbh?t=5158) 01:39
 
 [[Common-Sources:-Ninja-Kids-and-the-Samurai-Sword-(1986)#vortex-ye-]] 00:42
 
